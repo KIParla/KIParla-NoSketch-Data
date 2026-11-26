@@ -50,7 +50,9 @@ See <<corpus-schema>>.
 KIParla-NoSketch-Data/
   registry/<CORPUS>              one registry file per corpus
   metadata/<CORPUS>/             Italian-translated conversations.tsv + participants.tsv
-  <CORPUS>/vertical/source       generated vertical file  (Git LFS)
+  <CORPUS>/vertical/conversations/<CODE>.vert
+                                 generated vertical files, one per conversation
+  <CORPUS>/vertical/source       their concatenation      (git-ignored, build-sources.sh)
   <CORPUS>/indexed/              compiled index           (git-ignored, built by Docker)
   translations.tsv              value-level EN → IT translation table
 ----
@@ -65,8 +67,14 @@ KIParla-NoSketch-Data/
 [#generating-vertical-files]
 == Generating vertical files
 
-Each `<CORPUS>/vertical/source` file is built from the module `.vert.tsv` data
-with https://github.com/KIParla/tools[KIParla/tools]. The metadata is translated
+Each corpus has one vertical file per conversation, in
+`<CORPUS>/vertical/conversations/`, built from the module `.vert.tsv` data
+with https://github.com/KIParla/tools[KIParla/tools]. The single
+`<CORPUS>/vertical/source` read by the registry is not tracked: after every
+clone, pull or regeneration, build it with `./build-sources.sh [CORPUS ...]`,
+which concatenates those files in byte order of their names. Splitting the
+corpus this way keeps the files small enough for regular git (no Git LFS), and a
+release only adds the conversations that changed. The metadata is translated
 to Italian first, with the same repository. Run the commands from the KIParla
 root directory (with `tools/`, the module checkouts and this repository as
 siblings).
@@ -98,9 +106,10 @@ python tools/translate_metadata.py \
 python tools/tsv2vert.py \
     --base-url http://localhost:10071/corpus \
     --artifacts-base-url https://kiparla.github.io/KIParla-artifacts \
+    --output-dir KIParla-NoSketch-Data/KIP/vertical/conversations \
     KIParla-NoSketch-Data/metadata/KIP/conversations.tsv \
     KIParla-NoSketch-Data/metadata/KIP/participants.tsv \
-    KIP/tsv/*.vert.tsv > KIParla-NoSketch-Data/KIP/vertical/source
+    KIP/tsv/*.vert.tsv
 ----
 
 For the Stra-Parla modules the NoSketch corpus name differs from the module
@@ -120,9 +129,10 @@ python tools/tsv2vert.py \
     --base-url http://localhost:10071/corpus \
     --artifacts-base-url https://kiparla.github.io/KIParla-artifacts \
     --artifacts-module Stra-ParlaBO \
+    --output-dir KIParla-NoSketch-Data/StraParlaBO/vertical/conversations \
     KIParla-NoSketch-Data/metadata/StraParlaBO/conversations.tsv \
     KIParla-NoSketch-Data/metadata/StraParlaBO/participants.tsv \
-    Stra-ParlaBO/tsv/*.vert.tsv > KIParla-NoSketch-Data/StraParlaBO/vertical/source
+    Stra-ParlaBO/tsv/*.vert.tsv
 ----
 
 [#kiparla-collection]
@@ -145,12 +155,13 @@ python tools/translate_metadata.py \
 python tools/tsv2vert.py \
     --base-url http://localhost:10071/corpus \
     --artifacts-base-url https://kiparla.github.io/KIParla-artifacts \
+    --output-dir KIParla-NoSketch-Data/KIParla/vertical/conversations \
     KIParla-NoSketch-Data/metadata/KIParla/conversations.tsv \
     KIParla-NoSketch-Data/metadata/KIParla/participants.tsv \
     KIP/tsv/*.vert.tsv KIPasti/tsv/*.vert.tsv \
     ParlaBO/tsv/*.vert.tsv ParlaTO/tsv/*.vert.tsv \
     ParlaBZ/tsv/*.vert.tsv Stra-ParlaBO/tsv/*.vert.tsv \
-    Stra-ParlaTO/tsv/*.vert.tsv > KIParla-NoSketch-Data/KIParla/vertical/source
+    Stra-ParlaTO/tsv/*.vert.tsv
 ----
 
 *Each conversation appears once.* Some conversations ship in more than one
@@ -681,7 +692,7 @@ corpora that actually have a translation tier; leave `translation` out of `SUBCO
 
 === Adding a new corpus
 
-. Generate `metadata/<CORPUS>/` and `<CORPUS>/vertical/source` following
+. Generate `metadata/<CORPUS>/` and `<CORPUS>/vertical/conversations/` following
   <<generating-vertical-files>>.
 . Copy `registry/KIP` (or `registry/ParlaBO` if the corpus has `languages`) to
   `registry/<CORPUS>` and update `INFO`, `NAME`, `PATH`, `VERTICAL`. The corpus
@@ -719,7 +730,7 @@ python tools/regenerate_local.py --push
 
 For each module the script reads the module at its latest release tag and re-runs
 <<generating-vertical-files,`translate_metadata.py` + `tsv2vert.py`>>. It commits `metadata/<corpus>`,
-`<corpus>/vertical/source` and `registry/<corpus>`, where `<corpus>` is the module name with hyphens
+`<corpus>/vertical/conversations/` and `registry/<corpus>`, where `<corpus>` is the module name with hyphens
 removed (`Stra-ParlaBO` -> `StraParlaBO`) and `--artifacts-module <module>` keeps the real module name. It
 also updates `INFO` (released version and annotation level) and `INFOHREF` (annotation levels page) of the registry.
 
@@ -728,7 +739,8 @@ also updates `INFO` (released version and annotation level) and `INFOHREF` (anno
 After rebuilding `KIParla-collection` the script re-runs `translate_metadata.py` + `tsv2vert.py` (with
 `--common-attrs-of` on every module registry) on the collection's merged `tsv/` + `metadata/`, prunes
 `registry/KIParla` with `registry_attrs.py`, updates its `INFO`, and commits `metadata/KIParla`,
-`KIParla/vertical/source` and `registry/KIParla`. Everything goes in a single commit.
+`KIParla/vertical/conversations/` and `registry/KIParla`. Everything goes in a single commit; the script then runs
+`build-sources.sh`.
 
 === What's still manual
 
@@ -754,7 +766,7 @@ The public instance is https://search.corpuskiparla.it/.
 * Docker (https://www.docker.com/get-started/[Docker Desktop] on macOS/Windows).
 * A checkout of `KIParla/NoSketch-Engine-Docker`.
 * A checkout of this repository (`KIParla-NoSketch-Data`), with the
-  `<CORPUS>/vertical/source` files already generated — see
+  `<CORPUS>/vertical/source` files built with `./build-sources.sh` — see
   <<generating-vertical-files>>. Check with
   `make check-corpora CORPORA_DIR=…` (below).
 
@@ -803,9 +815,9 @@ to. Recompiling from the `vertical/source` files rebuilds them.
 ==== Compiled output
 
 Compilation writes the index to `<CORPUS>/indexed/` inside `CORPORA_DIR`. Those
-directories are git-ignored in this repository — only `vertical/source`,
-`registry/` and `metadata/` are tracked. Large `vertical/source` files are
-stored with Git LFS.
+directories are git-ignored in this repository, and so are the
+`vertical/source` files: what is tracked is `vertical/conversations/`,
+`registry/` and `metadata/`.
 
 [#production-deployment]
 === Production deployment

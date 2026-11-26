@@ -2,3 +2,5 @@
 .vscode/
 .DS_Store
 *.xlsx
+*/vertical/source
+*/vertical/source.tmp

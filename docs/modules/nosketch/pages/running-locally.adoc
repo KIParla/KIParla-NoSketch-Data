@@ -100,6 +100,16 @@ git clone https://github.com/KIParla/KIParla-NoSketch-Data.git
 If you'd rather not use Git, you can also download both as ZIP files from
 their green "Code" button on GitHub and unzip them next to each other.
 
+The transcripts are stored one conversation per file. Join them into the file
+that the search engine reads (do this again every time you download an update):
+
+[source,bash]
+----
+cd KIParla-NoSketch-Data
+./build-sources.sh
+cd ..
+----
+
 === Step 3 — Tell the program where the data is
 
 The search engine needs to be told where you put the data folder. In

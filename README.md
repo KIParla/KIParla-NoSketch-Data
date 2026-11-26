@@ -12,7 +12,8 @@ KIParla-NoSketch-Data/
   registry/                one registry file per corpus
   metadata/                Italian-translated metadata per corpus modules
   KIP/ KIPasti/ ... KIParla/
-    vertical/source        source vertical file (input to compilation)
+    vertical/conversations/<CODE>.vert   one vertical file per conversation
+    vertical/source        all of them concatenated (input to compilation)  ← NOT tracked
     indexed/               compiled corpus index  ← NOT tracked
   translations.tsv         value-level translation table (EN → IT)
 ```
@@ -20,7 +21,7 @@ KIParla-NoSketch-Data/
 ## Current scope
 
 - `KIP`, `KIPasti`, `ParlaBO`, `ParlaTO`, `ParlaBZ`, `StraParlaBO`, `StraParlaTO` and the aggregated `KIParla` corpus are currently included. (`StraParlaBO`/`StraParlaTO` are the NoSketch names of the `Stra-ParlaBO`/`Stra-ParlaTO` modules — no hyphens in registry names.)
-- Large vertical files are tracked with Git LFS.
+- The vertical files are stored one per conversation, as regular git files (no Git LFS), so an update only adds the conversations that changed.
 
 ## Setup
 
@@ -36,7 +37,18 @@ cd NoSketch-Engine-Docker
 make pull
 ```
 
-### 3. Copy corpora files
+### 3. Build the vertical sources
+
+In this repository, after every clone or pull:
+
+```bash
+./build-sources.sh              # every corpus
+./build-sources.sh KIP ParlaBZ  # or only some
+```
+
+It concatenates `<CORPUS>/vertical/conversations/*.vert` into `<CORPUS>/vertical/source`.
+
+### 4. Copy corpora files
 
 Copy this directory as the `corpora/` directory inside the runtime repo:
 
@@ -67,9 +79,10 @@ python tools/translate_metadata.py \
 python tools/tsv2vert.py \
     --base-url http://localhost:10071/corpus \
     --artifacts-base-url https://<org>.github.io/KIParla-artifacts \
+    --output-dir KIParla-NoSketch-Data/KIP/vertical/conversations \
     KIParla-NoSketch-Data/metadata/KIP/conversations.tsv \
     KIParla-NoSketch-Data/metadata/KIP/participants.tsv \
-    KIP/tsv/*.vert.tsv > KIParla-NoSketch-Data/KIP/vertical/source
+    KIP/tsv/*.vert.tsv
 ```
 
 **KIParla collection (all modules merged):**
@@ -90,12 +103,13 @@ python tools/translate_metadata.py \
 python tools/tsv2vert.py \
     --base-url http://localhost:10071/corpus \
     --artifacts-base-url https://<org>.github.io/KIParla-artifacts \
+    --output-dir KIParla-NoSketch-Data/KIParla/vertical/conversations \
     KIParla-NoSketch-Data/metadata/KIParla/conversations.tsv \
     KIParla-NoSketch-Data/metadata/KIParla/participants.tsv \
     KIP/tsv/*.vert.tsv KIPasti/tsv/*.vert.tsv \
     ParlaBO/tsv/*.vert.tsv ParlaTO/tsv/*.vert.tsv \
     ParlaBZ/tsv/*.vert.tsv Stra-ParlaBO/tsv/*.vert.tsv \
-    Stra-ParlaTO/tsv/*.vert.tsv > KIParla-NoSketch-Data/KIParla/vertical/source
+    Stra-ParlaTO/tsv/*.vert.tsv
 ```
 
 `audio_file` uses `--base-url`. `full_conversation` uses `--artifacts-base-url/<MODULE>/html/<CODE>.html`.

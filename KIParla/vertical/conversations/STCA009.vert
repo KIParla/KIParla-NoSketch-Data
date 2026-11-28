@@ -1,4 +1,4 @@
-<conversation code="STCA009" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STCA009.html" type="conversazione-libera" duration="01:29:39" duration_range="60-90 min" participants_number="3" participants="PST222,PST145,PST146" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="STCA009" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STCA009.html" type="conversazione-libera" duration="01:29:39" duration_range="60-90 min" participants_number="3" participants="PST222,PST145,PST146" year="2025" linguistic_annotation="no">
 <transcription_unit begin="0" end="2590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA009&begin=0&end=2590" participant_code="PST146" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA009+%C2%B7+TU+0+%C2%B7+PST146%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA009.html">
 studio	0-0		
 scienze	0-1		

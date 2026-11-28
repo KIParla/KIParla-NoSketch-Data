@@ -1,4 +1,4 @@
-<conversation code="BZA5005" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBZ/html/BZA5005.html" type="intervista-semistrutturata" duration="00:49:11" duration_range="30-60 min" participants_number="2" participants="BZ001,BZ006" year="2021" unknown_participant="no" linguistic_annotation="no">
+<conversation code="BZA5005" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBZ/html/BZA5005.html" type="intervista-semistrutturata" duration="00:49:11" duration_range="30-60 min" participants_number="2" participants="BZ001,BZ006" year="2021" linguistic_annotation="no">
 <transcription_unit begin="1810" end="12280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5005&begin=1810&end=12280" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5005+%C2%B7+TU+0+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5005.html">
 allora	0-0		
 lino	0-1		

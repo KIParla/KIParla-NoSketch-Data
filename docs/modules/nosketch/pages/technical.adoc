@@ -486,10 +486,10 @@ so a user can restrict a query to annotated (or non-annotated) conversations.
 
 The base `<conversation>` set is `type`, `duration` (`MAXLISTSIZE "0"`),
 `participants_number`, `participants` (`MULTIVALUE "1"`, `MULTISEP ","`),
-`year`, `collection_point`,
-`unknown_participant` (`sì`/`no`: the conversation has a speaker who could not
-be identified, present in every module's metadata), plus the generated `code`
-and `full_conversation`, `linguistic_annotation` and `duration_range`.
+`year`, `collection_point`, plus the generated `code`
+and `full_conversation`, `linguistic_annotation` and `duration_range`. The
+`unknown-participant` metadata column is not indexed (`NOT_INDEXED` in
+`tsv2vert.py`).
 
 `duration_range` is derived by `tsv2vert.py` from `duration`. NoSketch
 structure attributes are strings, so a continuous value like the duration cannot
@@ -501,7 +501,7 @@ filter (in `SUBCORPATTRS`), while `duration` itself stays display-only
 `tsv2vert.py`.
 
 `ParlaBZ` has only `type`, `duration`, `participants_number`, `participants`,
-`year` and `unknown_participant` (no `languages` or
+and `year` (no `languages` or
 `collection_point`), and `participant_school_region` instead of
 `participant_birth_region`. `StraParlaBO` and `StraParlaTO` add `languages`
 (`MULTIVALUE`) and the participant columns `mothertongue`,

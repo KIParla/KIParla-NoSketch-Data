@@ -1,4 +1,4 @@
-<conversation code="STIA005" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIA005.html" type="intervista-semistrutturata" duration="00:26:36" duration_range="15-30 min" participants_number="2" participants="PST013,PST205" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="STIA005" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIA005.html" type="intervista-semistrutturata" duration="00:26:36" duration_range="15-30 min" participants_number="2" participants="PST013,PST205" year="2025" linguistic_annotation="no">
 <transcription_unit begin="1990" end="2300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA005&begin=1990&end=2300" participant_code="PST205" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA005+%C2%B7+TU+0+%C2%B7+PST205%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA005.html">
 okay	0-0		
 </transcription_unit>

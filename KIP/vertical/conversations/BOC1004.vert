@@ -1,4 +1,4 @@
-<conversation code="BOC1004" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOC1004.html" type="esame" duration="00:20:03" duration_range="15-30 min" participants_number="2" participants="BO087,BO091" year="2018" collection_point="BO" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="BOC1004" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOC1004.html" type="esame" duration="00:20:03" duration_range="15-30 min" participants_number="2" participants="BO087,BO091" year="2018" collection_point="BO" linguistic_annotation="no">
 <transcription_unit begin="975" end="2190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOC1004&begin=975&end=2190" participant_code="BO087" participant_occupation="intell" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="41-45" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOC1004+%C2%B7+TU+0+%C2%B7+BO087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOC1004.html">
 gianni	0-0				
 rossi	0-1				

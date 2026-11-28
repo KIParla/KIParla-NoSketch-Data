@@ -1,4 +1,4 @@
-<conversation code="KPS001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS001.html" type="conversazione-libera" duration="01:28:55" duration_range="60-90 min" participants_number="4" participants="PKP100,PKP101,PKP102,PKP103" year="2022" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPS001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS001.html" type="conversazione-libera" duration="01:28:55" duration_range="60-90 min" participants_number="4" participants="PKP100,PKP101,PKP102,PKP103" year="2022" linguistic_annotation="no">
 <transcription_unit begin="0" end="590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS001&begin=0&end=590" participant_code="PKP103" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS001+%C2%B7+TU+0+%C2%B7+PKP103%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS001.html">
 eccole	0-0		
 </transcription_unit>

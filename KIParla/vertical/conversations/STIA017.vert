@@ -1,4 +1,4 @@
-<conversation code="STIA017" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIA017.html" type="intervista-semistrutturata" duration="00:44:08" duration_range="30-60 min" participants_number="3" participants="PST088,PST203,PST211" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="STIA017" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIA017.html" type="intervista-semistrutturata" duration="00:44:08" duration_range="30-60 min" participants_number="3" participants="PST088,PST203,PST211" year="2025" linguistic_annotation="no">
 <transcription_unit begin="280" end="1200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA017&begin=280&end=1200" participant_code="PST088" participant_occupation="intell" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA017+%C2%B7+TU+0+%C2%B7+PST088%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA017.html">
 nome	0-0		
 e	0-1		

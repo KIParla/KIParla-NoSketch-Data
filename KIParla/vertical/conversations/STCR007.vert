@@ -1,4 +1,4 @@
-<conversation code="STCR007" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STCR007.html" type="conversazione-libera" duration="00:29:02" duration_range="15-30 min" participants_number="4" participants="PST082,PST083,PST087,PST092" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="STCR007" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STCR007.html" type="conversazione-libera" duration="00:29:02" duration_range="15-30 min" participants_number="4" participants="PST082,PST083,PST087,PST092" year="2025" linguistic_annotation="no">
 <transcription_unit begin="2250" end="11390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR007&begin=2250&end=11390" participant_code="PST082" participant_occupation="stud" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR007+%C2%B7+TU+0+%C2%B7+PST082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR007.html">
 io	0-0		
 avevo	0-1		

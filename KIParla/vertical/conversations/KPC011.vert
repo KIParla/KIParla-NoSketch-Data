@@ -1,4 +1,4 @@
-<conversation code="KPC011" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPC011.html" type="conversazione-libera" duration="00:51:28" duration_range="30-60 min" participants_number="3" participants="PKP147,PKP148,PKP149" year="2024" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPC011" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPC011.html" type="conversazione-libera" duration="00:51:28" duration_range="30-60 min" participants_number="3" participants="PKP147,PKP148,PKP149" year="2024" linguistic_annotation="no">
 <transcription_unit begin="15124" end="16822" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC011&begin=15124&end=16822" participant_code="PKP147" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC011+%C2%B7+TU+0+%C2%B7+PKP147%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC011.html">
 secondo	0-0		
 me	0-1		

@@ -1,4 +1,4 @@
-<conversation code="PBB016" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBO/html/PBB016.html" type="intervista-semistrutturata" duration="00:30:36" duration_range="30-60 min" participants_number="2" participants="BOR006,BOI049" year="2022" unknown_participant="no" linguistic_annotation="no">
+<conversation code="PBB016" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBO/html/PBB016.html" type="intervista-semistrutturata" duration="00:30:36" duration_range="30-60 min" participants_number="2" participants="BOR006,BOI049" year="2022" linguistic_annotation="no">
 <transcription_unit begin="1324" end="2099" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB016&begin=1324&end=2099" participant_code="BOR006" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB016+%C2%B7+TU+0+%C2%B7+BOR006%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB016.html">
 eccoci	0-0		
 qua	0-1		

@@ -1,4 +1,4 @@
-<conversation code="BOC1005" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOC1005.html" type="esame" duration="00:26:22" duration_range="15-30 min" participants_number="2" participants="BO104,BO105" year="2018" collection_point="BO" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="BOC1005" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOC1005.html" type="esame" duration="00:26:22" duration_range="15-30 min" participants_number="2" participants="BO104,BO105" year="2018" collection_point="BO" linguistic_annotation="no">
 <transcription_unit begin="7700" end="10081" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOC1005&begin=7700&end=10081" participant_code="??" participant_occupation="N/A" participant_gender="N/A" participant_school_region="N/A" participant_age_range="N/A" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOC1005+%C2%B7+TU+0+%C2%B7+%3F%3F%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOC1005.html">
 allora	0-0				
 io	0-1				

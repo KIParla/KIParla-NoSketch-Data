@@ -1,4 +1,4 @@
-<conversation code="STIS015" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIS015.html" type="intervista-semistrutturata" duration="00:19:57" duration_range="15-30 min" participants_number="2" participants="PST074,PST203" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="STIS015" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIS015.html" type="intervista-semistrutturata" duration="00:19:57" duration_range="15-30 min" participants_number="2" participants="PST074,PST203" year="2025" linguistic_annotation="no">
 <transcription_unit begin="752" end="2949" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIS015&begin=752&end=2949" participant_code="PST203" participant_occupation="intell" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIS015+%C2%B7+TU+0+%C2%B7+PST203%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIS015.html">
 allora	0-0		
 questo	0-1		

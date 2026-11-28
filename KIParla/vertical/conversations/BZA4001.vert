@@ -1,4 +1,4 @@
-<conversation code="BZA4001" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBZ/html/BZA4001.html" type="conversazione-libera" duration="00:29:08" duration_range="15-30 min" participants_number="2" participants="BZ012,BZ009" year="2022" unknown_participant="no" linguistic_annotation="no">
+<conversation code="BZA4001" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBZ/html/BZA4001.html" type="conversazione-libera" duration="00:29:08" duration_range="15-30 min" participants_number="2" participants="BZ012,BZ009" year="2022" linguistic_annotation="no">
 <transcription_unit begin="4350" end="5010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA4001&begin=4350&end=5010" participant_code="BZ012" participant_occupation="non-qualif" participant_gender="F" participant_age_range="41-45" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA4001+%C2%B7+TU+0+%C2%B7+BZ012%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA4001.html">
 okay	0-0		
 </transcription_unit>

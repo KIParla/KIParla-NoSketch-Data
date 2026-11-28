@@ -1,4 +1,4 @@
-<conversation code="BOD1001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD1001.html" type="lezione" duration="01:36:24" duration_range="90+ min" participants_number="2" participants="BO013,TO999" year="2018" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="BOD1001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD1001.html" type="lezione" duration="01:36:24" duration_range="90+ min" participants_number="2" participants="BO013,TO999" year="2018" linguistic_annotation="no">
 <transcription_unit begin="0" end="1643" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1001&begin=0&end=1643" participant_code="TO999" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1001+%C2%B7+TU+0+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1001.html">
 intorno	0-0		
 alle	0-1		

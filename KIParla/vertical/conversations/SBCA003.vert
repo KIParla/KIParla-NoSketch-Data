@@ -1,4 +1,4 @@
-<conversation code="SBCA003" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCA003.html" type="conversazione-libera" duration="00:21:27" duration_range="15-30 min" participants_number="2" participants="PSB099,PSB100" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBCA003" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCA003.html" type="conversazione-libera" duration="00:21:27" duration_range="15-30 min" participants_number="2" participants="PSB099,PSB100" year="2025" linguistic_annotation="no">
 <transcription_unit begin="60" end="1620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=60&end=1620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+0+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	0-0		
 oh	0-1		

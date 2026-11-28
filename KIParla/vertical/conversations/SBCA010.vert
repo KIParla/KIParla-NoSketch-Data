@@ -1,4 +1,4 @@
-<conversation code="SBCA010" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCA010.html" type="conversazione-libera" duration="00:25:31" duration_range="15-30 min" participants_number="3" participants="PSB161,PSB162,PSB163" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBCA010" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCA010.html" type="conversazione-libera" duration="00:25:31" duration_range="15-30 min" participants_number="3" participants="PSB161,PSB162,PSB163" year="2025" linguistic_annotation="no">
 <transcription_unit begin="1080" end="1580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA010&begin=1080&end=1580" participant_code="PSB162" participant_occupation="artig" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA010+%C2%B7+TU+0+%C2%B7+PSB162%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA010.html">
 hādi	0-0		
 </transcription_unit>

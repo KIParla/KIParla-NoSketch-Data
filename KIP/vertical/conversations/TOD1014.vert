@@ -1,4 +1,4 @@
-<conversation code="TOD1014" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD1014.html" type="lezione" duration="02:53:11" duration_range="90+ min" participants_number="1" participants="TO068" year="2019" collection_point="TO" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOD1014" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD1014.html" type="lezione" duration="02:53:11" duration_range="90+ min" participants_number="1" participants="TO068" year="2019" collection_point="TO" linguistic_annotation="no">
 <transcription_unit begin="130" end="1454" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD1014&begin=130&end=1454" participant_code="TO068" participant_occupation="intell" participant_gender="F" participant_school_region="sicilia" participant_age_range="36-40" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD1014+%C2%B7+TU+0+%C2%B7+TO068%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD1014.html">
 vabbè	0-0				
 quindi	0-1				

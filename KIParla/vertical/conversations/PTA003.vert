@@ -1,4 +1,4 @@
-<conversation code="PTA003" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTA003.html" type="intervista-semistrutturata" duration="01:03:28" duration_range="60-90 min" participants_number="5" participants="TOR001,TOR002,TOR003,TOI002,TOI003" year="2019" unknown_participant="no" linguistic_annotation="no">
+<conversation code="PTA003" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTA003.html" type="intervista-semistrutturata" duration="01:03:28" duration_range="60-90 min" participants_number="5" participants="TOR001,TOR002,TOR003,TOI002,TOI003" year="2019" linguistic_annotation="no">
 <transcription_unit begin="1702" end="5010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA003&begin=1702&end=5010" participant_code="TOI002" participant_occupation="oper" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA003+%C2%B7+TU+0+%C2%B7+TOI002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA003.html">
 puoi	0-0		
 un	0-1		

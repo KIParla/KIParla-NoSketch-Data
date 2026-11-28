@@ -1,4 +1,4 @@
-<conversation code="TOD1015" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD1015.html" type="lezione" duration="02:16:58" duration_range="90+ min" participants_number="1" participants="TO069" year="2019" collection_point="TO" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOD1015" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD1015.html" type="lezione" duration="02:16:58" duration_range="90+ min" participants_number="1" participants="TO069" year="2019" collection_point="TO" linguistic_annotation="no">
 <transcription_unit begin="1820" end="4530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD1015&begin=1820&end=4530" participant_code="TO069" participant_occupation="intell" participant_gender="M" participant_school_region="calabria" participant_age_range="46-50" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD1015+%C2%B7+TU+0+%C2%B7+TO069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD1015.html">
 dunque	0-0				
 oggi	0-1				

@@ -1,4 +1,4 @@
-<conversation code="SBIU004" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBIU004.html" type="intervista-semistrutturata" duration="01:25:48" duration_range="60-90 min" participants_number="2" participants="PSB005,PSB018" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBIU004" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBIU004.html" type="intervista-semistrutturata" duration="01:25:48" duration_range="60-90 min" participants_number="2" participants="PSB005,PSB018" year="2025" linguistic_annotation="no">
 <transcription_unit begin="180" end="6989" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU004&begin=180&end=6989" participant_code="PSB005" participant_occupation="intell" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU004+%C2%B7+TU+0+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU004.html">
 e	0-0		
 se	0-1		

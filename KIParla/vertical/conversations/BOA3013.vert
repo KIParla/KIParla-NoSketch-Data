@@ -1,4 +1,4 @@
-<conversation code="BOA3013" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOA3013.html" type="conversazione-libera" duration="00:16:21" duration_range="15-30 min" participants_number="2" participants="BO095,BO097" year="2018" unknown_participant="no" linguistic_annotation="no">
+<conversation code="BOA3013" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOA3013.html" type="conversazione-libera" duration="00:16:21" duration_range="15-30 min" participants_number="2" participants="BO095,BO097" year="2018" linguistic_annotation="no">
 <transcription_unit begin="21799" end="23619" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3013&begin=21799&end=23619" participant_code="BO095" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3013+%C2%B7+TU+0+%C2%B7+BO095%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3013.html">
 ma	0-0		
 sei	0-1		

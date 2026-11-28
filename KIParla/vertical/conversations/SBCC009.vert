@@ -1,4 +1,4 @@
-<conversation code="SBCC009" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCC009.html" type="conversazione-libera" duration="01:24:45" duration_range="60-90 min" participants_number="4" participants="PSB104,PSB105,PSB119,PSB120" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBCC009" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCC009.html" type="conversazione-libera" duration="01:24:45" duration_range="60-90 min" participants_number="4" participants="PSB104,PSB105,PSB119,PSB120" year="2025" linguistic_annotation="no">
 <transcription_unit begin="1696" end="3406" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCC009&begin=1696&end=3406" participant_code="PSB104" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCC009+%C2%B7+TU+0+%C2%B7+PSB104%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCC009.html">
 allora	0-0		
 a	0-1		

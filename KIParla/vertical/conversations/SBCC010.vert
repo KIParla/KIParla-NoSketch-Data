@@ -1,4 +1,4 @@
-<conversation code="SBCC010" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCC010.html" type="conversazione-libera" duration="00:49:25" duration_range="30-60 min" participants_number="2" participants="PSB121,PSB122" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBCC010" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCC010.html" type="conversazione-libera" duration="00:49:25" duration_range="30-60 min" participants_number="2" participants="PSB121,PSB122" year="2025" linguistic_annotation="no">
 <transcription_unit begin="40" end="3430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCC010&begin=40&end=3430" participant_code="PSB121" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCC010+%C2%B7+TU+0+%C2%B7+PSB121%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCC010.html">
 sti	0-0		
 giorni	0-1		

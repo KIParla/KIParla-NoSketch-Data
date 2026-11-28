@@ -1,4 +1,4 @@
-<conversation code="TOA3003" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA3003.html" type="conversazione-libera" duration="00:26:41" duration_range="15-30 min" participants_number="3" participants="TO029,TO036,TO037" year="2018" unknown_participant="no" linguistic_annotation="no">
+<conversation code="TOA3003" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA3003.html" type="conversazione-libera" duration="00:26:41" duration_range="15-30 min" participants_number="3" participants="TO029,TO036,TO037" year="2018" linguistic_annotation="no">
 <transcription_unit begin="23" end="1168" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3003&begin=23&end=1168" participant_code="TO037" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3003+%C2%B7+TU+0+%C2%B7+TO037%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3003.html">
 xx	0-0		
 cola~	0-1		

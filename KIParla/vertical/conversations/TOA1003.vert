@@ -1,4 +1,4 @@
-<conversation code="TOA1003" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA1003.html" type="ricevimento" duration="01:02:39" duration_range="60-90 min" participants_number="3" participants="TO065,TO061,TO071" year="2019" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOA1003" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA1003.html" type="ricevimento" duration="01:02:39" duration_range="60-90 min" participants_number="3" participants="TO065,TO061,TO071" year="2019" linguistic_annotation="no">
 <transcription_unit begin="830" end="3852" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=830&end=3852" participant_code="TO065" participant_occupation="intell" participant_gender="M" participant_age_range="51-55" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+0+%C2%B7+TO065%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
 e	0-0		
 nei	0-1		

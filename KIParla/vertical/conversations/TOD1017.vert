@@ -1,4 +1,4 @@
-<conversation code="TOD1017" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD1017.html" type="lezione" duration="01:41:25" duration_range="90+ min" participants_number="1" participants="TO077" year="2019" unknown_participant="no" linguistic_annotation="no">
+<conversation code="TOD1017" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD1017.html" type="lezione" duration="01:41:25" duration_range="90+ min" participants_number="1" participants="TO077" year="2019" linguistic_annotation="no">
 <transcription_unit begin="1630" end="3520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD1017&begin=1630&end=3520" participant_code="TO077" participant_occupation="intell" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD1017+%C2%B7+TU+0+%C2%B7+TO077%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD1017.html">
 buongiorno	0-0		
 </transcription_unit>

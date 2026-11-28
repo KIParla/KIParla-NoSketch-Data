@@ -1,4 +1,4 @@
-<conversation code="BOD1003" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD1003.html" type="lezione" duration="01:24:11" duration_range="60-90 min" participants_number="1" participants="BO092" year="2018" collection_point="BO" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="BOD1003" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD1003.html" type="lezione" duration="01:24:11" duration_range="60-90 min" participants_number="1" participants="BO092" year="2018" collection_point="BO" linguistic_annotation="no">
 <transcription_unit begin="0" end="2009" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=0&end=2009" participant_code="BO092" participant_occupation="intell" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+0+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
 noi	0-0				
 andiamo	0-1				

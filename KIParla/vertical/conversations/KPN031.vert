@@ -1,4 +1,4 @@
-<conversation code="KPN031" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN031.html" type="conversazione-libera" duration="00:52:03" duration_range="30-60 min" participants_number="3" participants="PKP033,PKP036,PKP037" year="2024" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPN031" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN031.html" type="conversazione-libera" duration="00:52:03" duration_range="30-60 min" participants_number="3" participants="PKP033,PKP036,PKP037" year="2024" linguistic_annotation="no">
 <transcription_unit begin="560" end="1220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN031&begin=560&end=1220" participant_code="PKP037" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN031+%C2%B7+TU+0+%C2%B7+PKP037%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN031.html">
 xxx	0-0		
 </transcription_unit>

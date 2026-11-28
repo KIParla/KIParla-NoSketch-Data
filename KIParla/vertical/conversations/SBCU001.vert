@@ -1,4 +1,4 @@
-<conversation code="SBCU001" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCU001.html" type="conversazione-libera" duration="01:27:34" duration_range="60-90 min" participants_number="2" participants="PSB005,PSB022" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="SBCU001" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCU001.html" type="conversazione-libera" duration="01:27:34" duration_range="60-90 min" participants_number="2" participants="PSB005,PSB022" year="2025" linguistic_annotation="no">
 <transcription_unit begin="310" end="1550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCU001&begin=310&end=1550" participant_code="PSB022" participant_occupation="pens" participant_gender="F" participant_age_range="76-80" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCU001+%C2%B7+TU+0+%C2%B7+PSB022%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCU001.html">
 nipote	0-0		
 a	0-1		

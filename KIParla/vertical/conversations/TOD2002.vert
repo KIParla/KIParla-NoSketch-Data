@@ -1,4 +1,4 @@
-<conversation code="TOD2002" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD2002.html" type="intervista-semistrutturata" duration="00:16:33" duration_range="15-30 min" participants_number="2" participants="TO999,TO081" year="2018" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOD2002" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD2002.html" type="intervista-semistrutturata" duration="00:16:33" duration_range="15-30 min" participants_number="2" participants="TO999,TO081" year="2018" linguistic_annotation="no">
 <transcription_unit begin="395" end="1316" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2002&begin=395&end=1316" participant_code="TO081" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2002+%C2%B7+TU+0+%C2%B7+TO081%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2002.html">
 quindi	0-0		
 </transcription_unit>

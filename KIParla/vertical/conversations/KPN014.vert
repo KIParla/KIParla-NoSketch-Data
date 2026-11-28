@@ -1,4 +1,4 @@
-<conversation code="KPN014" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN014.html" type="conversazione-libera" duration="00:53:52" duration_range="30-60 min" participants_number="2" participants="PKP057,PKP060" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPN014" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN014.html" type="conversazione-libera" duration="00:53:52" duration_range="30-60 min" participants_number="2" participants="PKP057,PKP060" year="2020" linguistic_annotation="no">
 <transcription_unit begin="2250" end="3290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN014&begin=2250&end=3290" participant_code="PKP057" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN014+%C2%B7+TU+0+%C2%B7+PKP057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN014.html">
 sai	0-0		
 che	0-1		

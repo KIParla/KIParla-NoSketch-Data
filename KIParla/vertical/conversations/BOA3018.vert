@@ -1,4 +1,4 @@
-<conversation code="BOA3018" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOA3018.html" type="conversazione-libera" duration="00:27:14" duration_range="15-30 min" participants_number="2" participants="BO139,BO145" year="2019" unknown_participant="no" linguistic_annotation="no">
+<conversation code="BOA3018" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOA3018.html" type="conversazione-libera" duration="00:27:14" duration_range="15-30 min" participants_number="2" participants="BO139,BO145" year="2019" linguistic_annotation="no">
 <nvb descr="ride"/>
 <transcription_unit begin="4050" end="6320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3018&begin=4050&end=6320" participant_code="BO145" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3018+%C2%B7+TU+1+%C2%B7+BO145%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3018.html">
 devi	1-0		

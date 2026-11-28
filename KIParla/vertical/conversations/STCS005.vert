@@ -1,4 +1,4 @@
-<conversation code="STCS005" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STCS005.html" type="conversazione-libera" duration="00:17:49" duration_range="15-30 min" participants_number="3" participants="PST103,PST104,PST105" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="STCS005" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STCS005.html" type="conversazione-libera" duration="00:17:49" duration_range="15-30 min" participants_number="3" participants="PST103,PST104,PST105" year="2025" linguistic_annotation="no">
 <transcription_unit begin="430" end="5151" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS005&begin=430&end=5151" participant_code="PST103" participant_occupation="tec" participant_gender="M" participant_age_range="51-55" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS005+%C2%B7+TU+0+%C2%B7+PST103%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS005.html">
 non	0-0		
 è	0-1		

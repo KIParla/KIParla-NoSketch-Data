@@ -1,4 +1,4 @@
-<conversation code="PBC005" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBO/html/PBC005.html" type="intervista-semistrutturata" duration="01:01:27" duration_range="60-90 min" participants_number="2" participants="BOR002,BOI014" year="2021" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="PBC005" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBO/html/PBC005.html" type="intervista-semistrutturata" duration="01:01:27" duration_range="60-90 min" participants_number="2" participants="BOR002,BOI014" year="2021" linguistic_annotation="no">
 <transcription_unit begin="300" end="1070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC005&begin=300&end=1070" participant_code="BOR002" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC005+%C2%B7+TU+0+%C2%B7+BOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC005.html">
 allora	0-0		
 </transcription_unit>

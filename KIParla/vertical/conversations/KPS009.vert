@@ -1,4 +1,4 @@
-<conversation code="KPS009" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS009.html" type="conversazione-libera" duration="00:27:18" duration_range="15-30 min" participants_number="4" participants="PKP039,PKP040,PKP041,PKP042" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPS009" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS009.html" type="conversazione-libera" duration="00:27:18" duration_range="15-30 min" participants_number="4" participants="PKP039,PKP040,PKP041,PKP042" year="2020" linguistic_annotation="no">
 <transcription_unit begin="2780" end="3480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS009&begin=2780&end=3480" participant_code="PKP039" participant_occupation="intell" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS009+%C2%B7+TU+0+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS009.html">
 posso	0-0		
 salutare	0-1		

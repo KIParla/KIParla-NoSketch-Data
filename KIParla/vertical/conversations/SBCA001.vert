@@ -1,4 +1,4 @@
-<conversation code="SBCA001" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCA001.html" type="conversazione-libera" duration="00:46:42" duration_range="30-60 min" participants_number="4" participants="PSB033,PSB045,PSB044,PSB043" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="SBCA001" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCA001.html" type="conversazione-libera" duration="00:46:42" duration_range="30-60 min" participants_number="4" participants="PSB033,PSB045,PSB044,PSB043" year="2025" linguistic_annotation="no">
 <transcription_unit begin="178" end="3794" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA001&begin=178&end=3794" participant_code="PSB033" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA001+%C2%B7+TU+0+%C2%B7+PSB033%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA001.html">
 voi	0-0		
 ve	0-1		

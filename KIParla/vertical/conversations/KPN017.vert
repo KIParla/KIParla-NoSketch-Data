@@ -1,4 +1,4 @@
-<conversation code="KPN017" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN017.html" type="conversazione-libera" duration="00:33:52" duration_range="30-60 min" participants_number="2" participants="PKP057,PKP061" year="2021" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="KPN017" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN017.html" type="conversazione-libera" duration="00:33:52" duration_range="30-60 min" participants_number="2" participants="PKP057,PKP061" year="2021" linguistic_annotation="no">
 <nvb descr="televisione_accesa_di_sottofondo"/>
 <transcription_unit begin="0" end="1045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN017&begin=0&end=1045" participant_code="PKP061" participant_occupation="non-qualif" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN017+%C2%B7+TU+1+%C2%B7+PKP061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN017.html">
 sentiamo	1-0		

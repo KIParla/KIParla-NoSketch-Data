@@ -1,4 +1,4 @@
-<conversation code="TOD1008" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD1008.html" type="lezione" duration="01:33:50" duration_range="90+ min" participants_number="1" participants="TO062" year="2019" collection_point="TO" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOD1008" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD1008.html" type="lezione" duration="01:33:50" duration_range="90+ min" participants_number="1" participants="TO062" year="2019" collection_point="TO" linguistic_annotation="no">
 <transcription_unit begin="16753" end="17920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD1008&begin=16753&end=17920" participant_code="TO062" participant_occupation="intell" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="51-55" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD1008+%C2%B7+TU+0+%C2%B7+TO062%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD1008.html">
 allora	0-0				
 buongiorno	0-1				

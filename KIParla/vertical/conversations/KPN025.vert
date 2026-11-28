@@ -1,4 +1,4 @@
-<conversation code="KPN025" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN025.html" type="conversazione-libera" duration="00:31:32" duration_range="30-60 min" participants_number="4" participants="PKP107,PKP108,PKP109,PKP110" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPN025" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN025.html" type="conversazione-libera" duration="00:31:32" duration_range="30-60 min" participants_number="4" participants="PKP107,PKP108,PKP109,PKP110" year="2020" linguistic_annotation="no">
 <transcription_unit begin="1364" end="2110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN025&begin=1364&end=2110" participant_code="PKP108" participant_occupation="intell" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN025+%C2%B7+TU+0+%C2%B7+PKP108%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN025.html">
 buon	0-0		
 appetito	0-1		

@@ -1,4 +1,4 @@
-<conversation code="TOC1004" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOC1004.html" type="esame" duration="01:08:11" duration_range="60-90 min" participants_number="3" participants="TO018,TO019,TO020" year="2018" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOC1004" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOC1004.html" type="esame" duration="01:08:11" duration_range="60-90 min" participants_number="3" participants="TO018,TO019,TO020" year="2018" linguistic_annotation="no">
 <transcription_unit begin="575" end="3156" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOC1004&begin=575&end=3156" participant_code="TO018" participant_occupation="intell" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOC1004+%C2%B7+TU+0+%C2%B7+TO018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOC1004.html">
 sì	0-0		
 no	0-1		

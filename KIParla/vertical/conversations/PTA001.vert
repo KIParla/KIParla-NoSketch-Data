@@ -1,4 +1,4 @@
-<conversation code="PTA001" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTA001.html" type="intervista-semistrutturata" duration="01:32:30" duration_range="90+ min" participants_number="3" participants="TOR001,TOR002,TOI001" year="2019" unknown_participant="no" linguistic_annotation="no">
+<conversation code="PTA001" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTA001.html" type="intervista-semistrutturata" duration="01:32:30" duration_range="90+ min" participants_number="3" participants="TOR001,TOR002,TOI001" year="2019" linguistic_annotation="no">
 <transcription_unit begin="1210" end="1910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA001&begin=1210&end=1910" participant_code="TOI001" participant_occupation="oper" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA001+%C2%B7+TU+0+%C2%B7+TOI001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA001.html">
 dimmi	0-0		
 tutto	0-1		

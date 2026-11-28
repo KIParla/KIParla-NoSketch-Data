@@ -1,4 +1,4 @@
-<conversation code="BOC1001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOC1001.html" type="esame" duration="00:14:36" duration_range="0-15 min" participants_number="2" participants="BO087,BO088" year="2018" unknown_participant="no" linguistic_annotation="no">
+<conversation code="BOC1001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOC1001.html" type="esame" duration="00:14:36" duration_range="0-15 min" participants_number="2" participants="BO087,BO088" year="2018" linguistic_annotation="no">
 <transcription_unit begin="0" end="2573" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOC1001&begin=0&end=2573" participant_code="BO087" participant_occupation="intell" participant_gender="M" participant_age_range="41-45" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOC1001+%C2%B7+TU+0+%C2%B7+BO087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOC1001.html">
 è	0-0		
 xxxxx	0-1		

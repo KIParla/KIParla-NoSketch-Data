@@ -1,4 +1,4 @@
-<conversation code="KPN022" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN022.html" type="conversazione-libera" duration="00:31:25" duration_range="30-60 min" participants_number="4" participants="PKP070,PKP075,PKP076,PKP077" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPN022" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN022.html" type="conversazione-libera" duration="00:31:25" duration_range="30-60 min" participants_number="4" participants="PKP070,PKP075,PKP076,PKP077" year="2020" linguistic_annotation="no">
 <transcription_unit begin="300" end="2000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN022&begin=300&end=2000" participant_code="PKP070" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN022+%C2%B7+TU+0+%C2%B7+PKP070%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN022.html">
 ma	0-0		
 perché	0-1		

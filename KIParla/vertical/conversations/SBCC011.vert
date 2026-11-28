@@ -1,4 +1,4 @@
-<conversation code="SBCC011" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCC011.html" type="conversazione-libera" duration="00:12:39" duration_range="0-15 min" participants_number="2" participants="PSB121,PSB122" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBCC011" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCC011.html" type="conversazione-libera" duration="00:12:39" duration_range="0-15 min" participants_number="2" participants="PSB121,PSB122" year="2025" linguistic_annotation="no">
 <transcription_unit begin="830" end="1850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCC011&begin=830&end=1850" participant_code="PSB121" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCC011+%C2%B7+TU+0+%C2%B7+PSB121%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCC011.html">
 xx	0-0		
 </transcription_unit>

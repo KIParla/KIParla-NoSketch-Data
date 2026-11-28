@@ -1,4 +1,4 @@
-<conversation code="SBCB003" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCB003.html" type="conversazione-libera" duration="00:32:40" duration_range="30-60 min" participants_number="2" participants="PSB095,PSB118" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBCB003" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCB003.html" type="conversazione-libera" duration="00:32:40" duration_range="30-60 min" participants_number="2" participants="PSB095,PSB118" year="2025" linguistic_annotation="no">
 <transcription_unit begin="1200" end="2350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCB003&begin=1200&end=2350" participant_code="PSB118" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCB003+%C2%B7+TU+0+%C2%B7+PSB118%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCB003.html">
 amo	0-0		
 questo	0-1		

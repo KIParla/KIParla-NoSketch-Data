@@ -1,4 +1,4 @@
-<conversation code="KPN027" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN027.html" type="conversazione-libera" duration="00:23:56" duration_range="15-30 min" participants_number="2" participants="PKP115,PKP116" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPN027" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN027.html" type="conversazione-libera" duration="00:23:56" duration_range="15-30 min" participants_number="2" participants="PKP115,PKP116" year="2020" linguistic_annotation="no">
 <transcription_unit begin="650" end="1206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN027&begin=650&end=1206" participant_code="PKP115" participant_occupation="stud" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN027+%C2%B7+TU+0+%C2%B7+PKP115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN027.html">
 buona	0-0		
 cena	0-1		

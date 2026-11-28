@@ -1,4 +1,4 @@
-<conversation code="SBIU002" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBIU002.html" type="intervista-semistrutturata" duration="01:08:46" duration_range="60-90 min" participants_number="2" participants="PSB005,PSB010" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBIU002" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBIU002.html" type="intervista-semistrutturata" duration="01:08:46" duration_range="60-90 min" participants_number="2" participants="PSB005,PSB010" year="2025" linguistic_annotation="no">
 <transcription_unit begin="0" end="2200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU002&begin=0&end=2200" participant_code="PSB005" participant_occupation="intell" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU002+%C2%B7+TU+0+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU002.html">
 comunque	0-0		
 qui	0-1		

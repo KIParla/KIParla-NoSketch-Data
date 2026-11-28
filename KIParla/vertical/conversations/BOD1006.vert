@@ -1,4 +1,4 @@
-<conversation code="BOD1006" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD1006.html" type="lezione" duration="01:31:07" duration_range="90+ min" participants_number="1" participants="BO099" year="2018" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="BOD1006" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD1006.html" type="lezione" duration="01:31:07" duration_range="90+ min" participants_number="1" participants="BO099" year="2018" linguistic_annotation="no">
 <transcription_unit begin="0" end="1565" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1006&begin=0&end=1565" participant_code="BO099" participant_occupation="intell" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1006+%C2%B7+TU+0+%C2%B7+BO099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1006.html">
 ragazzi	0-0		
 buongiorno	0-1		

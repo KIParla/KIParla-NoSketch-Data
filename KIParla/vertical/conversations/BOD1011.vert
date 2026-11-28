@@ -1,4 +1,4 @@
-<conversation code="BOD1011" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD1011.html" type="lezione" duration="01:26:29" duration_range="60-90 min" participants_number="1" participants="BO112" year="2018" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="BOD1011" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD1011.html" type="lezione" duration="01:26:29" duration_range="60-90 min" participants_number="1" participants="BO112" year="2018" linguistic_annotation="no">
 <transcription_unit begin="4070" end="4960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1011&begin=4070&end=4960" participant_code="BO112" participant_occupation="intell" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1011+%C2%B7+TU+0+%C2%B7+BO112%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1011.html">
 si	0-0		
 sente	0-1		

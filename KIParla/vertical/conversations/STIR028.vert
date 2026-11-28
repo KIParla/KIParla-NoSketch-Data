@@ -1,4 +1,4 @@
-<conversation code="STIR028" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIR028.html" type="intervista-semistrutturata" duration="00:39:36" duration_range="30-60 min" participants_number="2" participants="PST082,PST091" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="STIR028" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIR028.html" type="intervista-semistrutturata" duration="00:39:36" duration_range="30-60 min" participants_number="2" participants="PST082,PST091" year="2025" linguistic_annotation="no">
 <transcription_unit begin="1350" end="2930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR028&begin=1350&end=2930" participant_code="PST082" participant_occupation="stud" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR028+%C2%B7+TU+0+%C2%B7+PST082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR028.html">
 perfetto	0-0		
 adesso	0-1		

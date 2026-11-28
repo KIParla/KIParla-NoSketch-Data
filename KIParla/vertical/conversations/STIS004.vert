@@ -1,4 +1,4 @@
-<conversation code="STIS004" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIS004.html" type="intervista-semistrutturata" duration="00:46:19" duration_range="30-60 min" participants_number="3" participants="PST007,PST008,PST201" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="STIS004" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIS004.html" type="intervista-semistrutturata" duration="00:46:19" duration_range="30-60 min" participants_number="3" participants="PST007,PST008,PST201" year="2025" linguistic_annotation="no">
 <transcription_unit begin="100" end="1000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIS004&begin=100&end=1000" participant_code="PST007" participant_occupation="comm" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIS004+%C2%B7+TU+0+%C2%B7+PST007%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIS004.html">
 ho	0-0		
 studiato	0-1		

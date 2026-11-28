@@ -1,4 +1,4 @@
-<conversation code="PTD006" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTD006.html" type="intervista-semistrutturata" duration="01:06:38" duration_range="60-90 min" participants_number="2" participants="TOR004,TOI055" year="2019" unknown_participant="no" linguistic_annotation="no">
+<conversation code="PTD006" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTD006.html" type="intervista-semistrutturata" duration="01:06:38" duration_range="60-90 min" participants_number="2" participants="TOR004,TOI055" year="2019" linguistic_annotation="no">
 <transcription_unit begin="700" end="2435" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD006&begin=700&end=2435" participant_code="TOR004" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD006+%C2%B7+TU+0+%C2%B7+TOR004%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD006.html">
 okay	0-0		
 <pause/>

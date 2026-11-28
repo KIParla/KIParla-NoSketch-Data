@@ -1,4 +1,4 @@
-<conversation code="KPN026" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN026.html" type="conversazione-libera" duration="00:38:32" duration_range="30-60 min" participants_number="4" participants="PKP111,PKP107,PKP113,PKP114" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPN026" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN026.html" type="conversazione-libera" duration="00:38:32" duration_range="30-60 min" participants_number="4" participants="PKP111,PKP107,PKP113,PKP114" year="2020" linguistic_annotation="no">
 <transcription_unit begin="10" end="1412" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN026&begin=10&end=1412" participant_code="PKP111" participant_occupation="tec" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN026+%C2%B7+TU+0+%C2%B7+PKP111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN026.html">
 sono	0-0		
 preoccupato	0-1		

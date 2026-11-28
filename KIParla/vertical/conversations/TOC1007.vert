@@ -1,4 +1,4 @@
-<conversation code="TOC1007" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOC1007.html" type="esame" duration="00:20:55" duration_range="15-30 min" participants_number="2" participants="TO024,TO023" year="2018" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOC1007" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOC1007.html" type="esame" duration="00:20:55" duration_range="15-30 min" participants_number="2" participants="TO024,TO023" year="2018" linguistic_annotation="no">
 <nvb descr="si_schiarisce_la_voce"/>
 <transcription_unit begin="2096" end="3733" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOC1007&begin=2096&end=3733" participant_code="TO024" participant_occupation="intell" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOC1007+%C2%B7+TU+1+%C2%B7+TO024%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOC1007.html">
 matteo	1-0		

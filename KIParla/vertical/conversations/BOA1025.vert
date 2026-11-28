@@ -1,4 +1,4 @@
-<conversation code="BOA1025" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOA1025.html" type="ricevimento" duration="00:04:32" duration_range="0-15 min" participants_number="3" participants="BO117,BO005,TO999" year="2018" unknown_participant="no" linguistic_annotation="no">
+<conversation code="BOA1025" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOA1025.html" type="ricevimento" duration="00:04:32" duration_range="0-15 min" participants_number="3" participants="BO117,BO005,TO999" year="2018" linguistic_annotation="no">
 <transcription_unit begin="1330" end="2475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA1025&begin=1330&end=2475" participant_code="BO117" participant_occupation="intell" participant_gender="F" participant_age_range="36-40" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA1025+%C2%B7+TU+0+%C2%B7+BO117%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA1025.html">
 okay	0-0		
 <pause/>

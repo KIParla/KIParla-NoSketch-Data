@@ -1,4 +1,4 @@
-<conversation code="STIR013" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIR013.html" type="intervista-semistrutturata" duration="00:25:53" duration_range="15-30 min" participants_number="3" participants="PST039,PST212,PST213" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="STIR013" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIR013.html" type="intervista-semistrutturata" duration="00:25:53" duration_range="15-30 min" participants_number="3" participants="PST039,PST212,PST213" year="2025" linguistic_annotation="no">
 <transcription_unit begin="140" end="560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR013&begin=140&end=560" participant_code="PST213" participant_occupation="stud" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR013+%C2%B7+TU+0+%C2%B7+PST213%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR013.html">
 cosa	0-0		
 vedi	0-1		

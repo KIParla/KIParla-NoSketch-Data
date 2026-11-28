@@ -1,4 +1,4 @@
-<conversation code="STCS006" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STCS006.html" type="conversazione-libera" duration="00:29:02" duration_range="15-30 min" participants_number="4" participants="PST112,PST113,PST114,PST115" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="STCS006" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STCS006.html" type="conversazione-libera" duration="00:29:02" duration_range="15-30 min" participants_number="4" participants="PST112,PST113,PST114,PST115" year="2025" linguistic_annotation="no">
 <transcription_unit begin="3340" end="6620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS006&begin=3340&end=6620" participant_code="PST114" participant_occupation="intell" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS006+%C2%B7+TU+0+%C2%B7+PST114%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS006.html">
 tu	0-0		
 pensa	0-1		

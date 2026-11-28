@@ -1,4 +1,4 @@
-<conversation code="SBCU005" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCU005.html" type="conversazione-libera" duration="00:41:10" duration_range="30-60 min" participants_number="2" participants="PSB106,PSB107" year="2025" unknown_participant="no" linguistic_annotation="no">
+<conversation code="SBCU005" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCU005.html" type="conversazione-libera" duration="00:41:10" duration_range="30-60 min" participants_number="2" participants="PSB106,PSB107" year="2025" linguistic_annotation="no">
 <transcription_unit begin="6530" end="8370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCU005&begin=6530&end=8370" participant_code="PSB107" participant_occupation="tec" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCU005+%C2%B7+TU+0+%C2%B7+PSB107%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCU005.html">
 tu	0-0		
 bevi	0-1		

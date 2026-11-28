@@ -1,4 +1,4 @@
-<conversation code="KPS013" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS013.html" type="conversazione-libera" duration="00:32:02" duration_range="30-60 min" participants_number="3" participants="PKP043,PKP052,PKP053" year="2020" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="KPS013" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS013.html" type="conversazione-libera" duration="00:32:02" duration_range="30-60 min" participants_number="3" participants="PKP043,PKP052,PKP053" year="2020" linguistic_annotation="no">
 <nvb descr="ride"/>
 <transcription_unit begin="11000" end="12420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS013&begin=11000&end=12420" participant_code="PKP043" participant_occupation="intell" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS013+%C2%B7+TU+1+%C2%B7+PKP043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS013.html">
 quanto	1-0		

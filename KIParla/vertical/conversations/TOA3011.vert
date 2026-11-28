@@ -1,4 +1,4 @@
-<conversation code="TOA3011" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA3011.html" type="conversazione-libera" duration="00:23:54" duration_range="15-30 min" participants_number="4" participants="TO085,TO086,TO087,TO088" year="2019" unknown_participant="no" linguistic_annotation="no">
+<conversation code="TOA3011" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA3011.html" type="conversazione-libera" duration="00:23:54" duration_range="15-30 min" participants_number="4" participants="TO085,TO086,TO087,TO088" year="2019" linguistic_annotation="no">
 <transcription_unit begin="866" end="2834" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3011&begin=866&end=2834" participant_code="TO086" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3011+%C2%B7+TU+0+%C2%B7+TO086%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3011.html">
 mettila	0-0		
 sulla	0-1		

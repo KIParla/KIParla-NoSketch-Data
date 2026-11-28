@@ -1,4 +1,4 @@
-<conversation code="TOA3002" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA3002.html" type="conversazione-libera" duration="00:12:22" duration_range="0-15 min" participants_number="2" participants="TO029,TO035" year="2018" unknown_participant="no" linguistic_annotation="no">
+<conversation code="TOA3002" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA3002.html" type="conversazione-libera" duration="00:12:22" duration_range="0-15 min" participants_number="2" participants="TO029,TO035" year="2018" linguistic_annotation="no">
 <transcription_unit begin="588" end="1277" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3002&begin=588&end=1277" participant_code="TO029" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3002+%C2%B7+TU+0+%C2%B7+TO029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3002.html">
 appoggiamo	0-0		
 qui	0-1		

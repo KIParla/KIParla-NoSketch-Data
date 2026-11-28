@@ -1,4 +1,4 @@
-<conversation code="PTA013" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTA013.html" type="intervista-semistrutturata" duration="00:44:45" duration_range="30-60 min" participants_number="4" participants="TOR001,TOR002,TOI001,TOI015" year="2019" unknown_participant="no" linguistic_annotation="no">
+<conversation code="PTA013" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTA013.html" type="intervista-semistrutturata" duration="00:44:45" duration_range="30-60 min" participants_number="4" participants="TOR001,TOR002,TOI001,TOI015" year="2019" linguistic_annotation="no">
 <transcription_unit begin="40" end="870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA013&begin=40&end=870" participant_code="TOI001" participant_occupation="oper" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA013+%C2%B7+TU+0+%C2%B7+TOI001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA013.html">
 per	0-0		
 disturbarvi	0-1		

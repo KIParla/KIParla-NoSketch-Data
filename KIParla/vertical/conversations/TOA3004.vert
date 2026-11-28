@@ -1,4 +1,4 @@
-<conversation code="TOA3004" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA3004.html" type="conversazione-libera" duration="00:34:49" duration_range="30-60 min" participants_number="4" participants="TO031,TO038,TO039,TO040" year="2018" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOA3004" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOA3004.html" type="conversazione-libera" duration="00:34:49" duration_range="30-60 min" participants_number="4" participants="TO031,TO038,TO039,TO040" year="2018" linguistic_annotation="no">
 <transcription_unit begin="0" end="1187" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3004&begin=0&end=1187" participant_code="TO038" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3004+%C2%B7+TU+0+%C2%B7+TO038%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3004.html">
 sono	0-0		
 un	0-1		

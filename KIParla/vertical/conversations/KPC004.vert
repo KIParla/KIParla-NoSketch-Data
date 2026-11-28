@@ -1,4 +1,4 @@
-<conversation code="KPC004" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPC004.html" type="conversazione-libera" duration="00:26:41" duration_range="15-30 min" participants_number="2" participants="PKP028,PKP027" year="2023" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPC004" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPC004.html" type="conversazione-libera" duration="00:26:41" duration_range="15-30 min" participants_number="2" participants="PKP028,PKP027" year="2023" linguistic_annotation="no">
 <nvb descr="ride"/>
 <transcription_unit begin="420" end="1250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC004&begin=420&end=1250" participant_code="PKP028" participant_occupation="stud" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC004+%C2%B7+TU+0+%C2%B7+PKP028%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC004.html">
 stupido	0-1		

@@ -1,4 +1,4 @@
-<conversation code="BZA5008" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBZ/html/BZA5008.html" type="intervista-semistrutturata" duration="00:24:20" duration_range="15-30 min" participants_number="2" participants="BZ001,BZ009" year="2022" unknown_participant="no" linguistic_annotation="no">
+<conversation code="BZA5008" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBZ/html/BZA5008.html" type="intervista-semistrutturata" duration="00:24:20" duration_range="15-30 min" participants_number="2" participants="BZ001,BZ009" year="2022" linguistic_annotation="no">
 <transcription_unit begin="8678" end="9771" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5008&begin=8678&end=9771" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5008+%C2%B7+TU+0+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5008.html">
 e	0-0		
 anche	0-1		

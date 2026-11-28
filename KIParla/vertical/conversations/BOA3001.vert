@@ -1,4 +1,4 @@
-<conversation code="BOA3001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOA3001.html" type="conversazione-libera" duration="01:08:22" duration_range="60-90 min" participants_number="2" participants="BO002,BO003" year="2018" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="BOA3001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOA3001.html" type="conversazione-libera" duration="01:08:22" duration_range="60-90 min" participants_number="2" participants="BO002,BO003" year="2018" linguistic_annotation="no">
 <transcription_unit begin="16230" end="17963" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3001&begin=16230&end=17963" participant_code="BO002" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3001+%C2%B7+TU+0+%C2%B7+BO002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3001.html">
 eh	0-0		
 mh	0-1		

@@ -1,4 +1,4 @@
-<conversation code="BOD2017" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD2017.html" type="intervista-semistrutturata" duration="00:25:10" duration_range="15-30 min" participants_number="2" participants="BO119,BO121" year="2018" unknown_participant="no" linguistic_annotation="no">
+<conversation code="BOD2017" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/BOD2017.html" type="intervista-semistrutturata" duration="00:25:10" duration_range="15-30 min" participants_number="2" participants="BO119,BO121" year="2018" linguistic_annotation="no">
 <transcription_unit begin="1650" end="3102" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2017&begin=1650&end=3102" participant_code="BO119" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2017+%C2%B7+TU+0+%C2%B7+BO119%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2017.html">
 okay	0-0		
 dovrebbe	0-1		

@@ -1,4 +1,4 @@
-<conversation code="KPC003" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPC003.html" type="conversazione-libera" duration="00:30:56" duration_range="30-60 min" participants_number="2" participants="PKP093,PKP024" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPC003" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPC003.html" type="conversazione-libera" duration="00:30:56" duration_range="30-60 min" participants_number="2" participants="PKP093,PKP024" year="2020" linguistic_annotation="no">
 <transcription_unit begin="1020" end="1782" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC003&begin=1020&end=1782" participant_code="PKP093" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC003+%C2%B7+TU+0+%C2%B7+PKP093%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC003.html">
 no	0-0		
 dai	0-1		

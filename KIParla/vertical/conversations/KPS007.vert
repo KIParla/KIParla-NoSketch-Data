@@ -1,4 +1,4 @@
-<conversation code="KPS007" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS007.html" type="conversazione-libera" duration="00:37:21" duration_range="30-60 min" participants_number="2" participants="PKP135,PKP134" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPS007" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS007.html" type="conversazione-libera" duration="00:37:21" duration_range="30-60 min" participants_number="2" participants="PKP135,PKP134" year="2020" linguistic_annotation="no">
 <transcription_unit begin="230" end="1101" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS007&begin=230&end=1101" participant_code="PKP134" participant_occupation="intell" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS007+%C2%B7+TU+0+%C2%B7+PKP134%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS007.html">
 che	0-0		
 bellino	0-1		

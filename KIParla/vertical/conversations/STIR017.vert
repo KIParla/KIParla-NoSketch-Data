@@ -1,4 +1,4 @@
-<conversation code="STIR017" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIR017.html" type="intervista-semistrutturata" duration="00:13:56" duration_range="0-15 min" participants_number="2" participants="PST045,PST211" year="2025" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="STIR017" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaTO/html/STIR017.html" type="intervista-semistrutturata" duration="00:13:56" duration_range="0-15 min" participants_number="2" participants="PST045,PST211" year="2025" linguistic_annotation="no">
 <transcription_unit begin="440" end="2008" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR017&begin=440&end=2008" participant_code="PST211" participant_occupation="intell" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR017+%C2%B7+TU+0+%C2%B7+PST211%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR017.html">
 ci	0-0		
 siamo	0-1		

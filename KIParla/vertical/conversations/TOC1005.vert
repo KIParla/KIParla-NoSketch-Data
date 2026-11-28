@@ -1,4 +1,4 @@
-<conversation code="TOC1005" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOC1005.html" type="esame" duration="00:24:56" duration_range="15-30 min" participants_number="2" participants="TO024,TO021" year="2018" unknown_participant="no" linguistic_annotation="no">
+<conversation code="TOC1005" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOC1005.html" type="esame" duration="00:24:56" duration_range="15-30 min" participants_number="2" participants="TO024,TO021" year="2018" linguistic_annotation="no">
 <transcription_unit begin="5393" end="11850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOC1005&begin=5393&end=11850" participant_code="TO021" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOC1005+%C2%B7+TU+0+%C2%B7+TO021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOC1005.html">
 scusi	0-0		
 professoressa	0-1		

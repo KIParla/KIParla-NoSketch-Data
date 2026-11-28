@@ -1,4 +1,4 @@
-<conversation code="KPC001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPC001.html" type="conversazione-libera" duration="00:32:59" duration_range="30-60 min" participants_number="2" participants="PKP025,PKP026" year="2022" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPC001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPC001.html" type="conversazione-libera" duration="00:32:59" duration_range="30-60 min" participants_number="2" participants="PKP025,PKP026" year="2022" linguistic_annotation="no">
 <transcription_unit begin="2840" end="3540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC001&begin=2840&end=3540" participant_code="PKP025" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC001+%C2%B7+TU+0+%C2%B7+PKP025%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC001.html">
 faccio	0-0		
 il	0-1		

@@ -1,4 +1,4 @@
-<conversation code="PTD013" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTD013.html" type="intervista-semistrutturata" duration="00:20:25" duration_range="15-30 min" participants_number="2" participants="TOR010,TOI111" year="2019" unknown_participant="no" linguistic_annotation="no">
+<conversation code="PTD013" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaTO/html/PTD013.html" type="intervista-semistrutturata" duration="00:20:25" duration_range="15-30 min" participants_number="2" participants="TOR010,TOI111" year="2019" linguistic_annotation="no">
 <transcription_unit begin="1570" end="4081" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1570&end=4081" participant_code="TOR010" participant_occupation="N/A" participant_gender="F" participant_age_range="N/A" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+0+%C2%B7+TOR010%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html">
 okay	0-0		
 adesso	0-1		

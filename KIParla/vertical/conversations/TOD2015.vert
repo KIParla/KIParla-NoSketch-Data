@@ -1,4 +1,4 @@
-<conversation code="TOD2015" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD2015.html" type="intervista-semistrutturata" duration="00:30:52" duration_range="30-60 min" participants_number="2" participants="TO071,TO073" year="2019" unknown_participant="sì" linguistic_annotation="no">
+<conversation code="TOD2015" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD2015.html" type="intervista-semistrutturata" duration="00:30:52" duration_range="30-60 min" participants_number="2" participants="TO071,TO073" year="2019" linguistic_annotation="no">
 <transcription_unit begin="1588" end="4110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2015&begin=1588&end=4110" participant_code="TO071" participant_occupation="stud" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2015+%C2%B7+TU+0+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2015.html">
 allora	0-0		
 carla	0-1		

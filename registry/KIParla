@@ -61,9 +61,6 @@ STRUCTURE conversation {
     ATTRIBUTE year {
         LABEL      "Anno di raccolta"
     }
-    ATTRIBUTE unknown_participant {
-        LABEL      "Partecipante non identificato"
-    }
 }
 
 STRUCTURE transcription_unit {
@@ -118,5 +115,5 @@ STRUCTURE nvb {
     DISPLAYBEGIN "·((%(descr)))·"
 }
 
-SUBCORPATTRS "conversation.type,conversation.duration_range,conversation.participants_number,conversation.participants,conversation.unknown_participant,conversation.year,conversation.linguistic_annotation,transcription_unit.participant_code,transcription_unit.participant_occupation,transcription_unit.participant_gender,transcription_unit.participant_age_range"
+SUBCORPATTRS "conversation.type,conversation.duration_range,conversation.participants_number,conversation.participants,conversation.year,conversation.linguistic_annotation,transcription_unit.participant_code,transcription_unit.participant_occupation,transcription_unit.participant_gender,transcription_unit.participant_age_range"
 SHORTREF     "=conversation.code"

@@ -1,4 +1,4 @@
-<conversation code="KPN024" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN024.html" type="conversazione-libera" duration="00:47:24" duration_range="30-60 min" participants_number="2" participants="PKP070,PKP080" year="2020" unknown_participant="no" linguistic_annotation="no">
+<conversation code="KPN024" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN024.html" type="conversazione-libera" duration="00:47:24" duration_range="30-60 min" participants_number="2" participants="PKP070,PKP080" year="2020" linguistic_annotation="no">
 <transcription_unit begin="790" end="4590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN024&begin=790&end=4590" participant_code="PKP080" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN024+%C2%B7+TU+0+%C2%B7+PKP080%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN024.html">
 cavolo	0-0		
 potevamo	0-1		

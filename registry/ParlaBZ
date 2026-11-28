@@ -99,7 +99,7 @@ STRUCTURE transcription_unit {
         LABEL      "Genere"
     }
     ATTRIBUTE participant_school_region {
-        LABEL      "Regione di provenienza (scuola)"
+        LABEL      "Regione di scolarizzazione"
     }
     ATTRIBUTE participant_age_range {
         LABEL      "Età"

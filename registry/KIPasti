@@ -116,7 +116,7 @@ STRUCTURE transcription_unit {
         LABEL "Genere"
     }
     ATTRIBUTE participant_birth_region {
-        LABEL "Regione di provenienza"
+        LABEL "Regione di nascita"
     }
     ATTRIBUTE participant_age_range {
         LABEL "Età"

@@ -2,7 +2,7 @@
 
 KIParla data can be searched through *NoSketch Engine*, both separately
 (each module) and in a conjoined version (KIParla), at
-https://search.corpuskiparla.it/.
+https://search.corpuskiparla.it/corpus/crystal/#open.
 
 If you're new to searching the corpus itself — typing a query, reading a
 concordance, filtering by speaker — see

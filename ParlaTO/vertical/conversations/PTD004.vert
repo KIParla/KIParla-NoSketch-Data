@@ -404,7 +404,7 @@ i	68-1
 il	69-0				
 i	69-1				
 murales	69-2				
-cioé	69-3				
+cioè	69-3				
 no	69-4				
 quindi	69-5				
 </transcription_unit>

@@ -673,7 +673,7 @@ ho	61-9
 preso	61-10		
 un	61-11		
 po'	61-12		
-cioé	61-13		
+cioè	61-13		
 ho	61-14		
 imparato	61-15		
 un	61-16		

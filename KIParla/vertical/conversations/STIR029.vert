@@ -2947,7 +2947,7 @@ cioè	405-0
 perché	405-1		
 </transcription_unit>
 <transcription_unit begin="1421320" end="1424029" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR029&begin=1421320&end=1424029" participant_code="PST203" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR029+%C2%B7+TU+406+%C2%B7+PST203%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR029.html">
-cioé	406-0		
+cioè	406-0		
 almeno	406-1		
 <pause/>
 sentendo	406-3		

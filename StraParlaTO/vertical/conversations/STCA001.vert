@@ -2518,7 +2518,7 @@ cognomepersona	629-0
 sono	634-0				
 tre	634-1				
 cognomi	634-2				
-ins~cioé	634-3				
+ins~cioè	634-3				
 un	634-4				
 cognome	634-5				
 diviso	634-6				

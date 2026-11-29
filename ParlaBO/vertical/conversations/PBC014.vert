@@ -2834,7 +2834,7 @@ comunque	216-4
 </transcription_unit>
 <transcription_unit begin="946560" end="952220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC014&begin=946560&end=952220" participant_code="BOR010" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC014+%C2%B7+TU+217+%C2%B7+BOR010%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC014.html" contains_code_variation="no">
 xx	217-0				
-cioé	217-1				
+cioè	217-1				
 son	217-2				
 con~	217-3				
 cioè	217-4				

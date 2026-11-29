@@ -1213,7 +1213,7 @@ nove	95-4
 in	95-6		
 maniera	95-7		
 identica	95-8		
-cioé	95-9		
+cioè	95-9		
 <pause/>
 se	95-11		
 noi	95-12		
@@ -2885,7 +2885,7 @@ gauss	219-7
 di	219-8		
 infinite	219-9		
 <pause/>
-cioé	219-11		
+cioè	219-11		
 aumentate	219-12		
 il	219-13		
 numero	219-14		
@@ -4504,7 +4504,7 @@ numero	348-1
 che	348-2		
 <pause/>
 dipende	348-4		
-cioé	348-5		
+cioè	348-5		
 per	348-6		
 la	348-7		
 scala	348-8		
@@ -4998,7 +4998,7 @@ infiniti	395-16
 <transcription_unit begin="1712373" end="1716679" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=1712373&end=1716679" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+396+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
 dati	396-0		
 <pause/>
-cioé	396-2		
+cioè	396-2		
 noi	396-3		
 dovremmo	396-4		
 avere	396-5		
@@ -5151,7 +5151,7 @@ diventa	409-7
 sigma	409-8		
 </transcription_unit>
 <transcription_unit begin="1769271" end="1771399" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=1769271&end=1771399" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+410+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
-cioé	410-0		
+cioè	410-0		
 <pause/>
 esse	410-2		
 </transcription_unit>
@@ -5229,7 +5229,7 @@ ogni	416-1
 dato	416-2		
 ci	416-3		
 calcoliamo	416-4		
-cioé	416-5		
+cioè	416-5		
 dall'	416-6		
 <g/>
 insieme	416-7		
@@ -5407,7 +5407,7 @@ azzurro	431-18
 </transcription_unit>
 <transcription_unit begin="1861776" end="1867344" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=1861776&end=1867344" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+432+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
 e	432-0		
-cioé	432-1		
+cioè	432-1		
 <pause/>
 è	432-3		
 l'	432-4		
@@ -5554,7 +5554,7 @@ i	442-5
 i	442-7		
 centesimi	442-8		
 e	442-9		
-cioé	442-10		
+cioè	442-10		
 </transcription_unit>
 <transcription_unit begin="1915424" end="1922302" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=1915424&end=1922302" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+443+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
 per	443-0		
@@ -5922,7 +5922,7 @@ far	471-5
 la	471-6		
 tabella	471-7		
 doppia	471-8		
-cioé	471-9		
+cioè	471-9		
 non	471-10		
 <pause/>
 eh	471-12		
@@ -6699,7 +6699,7 @@ soltanto	551-21
 la	551-22		
 parte	551-23		
 destra	551-24		
-cioé	551-25		
+cioè	551-25		
 <pause/>
 diventa	551-27		
 minore	551-28		
@@ -6707,7 +6707,7 @@ di	551-29
 uno	551-30		
 </transcription_unit>
 <transcription_unit begin="2644264" end="2645986" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=2644264&end=2645986" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+552+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
-cioé	552-0		
+cioè	552-0		
 l'	552-1		
 <g/>
 area	552-2		
@@ -6740,7 +6740,7 @@ e	554-8
 uno	554-9		
 </transcription_unit>
 <transcription_unit begin="2658334" end="2661465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=2658334&end=2661465" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+555+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
-cioé	555-0		
+cioè	555-0		
 dal	555-1		
 punto	555-2		
 di	555-3		
@@ -6789,7 +6789,7 @@ tabella	561-5
 no	561-6		
 </transcription_unit>
 <transcription_unit begin="2708308" end="2711760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=2708308&end=2711760" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+562+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
-cioé	562-0		
+cioè	562-0		
 l'	562-1		
 <g/>
 area	562-2		
@@ -6844,7 +6844,7 @@ prendo	565-4
 uguale	565-6		
 a	565-7		
 sigma	565-8		
-cioé	565-9		
+cioè	565-9		
 è	565-10		
 uno	565-11		
 <pause/>
@@ -6933,7 +6933,7 @@ diciam	573-6
 sessantotto	573-7		
 </transcription_unit>
 <transcription_unit begin="2752241" end="2754239" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=2752241&end=2754239" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+574+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
-cioé	574-0		
+cioè	574-0		
 tra	574-1		
 </transcription_unit>
 <transcription_unit begin="2754996" end="2758840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=2754996&end=2758840" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+575+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
@@ -8242,7 +8242,7 @@ della	684-9
 corda	684-10		
 </transcription_unit>
 <transcription_unit begin="3357709" end="3359850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1003&begin=3357709&end=3359850" participant_code="BO092" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1003+%C2%B7+TU+685+%C2%B7+BO092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1003.html">
-cioé	685-0		
+cioè	685-0		
 <pause/>
 la	685-2		
 probabilità	685-3		

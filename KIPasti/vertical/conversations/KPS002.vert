@@ -1431,7 +1431,7 @@ x	163-0
 infatti	164-0				
 ieri	164-1				
 <pause/>
-cioé	164-3				
+cioè	164-3				
 tutte	164-4				
 le	164-5				
 altre	164-6				
@@ -8623,7 +8623,7 @@ capito	973-0
 <transcription_unit begin="1995815" end="2004478" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS002&begin=1995815&end=2004478" participant_code="PKP105" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="calabria" participant_age_range="51-55" participant_study_level="dottorato-di-ricerca" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS002+%C2%B7+TU+974+%C2%B7+PKP105%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS002.html" contains_code_variation="no">
 percui	974-0				
 mh	974-1				
-cioé	974-2				
+cioè	974-2				
 appunto	974-3				
 può	974-4				
 darsi	974-5				

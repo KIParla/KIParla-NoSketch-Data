@@ -930,7 +930,7 @@ vagonata	87-14
 di	87-15		
 ritardo	87-16		
 incredibile	87-17		
-cioé	87-18		
+cioè	87-18		
 </transcription_unit>
 <transcription_unit begin="276170" end="276850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=276170&end=276850" participant_code="BOR023" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+88+%C2%B7+BOR023%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
 mhmh	88-0		
@@ -1024,7 +1024,7 @@ livello	94-27
 professionale	94-28		
 </transcription_unit>
 <transcription_unit begin="307990" end="308420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=307990&end=308420" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+95+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioé	95-0		
+cioè	95-0		
 </transcription_unit>
 <transcription_unit begin="309080" end="315210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=309080&end=315210" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+96+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
 sai	96-0		
@@ -1124,7 +1124,7 @@ con	103-2
 le	103-3		
 persone	103-4		
 anche	103-5		
-cioé	103-6		
+cioè	103-6		
 <pause/>
 tu	103-8		
 senti	103-9		
@@ -1240,7 +1240,7 @@ cosa	109-5
 mhmh	110-0		
 </transcription_unit>
 <transcription_unit begin="372090" end="375780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=372090&end=375780" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+111+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioé	111-0		
+cioè	111-0		
 io	111-1		
 l'	111-2		
 <g/>
@@ -1399,7 +1399,7 @@ legato	123-10
 praticamente	123-11		
 con	123-12		
 n~	123-13		
-cioé	123-14		
+cioè	123-14		
 non	123-15		
 ho	123-16		
 nessuno	123-17		
@@ -1452,7 +1452,7 @@ cioè	126-0
 è	126-1		
 un	126-2		
 cliente	126-3		
-cioé	126-4		
+cioè	126-4		
 è	126-5		
 un	126-6		
 amico	126-7		
@@ -1995,7 +1995,7 @@ e~	177-11
 mi	177-12		
 fa	177-13		
 piacere~	177-14		
-cioé	177-15		
+cioè	177-15		
 non~	177-16		
 non~	177-17		
 mh	177-18		
@@ -2009,7 +2009,7 @@ okay	178-2
 nel	179-0		
 senso	179-1		
 che	179-2		
-cioé	179-3		
+cioè	179-3		
 diciamo	179-4		
 che	179-5		
 se	179-6		
@@ -2432,7 +2432,7 @@ in	213-7
 barca	213-8		
 perché	213-9		
 insomma	213-10		
-cioé	213-11		
+cioè	213-11		
 non	213-12		
 non	213-13		
 sono	213-14		
@@ -2583,7 +2583,7 @@ molto	225-2
 e	226-0		
 non	226-1		
 e	226-2		
-cioé	226-3		
+cioè	226-3		
 tanti	226-4		
 tanti	226-5		
 rapporti	226-6		
@@ -2755,7 +2755,7 @@ bene	240-9
 tutta	240-10		
 la	240-11		
 musica	240-12		
-cioé	240-13		
+cioè	240-13		
 io	240-14		
 ehm	240-15		
 </transcription_unit>
@@ -4112,7 +4112,7 @@ e	383-12
 tutto	383-13		
 il	383-14		
 resto	383-15		
-cioé	383-16		
+cioè	383-16		
 da	383-17		
 quanto	383-18		
 vi	383-19		
@@ -4291,7 +4291,7 @@ vista	400-10
 mhmh	401-0		
 </transcription_unit>
 <transcription_unit begin="1318310" end="1323010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=1318310&end=1323010" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+402+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioé	402-0		
+cioè	402-0		
 e~	402-1		
 mi	402-2		
 piace	402-3		
@@ -4876,7 +4876,7 @@ però	459-0
 da	459-1		
 quanti	459-2		
 anni	459-3		
-cioé	459-4		
+cioè	459-4		
 perché	459-5		
 ti	459-6		
 piace	459-7		
@@ -5120,7 +5120,7 @@ questione	483-5
 culturale	483-6		
 </transcription_unit>
 <transcription_unit begin="1584240" end="1591110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=1584240&end=1591110" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+484+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioé	484-0		
+cioè	484-0		
 eh	484-1		
 e	484-2		
 poi	484-3		
@@ -5451,7 +5451,7 @@ certo	515-2
 però	516-0		
 non	516-1		
 lo~	516-2		
-cioé	516-3		
+cioè	516-3		
 non	516-4		
 ci	516-5		
 pensi	516-6		
@@ -5465,10 +5465,10 @@ lì	516-11
 mh	517-0		
 </transcription_unit>
 <transcription_unit begin="1696600" end="1703330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=1696600&end=1703330" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+518+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioé	518-0		
+cioè	518-0		
 non	518-1		
 non	518-2		
-cioé	518-3		
+cioè	518-3		
 dopo	518-4		
 tanto	518-5		
 tempo	518-6		
@@ -5489,7 +5489,7 @@ tranquillo	518-18
 sì	519-0		
 </transcription_unit>
 <transcription_unit begin="1703840" end="1709430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=1703840&end=1709430" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+520+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioe	520-0		
+cioè	520-0		
 non	520-1		
 esiste	520-2		
 che	520-3		
@@ -5520,7 +5520,7 @@ mhmh	523-0
 mh	523-1		
 </transcription_unit>
 <transcription_unit begin="1710190" end="1714250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=1710190&end=1714250" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+524+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioé	524-0		
+cioè	524-0		
 non	524-1		
 esiste	524-2		
 quella	524-3		
@@ -5614,7 +5614,7 @@ per	533-9
 capirci	533-10		
 </transcription_unit>
 <transcription_unit begin="1741870" end="1743870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=1741870&end=1743870" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+534+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioé	534-0		
+cioè	534-0		
 non	534-1		
 non	534-2		
 ho	534-3		
@@ -5654,7 +5654,7 @@ ti	537-16
 abitui	537-17		
 </transcription_unit>
 <transcription_unit begin="1745880" end="1747090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=1745880&end=1747090" participant_code="BOR023" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+538+%C2%B7+BOR023%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html">
-cioé	538-0		
+cioè	538-0		
 non	538-1		
 c'	538-2		
 <g/>

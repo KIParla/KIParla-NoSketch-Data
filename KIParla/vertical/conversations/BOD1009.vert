@@ -1403,7 +1403,7 @@ versi	112-3
 di	112-4		
 alcuni	112-5		
 demografi	112-6		
-cioé	112-7		
+cioè	112-7		
 quel	112-8		
 branco	112-9		
 di	112-10		
@@ -1482,7 +1482,7 @@ parziaissimo	117-16
 <transcription_unit begin="636416" end="641606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1009&begin=636416&end=641606" participant_code="BO102" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1009+%C2%B7+TU+118+%C2%B7+BO102%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1009.html">
 originale	118-0		
 storicamente	118-1		
-cioé	118-2		
+cioè	118-2		
 l'	118-3		
 <g/>
 europa	118-4		
@@ -2075,7 +2075,7 @@ punto	150-2
 di	150-3		
 vista	150-4		
 nostro	150-5		
-cioé	150-6		
+cioè	150-6		
 politico	150-7		
 </transcription_unit>
 <transcription_unit begin="886993" end="889946" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1009&begin=886993&end=889946" participant_code="BO102" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1009+%C2%B7+TU+151+%C2%B7+BO102%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1009.html">
@@ -2583,7 +2583,7 @@ moto	188-7
 più	188-8		
 largo	188-9		
 <pause/>
-cioé	188-11		
+cioè	188-11		
 quello	188-12		
 di	188-13		
 spazio	188-14		
@@ -2984,7 +2984,7 @@ della	218-9
 terra	218-10		
 dal	218-11		
 mare	218-12		
-cioé	218-13		
+cioè	218-13		
 tashkent	218-14		
 a	218-15		
 samarcanda	218-16		
@@ -3080,7 +3080,7 @@ che	226-11
 intrappolato	226-13		
 </transcription_unit>
 <transcription_unit begin="1326620" end="1333545" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1009&begin=1326620&end=1333545" participant_code="BO102" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1009+%C2%B7+TU+227+%C2%B7+BO102%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1009.html">
-cioé	227-0		
+cioè	227-0		
 che	227-1		
 se	227-2		
 <pause/>
@@ -3825,7 +3825,7 @@ potere	292-3
 fra	292-4		
 la	292-5		
 mappa	292-6		
-cioé	292-7		
+cioè	292-7		
 la	292-8		
 rappresentazione	292-9		
 politica	292-10		
@@ -3939,7 +3939,7 @@ che	301-2
 rilevante	301-4		
 </transcription_unit>
 <transcription_unit begin="1692400" end="1696606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1009&begin=1692400&end=1696606" participant_code="BO102" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1009+%C2%B7+TU+302+%C2%B7+BO102%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1009.html">
-cioé	302-0		
+cioè	302-0		
 <pause/>
 la	302-2		
 <pause/>

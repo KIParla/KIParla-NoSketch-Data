@@ -3130,7 +3130,7 @@ lì	534-7
 <pause/>
 sempre	534-9		
 ascoltare	534-10		
-cioé	534-11		
+cioè	534-11		
 </transcription_unit>
 <transcription_unit begin="868947" end="871310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS004&begin=868947&end=871310" participant_code="PST098" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS004+%C2%B7+TU+535+%C2%B7+PST098%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS004.html">
 imparare	535-0		

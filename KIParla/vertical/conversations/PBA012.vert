@@ -3642,7 +3642,7 @@ io	405-1
 mh	405-2		
 </transcription_unit>
 <transcription_unit begin="996810" end="1000137" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA012&begin=996810&end=1000137" participant_code="BOR018" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA012+%C2%B7+TU+406+%C2%B7+BOR018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA012.html">
-cioe	406-0		
+cioè	406-0		
 non	406-1		
 riesco	406-2		
 ad	406-3		

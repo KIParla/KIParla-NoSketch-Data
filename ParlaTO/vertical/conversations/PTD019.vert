@@ -7426,7 +7426,7 @@ risorse	863-3
 mhmh	864-0				
 </transcription_unit>
 <transcription_unit begin="1864365" end="1865625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=1864365&end=1865625" participant_code="TOI010" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+865+%C2%B7+TOI010%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
-cioé	865-0				
+cioè	865-0				
 del	865-1				
 del	865-2				
 fatto	865-3				

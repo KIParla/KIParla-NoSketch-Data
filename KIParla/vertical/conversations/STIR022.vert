@@ -2166,7 +2166,7 @@ ah	291-1
 e	291-3		
 li	291-4		
 avete	291-5		
-cioé	291-6		
+cioè	291-6		
 mh	291-7		
 <pause/>
 frequentate	291-9		

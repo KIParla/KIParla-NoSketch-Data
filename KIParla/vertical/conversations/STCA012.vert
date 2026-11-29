@@ -5023,7 +5023,7 @@ ah	687-0
 okay	687-1		
 </transcription_unit>
 <transcription_unit begin="1125560" end="1129640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA012&begin=1125560&end=1129640" participant_code="PST158" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA012+%C2%B7+TU+688+%C2%B7+PST158%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA012.html">
-cioé	688-0		
+cioè	688-0		
 davvero	688-1		
 pochi	688-2		
 a	688-3		

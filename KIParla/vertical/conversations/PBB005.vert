@@ -6010,7 +6010,7 @@ la	639-7
 sera	639-8		
 </transcription_unit>
 <transcription_unit begin="1268737" end="1272853" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB005&begin=1268737&end=1272853" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB005+%C2%B7+TU+640+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB005.html">
-cioé	640-0		
+cioè	640-0		
 <pause/>
 io	640-2		
 avevo	640-3		
@@ -7676,7 +7676,7 @@ la	795-6
 città	795-7		
 rispetto	795-8		
 <pause/>
-cioé	795-10		
+cioè	795-10		
 non	795-11		
 so	795-12		
 milano	795-13		
@@ -12109,7 +12109,7 @@ fin	1230-10
 da	1230-11		
 sedici	1230-12		
 anni	1230-13		
-cioé	1230-14		
+cioè	1230-14		
 alla	1230-15		
 fine	1230-16		
 arrivi	1230-17		
@@ -12542,7 +12542,7 @@ delle	1276-7
 famiglie	1276-8		
 </transcription_unit>
 <transcription_unit begin="2712750" end="2716978" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB005&begin=2712750&end=2716978" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB005+%C2%B7+TU+1277+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB005.html">
-cioé	1277-0		
+cioè	1277-0		
 per	1277-1		
 dire	1277-2		
 <pause/>
@@ -12614,7 +12614,7 @@ okay	1282-3
 studia	1282-4		
 e	1282-5		
 basta	1282-6		
-cioé	1282-7		
+cioè	1282-7		
 concentrati	1282-8		
 su	1282-9		
 quello	1282-10		
@@ -12964,7 +12964,7 @@ se	1317-12
 gli	1317-13		
 piace	1317-14		
 benissimo	1317-15		
-cioé	1317-16		
+cioè	1317-16		
 per	1317-17		
 l'	1317-18		
 <g/>

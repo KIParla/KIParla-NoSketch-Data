@@ -588,7 +588,7 @@ parte	90-10
 della	90-11				
 mia	90-12				
 vita	90-13				
-cioé	90-14				
+cioè	90-14				
 quello	90-15				
 dove	90-16				
 vivo	90-17				
@@ -1373,7 +1373,7 @@ spazio	167-26
 solo	167-27				
 per	167-28				
 me	167-29				
-cioé	167-30				
+cioè	167-30				
 la	167-31				
 stanza	167-32				
 </transcription_unit>

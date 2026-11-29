@@ -1651,7 +1651,7 @@ a	222-11
 vivere	222-12		
 </transcription_unit>
 <transcription_unit begin="357200" end="360654" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=357200&end=360654" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+223+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
-cioé	223-0		
+cioè	223-0		
 se	223-1		
 vi	223-2		
 immaginate	223-3		
@@ -1920,7 +1920,7 @@ che	258-4
 </transcription_unit>
 <transcription_unit begin="416741" end="420891" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=416741&end=420891" participant_code="BOI116" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+259+%C2%B7+BOI116%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 ehm	259-0		
-cioé	259-1		
+cioè	259-1		
 l'	259-2		
 <g/>
 unica	259-3		
@@ -4177,7 +4177,7 @@ mai	585-5
 avuto	585-6		
 contatti	585-7		
 con	585-8		
-cioé	585-9		
+cioè	585-9		
 con	585-10		
 la	585-11		
 mh	585-12		
@@ -5397,7 +5397,7 @@ che	761-6
 ehm	762-0		
 <pause/>
 modifichereste	762-2		
-cioé	762-3		
+cioè	762-3		
 mi	762-4		
 sembra	762-5		
 che	762-6		
@@ -5567,7 +5567,7 @@ c'	785-1
 la	785-3		
 stazione	785-4		
 chiusa	785-5		
-cioé	785-6		
+cioè	785-6		
 una	785-7		
 mh	785-8		
 una	785-9		
@@ -5838,7 +5838,7 @@ eh	819-0
 strano	819-2		
 </transcription_unit>
 <transcription_unit begin="1245407" end="1248938" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1245407&end=1248938" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+820+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
-cioé	820-0		
+cioè	820-0		
 non	820-1		
 hanno	820-2		
 tolto	820-3		
@@ -5847,7 +5847,7 @@ cose	820-5
 è	820-6		
 soltanto	820-7		
 spe~	820-8		
-cioé	820-9		
+cioè	820-9		
 non	820-10		
 attiva	820-11		
 </transcription_unit>
@@ -5912,7 +5912,7 @@ mh	828-0
 e	829-0		
 e	829-1		
 x	829-2		
-cioé	829-3		
+cioè	829-3		
 dato	829-4		
 che	829-5		
 hanno	829-6		
@@ -5939,7 +5939,7 @@ sì	831-0
 dai	831-1		
 </transcription_unit>
 <transcription_unit begin="1267169" end="1269477" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1267169&end=1269477" participant_code="BOI116" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+832+%C2%B7+BOI116%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
-cioé	832-0		
+cioè	832-0		
 non	832-1		
 sappiamo	832-2		
 la	832-3		
@@ -6037,7 +6037,7 @@ o	843-8
 in	843-9		
 generale	843-10		
 proprio	843-11		
-cioé	843-12		
+cioè	843-12		
 se	843-13		
 voi	843-14		
 volete	843-15		
@@ -6080,7 +6080,7 @@ un	846-8
 po'	846-9		
 di	846-10		
 meno	846-11		
-cioé	846-12		
+cioè	846-12		
 noi	846-13		
 non	846-14		
 ci	846-15		
@@ -6196,7 +6196,7 @@ che	862-14
 </transcription_unit>
 <transcription_unit begin="1314984" end="1317553" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1314984&end=1317553" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+863+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 modifiche~	863-0		
-cioé	863-1		
+cioè	863-1		
 che	863-2		
 non	863-3		
 vi	863-4		
@@ -6644,7 +6644,7 @@ famoso	929-5
 qua	929-6		
 </transcription_unit>
 <transcription_unit begin="1425759" end="1427644" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1425759&end=1427644" participant_code="BOI116" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+930+%C2%B7+BOI116%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
-cioé	930-0		
+cioè	930-0		
 a	930-1		
 bologna	930-2		
 comunque	930-3		
@@ -6951,7 +6951,7 @@ sì	968-0
 non	969-0		
 so	969-1		
 se	969-2		
-cioé	969-3		
+cioè	969-3		
 dipende	969-4		
 anche	969-5		
 dal	969-6		
@@ -7070,7 +7070,7 @@ positive	982-5
 </transcription_unit>
 <transcription_unit begin="1510882" end="1513869" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1510882&end=1513869" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+983+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 bologna	983-0		
-cioé	983-1		
+cioè	983-1		
 generalmente	983-2		
 l'	983-3		
 <g/>
@@ -7798,7 +7798,7 @@ bello	1069-0
 <transcription_unit begin="1667972" end="1671557" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1667972&end=1671557" participant_code="BOI116" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1070+%C2%B7+BOI116%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 però	1070-0		
 scomodissima	1070-1		
-cioé	1070-2		
+cioè	1070-2		
 <pause/>
 è	1070-4		
 vecchia	1070-5		
@@ -8232,7 +8232,7 @@ nuova	1132-5
 molto	1132-6		
 bella	1132-7		
 eh	1132-8		
-cioé	1132-9		
+cioè	1132-9		
 davvero	1132-10		
 <pause/>
 bellissima	1132-12		
@@ -8439,7 +8439,7 @@ avete	1160-3
 conosciuto	1160-4		
 </transcription_unit>
 <transcription_unit begin="1809567" end="1814884" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1809567&end=1814884" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1161+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
-cioé	1161-0		
+cioè	1161-0		
 magari	1161-1		
 dei	1161-2		
 vostri	1161-3		
@@ -9083,7 +9083,7 @@ c'	1245-5
 è	1245-6		
 a	1245-7		
 bolo~	1245-8		
-cioé	1245-9		
+cioè	1245-9		
 è	1245-10		
 una	1245-11		
 cosa	1245-12		
@@ -9632,7 +9632,7 @@ sì	1319-0
 si	1319-2		
 sente	1319-3		
 troppo	1319-4		
-cioé	1319-5		
+cioè	1319-5		
 è	1319-6		
 bellissimo	1319-7		
 noi	1319-8		
@@ -9864,7 +9864,7 @@ qua	1352-18
 </transcription_unit>
 <transcription_unit begin="2090878" end="2098519" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=2090878&end=2098519" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1353+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 eh	1353-0		
-cioé	1353-1		
+cioè	1353-1		
 io	1353-2		
 io	1353-3		
 avevo	1353-4		
@@ -9907,7 +9907,7 @@ ah	1355-1
 <transcription_unit begin="2098889" end="2101719" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=2098889&end=2101719" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1356+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 e	1356-0		
 voi	1356-1		
-cioé	1356-2		
+cioè	1356-2		
 <pause/>
 vedendo	1356-4		
 le	1356-5		
@@ -10449,7 +10449,7 @@ ma	1433-0
 le	1433-1		
 scuole	1433-2		
 so~	1433-3		
-cioé	1433-4		
+cioè	1433-4		
 ci	1433-5		
 sono	1433-6		
 ma	1433-7		
@@ -10657,7 +10657,7 @@ sì	1464-0
 <transcription_unit begin="2264632" end="2265549" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=2264632&end=2265549" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1465+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 perché	1465-0		
 <pause/>
-cioé	1465-2		
+cioè	1465-2		
 </transcription_unit>
 <transcription_unit begin="2265816" end="2266630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=2265816&end=2266630" participant_code="BOI115" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1466+%C2%B7+BOI115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 o	1466-0		

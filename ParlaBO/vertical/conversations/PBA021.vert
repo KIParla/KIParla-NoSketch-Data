@@ -4427,7 +4427,7 @@ si	472-1
 respira	472-2				
 </transcription_unit>
 <transcription_unit begin="1263497" end="1263982" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA021&begin=1263497&end=1263982" participant_code="BOI090" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA021+%C2%B7+TU+473+%C2%B7+BOI090%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA021.html" contains_code_variation="no">
-cioé	473-0				
+cioè	473-0				
 mh	473-1				
 </transcription_unit>
 <transcription_unit begin="1264058" end="1266286" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA021&begin=1264058&end=1266286" participant_code="BOI090" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA021+%C2%B7+TU+474+%C2%B7+BOI090%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA021.html" contains_code_variation="no">
@@ -4457,7 +4457,7 @@ in	477-6
 centro	477-7				
 </transcription_unit>
 <transcription_unit begin="1271166" end="1275532" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA021&begin=1271166&end=1275532" participant_code="BOI090" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA021+%C2%B7+TU+478+%C2%B7+BOI090%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA021.html" contains_code_variation="no">
-cioé	478-0				
+cioè	478-0				
 nessuno	478-1				
 oserebbe	478-2				
 mai	478-3				
@@ -6073,7 +6073,7 @@ me	661-3
 mh	662-0				
 </transcription_unit>
 <transcription_unit begin="1730365" end="1730665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA021&begin=1730365&end=1730665" participant_code="BOI090" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA021+%C2%B7+TU+663+%C2%B7+BOI090%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA021.html" contains_code_variation="no">
-cioé	663-0				
+cioè	663-0				
 </transcription_unit>
 <transcription_unit begin="1731396" end="1733694" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA021&begin=1731396&end=1733694" participant_code="BOI090" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA021+%C2%B7+TU+664+%C2%B7+BOI090%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA021.html" contains_code_variation="no">
 sfregiare	664-0				
@@ -8489,7 +8489,7 @@ mhmh	939-0
 e	939-1				
 avete	939-2				
 scelto	939-3				
-cioé	939-4				
+cioè	939-4				
 hai	939-5				
 scelto	939-6				
 di	939-7				

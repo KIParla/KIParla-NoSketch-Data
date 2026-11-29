@@ -10393,7 +10393,7 @@ lo	1528-5
 sai	1528-6				
 </transcription_unit>
 <transcription_unit begin="3424197" end="3425425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB026&begin=3424197&end=3425425" participant_code="TOR002" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB026+%C2%B7+TU+1529+%C2%B7+TOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB026.html" contains_code_variation="no">
-cioé	1529-0				
+cioè	1529-0				
 non	1529-1				
 tutto	1529-2				
 un	1529-3				
@@ -10986,7 +10986,7 @@ eh	1611-0
 beh	1611-1				
 ma	1611-2				
 <pause/>
-cioé	1611-4				
+cioè	1611-4				
 tu	1611-5				
 pensa	1611-6				
 che	1611-7				
@@ -12080,7 +12080,7 @@ arrivano	1768-0
 <transcription_unit begin="3890598" end="3895015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB026&begin=3890598&end=3895015" participant_code="TOR002" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB026+%C2%B7+TU+1769+%C2%B7+TOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB026.html" contains_code_variation="no">
 eh	1769-0				
 no	1769-1				
-cioé	1769-2				
+cioè	1769-2				
 non	1769-3				
 so	1769-4				
 se	1769-5				
@@ -12359,7 +12359,7 @@ sì	1813-0
 vabbé	1814-0				
 lei	1814-1				
 faceva	1814-2				
-cioé	1814-3				
+cioè	1814-3				
 non	1814-4				
 é	1814-5				
 che	1814-6				
@@ -12548,7 +12548,7 @@ tutti	1837-1
 i	1837-2				
 disegni	1837-3				
 lei	1837-4				
-cioé	1837-5				
+cioè	1837-5				
 li	1837-6				
 </transcription_unit>
 <transcription_unit begin="4025094" end="4027008" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB026&begin=4025094&end=4027008" participant_code="TOI118" participant_occupation="pensionati" participant_gender="M" participant_birth_region="piemonte" participant_age_range="71-75" participant_study_level="licenza-media" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB026+%C2%B7+TU+1838+%C2%B7+TOI118%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB026.html" contains_code_variation="sì">

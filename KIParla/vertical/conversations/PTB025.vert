@@ -54,7 +54,7 @@ abbastanza	6-4
 bene	6-5		
 </transcription_unit>
 <transcription_unit begin="12767" end="13550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB025&begin=12767&end=13550" participant_code="TOI116" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB025+%C2%B7+TU+7+%C2%B7+TOI116%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB025.html">
-cioé	7-0		
+cioè	7-0		
 per~	7-1		
 </transcription_unit>
 <transcription_unit begin="13947" end="17122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB025&begin=13947&end=17122" participant_code="TOI116" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB025+%C2%B7+TU+8+%C2%B7+TOI116%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB025.html">

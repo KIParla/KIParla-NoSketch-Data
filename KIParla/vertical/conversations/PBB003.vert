@@ -2158,7 +2158,7 @@ so	200-6
 </transcription_unit>
 <transcription_unit begin="679607" end="682960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB003&begin=679607&end=682960" participant_code="BOI004" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB003+%C2%B7+TU+201+%C2%B7+BOI004%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB003.html">
 eh	201-0		
-cioé	201-1		
+cioè	201-1		
 mi	201-2		
 vien	201-3		
 da	201-4		
@@ -3933,7 +3933,7 @@ più	346-6
 fighetti	346-7		
 </transcription_unit>
 <transcription_unit begin="1227620" end="1233190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB003&begin=1227620&end=1233190" participant_code="BOI004" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB003+%C2%B7+TU+347+%C2%B7+BOI004%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB003.html">
-cioe	347-0		
+cioè	347-0		
 mh	347-1		
 non	347-2		
 si	347-3		

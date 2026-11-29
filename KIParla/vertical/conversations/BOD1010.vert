@@ -12273,7 +12273,7 @@ del	1181-21
 cinquantasette	1181-22		
 </transcription_unit>
 <transcription_unit begin="5531310" end="5533020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD1010&begin=5531310&end=5533020" participant_code="BO103" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="51-55" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD1010+%C2%B7+TU+1182+%C2%B7+BO103%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD1010.html">
-cioe	1182-0		
+cioè	1182-0		
 <pause/>
 il	1182-2		
 quartetto	1182-3		

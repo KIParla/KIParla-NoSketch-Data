@@ -7114,7 +7114,7 @@ differenza	994-23
 con	994-24				
 gli	994-25				
 altri	994-26				
-cioe'	994-27				
+cioè	994-27				
 </transcription_unit>
 <transcription_unit begin="1959130" end="1963857" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN013&begin=1959130&end=1963857" participant_code="PKP058" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN013+%C2%B7+TU+995+%C2%B7+PKP058%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN013.html" contains_code_variation="no">
 e	995-0				

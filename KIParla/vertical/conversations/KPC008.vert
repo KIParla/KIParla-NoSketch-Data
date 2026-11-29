@@ -1005,7 +1005,7 @@ mh	110-0
 okay	111-0		
 </transcription_unit>
 <transcription_unit begin="257459" end="263979" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC008&begin=257459&end=263979" participant_code="PKP069" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC008+%C2%B7+TU+112+%C2%B7+PKP069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC008.html">
-cioé	112-0		
+cioè	112-0		
 mh	112-1		
 <pause/>
 ma	112-3		

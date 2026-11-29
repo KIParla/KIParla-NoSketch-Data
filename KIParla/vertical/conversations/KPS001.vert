@@ -2378,7 +2378,7 @@ ginocchio	391-2
 alla	391-3		
 caviglia	391-4		
 insomma	391-5		
-cioé	391-6		
+cioè	391-6		
 non	391-7		
 si	391-8		
 è	391-9		
@@ -4031,7 +4031,7 @@ di	613-6
 <nvb descr="ride"/>
 riscaldamento	613-8		
 eh	613-9		
-cioé	613-10		
+cioè	613-10		
 </transcription_unit>
 <transcription_unit begin="859549" end="860363" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS001&begin=859549&end=860363" participant_code="PKP100" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS001+%C2%B7+TU+614+%C2%B7+PKP100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS001.html">
 e	614-0		
@@ -4344,7 +4344,7 @@ venticinque	656-11
 non	656-12		
 preparava	656-13		
 quindi	656-14		
-cioé	656-15		
+cioè	656-15		
 vedi	656-16		
 quando	656-17		
 si	656-18		
@@ -22259,7 +22259,7 @@ x	3106-3
 sì	3107-0		
 </transcription_unit>
 <transcription_unit begin="4612704" end="4612940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS001&begin=4612704&end=4612940" participant_code="PKP101" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS001+%C2%B7+TU+3108+%C2%B7+PKP101%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS001.html">
-cioé	3108-0		
+cioè	3108-0		
 </transcription_unit>
 <transcription_unit begin="4613271" end="4613783" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS001&begin=4613271&end=4613783" participant_code="PKP101" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS001+%C2%B7+TU+3109+%C2%B7+PKP101%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS001.html">
 novanta	3109-0		

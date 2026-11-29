@@ -4387,12 +4387,12 @@ linea	335-5
 molto	335-6		
 sottile	335-7		
 <pause/>
-cioé	335-9		
+cioè	335-9		
 </transcription_unit>
 <transcription_unit begin="1432190" end="1437170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC010&begin=1432190&end=1437170" participant_code="BOI029" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="61-65" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC010+%C2%B7+TU+336+%C2%B7+BOI029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC010.html">
 eh	336-0		
 sì	336-1		
-cioé	336-2		
+cioè	336-2		
 nel	336-3		
 senso	336-4		
 che	336-5		
@@ -4435,7 +4435,7 @@ indifferenza	337-20
 </transcription_unit>
 <transcription_unit begin="1444569" end="1448390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC010&begin=1444569&end=1448390" participant_code="BOI029" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="61-65" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC010+%C2%B7+TU+338+%C2%B7+BOI029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC010.html">
 eh	338-0		
-cioé	338-1		
+cioè	338-1		
 nessuno	338-2		
 ha	338-3		
 fatto	338-4		
@@ -4747,7 +4747,7 @@ abbia	368-9
 lavorato	368-10		
 </transcription_unit>
 <transcription_unit begin="1556520" end="1560130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC010&begin=1556520&end=1560130" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC010+%C2%B7+TU+369+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC010.html">
-cioé	369-0		
+cioè	369-0		
 se	369-1		
 è	369-2		
 qui	369-3		
@@ -5215,7 +5215,7 @@ sì	410-1
 certo	411-0		
 poii	411-1		
 ca~	411-2		
-cioé	411-3		
+cioè	411-3		
 posso	411-4		
 dire	411-5		
 i	411-6		
@@ -5249,7 +5249,7 @@ si	413-0
 diver~	413-2		
 </transcription_unit>
 <transcription_unit begin="1727060" end="1730480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC010&begin=1727060&end=1730480" participant_code="BOI029" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="61-65" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC010+%C2%B7+TU+414+%C2%B7+BOI029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC010.html">
-cioé	414-0		
+cioè	414-0		
 è	414-1		
 ancora	414-2		
 una	414-3		
@@ -7731,7 +7731,7 @@ infatti	643-2
 no	643-3		
 il	643-4		
 proge~	643-5		
-cioé	643-6		
+cioè	643-6		
 sono	643-7		
 vari	643-8		
 progetti	643-9		

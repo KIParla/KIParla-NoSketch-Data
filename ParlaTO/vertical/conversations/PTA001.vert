@@ -10487,7 +10487,7 @@ olimpiadi	1407-6
 mh	1408-0				
 sì	1408-1				
 <pause/>
-cioé	1408-3				
+cioè	1408-3				
 </transcription_unit>
 <transcription_unit begin="2708410" end="2709000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA001&begin=2708410&end=2709000" participant_code="TOR002" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA001+%C2%B7+TU+1409+%C2%B7+TOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA001.html" contains_code_variation="no">
 credo	1409-0				

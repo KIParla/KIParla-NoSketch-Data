@@ -387,7 +387,7 @@ ci	37-2
 sono	37-3				
 delle	37-4				
 divers~	37-5				
-cioé	37-6				
+cioè	37-6				
 non	37-7				
 ci	37-8				
 sono	37-9				
@@ -1092,7 +1092,7 @@ okay	107-0
 <transcription_unit begin="311533" end="315587" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=311533&end=315587" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+108+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 quindi	108-0				
 comunque	108-1				
-cioé	108-2				
+cioè	108-2				
 secondo	108-3				
 te	108-4				
 bologna	108-5				
@@ -2413,7 +2413,7 @@ ti	247-1
 sembra	247-2				
 meno	247-3				
 sicura	247-4				
-cioé	247-5				
+cioè	247-5				
 </transcription_unit>
 <transcription_unit begin="704287" end="706140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=704287&end=706140" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+248+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 sì	248-0				
@@ -2534,7 +2534,7 @@ conosce	259-3
 esatto	259-4				
 </transcription_unit>
 <transcription_unit begin="737775" end="738257" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=737775&end=738257" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+260+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	260-0				
+cioè	260-0				
 </transcription_unit>
 <transcription_unit begin="740166" end="741680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=740166&end=741680" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+261+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 ehm	261-0				
@@ -3149,7 +3149,7 @@ veniva	327-9
 a	327-10				
 bologna	327-11				
 come	327-12				
-cioé	327-13				
+cioè	327-13				
 turisti	327-14				
 </transcription_unit>
 <transcription_unit begin="934933" end="937782" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=934933&end=937782" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+328+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
@@ -3212,7 +3212,7 @@ mh	333-0
 </transcription_unit>
 <transcription_unit begin="954307" end="959080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=954307&end=959080" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+334+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 verrà	334-0				
-cioé	334-1				
+cioè	334-1				
 mh	334-2				
 tante	334-3				
 persone	334-4				
@@ -3426,7 +3426,7 @@ perché	358-0
 sono	358-1				
 molto	358-2				
 insomma	358-3				
-cioé	358-4				
+cioè	358-4				
 mi	358-5				
 piace	358-6				
 molto	358-7				
@@ -3637,7 +3637,7 @@ spada	378-5
 e	378-6				
 </transcription_unit>
 <transcription_unit begin="1092260" end="1096114" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1092260&end=1096114" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+379+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	379-0				
+cioè	379-0				
 come	379-1				
 verde	379-2				
 tu	379-3				
@@ -4156,12 +4156,12 @@ magari	436-8
 coi	436-9				
 tuoi	436-10				
 amici	436-11				
-cioé	436-12				
+cioè	436-12				
 quando	436-13				
 eri	436-14				
 adolescente	436-15				
 ragazza	436-16				
-cioé	436-17				
+cioè	436-17				
 </transcription_unit>
 <transcription_unit begin="1249074" end="1249847" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1249074&end=1249847" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+437+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 allora	437-0				
@@ -4386,7 +4386,7 @@ che	458-3
 frequentavi	458-4				
 </transcription_unit>
 <transcription_unit begin="1317940" end="1320014" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1317940&end=1320014" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+459+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	459-0				
+cioè	459-0				
 esistono	459-1				
 ancora	459-2				
 adesso	459-3				
@@ -4633,7 +4633,7 @@ t~	487-0
 molti	487-1				
 si	487-2				
 lamentano	487-3				
-cioé	487-4				
+cioè	487-4				
 per	487-5				
 molti	487-6				
 </transcription_unit>
@@ -5048,7 +5048,7 @@ sono	525-2
 mh	525-3				
 </transcription_unit>
 <transcription_unit begin="1510427" end="1513567" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1510427&end=1513567" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+526+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	526-0				
+cioè	526-0				
 aspetto	526-1				
 fiduciosa	526-2				
 anche	526-3				
@@ -5279,7 +5279,7 @@ ce	551-1
 li	551-2				
 hai	551-3				
 abbasta~	551-4				
-cioé	551-5				
+cioè	551-5				
 insomma	551-6				
 xxx	551-7				
 </transcription_unit>
@@ -5305,7 +5305,7 @@ da	554-1
 giovane	554-2				
 </transcription_unit>
 <transcription_unit begin="1592307" end="1594627" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1592307&end=1594627" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+555+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	555-0				
+cioè	555-0				
 molti	555-1				
 ragazzi	555-2				
 adesso	555-3				
@@ -5328,7 +5328,7 @@ mh	558-1
 parecchio	559-0				
 i	559-1				
 portici	559-2				
-cioé	559-3				
+cioè	559-3				
 è	559-4				
 un	559-5				
 po'	559-6				
@@ -5362,7 +5362,7 @@ a~	563-2
 al	563-3				
 </transcription_unit>
 <transcription_unit begin="1608354" end="1609134" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1608354&end=1609134" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+564+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	564-0				
+cioè	564-0				
 era	564-1				
 così	564-2				
 </transcription_unit>
@@ -5542,7 +5542,7 @@ insomma	579-1
 mh	579-2				
 </transcription_unit>
 <transcription_unit begin="1661620" end="1667374" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1661620&end=1667374" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+580+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	580-0				
+cioè	580-0				
 vedo	580-1				
 che	580-2				
 sono	580-3				
@@ -5597,7 +5597,7 @@ lo	587-5
 so	587-6				
 però	587-7				
 eh	587-8				
-cioé	587-9				
+cioè	587-9				
 bologna	587-10				
 è	587-11				
 sempre	587-12				
@@ -5889,7 +5889,7 @@ da	620-1
 ragazzi	620-2				
 quando	620-3				
 andavamo	620-4				
-cioé	620-5				
+cioè	620-5				
 praticamente	620-6				
 stavi	620-7				
 in	620-8				
@@ -6018,7 +6018,7 @@ hanno	632-7
 sempre	632-8				
 </transcription_unit>
 <transcription_unit begin="1808034" end="1812425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1808034&end=1812425" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+633+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	633-0				
+cioè	633-0				
 la	633-1				
 riviera	633-2				
 eh	633-3				
@@ -6030,7 +6030,7 @@ seconda	633-8
 casa	633-9				
 </transcription_unit>
 <transcription_unit begin="1812934" end="1813620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1812934&end=1813620" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+634+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	634-0				
+cioè	634-0				
 abbastan~	634-1				
 </transcription_unit>
 <transcription_unit begin="1813640" end="1815180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1813640&end=1815180" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+635+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
@@ -6284,7 +6284,7 @@ e	652-2
 invece	652-3				
 bologna	652-4				
 bol~	652-5				
-cioé	652-6				
+cioè	652-6				
 mh	652-7				
 </transcription_unit>
 <transcription_unit begin="1880387" end="1884347" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1880387&end=1884347" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+653+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
@@ -6534,7 +6534,7 @@ temperatura	674-12
 <transcription_unit begin="1951527" end="1954647" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1951527&end=1954647" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+675+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 è	675-0				
 cambiato	675-1				
-cioé	675-2				
+cioè	675-2				
 io	675-3				
 anche	675-4				
 solo	675-5				
@@ -6544,7 +6544,7 @@ vita	675-8
 che	675-9				
 </transcription_unit>
 <transcription_unit begin="1954774" end="1957460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1954774&end=1957460" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+676+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	676-0				
+cioè	676-0				
 abbastanza	676-1				
 breve	676-2				
 per	676-3				
@@ -6557,7 +6557,7 @@ mh	677-0
 <transcription_unit begin="1959394" end="1963334" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1959394&end=1963334" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+678+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 ho	678-0				
 notato	678-1				
-cioé	678-2				
+cioè	678-2				
 noto	678-3				
 le	678-4				
 differenze	678-5				
@@ -6589,7 +6589,7 @@ tu	682-3
 </transcription_unit>
 <transcription_unit begin="1967280" end="1968307" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1967280&end=1968307" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+683+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 mh	683-0				
-cioé	683-1				
+cioè	683-1				
 </transcription_unit>
 <transcription_unit begin="1968514" end="1972454" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=1968514&end=1972454" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+684+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 insomma	684-0				
@@ -6829,7 +6829,7 @@ tantissimo	704-1
 propr~	704-2				
 </transcription_unit>
 <transcription_unit begin="2037814" end="2042276" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=2037814&end=2042276" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+705+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	705-0				
+cioè	705-0				
 ho	705-1				
 tanti	705-2				
 ricordi	705-3				
@@ -6946,7 +6946,7 @@ diciotto	721-0
 anni	721-1				
 fa	721-2				
 mh	721-3				
-cioé	721-4				
+cioè	721-4				
 </transcription_unit>
 <transcription_unit begin="2060594" end="2061507" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=2060594&end=2061507" participant_code="BOI003" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+722+%C2%B7+BOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
 è	722-0				
@@ -6996,7 +6996,7 @@ scuola	725-8
 ma	725-9				
 perché	725-10				
 eh	725-11				
-cioé	725-12				
+cioè	725-12				
 era	725-13				
 impraticabile	725-14				
 </transcription_unit>
@@ -7074,7 +7074,7 @@ sì	738-0
 sì	739-0				
 </transcription_unit>
 <transcription_unit begin="2099767" end="2104342" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB002&begin=2099767&end=2104342" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB002+%C2%B7+TU+740+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB002.html" contains_code_variation="no">
-cioé	740-0				
+cioè	740-0				
 vivi	740-1				
 bene	740-2				
 in	740-3				
@@ -7169,7 +7169,7 @@ ecco	752-13
 mi	753-0				
 piace	753-1				
 ritorn~	753-2				
-cioé	753-3				
+cioè	753-3				
 mi	753-4				
 piacerebbe	753-5				
 vedere	753-6				

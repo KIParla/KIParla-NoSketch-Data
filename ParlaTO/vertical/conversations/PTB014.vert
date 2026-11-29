@@ -2845,7 +2845,7 @@ io	440-0
 sento	440-1				
 solo	440-2				
 que~	440-3				
-cioé	440-4				
+cioè	440-4				
 quello	440-5				
 che	440-6				
 tu	440-7				
@@ -3807,7 +3807,7 @@ no	589-0
 ma	589-1				
 con	589-2				
 calma	589-3				
-cioé	589-4				
+cioè	589-4				
 </transcription_unit>
 <transcription_unit begin="1027810" end="1028818" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=1027810&end=1028818" participant_code="TOI049" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+590+%C2%B7+TOI049%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
 dove	590-0				
@@ -4352,7 +4352,7 @@ mh	676-0
 mh	676-1				
 </transcription_unit>
 <transcription_unit begin="1178614" end="1180102" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=1178614&end=1180102" participant_code="TOI049" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+677+%C2%B7+TOI049%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-cioé	677-0				
+cioè	677-0				
 dove	677-1				
 c'	677-2				
 <g/>
@@ -5682,7 +5682,7 @@ fotocopie	874-4
 xxx	874-5				
 </transcription_unit>
 <transcription_unit begin="1540724" end="1542905" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=1540724&end=1542905" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+875+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-cioé	875-0				
+cioè	875-0				
 cos'	875-1				
 <g/>
 é	875-2				
@@ -8527,7 +8527,7 @@ eh	1293-3
 germanasca	1293-4				
 </transcription_unit>
 <transcription_unit begin="2256189" end="2256716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=2256189&end=2256716" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+1294+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-cioé	1294-0				
+cioè	1294-0				
 </transcription_unit>
 <transcription_unit begin="2258000" end="2259614" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=2258000&end=2259614" participant_code="TOI049" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+1295+%C2%B7+TOI049%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
 io	1295-0				
@@ -9789,7 +9789,7 @@ mh	1487-1
 <transcription_unit begin="2557913" end="2561102" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=2557913&end=2561102" participant_code="TOR002" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+1488+%C2%B7+TOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
 e	1488-0				
 loro	1488-1				
-cioé	1488-2				
+cioè	1488-2				
 vivevano	1488-3				
 lì	1488-4				
 si	1488-5				
@@ -10400,7 +10400,7 @@ d'	1560-3
 <g/>
 adesso	1560-4				
 <pause/>
-cioé	1560-6				
+cioè	1560-6				
 </transcription_unit>
 <transcription_unit begin="2685401" end="2687708" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=2685401&end=2687708" participant_code="TOI050" participant_occupation="pensionati" participant_gender="F" participant_birth_region="puglia" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+1561+%C2%B7+TOI050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
 marroni	1561-0				
@@ -11265,7 +11265,7 @@ mh	1659-0
 mh	1659-1				
 </transcription_unit>
 <transcription_unit begin="2863315" end="2864803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=2863315&end=2864803" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+1660+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-cioé	1660-0				
+cioè	1660-0				
 in	1660-1				
 cosa	1660-2				
 consisteva	1660-3				
@@ -11513,7 +11513,7 @@ e	1688-0
 quindi	1688-1				
 quando	1688-2				
 sapevate	1688-3				
-cioé	1688-4				
+cioè	1688-4				
 quando	1688-5				
 avvisavano	1688-6				
 che	1688-7				
@@ -13574,7 +13574,7 @@ tutto	2000-2
 quello	2000-3				
 </transcription_unit>
 <transcription_unit begin="3398015" end="3398504" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=3398015&end=3398504" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+2001+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-cioé	2001-0				
+cioè	2001-0				
 </transcription_unit>
 <transcription_unit begin="3398015" end="3401330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=3398015&end=3401330" participant_code="TOI050" participant_occupation="pensionati" participant_gender="F" participant_birth_region="puglia" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+2002+%C2%B7+TOI050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
 se	2002-0				
@@ -13588,7 +13588,7 @@ eh	2002-7
 barbato	2002-8				
 </transcription_unit>
 <transcription_unit begin="3398504" end="3400606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=3398504&end=3400606" participant_code="TOI049" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+2003+%C2%B7+TOI049%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-cioé	2003-0				
+cioè	2003-0				
 difficilmente	2003-1				
 ne	2003-2				
 parlavamo	2003-3				
@@ -13750,7 +13750,7 @@ eh	2025-0
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="3440212" end="3442315" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=3440212&end=3442315" participant_code="TOI050" participant_occupation="pensionati" participant_gender="F" participant_birth_region="puglia" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+2027+%C2%B7+TOI050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-cioé	2027-0				
+cioè	2027-0				
 quando	2027-1				
 é	2027-2				
 andato	2027-3				
@@ -14632,7 +14632,7 @@ città	2164-7
 dopo	2164-8				
 la	2164-9				
 guerra	2164-10				
-cioé	2164-11				
+cioè	2164-11				
 una	2164-12				
 volta	2164-13				
 che	2164-14				

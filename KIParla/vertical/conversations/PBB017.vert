@@ -10865,7 +10865,7 @@ suonando	1230-8
 così	1230-9		
 nean~	1230-10		
 neanche	1230-11		
-cioé	1230-12		
+cioè	1230-12		
 lontano	1230-13		
 dalle	1230-14		
 case	1230-15		
@@ -10908,7 +10908,7 @@ dai	1232-6
 giovani	1232-7		
 quindi	1232-8		
 studen~	1232-9		
-cioé	1232-10		
+cioè	1232-10		
 chi	1232-11		
 comunque	1232-12		
 magari	1232-13		
@@ -11440,7 +11440,7 @@ carino	1291-2
 non	1291-3		
 </transcription_unit>
 <transcription_unit begin="3050640" end="3053800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB017&begin=3050640&end=3053800" participant_code="BOR011" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB017+%C2%B7+TU+1292+%C2%B7+BOR011%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB017.html">
-cioé	1292-0		
+cioè	1292-0		
 a	1292-1		
 noi	1292-2		
 in	1292-3		
@@ -12206,7 +12206,7 @@ potremmo	1364-11
 tornare	1364-12		
 </transcription_unit>
 <transcription_unit begin="3275940" end="3277487" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB017&begin=3275940&end=3277487" participant_code="BOI050" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB017+%C2%B7+TU+1365+%C2%B7+BOI050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB017.html">
-cioé	1365-0		
+cioè	1365-0		
 ci	1365-1		
 andremo	1365-2		
 insieme	1365-3		
@@ -12427,7 +12427,7 @@ non	1389-0
 è	1389-1		
 che	1389-2		
 puoi~	1389-3		
-cioé	1389-4		
+cioè	1389-4		
 non	1389-5		
 è	1389-6		
 in	1389-7		
@@ -12470,7 +12470,7 @@ scomodo	1391-8
 sì	1392-0		
 </transcription_unit>
 <transcription_unit begin="3346520" end="3353340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB017&begin=3346520&end=3353340" participant_code="BOI050" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB017+%C2%B7+TU+1393+%C2%B7+BOI050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB017.html">
-cioé	1393-0		
+cioè	1393-0		
 non	1393-1		
 è	1393-2		
 che	1393-3		
@@ -13235,7 +13235,7 @@ c'	1466-2
 altro	1466-4		
 </transcription_unit>
 <transcription_unit begin="3587740" end="3592400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB017&begin=3587740&end=3592400" participant_code="BOI050" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB017+%C2%B7+TU+1467+%C2%B7+BOI050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB017.html">
-cioé	1467-0		
+cioè	1467-0		
 al	1467-1		
 massimo	1467-2		
 puoi	1467-3		
@@ -13394,7 +13394,7 @@ stressante	1482-8
 <transcription_unit begin="3638720" end="3644950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB017&begin=3638720&end=3644950" participant_code="BOI050" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB017+%C2%B7+TU+1483+%C2%B7+BOI050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB017.html">
 perché	1483-0		
 uhm	1483-1		
-cioé	1483-2		
+cioè	1483-2		
 come	1483-3		
 vedi	1483-4		
 la	1483-5		
@@ -14018,7 +14018,7 @@ però	1535-9
 è	1535-10		
 passato	1535-11		
 sto	1535-12		
-cioé	1535-13		
+cioè	1535-13		
 sta	1535-14		
 passando	1535-15		
 sta	1535-16		

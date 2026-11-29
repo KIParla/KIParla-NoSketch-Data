@@ -6256,7 +6256,7 @@ parte	800-2
 della	800-3		
 xx	800-4		
 xx	800-5		
-cioe	800-6		
+cioè	800-6		
 <pause/>
 della	800-8		
 della	800-9		

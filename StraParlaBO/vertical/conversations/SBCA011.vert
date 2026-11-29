@@ -535,7 +535,7 @@ dopo	59-9
 mh	60-0				
 </transcription_unit>
 <transcription_unit begin="158724" end="159900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA011&begin=158724&end=159900" participant_code="PSB165" participant_occupation="artigianato-agricoltura" participant_gender="M" participant_birth_region="marocco" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="arabo" participant_age_of_arrival_italy="0-5" participant_years_in_italy="18-19" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA011+%C2%B7+TU+61+%C2%B7+PSB165%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA011.html" contains_code_variation="no">
-cioé	61-0				
+cioè	61-0				
 ryanair	61-1				
 paga	61-2				
 </transcription_unit>
@@ -3025,7 +3025,7 @@ non	351-2
 sai	351-3				
 neanche	351-4				
 se	351-5				
-cioé	351-6				
+cioè	351-6				
 il	351-7				
 problema	351-8				
 sai	351-9				

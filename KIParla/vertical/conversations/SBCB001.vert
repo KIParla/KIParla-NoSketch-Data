@@ -1583,7 +1583,7 @@ lì	197-10
 dovrebbe	197-11		
 mentire	197-12		
 <pause/>
-cioé	197-14		
+cioè	197-14		
 i	197-15		
 tatuatori	197-16		
 un	197-17		
@@ -2235,7 +2235,7 @@ profondo	268-0
 molto	269-0		
 profo~	269-1		
 profondo	269-2		
-cioé	269-3		
+cioè	269-3		
 </transcription_unit>
 <transcription_unit begin="508988" end="509538" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCB001&begin=508988&end=509538" participant_code="PSB073" participant_occupation="professioni-non-qualificate" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCB001+%C2%B7+TU+270+%C2%B7+PSB073%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCB001.html">
 se	270-0		

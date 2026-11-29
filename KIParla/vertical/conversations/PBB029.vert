@@ -5238,7 +5238,7 @@ sì	545-1
 certo	545-2		
 </transcription_unit>
 <transcription_unit begin="1374482" end="1380534" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB029&begin=1374482&end=1380534" participant_code="BOI101" participant_occupation="professioni-tecniche" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB029+%C2%B7+TU+546+%C2%B7+BOI101%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB029.html">
-cioé	546-0		
+cioè	546-0		
 c'	546-1		
 <g/>
 han~	546-2		

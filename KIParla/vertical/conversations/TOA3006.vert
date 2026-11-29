@@ -155,8 +155,8 @@ no	16-0
 xx	16-1		
 </transcription_unit>
 <transcription_unit begin="36019" end="38756" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3006&begin=36019&end=38756" participant_code="TO054" participant_occupation="studenti" participant_gender="F" participant_age_range="N/A" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3006+%C2%B7+TU+17+%C2%B7+TO054%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3006.html">
-cioé	17-0		
-cioé	17-1		
+cioè	17-0		
+cioè	17-1		
 <pause/>
 manco	17-3		
 in	17-4		

@@ -3493,7 +3493,7 @@ tranquillità	450-11
 quindi	451-0				
 <pause/>
 sì	451-2				
-cioé	451-3				
+cioè	451-3				
 mh	451-4				
 </transcription_unit>
 <transcription_unit begin="1199060" end="1200750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIC008&begin=1199060&end=1200750" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIC008+%C2%B7+TU+452+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIC008.html" contains_code_variation="no">

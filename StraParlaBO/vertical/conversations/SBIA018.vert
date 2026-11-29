@@ -3841,7 +3841,7 @@ mhmh	498-0
 </transcription_unit>
 <transcription_unit begin="1103200" end="1105500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIA018&begin=1103200&end=1105500" participant_code="PSB156" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIA018+%C2%B7+TU+499+%C2%B7+PSB156%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIA018.html" contains_code_variation="no">
 ah	499-0				
-cioé	499-1				
+cioè	499-1				
 ogni	499-2				
 disegno	499-3				
 ha	499-4				

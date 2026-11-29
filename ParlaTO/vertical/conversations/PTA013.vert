@@ -11648,7 +11648,7 @@ e	1601-0
 capacità	1601-1				
 </transcription_unit>
 <transcription_unit begin="2529141" end="2529471" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA013&begin=2529141&end=2529471" participant_code="TOI001" participant_occupation="operai" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA013+%C2%B7+TU+1602+%C2%B7+TOI001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA013.html" contains_code_variation="no">
-cioé	1602-0				
+cioè	1602-0				
 </transcription_unit>
 <transcription_unit begin="2529531" end="2531171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA013&begin=2529531&end=2531171" participant_code="TOI001" participant_occupation="operai" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA013+%C2%B7+TU+1603+%C2%B7+TOI001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA013.html" contains_code_variation="no">
 di	1603-0				

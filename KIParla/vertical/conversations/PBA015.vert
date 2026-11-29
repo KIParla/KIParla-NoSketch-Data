@@ -5267,7 +5267,7 @@ ti	612-6
 piace	612-7		
 la	612-8		
 t~	612-9		
-cioe	612-10		
+cioè	612-10		
 </transcription_unit>
 <transcription_unit begin="1379654" end="1382402" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA015&begin=1379654&end=1382402" participant_code="BOR019" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA015+%C2%B7+TU+613+%C2%B7+BOR019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA015.html">
 perché	613-0		

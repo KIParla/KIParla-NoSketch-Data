@@ -8967,7 +8967,7 @@ infatti	1109-5
 ora	1109-6		
 non	1109-7		
 faccio	1109-8		
-cioé	1109-9		
+cioè	1109-9		
 solt~	1109-10		
 solo	1109-11		
 lavoro	1109-12		

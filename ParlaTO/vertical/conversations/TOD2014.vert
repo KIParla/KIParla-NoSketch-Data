@@ -2982,7 +2982,7 @@ le	327-7
 scuole	327-8				
 </transcription_unit>
 <transcription_unit begin="734357" end="737944" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2014&begin=734357&end=737944" participant_code="TO060" participant_occupation="studenti" participant_gender="F" participant_birth_region="marche" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2014+%C2%B7+TU+328+%C2%B7+TO060%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2014.html" contains_code_variation="no">
-cioé	328-0				
+cioè	328-0				
 per	328-1				
 and~	328-2				
 arrivare	328-3				

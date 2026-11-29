@@ -637,7 +637,7 @@ ah	62-0
 grano	63-0		
 canapa	63-1		
 vigna	63-2		
-cioé	63-3		
+cioè	63-3		
 </transcription_unit>
 <transcription_unit begin="182533" end="183666" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC011&begin=182533&end=183666" participant_code="BOR008" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC011+%C2%B7+TU+64+%C2%B7+BOR008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC011.html">
 okay	64-0		
@@ -1818,7 +1818,7 @@ dopodiché	164-14
 andavo	164-15		
 a	164-16		
 lavorare	164-17		
-cioé	164-18		
+cioè	164-18		
 </transcription_unit>
 <transcription_unit begin="484900" end="485414" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC011&begin=484900&end=485414" participant_code="BOR008" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC011+%C2%B7+TU+165+%C2%B7+BOR008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC011.html">
 esatto	165-0		
@@ -1919,7 +1919,7 @@ diciamo	174-1
 no	175-0		
 opportunità	175-1		
 giusta	175-2		
-cioé	175-3		
+cioè	175-3		
 perché	175-4		
 poi	175-5		
 eh	175-6		
@@ -2662,7 +2662,7 @@ la	240-2
 chiacchiera	240-3		
 hai	240-4		
 capito	240-5		
-cioé	240-6		
+cioè	240-6		
 non	240-7		
 ehm	240-8		
 </transcription_unit>
@@ -2753,7 +2753,7 @@ davanti	248-0
 al	248-1		
 cinema	248-2		
 medica	248-3		
-cioé	248-4		
+cioè	248-4		
 mh	248-5		
 in	248-6		
 via	248-7		
@@ -2796,7 +2796,7 @@ se	254-3
 fosse	254-4		
 di	254-5		
 casa	254-6		
-cioé	254-7		
+cioè	254-7		
 non	254-8		
 mi	254-9		
 dava	254-10		
@@ -3974,7 +3974,7 @@ mh	362-8
 <transcription_unit begin="1071091" end="1073993" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC011&begin=1071091&end=1073993" participant_code="BOI032" participant_occupation="pensionati" participant_gender="F" participant_age_range="76-80" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC011+%C2%B7+TU+363+%C2%B7+BOI032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC011.html">
 una	363-0		
 sensa~	363-1		
-cioé	363-2		
+cioè	363-2		
 mi	363-3		
 sono	363-4		
 </transcription_unit>
@@ -5089,7 +5089,7 @@ adulti	463-7
 lo	463-8		
 vedevano	463-9		
 volentieri	463-10		
-cioé	463-11		
+cioè	463-11		
 come	463-12		
 a	463-13		
 scuola	463-14		

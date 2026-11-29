@@ -444,7 +444,7 @@ ci	70-5
 sono	70-6				
 anche	70-7				
 contro	70-8				
-cioé	70-9				
+cioè	70-9				
 mo	70-10				
 facciamo	70-11				
 eh	70-12				

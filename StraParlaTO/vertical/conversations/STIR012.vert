@@ -1721,7 +1721,7 @@ esperienze	196-0
 effettivamente	196-1				
 di	196-2				
 una	196-3				
-cioé	196-4				
+cioè	196-4				
 ti	196-5				
 sei	196-6				
 mai	196-7				

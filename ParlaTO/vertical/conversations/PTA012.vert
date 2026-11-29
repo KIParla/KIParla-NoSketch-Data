@@ -1975,7 +1975,7 @@ scegli	250-1
 il	250-2				
 posto	250-3				
 <pause/>
-cioé	250-5				
+cioè	250-5				
 io	250-6				
 ne	250-7				
 ho	250-8				

@@ -16661,7 +16661,7 @@ così	2285-5
 che	2285-6		
 </transcription_unit>
 <transcription_unit begin="4214856" end="4215323" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIB012&begin=4214856&end=4215323" participant_code="PSB074" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIB012+%C2%B7+TU+2286+%C2%B7+PSB074%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIB012.html">
-cioe	2286-0		
+cioè	2286-0		
 </transcription_unit>
 <transcription_unit begin="4217534" end="4221474" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIB012&begin=4217534&end=4221474" participant_code="PSB073" participant_occupation="professioni-non-qualificate" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIB012+%C2%B7+TU+2287+%C2%B7+PSB073%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIB012.html">
 chi	2287-0		

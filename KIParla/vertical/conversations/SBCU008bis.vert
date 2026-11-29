@@ -960,7 +960,7 @@ ma	122-7
 mhmh	123-0		
 </transcription_unit>
 <transcription_unit begin="264195" end="265593" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCU008bis&begin=264195&end=265593" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCU008bis+%C2%B7+TU+124+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCU008bis.html">
-cioé	124-0		
+cioè	124-0		
 mi	124-1		
 sembrava	124-2		
 di	124-3		
@@ -1035,7 +1035,7 @@ bellismo	132-0
 sì	132-1		
 </transcription_unit>
 <transcription_unit begin="280490" end="283699" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCU008bis&begin=280490&end=283699" participant_code="PSB091" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCU008bis+%C2%B7+TU+133+%C2%B7+PSB091%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCU008bis.html">
-cioé	133-0		
+cioè	133-0		
 molto	133-1		
 molto	133-2		
 mh	133-3		
@@ -1791,7 +1791,7 @@ pensa	214-2
 che	214-3		
 </transcription_unit>
 <transcription_unit begin="456403" end="462602" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCU008bis&begin=456403&end=462602" participant_code="PSB091" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCU008bis+%C2%B7+TU+215+%C2%B7+PSB091%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCU008bis.html">
-cioé	215-0		
+cioè	215-0		
 a	215-1		
 casa	215-2		
 perché	215-3		
@@ -2640,7 +2640,7 @@ perché	307-2
 è	307-3		
 del	307-4		
 <pause/>
-cioé	307-6		
+cioè	307-6		
 del	307-7		
 quaranta	307-8		
 </transcription_unit>

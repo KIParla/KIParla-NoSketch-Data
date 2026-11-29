@@ -596,7 +596,7 @@ quindi	50-1
 sì	50-2				
 è	50-3				
 tutto	50-4				
-cioe	50-5				
+cioè	50-5				
 la	50-6				
 mia	50-7				
 vita	50-8				

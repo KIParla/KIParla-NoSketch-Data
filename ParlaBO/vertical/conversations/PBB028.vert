@@ -415,7 +415,7 @@ adesso	48-5
 no	48-6				
 però	48-7				
 sì	48-8				
-cioé	48-9				
+cioè	48-9				
 i	48-10				
 carri	48-11				
 nel	48-12				
@@ -860,7 +860,7 @@ mi	101-17
 è	101-18				
 mai	101-19				
 piaciuto	101-20				
-cioé	101-21				
+cioè	101-21				
 anzi	101-22				
 delle	101-23				
 due	101-24				
@@ -1949,7 +1949,7 @@ ferrara	225-6
 </transcription_unit>
 <transcription_unit begin="508790" end="509930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB028&begin=508790&end=509930" participant_code="BOI099" participant_occupation="artigianato-agricoltura" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB028+%C2%B7+TU+226+%C2%B7+BOI099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB028.html" contains_code_variation="no">
 esatto	226-0				
-cioé	226-1				
+cioè	226-1				
 </transcription_unit>
 <transcription_unit begin="510310" end="511390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB028&begin=510310&end=511390" participant_code="BOI099" participant_occupation="artigianato-agricoltura" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB028+%C2%B7+TU+227+%C2%B7+BOI099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB028.html" contains_code_variation="no">
 non	227-0				
@@ -4088,7 +4088,7 @@ anche	480-3
 solo	480-4				
 altri	480-5				
 palazz~	480-6				
-cioé	480-7				
+cioè	480-7				
 non	480-8				
 non	480-9				
 avere	480-10				

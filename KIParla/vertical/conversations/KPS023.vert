@@ -135,7 +135,7 @@ però	21-1
 non	21-2		
 ha	21-3		
 pianto	21-4		
-cioe	21-5		
+cioè	21-5		
 è	21-6		
 stato	21-7		
 molto	21-8		

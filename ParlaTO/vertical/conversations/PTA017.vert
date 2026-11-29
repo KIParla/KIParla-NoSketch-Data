@@ -1338,7 +1338,7 @@ ti	159-2
 venuta	159-4				
 questa	159-5				
 idea	159-6				
-cioé	159-7				
+cioè	159-7				
 nel	159-8				
 senso	159-9				
 io	159-10				
@@ -1717,7 +1717,7 @@ scritto	198-2
 a	198-3				
 diverse	198-4				
 mamme	198-5				
-cioé	198-6				
+cioè	198-6				
 ogni	198-7				
 profilo	198-8				
 ha	198-9				
@@ -2391,7 +2391,7 @@ qualche	273-0
 cosa	273-1				
 di	273-2				
 stra~	273-3				
-cioé	273-4				
+cioè	273-4				
 qualcosa	273-5				
 che	273-6				
 proprio	273-7				
@@ -3124,7 +3124,7 @@ protetta	349-10
 <transcription_unit begin="838010" end="839526" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA017&begin=838010&end=839526" participant_code="TOR006" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA017+%C2%B7+TU+350+%C2%B7+TOR006%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA017.html" contains_code_variation="no">
 mhmh	350-0				
 quindi	350-1				
-cioé	350-2				
+cioè	350-2				
 </transcription_unit>
 <transcription_unit begin="840110" end="841691" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA017&begin=840110&end=841691" participant_code="TOR006" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA017+%C2%B7+TU+351+%C2%B7+TOR006%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA017.html" contains_code_variation="no">
 le	351-0				
@@ -3526,7 +3526,7 @@ quindi	398-0
 <transcription_unit begin="949910" end="952300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA017&begin=949910&end=952300" participant_code="TOR006" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA017+%C2%B7+TU+399+%C2%B7+TOR006%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA017.html" contains_code_variation="no">
 mh	399-0				
 spiegami	399-1				
-cioé	399-2				
+cioè	399-2				
 io	399-3				
 non	399-4				
 so	399-5				

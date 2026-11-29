@@ -2846,7 +2846,7 @@ oppure	360-13
 proprio	360-14		
 </transcription_unit>
 <transcription_unit begin="683250" end="684707" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=683250&end=684707" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+361+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html">
-cioé	361-0		
+cioè	361-0		
 bologna	361-1		
 per	361-2		
 questo	361-3		
@@ -2855,7 +2855,7 @@ x	361-5
 </transcription_unit>
 <transcription_unit begin="684567" end="690830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=684567&end=690830" participant_code="BOI108" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+362+%C2%B7+BOI108%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html">
 no	362-0		
-cioé	362-1		
+cioè	362-1		
 se	362-2		
 devo	362-3		
 spostarmi	362-4		
@@ -3018,7 +3018,7 @@ le	386-11
 domeniche	386-12		
 a	386-13		
 farsi	386-14		
-cioé	386-15		
+cioè	386-15		
 a	386-16		
 a	386-17		
 <pause/>
@@ -3308,7 +3308,7 @@ cosa	423-20
 </transcription_unit>
 <transcription_unit begin="787490" end="791870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=787490&end=791870" participant_code="BOI108" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+424+%C2%B7+BOI108%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html">
 sì	424-0		
-cioé	424-1		
+cioè	424-1		
 se	424-2		
 ci	424-3		
 sono	424-4		
@@ -3405,7 +3405,7 @@ sempre	434-2
 </transcription_unit>
 <transcription_unit begin="809470" end="811100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=809470&end=811100" participant_code="BOI108" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+435+%C2%B7+BOI108%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html">
 mh	435-0		
-cioé	435-1		
+cioè	435-1		
 lei	435-2		
 è	435-3		
 molto	435-4		
@@ -3472,7 +3472,7 @@ estate	443-1
 no	444-0		
 </transcription_unit>
 <transcription_unit begin="826280" end="827380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=826280&end=827380" participant_code="BOI109" participant_occupation="commercio-servizi" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+445+%C2%B7+BOI109%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html">
-cioé	445-0		
+cioè	445-0		
 la	445-1		
 fanno	445-2		
 d'	445-3		
@@ -3594,7 +3594,7 @@ sempre	458-2
 una	458-3		
 </transcription_unit>
 <transcription_unit begin="849240" end="851560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=849240&end=851560" participant_code="BOI108" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+459+%C2%B7+BOI108%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html">
-cioé	459-0		
+cioè	459-0		
 secondo	459-1		
 me	459-2		
 è	459-3		
@@ -4056,7 +4056,7 @@ un	512-4
 po'	512-5		
 meno	512-6		
 morta	512-7		
-cioé	512-8		
+cioè	512-8		
 mh	512-9		
 che	512-10		
 forse	512-11		
@@ -4856,7 +4856,7 @@ però	610-1
 non	610-2		
 come	610-3		
 adesso	610-4		
-cioé	610-5		
+cioè	610-5		
 c'	610-6		
 <g/>
 é	610-7		
@@ -5021,7 +5021,7 @@ era	635-6
 </transcription_unit>
 <transcription_unit begin="1181650" end="1187710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=1181650&end=1187710" participant_code="BOI108" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+636+%C2%B7+BOI108%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html">
 mh	636-0		
-cioé	636-1		
+cioè	636-1		
 io	636-2		
 quando	636-3		
 andavo	636-4		
@@ -5946,7 +5946,7 @@ mh	752-0
 no	752-1		
 </transcription_unit>
 <transcription_unit begin="1426210" end="1427360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=1426210&end=1427360" participant_code="BOI109" participant_occupation="commercio-servizi" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+753+%C2%B7+BOI109%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html">
-cioé	753-0		
+cioè	753-0		
 stiamo	753-1		
 bene	753-2		
 qui	753-3		
@@ -6217,7 +6217,7 @@ non	792-3
 è	792-4		
 mai	792-5		
 stato	792-6		
-cioé	792-7		
+cioè	792-7		
 non	792-8		
 mi	792-9		
 è	792-10		

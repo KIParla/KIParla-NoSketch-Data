@@ -2573,7 +2573,7 @@ funzionano	230-13
 progetti	230-14		
 non	230-15		
 sono	230-16		
-cioé	230-17		
+cioè	230-17		
 </transcription_unit>
 <transcription_unit begin="733514" end="734819" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU002&begin=733514&end=734819" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU002+%C2%B7+TU+231+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU002.html">
 no	231-0		

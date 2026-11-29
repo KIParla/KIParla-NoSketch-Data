@@ -5345,7 +5345,7 @@ anche	513-3
 questione	513-4				
 </transcription_unit>
 <transcription_unit begin="1629105" end="1633741" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN015&begin=1629105&end=1633741" participant_code="PKP057" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN015+%C2%B7+TU+514+%C2%B7+PKP057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN015.html" contains_code_variation="no">
-cioé	514-0				
+cioè	514-0				
 se	514-1				
 uno	514-2				
 ha	514-3				

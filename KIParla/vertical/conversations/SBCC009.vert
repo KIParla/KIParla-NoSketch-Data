@@ -18629,7 +18629,7 @@ e	2981-3
 perdi	2981-4		
 la	2981-5		
 faccia	2981-6		
-cioé	2981-7		
+cioè	2981-7		
 </transcription_unit>
 <transcription_unit begin="5061551" end="5064426" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCC009&begin=5061551&end=5064426" participant_code="PSB104" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCC009+%C2%B7+TU+2982+%C2%B7+PSB104%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCC009.html">
 non	2982-0		

@@ -5438,7 +5438,7 @@ troppo	788-11
 più	789-0		
 che	789-1		
 altro	789-2		
-cioé	789-3		
+cioè	789-3		
 sono	789-4		
 </transcription_unit>
 <transcription_unit begin="1243240" end="1245050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN005&begin=1243240&end=1245050" participant_code="PKP018" participant_occupation="professioni-tecniche" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN005+%C2%B7+TU+790+%C2%B7+PKP018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN005.html">

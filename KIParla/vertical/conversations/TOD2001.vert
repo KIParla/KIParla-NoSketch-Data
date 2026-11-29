@@ -833,7 +833,7 @@ ordinata	75-7
 <transcription_unit begin="248255" end="256543" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=248255&end=256543" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+76+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sono	76-0		
 pulita	76-1		
-cioé	76-2		
+cioè	76-2		
 mh	76-3		
 preferisco	76-4		
 molto	76-5		

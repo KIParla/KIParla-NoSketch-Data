@@ -5420,7 +5420,7 @@ c~	631-9
 <transcription_unit begin="1639266" end="1640007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA025&begin=1639266&end=1640007" participant_code="BOI096" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA025+%C2%B7+TU+632+%C2%B7+BOI096%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA025.html">
 dico	632-0		
 che	632-1		
-cioé	632-2		
+cioè	632-2		
 </transcription_unit>
 <transcription_unit begin="1640332" end="1643221" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA025&begin=1640332&end=1643221" participant_code="BOI096" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA025+%C2%B7+TU+633+%C2%B7+BOI096%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA025.html">
 non	633-0		

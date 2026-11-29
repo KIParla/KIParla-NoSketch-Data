@@ -7663,7 +7663,7 @@ parlare	931-7
 a	931-8		
 cuore	931-9		
 aperto	931-10		
-cioé	931-11		
+cioè	931-11		
 </transcription_unit>
 <transcription_unit begin="1708875" end="1716500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN030&begin=1708875&end=1716500" participant_code="PKP136" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN030+%C2%B7+TU+932+%C2%B7+PKP136%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN030.html">
 senza	932-0		

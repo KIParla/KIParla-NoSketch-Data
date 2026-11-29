@@ -9562,7 +9562,7 @@ ne	1261-8
 vado	1261-9				
 in	1261-10				
 marocco	1261-11				
-cioé	1261-12				
+cioè	1261-12				
 questo	1261-13				
 è	1261-14				
 </transcription_unit>

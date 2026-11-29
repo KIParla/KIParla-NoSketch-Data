@@ -1728,7 +1728,7 @@ discorsi	233-3
 vengono	233-4				
 da	233-5				
 sè	233-6				
-cioé	233-7				
+cioè	233-7				
 in	233-8				
 base	233-9				
 anche	233-10				

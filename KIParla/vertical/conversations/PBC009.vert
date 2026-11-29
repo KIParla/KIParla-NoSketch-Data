@@ -4254,7 +4254,7 @@ lavoro	387-11
 dei	387-12		
 due	387-13		
 <nvb descr="ride"/>
-cioé	387-15		
+cioè	387-15		
 quindi	387-16		
 xx	387-17		
 insegnava	387-18		
@@ -5238,7 +5238,7 @@ perché	463-21
 <transcription_unit begin="1866278" end="1872467" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC009&begin=1866278&end=1872467" participant_code="BOI023" participant_occupation="pensionati" participant_gender="F" participant_age_range="71-75" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC009+%C2%B7+TU+464+%C2%B7+BOI023%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC009.html">
 non	464-0		
 capivo	464-1		
-cioé	464-2		
+cioè	464-2		
 la	464-3		
 cosa	464-4		
 eclatatante	464-5		

@@ -2330,7 +2330,7 @@ nuovo	438-4
 </transcription_unit>
 <transcription_unit begin="828216" end="831428" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU007&begin=828216&end=831428" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU007+%C2%B7+TU+439+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU007.html" contains_code_variation="no">
 ah	439-0				
-cioé	439-1				
+cioè	439-1				
 sì	439-2				
 <pause/>
 sì	439-4				

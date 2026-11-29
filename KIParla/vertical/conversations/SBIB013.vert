@@ -8655,7 +8655,7 @@ la	1267-5
 devi	1267-6		
 bere	1267-7		
 <nvb descr="ride"/>
-cioe	1267-9		
+cioè	1267-9		
 eh	1267-10		
 </transcription_unit>
 <transcription_unit begin="1912016" end="1912662" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIB013&begin=1912016&end=1912662" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIB013+%C2%B7+TU+1268+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIB013.html">

@@ -11305,7 +11305,7 @@ eh	1385-0
 eh	1386-0				
 </transcription_unit>
 <transcription_unit begin="2513614" end="2514444" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB001&begin=2513614&end=2514444" participant_code="TOI022" participant_occupation="pensionati" participant_gender="M" participant_birth_region="puglia" participant_age_range="61-65" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB001+%C2%B7+TU+1387+%C2%B7+TOI022%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB001.html" contains_code_variation="no">
-cioé	1387-0				
+cioè	1387-0				
 i~	1387-1				
 il	1387-2				
 lavoro	1387-3				

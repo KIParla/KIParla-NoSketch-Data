@@ -1468,7 +1468,7 @@ trovato	188-12
 fuori	188-13				
 da	188-14				
 <pause/>
-cioé	188-16				
+cioè	188-16				
 di	188-17				
 nuovo	188-18				
 in	188-19				
@@ -2740,7 +2740,7 @@ pian	362-1
 piano	362-2				
 </transcription_unit>
 <transcription_unit begin="678441" end="680198" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA017&begin=678441&end=680198" participant_code="BOI080" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="friuli-venezia-giulia" participant_age_range="21-25" participant_study_level="diploma-liceale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA017+%C2%B7+TU+363+%C2%B7+BOI080%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA017.html" contains_code_variation="no">
-cioé	363-0				
+cioè	363-0				
 che	363-1				
 è	363-2				
 stata	363-3				
@@ -2963,7 +2963,7 @@ compariamo	391-3
 <transcription_unit begin="730603" end="732603" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA017&begin=730603&end=732603" participant_code="BOI080" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="friuli-venezia-giulia" participant_age_range="21-25" participant_study_level="diploma-liceale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA017+%C2%B7+TU+392+%C2%B7+BOI080%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA017.html" contains_code_variation="no">
 poi	392-0				
 basta	392-1				
-cioé	392-2				
+cioè	392-2				
 qua	392-3				
 mi	392-4				
 trovo	392-5				

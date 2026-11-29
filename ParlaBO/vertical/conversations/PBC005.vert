@@ -8693,7 +8693,7 @@ puzza	1011-15
 di	1011-16				
 </transcription_unit>
 <transcription_unit begin="2534790" end="2539220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC005&begin=2534790&end=2539220" participant_code="BOR002" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC005+%C2%B7+TU+1012+%C2%B7+BOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC005.html" contains_code_variation="no">
-cioe'	1012-0				
+cioè	1012-0				
 di	1012-1				
 pipi'	1012-2				
 almeno	1012-3				
@@ -10484,7 +10484,7 @@ così	1232-12
 </transcription_unit>
 <transcription_unit begin="3106905" end="3109480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC005&begin=3106905&end=3109480" participant_code="BOR002" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC005+%C2%B7+TU+1233+%C2%B7+BOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC005.html" contains_code_variation="no">
 ehm	1233-0				
-cioe'	1233-1				
+cioè	1233-1				
 che	1233-2				
 consiglio	1233-3				
 </transcription_unit>
@@ -10592,7 +10592,7 @@ certo	1242-9
 <transcription_unit begin="3134215" end="3137500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC005&begin=3134215&end=3137500" participant_code="BOR002" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC005+%C2%B7+TU+1243+%C2%B7+BOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC005.html" contains_code_variation="no">
 ma	1243-0				
 si'	1243-1				
-cioe'	1243-2				
+cioè	1243-2				
 <pause/>
 o	1243-4				
 anche	1243-5				
@@ -10999,7 +10999,7 @@ faccio	1301-0
 giusto	1301-1				
 </transcription_unit>
 <transcription_unit begin="3265100" end="3266860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC005&begin=3265100&end=3266860" participant_code="BOI014" participant_occupation="pensionati" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="76-80" participant_study_level="diploma-liceale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC005+%C2%B7+TU+1302+%C2%B7+BOI014%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC005.html" contains_code_variation="no">
-cioe'	1302-0				
+cioè	1302-0				
 di	1302-1				
 seguire	1302-2				
 la	1302-3				
@@ -11944,7 +11944,7 @@ diciamo	1414-3
 la	1414-4				
 pras~	1414-5				
 <pause/>
-cioe'	1414-7				
+cioè	1414-7				
 la	1414-8				
 prassi	1414-9				
 la	1414-10				
@@ -12095,7 +12095,7 @@ pensa	1432-0
 te	1432-1				
 </transcription_unit>
 <transcription_unit begin="3584135" end="3586300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC005&begin=3584135&end=3586300" participant_code="BOR002" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC005+%C2%B7+TU+1433+%C2%B7+BOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC005.html" contains_code_variation="no">
-cioe'	1433-0				
+cioè	1433-0				
 no	1433-1				
 nel	1433-2				
 senso	1433-3				

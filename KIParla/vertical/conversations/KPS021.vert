@@ -7175,7 +7175,7 @@ voluto	976-4
 neanche	976-5		
 parlare	976-6		
 oggi	976-7		
-cioé	976-8		
+cioè	976-8		
 ha	976-9		
 parlato	976-10		
 di	976-11		

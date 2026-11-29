@@ -2637,7 +2637,7 @@ certo	326-0
 ehm	327-0				
 </transcription_unit>
 <transcription_unit begin="961606" end="964007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=961606&end=964007" participant_code="TOR009" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+328+%C2%B7+TOR009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	328-0				
+cioè	328-0				
 un	328-1				
 lavoro	328-2				
 pesante	328-3				
@@ -3285,14 +3285,14 @@ io	399-1
 <pause/>
 purtroppo	399-3				
 ma	399-4				
-cioé	399-5				
+cioè	399-5				
 purtroppo	399-6				
 per	399-7				
 fortuna	399-8				
 non	399-9				
 ho	399-10				
 <nvb descr="ride"/>
-cioé	399-12				
+cioè	399-12				
 </transcription_unit>
 <transcription_unit begin="1199110" end="1201023" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=1199110&end=1201023" participant_code="TOI070" participant_occupation="pensionati" participant_gender="M" participant_birth_region="piemonte" participant_age_range="71-75" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+400+%C2%B7+TOI070%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
 xxx	400-0				
@@ -4038,7 +4038,7 @@ xxx	490-2
 sono	491-0				
 troppo	491-1				
 diversi	491-2				
-cioé	491-3				
+cioè	491-3				
 non	491-4				
 non	491-5				
 si	491-6				
@@ -5463,7 +5463,7 @@ della	645-6
 donna	645-7				
 </transcription_unit>
 <transcription_unit begin="1961779" end="1963015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=1961779&end=1963015" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+646+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	646-0				
+cioè	646-0				
 su	646-1				
 <pause/>
 un	646-3				
@@ -5506,7 +5506,7 @@ carriera	649-6
 quello	649-7				
 é	649-8				
 dive~	649-9				
-cioé	649-10				
+cioè	649-10				
 <pause/>
 non	649-12				
 parlo	649-13				
@@ -5712,7 +5712,7 @@ m~	674-1
 m~	674-2				
 ma	674-3				
 altrimenti	674-4				
-cioé	674-5				
+cioè	674-5				
 per	674-6				
 me	674-7				
 mh	674-8				
@@ -5723,7 +5723,7 @@ io	674-11
 <pause/>
 le	674-13				
 rip~	674-14				
-cioé	674-15				
+cioè	674-15				
 </transcription_unit>
 <transcription_unit begin="2033921" end="2037606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2033921&end=2037606" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+675+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
 sembra	675-0				
@@ -5884,7 +5884,7 @@ a	693-3
 vedere	693-4				
 vada	693-5				
 eh	693-6				
-cioé	693-7				
+cioè	693-7				
 <pause/>
 poi	693-9				
 comunque	693-10				
@@ -6384,14 +6384,14 @@ andare	757-7
 via	757-8				
 qualche	757-9				
 giorno	757-10				
-cioé	757-11				
+cioè	757-11				
 no	757-12				
 era	757-13				
 già	757-14				
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="2223315" end="2228102" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2223315&end=2228102" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+759+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	759-0				
+cioè	759-0				
 avevo	759-1				
 già	759-2				
 dei	759-3				
@@ -7345,7 +7345,7 @@ come	887-9
 in	887-10				
 meridione	887-11				
 <pause/>
-cioé	887-13				
+cioè	887-13				
 io	887-14				
 a	887-15				
 casa	887-16				
@@ -7408,7 +7408,7 @@ mia	893-3
 mamma	893-4				
 </transcription_unit>
 <transcription_unit begin="2505795" end="2506307" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2505795&end=2506307" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+894+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	894-0				
+cioè	894-0				
 </transcription_unit>
 <transcription_unit begin="2506417" end="2514409" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2506417&end=2514409" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+895+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
 si	895-0				
@@ -7918,7 +7918,7 @@ mi	948-0
 sono	948-1				
 accorta	948-2				
 <pause/>
-cioé	948-4				
+cioè	948-4				
 il	948-5				
 bambino	948-6				
 piangeva	948-7				
@@ -8101,7 +8101,7 @@ a	967-10
 dire	967-11				
 che	967-12				
 forse	967-13				
-cioé	967-14				
+cioè	967-14				
 qualcosa	967-15				
 lo	967-16				
 faccio	967-17				
@@ -8238,7 +8238,7 @@ mi	982-16
 chiedono	982-17				
 </transcription_unit>
 <transcription_unit begin="2721008" end="2721803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2721008&end=2721803" participant_code="TOR009" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+983+%C2%B7+TOR009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	983-0				
+cioè	983-0				
 mh	983-1				
 </transcription_unit>
 <transcription_unit begin="2727008" end="2729307" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2727008&end=2729307" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+984+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
@@ -8256,7 +8256,7 @@ pur	986-0
 essendoci	986-1				
 tanti	986-2				
 mh	986-3				
-cioé	986-4				
+cioè	986-4				
 mh	986-5				
 adesso	986-6				
 </transcription_unit>
@@ -8307,7 +8307,7 @@ sì	989-0
 sì	989-1				
 </transcription_unit>
 <transcription_unit begin="2747630" end="2749913" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2747630&end=2749913" participant_code="TOR009" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+990+%C2%B7+TOR009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	990-0				
+cioè	990-0				
 proprio	990-1				
 abiti	990-2				
 fatti	990-3				
@@ -8462,7 +8462,7 @@ diversa	1006-13
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="2790606" end="2793606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2790606&end=2793606" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1007+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	1007-0				
+cioè	1007-0				
 é	1007-1				
 larga	1007-2				
 la	1007-3				
@@ -8546,7 +8546,7 @@ eh	1015-0
 eh	1016-0				
 eh	1016-1				
 eh	1016-2				
-cioé	1016-3				
+cioè	1016-3				
 </transcription_unit>
 <transcription_unit begin="2819693" end="2825496" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2819693&end=2825496" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1017+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
 tutto	1017-0				
@@ -8554,7 +8554,7 @@ tutto	1017-0
 no	1017-2				
 n~	1017-3				
 no	1017-4				
-cioé	1017-5				
+cioè	1017-5				
 poi	1017-6				
 eh	1017-7				
 e	1017-8				
@@ -8579,7 +8579,7 @@ anch'	1018-5
 io	1018-6				
 non	1018-7				
 tornerei	1018-8				
-cioé	1018-9				
+cioè	1018-9				
 con	1018-10				
 gl'	1018-11				
 <g/>
@@ -8598,7 +8598,7 @@ io	1018-22
 giù	1018-23				
 </transcription_unit>
 <transcription_unit begin="2834094" end="2836015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2834094&end=2836015" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1019+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	1019-0				
+cioè	1019-0				
 ci	1019-1				
 vado	1019-2				
 volentieri	1019-3				
@@ -8657,7 +8657,7 @@ ho	1025-8
 qui	1025-9				
 </transcription_unit>
 <transcription_unit begin="2850708" end="2851921" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2850708&end=2851921" participant_code="TOR009" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1026+%C2%B7+TOR009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	1026-0				
+cioè	1026-0				
 i	1026-1				
 tuoi	1026-2				
 figli	1026-3				
@@ -8676,7 +8676,7 @@ sono	1027-7
 qui	1027-8				
 non	1027-9				
 <pause/>
-cioé	1027-11				
+cioè	1027-11				
 posso	1027-12				
 andarci	1027-13				
 <pause/>
@@ -8767,7 +8767,7 @@ mh	1037-1
 </transcription_unit>
 <transcription_unit begin="2882811" end="2884307" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2882811&end=2884307" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1038+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
 eh	1038-0				
-cioé	1038-1				
+cioè	1038-1				
 vabbè	1038-2				
 </transcription_unit>
 <transcription_unit begin="2884803" end="2887204" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2884803&end=2887204" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1039+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
@@ -9162,7 +9162,7 @@ marito	1087-14
 che	1087-15				
 é	1087-16				
 sempre	1087-17				
-cioé	1087-18				
+cioè	1087-18				
 siamo	1087-19				
 sempre	1087-20				
 molto	1087-21				
@@ -9382,7 +9382,7 @@ trovo	1119-1
 che	1119-2				
 </transcription_unit>
 <transcription_unit begin="3097393" end="3098196" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=3097393&end=3098196" participant_code="TOI069" participant_occupation="pensionati" participant_gender="F" participant_birth_region="sicilia" participant_age_range="66-70" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1120+%C2%B7+TOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	1120-0				
+cioè	1120-0				
 mh	1120-1				
 </transcription_unit>
 <transcription_unit begin="3098409" end="3100724" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=3098409&end=3100724" participant_code="TOR009" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1121+%C2%B7+TOR009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
@@ -9717,7 +9717,7 @@ l'	1154-3
 ho	1154-4				
 mai	1154-5				
 parlato	1154-6				
-cioé	1154-7				
+cioè	1154-7				
 non	1154-8				
 avevo	1154-9				
 interesse	1154-10				
@@ -9726,7 +9726,7 @@ mi	1154-12
 sembrava	1154-13				
 neanche	1154-14				
 <pause/>
-cioé	1154-16				
+cioè	1154-16				
 non	1154-17				
 era	1154-18				
 il	1154-19				
@@ -9796,7 +9796,7 @@ dialetto	1160-20
 di	1160-21				
 quella	1160-22				
 città	1160-23				
-cioé	1160-24				
+cioè	1160-24				
 non	1160-25				
 mh	1160-26				
 </transcription_unit>
@@ -9812,7 +9812,7 @@ approvo	1162-1
 ecco	1162-2				
 </transcription_unit>
 <transcription_unit begin="3220094" end="3225102" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=3220094&end=3225102" participant_code="TOR009" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1163+%C2%B7+TOR009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	1163-0				
+cioè	1163-0				
 <pause/>
 per	1163-2				
 lei	1163-3				
@@ -9849,7 +9849,7 @@ inse~	1165-9
 inse~	1165-10				
 ecco	1165-11				
 perché	1165-12				
-cioé	1165-13				
+cioè	1165-13				
 ogni	1165-14				
 cosa	1165-15				
 eh	1165-16				
@@ -10058,7 +10058,7 @@ mh	1187-0
 mh	1187-1				
 </transcription_unit>
 <transcription_unit begin="3292488" end="3294425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=3292488&end=3294425" participant_code="TOR009" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1188+%C2%B7+TOR009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html" contains_code_variation="no">
-cioé	1188-0				
+cioè	1188-0				
 il	1188-1				
 confronto	1188-2				
 tra	1188-3				

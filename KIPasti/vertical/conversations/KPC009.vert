@@ -714,7 +714,7 @@ perché	64-30			non specificato
 no	64-31			non specificato	
 <pause/>
 perché	64-33			non specificato	
-cioé	64-34			non specificato	
+cioè	64-34			non specificato	
 nel	64-35			non specificato	
 senso	64-36			non specificato	
 <pause/>
@@ -783,7 +783,7 @@ a	68-1
 casa	68-2				
 della	68-3				
 valeria	68-4				
-cioé	68-5				
+cioè	68-5				
 <pause/>
 quando	68-7				
 pranzano	68-8				
@@ -1440,7 +1440,7 @@ l'	138-2
 <g/>
 unica	138-3				
 cosa	138-4				
-cioé	138-5				
+cioè	138-5				
 el	138-6				
 pesce	138-7				
 era	138-8				
@@ -1511,7 +1511,7 @@ sa	139-42
 cucinare	139-43				
 poi	139-44				
 non	139-45				
-cioé	139-46				
+cioè	139-46				
 soprattutto	139-47				
 ai	139-48				
 mia	139-49				
@@ -1936,7 +1936,7 @@ deve	182-1
 recuperarle	182-2				
 perché	182-3				
 comunque	182-4				
-cioé	182-5				
+cioè	182-5				
 la	182-6				
 mia	182-7				
 mamma	182-8				
@@ -3220,7 +3220,7 @@ pesci	301-9
 <pause/>
 lunghi	301-11				
 poi	301-12				
-cioé	301-13				
+cioè	301-13				
 poi	301-14				
 il	301-15				
 mio	301-16				

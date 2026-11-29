@@ -1,5 +1,5 @@
 <conversation code="TOD2001" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIP/html/TOD2001.html" type="intervista-semistrutturata" duration="00:22:04" duration_range="15-30 min" participants_number="2" participants="TO999,TO082" year="2018" collection_point="TO" linguistic_annotation="no">
-<transcription_unit begin="1260" end="5826" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1260&end=5826" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+0+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1260" end="5826" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1260&end=5826" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+0+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	0-0				
 okay	0-1				
 alessandra	0-2				
@@ -13,7 +13,7 @@ fatta	0-9
 casa	0-10				
 tua	0-11				
 </transcription_unit>
-<transcription_unit begin="6440" end="10476" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=6440&end=10476" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+1+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="6440" end="10476" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=6440&end=10476" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+1+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	1-0				
 allora	1-1				
 casa	1-2				
@@ -26,7 +26,7 @@ piano	1-8
 senza	1-9				
 ascensore	1-10				
 </transcription_unit>
-<transcription_unit begin="11116" end="19798" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=11116&end=19798" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+2+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="11116" end="19798" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=11116&end=19798" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+2+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	2-0				
 entrando	2-1				
 c'	2-2				
@@ -52,7 +52,7 @@ una	2-20
 zona	2-21				
 unica	2-22				
 </transcription_unit>
-<transcription_unit begin="20300" end="22903" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=20300&end=22903" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+3+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="20300" end="22903" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=20300&end=22903" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+3+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 un	3-0				
 bagno	3-1				
 una	3-2				
@@ -63,14 +63,14 @@ e	3-6
 una	3-7				
 cucina	3-8				
 </transcription_unit>
-<transcription_unit begin="23080" end="23420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=23080&end=23420" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+4+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="23080" end="23420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=23080&end=23420" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+4+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	4-0				
 </transcription_unit>
-<transcription_unit begin="23420" end="24105" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=23420&end=24105" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+5+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="23420" end="24105" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=23420&end=24105" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+5+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 due	5-0				
 balconi	5-1				
 </transcription_unit>
-<transcription_unit begin="23781" end="26210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=23781&end=26210" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+6+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="23781" end="26210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=23781&end=26210" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+6+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 okay	6-0				
 vivi	6-1				
 con	6-2				
@@ -80,22 +80,22 @@ o	6-5
 vivi	6-6				
 sola	6-7				
 </transcription_unit>
-<transcription_unit begin="25911" end="26585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=25911&end=26585" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+7+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="25911" end="26585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=25911&end=26585" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+7+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 vivo	7-0				
 da	7-1				
 sola	7-2				
 </transcription_unit>
-<transcription_unit begin="26816" end="27980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=26816&end=27980" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+8+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="26816" end="27980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=26816&end=27980" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+8+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sei	8-0				
 sola	8-1				
 okay	8-2				
 </transcription_unit>
-<transcription_unit begin="28145" end="28788" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=28145&end=28788" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+9+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="28145" end="28788" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=28145&end=28788" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+9+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 in	9-0				
 che	9-1				
 zona	9-2				
 </transcription_unit>
-<transcription_unit begin="29125" end="34040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=29125&end=34040" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+10+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="29125" end="34040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=29125&end=34040" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+10+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 zona	10-0				
 eh	10-1				
 diciamo	10-2				
@@ -108,15 +108,15 @@ quindi	10-8
 da	10-9				
 mh	10-10				
 </transcription_unit>
-<transcription_unit begin="32750" end="33378" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=32750&end=33378" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+11+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="32750" end="33378" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=32750&end=33378" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+11+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 okay	11-0				
 </transcription_unit>
-<transcription_unit begin="34541" end="35966" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=34541&end=35966" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+12+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="34541" end="35966" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=34541&end=35966" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+12+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 zona	12-0				
 corso	12-1				
 sommerlier	12-2				
 </transcription_unit>
-<transcription_unit begin="36671" end="39333" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=36671&end=39333" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+13+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="36671" end="39333" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=36671&end=39333" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+13+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	13-0				
 un	13-1				
 po'	13-2				
@@ -128,13 +128,13 @@ lato	13-7
 porta	13-8				
 nuova	13-9				
 </transcription_unit>
-<transcription_unit begin="39621" end="41451" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=39621&end=41451" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+14+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="39621" end="41451" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=39621&end=41451" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+14+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 okay	14-0				
 quindi	14-1				
 zona	14-2				
 fighetta	14-3				
 </transcription_unit>
-<transcription_unit begin="41825" end="46471" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=41825&end=46471" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+15+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="41825" end="46471" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=41825&end=46471" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+15+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 zona	15-0				
 fighetta	15-1				
 ma	15-2				
@@ -146,10 +146,10 @@ mh	15-7
 abbastanza	15-8				
 torinese	15-9				
 </transcription_unit>
-<transcription_unit begin="46680" end="47091" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=46680&end=47091" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+16+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="46680" end="47091" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=46680&end=47091" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+16+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	16-0				
 </transcription_unit>
-<transcription_unit begin="47111" end="53440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=47111&end=53440" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+17+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="47111" end="53440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=47111&end=53440" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+17+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	17-0				
 buona	17-1				
 tipo	17-2				
@@ -167,11 +167,11 @@ specifici	17-12
 le	17-14				
 boutique	17-15				
 </transcription_unit>
-<transcription_unit begin="51030" end="52046" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=51030&end=52046" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+18+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="51030" end="52046" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=51030&end=52046" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+18+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 le	18-0				
 boutique	18-1				
 </transcription_unit>
-<transcription_unit begin="53955" end="55473" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=53955&end=55473" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+19+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="53955" end="55473" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=53955&end=55473" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+19+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	19-0				
 sì	19-1				
 sì	19-2				
@@ -179,7 +179,7 @@ in	19-3
 quel	19-4				
 senso	19-5				
 </transcription_unit>
-<transcription_unit begin="56073" end="57558" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=56073&end=57558" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+20+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="56073" end="57558" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=56073&end=57558" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+20+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 capito	20-0				
 e	20-1				
 ti	20-2				
@@ -187,13 +187,13 @@ piace	20-3
 vivere	20-4				
 lì	20-5				
 </transcription_unit>
-<transcription_unit begin="57755" end="58838" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=57755&end=58838" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+21+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="57755" end="58838" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=57755&end=58838" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+21+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	21-0				
 è	21-1				
 molto	21-2				
 carino	21-3				
 </transcription_unit>
-<transcription_unit begin="59075" end="64033" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=59075&end=64033" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+22+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="59075" end="64033" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=59075&end=64033" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+22+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	22-0				
 c'	22-1				
 <g/>
@@ -216,11 +216,11 @@ dove	22-17
 vivevo	22-18				
 prima	22-19				
 </transcription_unit>
-<transcription_unit begin="63003" end="64090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=63003&end=64090" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+23+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="63003" end="64090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=63003&end=64090" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+23+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 okay	23-0				
 magari	23-1				
 </transcription_unit>
-<transcription_unit begin="64864" end="68793" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=64864&end=68793" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+24+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="64864" end="68793" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=64864&end=68793" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+24+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 non	24-0				
 che	24-1				
 sia	24-2				
@@ -242,7 +242,7 @@ l'	24-15
 altro	24-16				
 buonissima	24-17				
 </transcription_unit>
-<transcription_unit begin="69178" end="76500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=69178&end=76500" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+25+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="69178" end="76500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=69178&end=76500" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+25+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	25-0				
 però	25-1				
 non	25-2				
@@ -269,7 +269,7 @@ molto	25-21
 carina	25-22				
 tranquilla	25-23				
 </transcription_unit>
-<transcription_unit begin="76725" end="78138" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=76725&end=78138" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+26+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="76725" end="78138" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=76725&end=78138" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+26+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	26-0				
 da	26-1				
 quanto	26-2				
@@ -277,7 +277,7 @@ tempo	26-3
 ci	26-4				
 vivi	26-5				
 </transcription_unit>
-<transcription_unit begin="78498" end="81135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=78498&end=81135" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+27+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="78498" end="81135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=78498&end=81135" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+27+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sono	27-0				
 lì	27-1				
 da	27-2				
@@ -285,12 +285,12 @@ marzo	27-3
 inizio	27-4				
 marzo	27-5				
 </transcription_unit>
-<transcription_unit begin="81275" end="82688" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=81275&end=82688" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+28+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="81275" end="82688" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=81275&end=82688" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+28+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	28-0				
 ho	28-1				
 capito	28-2				
 </transcription_unit>
-<transcription_unit begin="83000" end="85400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=83000&end=85400" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+29+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="83000" end="85400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=83000&end=85400" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+29+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	29-0				
 il	29-1				
 terzo	29-2				
@@ -302,7 +302,7 @@ non	29-6
 un	29-8				
 problema	29-9				
 </transcription_unit>
-<transcription_unit begin="85631" end="90420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=85631&end=90420" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+30+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="85631" end="90420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=85631&end=90420" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+30+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 no	30-0				
 in	30-1				
 realtà	30-2				
@@ -319,12 +319,12 @@ stato	30-12
 un	30-13				
 problema	30-14				
 </transcription_unit>
-<transcription_unit begin="88955" end="89781" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=88955&end=89781" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+31+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="88955" end="89781" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=88955&end=89781" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+31+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 un	31-0				
 acero	31-1				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="90695" end="94230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=90695&end=94230" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+32+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="90695" end="94230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=90695&end=94230" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+32+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	32-1				
 ho	32-2				
 comprato	32-3				
@@ -336,7 +336,7 @@ pesava	32-8
 un	32-9				
 casino	32-10				
 </transcription_unit>
-<transcription_unit begin="94551" end="100595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=94551&end=100595" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+33+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="94551" end="100595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=94551&end=100595" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+33+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	33-0				
 sì	33-1				
 in	33-2				
@@ -365,13 +365,13 @@ a	33-22
 piedi	33-23				
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="100871" end="101665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=100871&end=101665" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+35+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="100871" end="101665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=100871&end=101665" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+35+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 con	35-0				
 l'	35-1				
 <g/>
 acqua	35-2				
 </transcription_unit>
-<transcription_unit begin="102136" end="103761" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=102136&end=103761" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+36+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="102136" end="103761" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=102136&end=103761" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+36+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	36-0				
 no	36-1				
 non	36-2				
@@ -380,7 +380,7 @@ un	36-4
 problema	36-5				
 anzi	36-6				
 </transcription_unit>
-<transcription_unit begin="103846" end="107310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=103846&end=107310" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+37+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="103846" end="107310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=103846&end=107310" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+37+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mi	37-0				
 piace	37-1				
 <pause/>
@@ -395,7 +395,7 @@ muovo	37-10
 mai	37-11				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="108676" end="110575" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=108676&end=110575" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+39+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="108676" end="110575" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=108676&end=110575" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+39+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	39-0				
 i	39-1				
 vicini	39-2				
@@ -403,7 +403,7 @@ che	39-3
 tipi	39-4				
 sono	39-5				
 </transcription_unit>
-<transcription_unit begin="110755" end="115210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=110755&end=115210" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+40+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="110755" end="115210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=110755&end=115210" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+40+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 i	40-0				
 vicini	40-1				
 bene	40-2				
@@ -414,7 +414,7 @@ realtà	40-6
 eh	40-7				
 sono	40-8				
 </transcription_unit>
-<transcription_unit begin="115956" end="125898" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=115956&end=125898" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+41+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="115956" end="125898" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=115956&end=125898" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+41+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quattro	41-0				
 piani	41-1				
 se	41-2				
@@ -443,14 +443,14 @@ di	41-23
 di	41-24				
 persone	41-25				
 </transcription_unit>
-<transcription_unit begin="126625" end="129368" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=126625&end=129368" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+42+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="126625" end="129368" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=126625&end=129368" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+42+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 abbastanza	42-0				
 giovani	42-1				
 ma	42-2				
 anche	42-3				
 vecchi	42-4				
 </transcription_unit>
-<transcription_unit begin="129963" end="136295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=129963&end=136295" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+43+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="129963" end="136295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=129963&end=136295" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+43+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	43-0				
 i	43-1				
 vicini	43-2				
@@ -465,14 +465,14 @@ tipo	43-10
 due	43-11				
 fratelli	43-12				
 </transcription_unit>
-<transcription_unit begin="137358" end="139398" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=137358&end=139398" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+44+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="137358" end="139398" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=137358&end=139398" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+44+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 over	44-0				
 sessanta	44-1				
 qualcosa	44-2				
 del	44-3				
 genere	44-4				
 </transcription_unit>
-<transcription_unit begin="140275" end="143871" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=140275&end=143871" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+45+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="140275" end="143871" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=140275&end=143871" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+45+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	45-0				
 ogni	45-1				
 tanto	45-2				
@@ -485,13 +485,13 @@ pochissimo	45-8
 in	45-9				
 realtà	45-10				
 </transcription_unit>
-<transcription_unit begin="144665" end="145030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=144665&end=145030" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+46+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="144665" end="145030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=144665&end=145030" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+46+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	46-0				
 </transcription_unit>
-<transcription_unit begin="145141" end="145785" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=145141&end=145785" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+47+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="145141" end="145785" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=145141&end=145785" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+47+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tranquilli	47-0				
 </transcription_unit>
-<transcription_unit begin="145901" end="149230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=145901&end=149230" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+48+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="145901" end="149230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=145901&end=149230" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+48+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 capito	48-0				
 e	48-1				
 invece	48-2				
@@ -505,7 +505,7 @@ casa	48-9
 dove	48-10				
 vivevi	48-11				
 </transcription_unit>
-<transcription_unit begin="149655" end="152870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=149655&end=152870" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+49+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="149655" end="152870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=149655&end=152870" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+49+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 prima	49-0				
 ero	49-1				
 a	49-2				
@@ -517,12 +517,12 @@ zona	49-7
 santa	49-8				
 rita	49-9				
 </transcription_unit>
-<transcription_unit begin="153636" end="155830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=153636&end=155830" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+50+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="153636" end="155830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=153636&end=155830" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+50+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 zona	50-0				
 mirafiori	50-1				
 nord	50-2				
 </transcription_unit>
-<transcription_unit begin="156608" end="164122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=156608&end=164122" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+51+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="156608" end="164122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=156608&end=164122" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+51+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	51-0				
 niente	51-1				
 era	51-2				
@@ -538,13 +538,13 @@ di	51-11
 zona	51-12				
 quartiere	51-13				
 </transcription_unit>
-<transcription_unit begin="164546" end="165988" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=164546&end=165988" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+52+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="164546" end="165988" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=164546&end=165988" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+52+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tranquillissimo	52-0				
 </transcription_unit>
-<transcription_unit begin="165988" end="166431" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=165988&end=166431" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+53+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="165988" end="166431" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=165988&end=166431" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+53+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	53-0				
 </transcription_unit>
-<transcription_unit begin="167248" end="168893" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=167248&end=168893" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+54+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="167248" end="168893" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=167248&end=168893" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+54+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 okay	54-0				
 lì	54-1				
 come	54-2				
@@ -553,7 +553,7 @@ fatta	54-4
 la	54-5				
 casa	54-6				
 </transcription_unit>
-<transcription_unit begin="169190" end="171826" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=169190&end=171826" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+55+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="169190" end="171826" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=169190&end=171826" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+55+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 lì	55-0				
 eh	55-1				
 vabbè	55-2				
@@ -562,7 +562,7 @@ molto	55-4
 più	55-5				
 grande	55-6				
 </transcription_unit>
-<transcription_unit begin="172485" end="175091" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=172485&end=175091" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+56+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="172485" end="175091" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=172485&end=175091" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+56+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 anche	56-0				
 perché	56-1				
 io	56-2				
@@ -574,7 +574,7 @@ siamo	56-7
 in	56-8				
 cinque	56-9				
 </transcription_unit>
-<transcription_unit begin="175621" end="180061" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=175621&end=180061" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+57+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="175621" end="180061" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=175621&end=180061" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+57+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	57-0				
 s~	57-1				
 lì	57-2				
@@ -588,7 +588,7 @@ c'	57-8
 <g/>
 era	57-9				
 </transcription_unit>
-<transcription_unit begin="180540" end="187530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=180540&end=187530" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+58+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="180540" end="187530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=180540&end=187530" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+58+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ci	58-0				
 sono	58-1				
 ancora	58-2				
@@ -609,7 +609,7 @@ con	58-15
 mh	58-16				
 salone	58-17				
 </transcription_unit>
-<transcription_unit begin="188056" end="193275" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=188056&end=193275" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+59+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="188056" end="193275" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=188056&end=193275" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+59+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	59-0				
 tre	59-1				
 camere	59-2				
@@ -620,7 +620,7 @@ due	59-6
 bagni	59-7				
 cucina	59-8				
 </transcription_unit>
-<transcription_unit begin="193530" end="196860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=193530&end=196860" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+60+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="193530" end="196860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=193530&end=196860" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+60+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	60-0				
 quindi	60-1				
 hai	60-2				
@@ -635,7 +635,7 @@ quando	60-10
 eri	60-11				
 piccola	60-12				
 </transcription_unit>
-<transcription_unit begin="195848" end="198224" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=195848&end=198224" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+61+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="195848" end="198224" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=195848&end=198224" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+61+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	61-0				
 in	61-1				
 realtà	61-2				
@@ -645,10 +645,10 @@ con	61-5
 mio	61-6				
 fratello	61-7				
 </transcription_unit>
-<transcription_unit begin="198223" end="198763" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=198223&end=198763" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+62+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="198223" end="198763" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=198223&end=198763" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+62+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	62-0				
 </transcription_unit>
-<transcription_unit begin="198410" end="204880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=198410&end=204880" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+63+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="198410" end="204880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=198410&end=204880" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+63+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 per	63-0				
 cui	63-1				
 l'	63-2				
@@ -672,7 +672,7 @@ sua	63-18
 stanza	63-19				
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="205346" end="209469" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=205346&end=209469" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+65+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="205346" end="209469" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=205346&end=209469" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+65+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	65-0				
 adesso	65-1				
 finché	65-2				
@@ -689,7 +689,7 @@ piccolo	65-11
 avevamo	65-12				
 sempre	65-13				
 </transcription_unit>
-<transcription_unit begin="209518" end="213489" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=209518&end=213489" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+66+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="209518" end="213489" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=209518&end=213489" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+66+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 capito	66-0				
 però	66-1				
 dicevi	66-2				
@@ -703,7 +703,7 @@ soggiorno	66-9
 due	66-10				
 bagni	66-11				
 </transcription_unit>
-<transcription_unit begin="212640" end="220883" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=212640&end=220883" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+67+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="212640" end="220883" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=212640&end=220883" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+67+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 la	67-0				
 casa	67-1				
 entrando	67-2				
@@ -735,7 +735,7 @@ trasferito	67-25
 mio	67-26				
 fratello	67-27				
 </transcription_unit>
-<transcription_unit begin="221216" end="224418" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=221216&end=224418" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+68+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="221216" end="224418" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=221216&end=224418" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+68+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	68-0				
 poi	68-1				
 sulla	68-2				
@@ -747,7 +747,7 @@ c'	68-5
 una	68-7				
 cucina	68-8				
 </transcription_unit>
-<transcription_unit begin="225325" end="231693" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=225325&end=231693" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+69+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="225325" end="231693" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=225325&end=231693" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+69+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	69-0				
 poi	69-1				
 c'	69-2				
@@ -774,17 +774,17 @@ che	69-21
 ho	69-22				
 dimenticato	69-23				
 </transcription_unit>
-<transcription_unit begin="231486" end="232122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=231486&end=232122" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+70+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="231486" end="232122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=231486&end=232122" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+70+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 capito	70-0				
 </transcription_unit>
-<transcription_unit begin="232355" end="233733" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=232355&end=233733" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+71+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="232355" end="233733" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=232355&end=233733" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+71+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tu	71-0				
 sei	71-1				
 una	71-2				
 persona	71-3				
 ordinata	71-4				
 </transcription_unit>
-<transcription_unit begin="234165" end="236458" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=234165&end=236458" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+72+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="234165" end="236458" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=234165&end=236458" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+72+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	72-0				
 non	72-1				
 molto	72-2				
@@ -792,7 +792,7 @@ da	72-3
 piccola	72-4				
 sì	72-5				
 </transcription_unit>
-<transcription_unit begin="236830" end="242570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=236830&end=242570" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+73+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="236830" end="242570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=236830&end=242570" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+73+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ero	73-0				
 molto	73-1				
 più	73-2				
@@ -808,7 +808,7 @@ stato	73-9
 un	73-11				
 problema	73-12				
 </transcription_unit>
-<transcription_unit begin="242668" end="247112" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=242668&end=247112" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+74+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="242668" end="247112" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=242668&end=247112" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+74+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 poi	74-0				
 la	74-1				
 stanza	74-2				
@@ -820,7 +820,7 @@ xx	74-7
 xx	74-8				
 xx	74-9				
 </transcription_unit>
-<transcription_unit begin="244900" end="248214" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=244900&end=248214" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+75+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="244900" end="248214" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=244900&end=248214" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+75+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 poi	75-0				
 sì	75-1				
 no	75-2				
@@ -830,7 +830,7 @@ non	75-5
 sono	75-6				
 ordinata	75-7				
 </transcription_unit>
-<transcription_unit begin="248255" end="256543" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=248255&end=256543" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+76+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="248255" end="256543" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=248255&end=256543" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+76+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sono	76-0				
 pulita	76-1				
 cioè	76-2				
@@ -857,20 +857,20 @@ un	76-21
 concetto	76-22				
 relativo	76-23				
 </transcription_unit>
-<transcription_unit begin="257426" end="258733" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=257426&end=258733" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+77+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="257426" end="258733" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=257426&end=258733" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+77+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 certo	77-0				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="258733" end="260007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=258733&end=260007" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+78+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="258733" end="260007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=258733&end=260007" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+78+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 come	78-0				
 ben	78-1				
 sai	78-2				
 </transcription_unit>
-<transcription_unit begin="260367" end="260959" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=260367&end=260959" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+79+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="260367" end="260959" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=260367&end=260959" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+79+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 spero	79-0				
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="263050" end="266458" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=263050&end=266458" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+81+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="263050" end="266458" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=263050&end=266458" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+81+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tu	81-0				
 hai	81-1				
 mai	81-2				
@@ -885,7 +885,7 @@ la	81-10
 tua	81-11				
 famiglia	81-12				
 </transcription_unit>
-<transcription_unit begin="266458" end="271318" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=266458&end=271318" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+82+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="266458" end="271318" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=266458&end=271318" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+82+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	82-0				
 sì	82-1				
 sì	82-2				
@@ -899,7 +899,7 @@ in	82-9
 realtà	82-10				
 mh	82-11				
 </transcription_unit>
-<transcription_unit begin="271530" end="279959" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=271530&end=279959" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+83+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="271530" end="279959" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=271530&end=279959" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+83+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tra	83-0				
 erasmus	83-1				
 coinquilini	83-2				
@@ -918,7 +918,7 @@ sia	83-14
 con	83-15				
 persone	83-16				
 </transcription_unit>
-<transcription_unit begin="281061" end="284765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=281061&end=284765" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+84+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="281061" end="284765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=281061&end=284765" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+84+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	84-0				
 condividevo	84-1				
 sia	84-2				
@@ -930,10 +930,10 @@ solo	84-7
 la	84-8				
 casa	84-9				
 </transcription_unit>
-<transcription_unit begin="284988" end="285533" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=284988&end=285533" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+85+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="284988" end="285533" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=284988&end=285533" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+85+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	85-0				
 </transcription_unit>
-<transcription_unit begin="285681" end="293600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=285681&end=293600" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+86+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="285681" end="293600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=285681&end=293600" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+86+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	86-0				
 no	86-1				
 no	86-2				
@@ -954,14 +954,14 @@ ordine	86-16
 diversi	86-17				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="293661" end="297077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=293661&end=297077" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+87+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="293661" end="297077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=293661&end=297077" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+87+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 un	87-0				
 episodio	87-1				
 divertente	87-2				
 di	87-3				
 coinquilinaggio	87-4				
 </transcription_unit>
-<transcription_unit begin="296533" end="299306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=296533&end=299306" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+88+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="296533" end="299306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=296533&end=299306" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+88+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	88-0				
 allora	88-1				
 quando	88-2				
@@ -970,7 +970,7 @@ in	88-4
 erasmsus	88-5				
 effettivamente	88-6				
 </transcription_unit>
-<transcription_unit begin="299648" end="301855" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=299648&end=301855" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+89+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="299648" end="301855" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=299648&end=301855" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+89+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 che	89-0				
 non	89-1				
 ero	89-2				
@@ -980,7 +980,7 @@ me	89-5
 così	89-6				
 disordinata	89-7				
 </transcription_unit>
-<transcription_unit begin="301883" end="307613" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=301883&end=307613" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+90+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="301883" end="307613" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=301883&end=307613" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+90+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	90-0				
 a	90-1				
 un	90-2				
@@ -1002,7 +1002,7 @@ lasciato	90-17
 i	90-18				
 piatti	90-19				
 </transcription_unit>
-<transcription_unit begin="308020" end="312788" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=308020&end=312788" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+91+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="308020" end="312788" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=308020&end=312788" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+91+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	91-0				
 e	91-1				
 poi	91-2				
@@ -1025,7 +1025,7 @@ far	91-17
 sta	91-18				
 cosa	91-19				
 </transcription_unit>
-<transcription_unit begin="312915" end="318722" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=312915&end=318722" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+92+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="312915" end="318722" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=312915&end=318722" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+92+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	92-0				
 e	92-1				
 il	92-2				
@@ -1045,21 +1045,21 @@ come	92-15
 a	92-16				
 dire	92-17				
 </transcription_unit>
-<transcription_unit begin="318985" end="320803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=318985&end=320803" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+93+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="318985" end="320803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=318985&end=320803" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+93+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 brutta	93-0				
 stronza	93-1				
 perché	93-2				
 non	93-3				
 hai	93-4				
 </transcription_unit>
-<transcription_unit begin="321566" end="322411" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=321566&end=322411" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+94+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="321566" end="322411" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=321566&end=322411" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+94+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 non	94-0				
 l'	94-1				
 <g/>
 hai	94-2				
 lavata	94-3				
 </transcription_unit>
-<transcription_unit begin="323061" end="329044" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=323061&end=329044" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+95+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="323061" end="329044" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=323061&end=329044" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+95+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	95-0				
 però	95-1				
 no	95-2				
@@ -1081,15 +1081,15 @@ si	95-16
 cerca	95-17				
 di	95-18				
 </transcription_unit>
-<transcription_unit begin="329140" end="329741" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=329140&end=329741" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+96+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="329140" end="329741" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=329140&end=329741" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+96+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 certo	96-0				
 </transcription_unit>
-<transcription_unit begin="329741" end="330906" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=329741&end=330906" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+97+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="329741" end="330906" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=329741&end=330906" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+97+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 di	97-0				
 venirsi	97-1				
 incontro	97-2				
 </transcription_unit>
-<transcription_unit begin="331355" end="332868" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=331355&end=332868" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+98+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="331355" end="332868" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=331355&end=332868" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+98+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	98-0				
 ah	98-1				
 scusa	98-2				
@@ -1099,7 +1099,7 @@ l'	98-4
 hai	98-5				
 fatto	98-6				
 </transcription_unit>
-<transcription_unit begin="333331" end="335890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=333331&end=335890" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+99+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="333331" end="335890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=333331&end=335890" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+99+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 l'	99-0				
 <g/>
 erasmus	99-1				
@@ -1111,13 +1111,13 @@ a	99-5
 cler	99-6				
 montferrand	99-7				
 </transcription_unit>
-<transcription_unit begin="336341" end="339266" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=336341&end=339266" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+100+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="336341" end="339266" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=336341&end=339266" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+100+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 è	100-0				
 una	100-1				
 cittadina	100-2				
 di	100-3				
 </transcription_unit>
-<transcription_unit begin="339580" end="343906" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=339580&end=343906" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+101+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="339580" end="343906" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=339580&end=343906" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+101+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	101-0				
 piccolina	101-1				
 ma	101-2				
@@ -1130,7 +1130,7 @@ francia	101-8
 zona	101-9				
 vulcanica	101-10				
 </transcription_unit>
-<transcription_unit begin="345020" end="350973" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=345020&end=350973" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+102+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="345020" end="350973" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=345020&end=350973" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+102+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	102-0				
 ho	102-1				
 fatto	102-2				
@@ -1145,7 +1145,7 @@ ciao	102-10
 della	102-11				
 triennale	102-12				
 </transcription_unit>
-<transcription_unit begin="351748" end="357055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=351748&end=357055" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+103+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="351748" end="357055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=351748&end=357055" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+103+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	103-0				
 nove	103-1				
 mesi	103-2				
@@ -1155,20 +1155,20 @@ una	103-5
 bellissima	103-6				
 esperienza	103-7				
 </transcription_unit>
-<transcription_unit begin="355946" end="357022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=355946&end=357022" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+104+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="355946" end="357022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=355946&end=357022" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+104+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ah	104-0				
 beh	104-1				
 lungo	104-2				
 </transcription_unit>
-<transcription_unit begin="357255" end="357738" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=357255&end=357738" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+105+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="357255" end="357738" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=357255&end=357738" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+105+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	105-0				
 </transcription_unit>
-<transcription_unit begin="357476" end="358133" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=357476&end=358133" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+106+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="357476" end="358133" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=357476&end=358133" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+106+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	106-0				
 sì	106-1				
 sì	106-2				
 </transcription_unit>
-<transcription_unit begin="358131" end="360876" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=358131&end=360876" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+107+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="358131" end="360876" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=358131&end=360876" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+107+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	107-0				
 lì	107-1				
 come	107-2				
@@ -1182,7 +1182,7 @@ sempre	107-9
 nella	107-10				
 stessa	107-11				
 </transcription_unit>
-<transcription_unit begin="360876" end="366755" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=360876&end=366755" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+108+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="360876" end="366755" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=360876&end=366755" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+108+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 allora	108-0				
 lì	108-1				
 abbiamo	108-2				
@@ -1198,7 +1198,7 @@ all'	108-10
 inizio	108-11				
 perché	108-12				
 </transcription_unit>
-<transcription_unit begin="366946" end="378386" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=366946&end=378386" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+109+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="366946" end="378386" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=366946&end=378386" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+109+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eravamo	109-0				
 in	109-1				
 questo	109-2				
@@ -1231,7 +1231,7 @@ a	109-28
 poco	109-29				
 prezzo	109-30				
 </transcription_unit>
-<transcription_unit begin="379150" end="387063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=379150&end=387063" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+110+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="379150" end="387063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=379150&end=387063" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+110+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	110-0				
 mh	110-1				
 e	110-2				
@@ -1251,7 +1251,7 @@ situazioni	110-15
 veramente	110-16				
 iniziali	110-17				
 </transcription_unit>
-<transcription_unit begin="387486" end="391825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=387486&end=391825" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+111+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="387486" end="391825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=387486&end=391825" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+111+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 poi	111-0				
 ho	111-1				
 conosciuto	111-2				
@@ -1268,11 +1268,11 @@ torino	111-12
 e	111-13				
 mh	111-14				
 </transcription_unit>
-<transcription_unit begin="392315" end="393077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=392315&end=393077" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+112+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="392315" end="393077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=392315&end=393077" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+112+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 abbiamo	112-0				
 deciso	112-1				
 </transcription_unit>
-<transcription_unit begin="393416" end="397691" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=393416&end=397691" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+113+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="393416" end="397691" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=393416&end=397691" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+113+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 abbiamo	113-0				
 trovato	113-1				
 questa	113-2				
@@ -1285,31 +1285,31 @@ con	113-8
 quattro	113-9				
 stanze	113-10				
 </transcription_unit>
-<transcription_unit begin="398503" end="399793" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=398503&end=399793" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+114+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="398503" end="399793" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=398503&end=399793" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+114+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 in	114-0				
 un	114-1				
 condominio	114-2				
 però	114-3				
 </transcription_unit>
-<transcription_unit begin="398503" end="399795" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=398503&end=399795" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+115+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="398503" end="399795" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=398503&end=399795" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+115+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	115-0				
 noi	115-1				
 eravamo	115-2				
 in	115-3				
 quattro	115-4				
 </transcription_unit>
-<transcription_unit begin="399860" end="401015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=399860&end=401015" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+116+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="399860" end="401015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=399860&end=401015" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+116+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 in	116-0				
 un	116-1				
 condominio	116-2				
 sì	116-3				
 </transcription_unit>
-<transcription_unit begin="400301" end="401666" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=400301&end=401666" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+117+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="400301" end="401666" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=400301&end=401666" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+117+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	117-0				
 normale	117-1				
 diciamo	117-2				
 </transcription_unit>
-<transcription_unit begin="401408" end="404246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=401408&end=404246" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+118+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="401408" end="404246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=401408&end=404246" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+118+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	118-0				
 sì	118-1				
 sì	118-2				
@@ -1322,7 +1322,7 @@ preso	118-8
 questo	118-9				
 apparamento	118-10				
 </transcription_unit>
-<transcription_unit begin="404710" end="409522" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=404710&end=409522" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+119+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="404710" end="409522" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=404710&end=409522" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+119+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	119-0				
 e	119-1				
 lì	119-2				
@@ -1337,7 +1337,7 @@ effettivamente	119-10
 perché	119-11				
 poi	119-12				
 </transcription_unit>
-<transcription_unit begin="409770" end="414985" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=409770&end=414985" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+120+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="409770" end="414985" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=409770&end=414985" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+120+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 rispetto	120-0				
 poi	120-1				
 alle	120-2				
@@ -1352,7 +1352,7 @@ altre	120-9
 città	120-11				
 effettivamente	120-12				
 </transcription_unit>
-<transcription_unit begin="415176" end="421633" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=415176&end=421633" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+121+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="415176" end="421633" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=415176&end=421633" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+121+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ormai	121-0				
 non	121-1				
 so	121-2				
@@ -1376,10 +1376,10 @@ per	121-19
 affittarlo	121-20				
 cioè	121-21				
 </transcription_unit>
-<transcription_unit begin="421825" end="422366" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=421825&end=422366" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+122+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="421825" end="422366" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=421825&end=422366" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+122+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	122-0				
 </transcription_unit>
-<transcription_unit begin="422438" end="424568" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=422438&end=424568" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+123+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="422438" end="424568" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=422438&end=424568" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+123+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	123-0				
 questo	123-1				
 in	123-2				
@@ -1389,7 +1389,7 @@ all'	123-5
 <g/>
 affitto	123-6				
 </transcription_unit>
-<transcription_unit begin="424835" end="429980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=424835&end=429980" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+124+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="424835" end="429980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=424835&end=429980" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+124+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	124-0				
 sì	124-1				
 sì	124-2				
@@ -1407,7 +1407,7 @@ case	124-13
 molto	124-14				
 grandi	124-15				
 </transcription_unit>
-<transcription_unit begin="430222" end="433125" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=430222&end=433125" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+125+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="430222" end="433125" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=430222&end=433125" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+125+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 molto	125-0				
 diciamo	125-1				
 dove	125-2				
@@ -1418,7 +1418,7 @@ comuni	125-6
 grandi	125-7				
 ecco	125-8				
 </transcription_unit>
-<transcription_unit begin="433220" end="436588" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=433220&end=436588" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+126+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="433220" end="436588" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=433220&end=436588" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+126+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	126-0				
 <pause/>
 capito	126-2				
@@ -1431,7 +1431,7 @@ gli	126-8
 ambienti	126-9				
 comuni	126-10				
 </transcription_unit>
-<transcription_unit begin="437365" end="440633" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=437365&end=440633" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+127+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="437365" end="440633" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=437365&end=440633" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+127+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mah	127-0				
 ti	127-1				
 dico	127-2				
@@ -1441,7 +1441,7 @@ sono	127-5
 al	127-6				
 mh	127-7				
 </transcription_unit>
-<transcription_unit begin="440898" end="444461" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=440898&end=444461" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+128+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="440898" end="444461" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=440898&end=444461" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+128+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 secondo	128-0				
 me	128-1				
 dipende	128-2				
@@ -1456,7 +1456,7 @@ però	128-10
 in	128-11				
 generale	128-12				
 </transcription_unit>
-<transcription_unit begin="445600" end="456393" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=445600&end=456393" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+129+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="445600" end="456393" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=445600&end=456393" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+129+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 avere	129-0				
 un	129-1				
 ambiente	129-2				
@@ -1500,7 +1500,7 @@ di	129-36
 invitare	129-37				
 gente	129-38				
 </transcription_unit>
-<transcription_unit begin="456813" end="466544" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=456813&end=466544" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+130+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="456813" end="466544" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=456813&end=466544" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+130+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cosa	130-0				
 che	130-1				
 per	130-2				
@@ -1533,13 +1533,13 @@ in	130-27
 casa	130-28				
 mh	130-29				
 </transcription_unit>
-<transcription_unit begin="466550" end="467003" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=466550&end=467003" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+131+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="466550" end="467003" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=466550&end=467003" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+131+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	131-0				
 </transcription_unit>
-<transcription_unit begin="467051" end="467655" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=467051&end=467655" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+132+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="467051" end="467655" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=467051&end=467655" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+132+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 certo	132-0				
 </transcription_unit>
-<transcription_unit begin="467900" end="481744" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=467900&end=481744" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+133+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="467900" end="481744" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=467900&end=481744" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+133+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	133-0				
 secondo	133-1				
 te	133-2				
@@ -1582,18 +1582,18 @@ ci	133-38
 devono	133-39				
 essere	133-40				
 </transcription_unit>
-<transcription_unit begin="481903" end="482743" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=481903&end=482743" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+134+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="481903" end="482743" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=481903&end=482743" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+134+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 dici	134-0				
 della	134-1				
 casa	134-2				
 </transcription_unit>
-<transcription_unit begin="482743" end="483076" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=482743&end=483076" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+135+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="482743" end="483076" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=482743&end=483076" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+135+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	135-0				
 </transcription_unit>
-<transcription_unit begin="484530" end="485625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=484530&end=485625" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+136+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="484530" end="485625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=484530&end=485625" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+136+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	136-0				
 </transcription_unit>
-<transcription_unit begin="485920" end="497276" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=485920&end=497276" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+137+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="485920" end="497276" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=485920&end=497276" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+137+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	137-0				
 allora	137-1				
 secondo	137-2				
@@ -1633,7 +1633,7 @@ persone	137-35
 che	137-36				
 dicessero	137-37				
 </transcription_unit>
-<transcription_unit begin="497566" end="504077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=497566&end=504077" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+138+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="497566" end="504077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=497566&end=504077" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+138+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	138-0				
 a	138-1				
 no	138-2				
@@ -1666,13 +1666,13 @@ topi	138-27
 in	138-28				
 camera	138-29				
 </transcription_unit>
-<transcription_unit begin="504341" end="506800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=504341&end=506800" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+139+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="504341" end="506800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=504341&end=506800" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+139+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	139-0				
 mh	139-1				
 in	139-2				
 generale	139-3				
 </transcription_unit>
-<transcription_unit begin="506001" end="508270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=506001&end=508270" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+140+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="506001" end="508270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=506001&end=508270" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+140+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	140-0				
 tipo	140-1				
 nel	140-2				
@@ -1681,7 +1681,7 @@ che	140-4
 cosa	140-5				
 raccontavano	140-6				
 </transcription_unit>
-<transcription_unit begin="508938" end="517409" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=508938&end=517409" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+141+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="508938" end="517409" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=508938&end=517409" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+141+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mah	141-0				
 mi	141-1				
 raccontava	141-2				
@@ -1701,7 +1701,7 @@ che	141-15
 che	141-16				
 appunto	141-17				
 </transcription_unit>
-<transcription_unit begin="517645" end="523571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=517645&end=523571" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+142+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="517645" end="523571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=517645&end=523571" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+142+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 è	142-0				
 vero	142-1				
 che	142-2				
@@ -1734,7 +1734,7 @@ di	142-27
 un	142-28				
 mese	142-29				
 </transcription_unit>
-<transcription_unit begin="523707" end="526913" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=523707&end=526913" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+143+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="523707" end="526913" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=523707&end=526913" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+143+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quindi	143-0				
 queste	143-1				
 cose	143-2				
@@ -1745,7 +1745,7 @@ poi	143-6
 ovviamente	143-7				
 sono	143-8				
 </transcription_unit>
-<transcription_unit begin="527660" end="533795" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=527660&end=533795" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+144+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="527660" end="533795" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=527660&end=533795" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+144+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 in	144-0				
 un	144-1				
 contesto	144-2				
@@ -1772,13 +1772,13 @@ il	144-21
 letto	144-22				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="533878" end="535503" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=533878&end=535503" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+145+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="533878" end="535503" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=533878&end=535503" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+145+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	145-1				
 non	145-2				
 lo	145-3				
 sai	145-4				
 </transcription_unit>
-<transcription_unit begin="535996" end="542511" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=535996&end=542511" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+146+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="535996" end="542511" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=535996&end=542511" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+146+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	146-0				
 no	146-1				
 vabbè	146-2				
@@ -1799,10 +1799,10 @@ altra	146-16
 gente	146-17				
 ecco	146-18				
 </transcription_unit>
-<transcription_unit begin="539157" end="539669" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=539157&end=539669" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+147+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="539157" end="539669" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=539157&end=539669" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+147+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	147-0				
 </transcription_unit>
-<transcription_unit begin="542510" end="549803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=542510&end=549803" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+148+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="542510" end="549803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=542510&end=549803" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+148+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	148-0				
 qualcosa	148-1				
 a	148-2				
@@ -1826,10 +1826,10 @@ che	148-19
 ci	148-20				
 fosse	148-21				
 </transcription_unit>
-<transcription_unit begin="547998" end="549198" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=547998&end=549198" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+149+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="547998" end="549198" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=547998&end=549198" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+149+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	149-0				
 </transcription_unit>
-<transcription_unit begin="549803" end="556448" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=549803&end=556448" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+150+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="549803" end="556448" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=549803&end=556448" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+150+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 beh	150-0				
 allora	150-1				
 di	150-2				
@@ -1849,7 +1849,7 @@ quindi	150-15
 probabilmente	150-16				
 non	150-17				
 </transcription_unit>
-<transcription_unit begin="556765" end="560230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=556765&end=560230" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+151+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="556765" end="560230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=556765&end=560230" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+151+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	151-0				
 mi	151-1				
 era	151-2				
@@ -1861,7 +1861,7 @@ magari	151-7
 annunci	151-8				
 dove	151-9				
 </transcription_unit>
-<transcription_unit begin="560833" end="564466" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=560833&end=564466" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+152+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="560833" end="564466" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=560833&end=564466" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+152+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cercassero	152-0				
 in	152-1				
 una	152-2				
@@ -1873,7 +1873,7 @@ e	152-7
 effettivamente	152-8				
 non	152-9				
 </transcription_unit>
-<transcription_unit begin="565103" end="566693" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=565103&end=566693" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+153+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="565103" end="566693" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=565103&end=566693" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+153+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 non	153-0				
 le	153-1				
 abbiamo	153-2				
@@ -1881,7 +1881,7 @@ prese	153-3
 in	153-4				
 considerazione	153-5				
 </transcription_unit>
-<transcription_unit begin="566716" end="570503" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=566716&end=570503" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+154+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="566716" end="570503" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=566716&end=570503" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+154+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 perché	154-0				
 poi	154-1				
 comincia	154-2				
@@ -1900,10 +1900,10 @@ cioè	154-14
 troppa	154-15				
 roba	154-16				
 </transcription_unit>
-<transcription_unit begin="571610" end="572614" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=571610&end=572614" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+155+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="571610" end="572614" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=571610&end=572614" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+155+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	155-0				
 </transcription_unit>
-<transcription_unit begin="572815" end="575992" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=572815&end=575992" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+156+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="572815" end="575992" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=572815&end=575992" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+156+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cose	156-0				
 per	156-1				
 la	156-2				
@@ -1912,18 +1912,18 @@ quindi	156-4
 la	156-5				
 cucina	156-6				
 </transcription_unit>
-<transcription_unit begin="576280" end="577556" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=576280&end=577556" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+157+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="576280" end="577556" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=576280&end=577556" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+157+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	157-0				
 equipaggiata	157-1				
 </transcription_unit>
-<transcription_unit begin="577673" end="578043" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=577673&end=578043" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+158+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="577673" end="578043" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=577673&end=578043" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+158+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	158-0				
 </transcription_unit>
-<transcription_unit begin="578251" end="579831" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=578251&end=579831" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+159+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="578251" end="579831" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=578251&end=579831" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+159+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	159-0				
 mh	159-1				
 </transcription_unit>
-<transcription_unit begin="580935" end="584590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=580935&end=584590" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+160+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="580935" end="584590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=580935&end=584590" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+160+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	160-0				
 forse	160-1				
 diciamo	160-2				
@@ -1938,11 +1938,11 @@ gli	160-10
 aspetti	160-11				
 più	160-12				
 </transcription_unit>
-<transcription_unit begin="586261" end="587574" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=586261&end=587574" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+161+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="586261" end="587574" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=586261&end=587574" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+161+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 più	161-0				
 importanti	161-1				
 </transcription_unit>
-<transcription_unit begin="587661" end="593063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=587661&end=593063" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+162+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="587661" end="593063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=587661&end=593063" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+162+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 bisognerebbe	162-0				
 fare	162-1				
 uno	162-2				
@@ -1960,7 +1960,7 @@ nei	162-13
 vari	162-14				
 paesi	162-15				
 </transcription_unit>
-<transcription_unit begin="592630" end="593732" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=592630&end=593732" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+163+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="592630" end="593732" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=592630&end=593732" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+163+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	163-0				
 ma	163-1				
 tra	163-2				
@@ -1968,16 +1968,16 @@ l'	163-3
 <g/>
 altro	163-4				
 </transcription_unit>
-<transcription_unit begin="593381" end="594768" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=593381&end=594768" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+164+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="593381" end="594768" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=593381&end=594768" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+164+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 perché	164-0				
 sono	164-1				
 diversissimi	164-2				
 </transcription_unit>
-<transcription_unit begin="594396" end="595322" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=594396&end=595322" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+165+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="594396" end="595322" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=594396&end=595322" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+165+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	165-0				
 esatto	165-1				
 </transcription_unit>
-<transcription_unit begin="595385" end="602740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=595385&end=602740" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+166+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="595385" end="602740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=595385&end=602740" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+166+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	166-0				
 credo	166-1				
 che	166-2				
@@ -2002,13 +2002,13 @@ francia	166-19
 e	166-20				
 mh	166-21				
 </transcription_unit>
-<transcription_unit begin="603398" end="604836" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=603398&end=604836" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+167+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="603398" end="604836" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=603398&end=604836" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+167+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	167-0				
 notavo	167-1				
 che	167-2				
 effettivamente	167-3				
 </transcription_unit>
-<transcription_unit begin="605471" end="612401" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=605471&end=612401" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+168+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="605471" end="612401" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=605471&end=612401" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+168+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	168-0				
 adesso	168-1				
 per	168-2				
@@ -2033,16 +2033,16 @@ partita	168-20
 in	168-21				
 erasmus	168-22				
 </transcription_unit>
-<transcription_unit begin="609903" end="610475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=609903&end=610475" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+169+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="609903" end="610475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=609903&end=610475" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+169+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	169-0				
 mh	169-1				
 </transcription_unit>
-<transcription_unit begin="612799" end="614488" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=612799&end=614488" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+170+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="612799" end="614488" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=612799&end=614488" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+170+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 nessuno	170-0				
 ti	170-1				
 diceva	170-2				
 </transcription_unit>
-<transcription_unit begin="614900" end="616908" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=614900&end=616908" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+171+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="614900" end="616908" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=614900&end=616908" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+171+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 chi	171-0				
 c'	171-1				
 <g/>
@@ -2053,7 +2053,7 @@ cioè	171-5
 della	171-6				
 serie	171-7				
 </transcription_unit>
-<transcription_unit begin="617305" end="620973" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=617305&end=620973" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+172+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="617305" end="620973" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=617305&end=620973" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+172+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quelli	172-0				
 ci	172-1				
 sono	172-2				
@@ -2065,12 +2065,12 @@ tieni	172-7
 invece	172-8				
 adesso	172-9				
 </transcription_unit>
-<transcription_unit begin="619445" end="620895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=619445&end=620895" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+173+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="619445" end="620895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=619445&end=620895" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+173+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	173-0				
 li	173-1				
 conosci	173-2				
 </transcription_unit>
-<transcription_unit begin="621188" end="628735" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=621188&end=628735" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+174+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="621188" end="628735" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=621188&end=628735" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+174+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	174-0				
 al	174-1				
 di	174-2				
@@ -2097,12 +2097,12 @@ che	174-22
 siano	174-23				
 compatibili	174-24				
 </transcription_unit>
-<transcription_unit begin="629575" end="630505" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=629575&end=630505" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+175+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="629575" end="630505" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=629575&end=630505" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+175+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	175-0				
 appunto	175-1				
 cioè	175-2				
 </transcription_unit>
-<transcription_unit begin="630811" end="632673" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=630811&end=632673" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+176+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="630811" end="632673" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=630811&end=632673" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+176+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 poi	176-0				
 vabbè	176-1				
 i	176-2				
@@ -2111,7 +2111,7 @@ sono	176-4
 forse	176-5				
 esagerati	176-6				
 </transcription_unit>
-<transcription_unit begin="633536" end="638866" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=633536&end=638866" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+177+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="633536" end="638866" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=633536&end=638866" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+177+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	177-0				
 mi	177-1				
 faceva	177-2				
@@ -2129,18 +2129,18 @@ lavoro	177-13
 le	177-14				
 passioni	177-15				
 </transcription_unit>
-<transcription_unit begin="639366" end="641058" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=639366&end=641058" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+178+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="639366" end="641058" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=639366&end=641058" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+178+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 che	178-0				
 tutto	178-1				
 sommato	178-2				
 cioè	178-3				
 </transcription_unit>
-<transcription_unit begin="641101" end="641818" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=641101&end=641818" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+179+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="641101" end="641818" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=641101&end=641818" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+179+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	179-0				
 sì	179-1				
 sì	179-2				
 </transcription_unit>
-<transcription_unit begin="641825" end="647506" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=641825&end=647506" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+180+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="641825" end="647506" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=641825&end=647506" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+180+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 poi	180-0				
 vero	180-1				
 in	180-2				
@@ -2164,7 +2164,7 @@ capisci	180-19
 già	180-20				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="647731" end="649409" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=647731&end=649409" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+181+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="647731" end="649409" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=647731&end=649409" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+181+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 forse	181-0				
 anche	181-1				
 il	181-2				
@@ -2172,7 +2172,7 @@ tipo	181-3
 di	181-4				
 persona	181-5				
 </transcription_unit>
-<transcription_unit begin="649471" end="658086" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=649471&end=658086" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+182+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="649471" end="658086" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=649471&end=658086" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+182+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	182-0				
 sì	182-1				
 sì	182-2				
@@ -2203,14 +2203,14 @@ il	182-26
 lo	182-27				
 scolaposate	182-28				
 </transcription_unit>
-<transcription_unit begin="652345" end="653791" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=652345&end=653791" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+183+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="652345" end="653791" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=652345&end=653791" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+183+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	183-0				
 <pause/>
 sì	183-2				
 sì	183-3				
 sì	183-4				
 </transcription_unit>
-<transcription_unit begin="658530" end="660944" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=658530&end=660944" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+184+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="658530" end="660944" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=658530&end=660944" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+184+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	184-0				
 è	184-1				
 logico	184-2				
@@ -2223,19 +2223,19 @@ scolaposate	184-7
 in	184-8				
 casa	184-9				
 </transcription_unit>
-<transcription_unit begin="659626" end="660559" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=659626&end=660559" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+185+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="659626" end="660559" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=659626&end=660559" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+185+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	185-0				
 sì	185-1				
 sì	185-2				
 sì	185-3				
 sì	185-4				
 </transcription_unit>
-<transcription_unit begin="660943" end="661574" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=660943&end=661574" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+186+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="660943" end="661574" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=660943&end=661574" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+186+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	186-0				
 sì	186-1				
 sì	186-2				
 </transcription_unit>
-<transcription_unit begin="661335" end="665028" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=661335&end=665028" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+187+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="661335" end="665028" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=661335&end=665028" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+187+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	187-0				
 proprio	187-1				
 l'	187-2				
@@ -2253,10 +2253,10 @@ cucina	187-11
 il	187-12				
 microonde	187-13				
 </transcription_unit>
-<transcription_unit begin="663668" end="664015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=663668&end=664015" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+188+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="663668" end="664015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=663668&end=664015" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+188+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	188-0				
 </transcription_unit>
-<transcription_unit begin="665125" end="666763" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=665125&end=666763" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+189+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="665125" end="666763" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=665125&end=666763" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+189+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	189-0				
 ed	189-1				
 era	189-2				
@@ -2266,12 +2266,12 @@ nell'	189-4
 annucio	189-5				
 dici	189-6				
 </transcription_unit>
-<transcription_unit begin="666411" end="667360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=666411&end=667360" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+190+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="666411" end="667360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=666411&end=667360" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+190+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	190-0				
 sì	190-1				
 sì	190-2				
 </transcription_unit>
-<transcription_unit begin="668365" end="675448" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=668365&end=675448" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+191+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="668365" end="675448" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=668365&end=675448" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+191+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	191-0				
 sì	191-1				
 secondo	191-2				
@@ -2300,7 +2300,7 @@ l'	191-23
 idea	191-24				
 che	191-25				
 </transcription_unit>
-<transcription_unit begin="675630" end="680380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=675630&end=680380" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+192+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="675630" end="680380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=675630&end=680380" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+192+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 magari	192-0				
 prima	192-1				
 sai	192-2				
@@ -2320,10 +2320,10 @@ tetto	192-14
 adesso	192-15				
 invece	192-16				
 </transcription_unit>
-<transcription_unit begin="678760" end="679246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=678760&end=679246" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+193+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="678760" end="679246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=678760&end=679246" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+193+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	193-0				
 </transcription_unit>
-<transcription_unit begin="681270" end="682883" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=681270&end=682883" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+194+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="681270" end="682883" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=681270&end=682883" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+194+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 hai	194-0				
 bisogno	194-1				
 anche	194-2				
@@ -2331,7 +2331,7 @@ di	194-3
 avere	194-4				
 tutte	194-5				
 </transcription_unit>
-<transcription_unit begin="682086" end="686771" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=682086&end=686771" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+195+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="682086" end="686771" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=682086&end=686771" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+195+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 credo	195-0				
 che	195-1				
 forse	195-2				
@@ -2350,22 +2350,22 @@ di	195-14
 anni	195-15				
 fa	195-16				
 </transcription_unit>
-<transcription_unit begin="684923" end="686610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=684923&end=686610" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+196+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="684923" end="686610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=684923&end=686610" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+196+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	196-0				
 di	196-1				
 sicuro	196-2				
 certo	196-3				
 </transcription_unit>
-<transcription_unit begin="687291" end="688485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=687291&end=688485" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+197+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="687291" end="688485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=687291&end=688485" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+197+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	197-0				
 quindi	197-1				
 </transcription_unit>
-<transcription_unit begin="687291" end="688008" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=687291&end=688008" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+198+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="687291" end="688008" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=687291&end=688008" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+198+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	198-0				
 sì	198-1				
 sì	198-2				
 </transcription_unit>
-<transcription_unit begin="689406" end="693401" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=689406&end=693401" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+199+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="689406" end="693401" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=689406&end=693401" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+199+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	199-0				
 invece	199-1				
 ecco	199-2				
@@ -2375,7 +2375,7 @@ a	199-5
 lungo	199-6				
 termine	199-7				
 </transcription_unit>
-<transcription_unit begin="693573" end="699673" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=693573&end=699673" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+200+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="693573" end="699673" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=693573&end=699673" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+200+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	200-0				
 proprio	200-1				
 una	200-2				
@@ -2397,14 +2397,14 @@ casa	200-17
 ti	200-18				
 piacerebbe	200-19				
 </transcription_unit>
-<transcription_unit begin="695637" end="696153" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=695637&end=696153" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+201+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="695637" end="696153" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=695637&end=696153" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+201+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ssì	201-0				
 </transcription_unit>
-<transcription_unit begin="696345" end="697383" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=696345&end=697383" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+202+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="696345" end="697383" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=696345&end=697383" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+202+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cosa	202-0				
 vorrei	202-1				
 </transcription_unit>
-<transcription_unit begin="700225" end="717768" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=700225&end=717768" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+203+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="700225" end="717768" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=700225&end=717768" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+203+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 allora	203-0				
 io	203-1				
 adoro	203-2				
@@ -2465,7 +2465,7 @@ lo	203-54
 stesso	203-55				
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="717956" end="728828" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=717956&end=728828" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+205+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="717956" end="728828" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=717956&end=728828" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+205+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 no	205-0				
 allora	205-1				
 mh	205-2				
@@ -2498,10 +2498,10 @@ uno	205-28
 spazio	205-29				
 verde	205-30				
 </transcription_unit>
-<transcription_unit begin="729296" end="729792" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=729296&end=729792" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+206+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="729296" end="729792" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=729296&end=729792" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+206+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 annesso	206-0				
 </transcription_unit>
-<transcription_unit begin="729896" end="731512" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=729896&end=731512" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+207+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="729896" end="731512" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=729896&end=731512" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+207+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quindi	207-0				
 non	207-1				
 per	207-2				
@@ -2509,7 +2509,7 @@ forza	207-3
 in	207-4				
 città	207-5				
 </transcription_unit>
-<transcription_unit begin="732690" end="737621" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=732690&end=737621" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+208+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="732690" end="737621" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=732690&end=737621" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+208+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	208-0				
 un	208-1				
 compromesso	208-2				
@@ -2524,7 +2524,7 @@ in	208-10
 città	208-11				
 però	208-12				
 </transcription_unit>
-<transcription_unit begin="737686" end="745118" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=737686&end=745118" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+209+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="737686" end="745118" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=737686&end=745118" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+209+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quando	209-0				
 mi	209-1				
 capita	209-2				
@@ -2551,7 +2551,7 @@ un'	209-21
 area	209-22				
 enorme	209-23				
 </transcription_unit>
-<transcription_unit begin="745461" end="749843" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=745461&end=749843" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+210+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="745461" end="749843" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=745461&end=749843" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+210+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	210-0				
 piena	210-1				
 di	210-2				
@@ -2565,7 +2565,7 @@ il	210-9
 mio	210-10				
 sogno	210-11				
 </transcription_unit>
-<transcription_unit begin="750888" end="754682" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=750888&end=754682" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+211+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="750888" end="754682" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=750888&end=754682" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+211+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	211-0				
 sì	211-1				
 mh	211-2				
@@ -2576,10 +2576,10 @@ l'	211-5
 idea	211-6				
 ecco	211-7				
 </transcription_unit>
-<transcription_unit begin="752285" end="752856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=752285&end=752856" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+212+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="752285" end="752856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=752285&end=752856" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+212+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	212-0				
 </transcription_unit>
-<transcription_unit begin="754681" end="758170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=754681&end=758170" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+213+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="754681" end="758170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=754681&end=758170" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+213+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quindi	213-0				
 comunque	213-1				
 un	213-2				
@@ -2590,11 +2590,11 @@ andrebbe	213-6
 tanto	213-7				
 bene	213-8				
 </transcription_unit>
-<transcription_unit begin="755035" end="755756" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=755035&end=755756" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+214+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="755035" end="755756" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=755035&end=755756" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+214+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cosa	214-0				
 voglio	214-1				
 </transcription_unit>
-<transcription_unit begin="758580" end="760585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=758580&end=760585" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+215+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="758580" end="760585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=758580&end=760585" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+215+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 preferiresti	215-0				
 una	215-1				
 situazione	215-2				
@@ -2603,17 +2603,17 @@ po'	215-4
 più	215-5				
 autonoma	215-6				
 </transcription_unit>
-<transcription_unit begin="759476" end="761860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=759476&end=761860" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+216+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="759476" end="761860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=759476&end=761860" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+216+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ssì	216-0				
 forse	216-1				
 più	216-2				
 autonoma	216-3				
 sì	216-4				
 </transcription_unit>
-<transcription_unit begin="761946" end="762333" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=761946&end=762333" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+217+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="761946" end="762333" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=761946&end=762333" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+217+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	217-0				
 </transcription_unit>
-<transcription_unit begin="762650" end="770500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=762650&end=770500" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+218+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="762650" end="770500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=762650&end=770500" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+218+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	218-0				
 forse	218-1				
 quello	218-2				
@@ -2632,7 +2632,7 @@ un	218-14
 bel	218-15				
 salotto	218-16				
 </transcription_unit>
-<transcription_unit begin="771295" end="772878" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=771295&end=772878" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+219+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="771295" end="772878" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=771295&end=772878" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+219+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 per	219-0				
 esempio	219-1				
 non	219-2				
@@ -2640,7 +2640,7 @@ so	219-3
 il	219-4				
 mh	219-5				
 </transcription_unit>
-<transcription_unit begin="774231" end="779545" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=774231&end=779545" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+220+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="774231" end="779545" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=774231&end=779545" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+220+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 forse	220-0				
 alla	220-1				
 cucina	220-2				
@@ -2660,17 +2660,17 @@ bagno	220-15
 non	220-16				
 mh	220-17				
 </transcription_unit>
-<transcription_unit begin="776073" end="776865" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=776073&end=776865" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+221+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="776073" end="776865" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=776073&end=776865" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+221+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	221-0				
 </transcription_unit>
-<transcription_unit begin="779850" end="781170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=779850&end=781170" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+222+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="779850" end="781170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=779850&end=781170" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+222+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tutto	222-0				
 sommato	222-1				
 non	222-2				
 mi	222-3				
 interssa	222-4				
 </transcription_unit>
-<transcription_unit begin="781170" end="784621" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=781170&end=784621" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+223+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="781170" end="784621" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=781170&end=784621" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+223+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 capito	223-0				
 quindi	223-1				
 grandi	223-2				
@@ -2679,11 +2679,11 @@ comuni	223-4
 zona	223-5				
 giorno	223-6				
 </transcription_unit>
-<transcription_unit begin="784806" end="785806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=784806&end=785806" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+224+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="784806" end="785806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=784806&end=785806" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+224+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	224-0				
 esatto	224-1				
 </transcription_unit>
-<transcription_unit begin="785355" end="788175" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=785355&end=788175" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+225+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="785355" end="788175" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=785355&end=788175" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+225+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 diciamo	225-0				
 mentre	225-1				
 invece	225-2				
@@ -2695,21 +2695,21 @@ sacrificabile	225-6
 per	225-7				
 te	225-8				
 </transcription_unit>
-<transcription_unit begin="789155" end="791153" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=789155&end=791153" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+226+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="789155" end="791153" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=789155&end=791153" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+226+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	226-0				
 mh	226-1				
 </transcription_unit>
-<transcription_unit begin="791701" end="794026" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=791701&end=794026" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+227+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="791701" end="794026" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=791701&end=794026" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+227+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sacrificabile	227-0				
 </transcription_unit>
-<transcription_unit begin="794776" end="796416" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=794776&end=796416" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+228+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="794776" end="796416" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=794776&end=796416" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+228+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 non	228-0				
 lo	228-1				
 so	228-2				
 effettivamente	228-3				
 perché	228-4				
 </transcription_unit>
-<transcription_unit begin="796875" end="800526" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=796875&end=800526" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+229+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="796875" end="800526" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=796875&end=800526" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+229+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	229-0				
 effettivamente	229-1				
 non	229-2				
@@ -2728,7 +2728,7 @@ spazi	229-14
 in	229-15				
 cui	229-16				
 </transcription_unit>
-<transcription_unit begin="801606" end="807201" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=801606&end=807201" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+230+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="801606" end="807201" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=801606&end=807201" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+230+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tutto	230-0				
 sommato	230-1				
 dici	230-2				
@@ -2747,7 +2747,7 @@ chissà	230-13
 cosa	230-14				
 invece	230-15				
 </transcription_unit>
-<transcription_unit begin="807805" end="819050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=807805&end=819050" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+231+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="807805" end="819050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=807805&end=819050" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+231+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 non	231-0				
 so	231-1				
 già	231-2				
@@ -2788,10 +2788,10 @@ spazio	231-35
 abbastanza	231-36				
 gestibile	231-37				
 </transcription_unit>
-<transcription_unit begin="819465" end="819885" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=819465&end=819885" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+232+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="819465" end="819885" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=819465&end=819885" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+232+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	232-0				
 </transcription_unit>
-<transcription_unit begin="819885" end="824512" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=819885&end=824512" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+233+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="819885" end="824512" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=819885&end=824512" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+233+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	233-0				
 anche	233-1				
 la	233-2				
@@ -2810,17 +2810,17 @@ e	233-14
 quindi	233-15				
 probabilmente	233-16				
 </transcription_unit>
-<transcription_unit begin="824621" end="826106" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=824621&end=826106" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+234+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="824621" end="826106" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=824621&end=826106" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+234+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 comincerei	234-0				
 ad	234-1				
 accumulare	234-2				
 </transcription_unit>
-<transcription_unit begin="826606" end="828143" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=826606&end=828143" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+235+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="826606" end="828143" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=826606&end=828143" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+235+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 materiale	235-0				
 e	235-1				
 poi	235-2				
 </transcription_unit>
-<transcription_unit begin="828666" end="830646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=828666&end=830646" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+236+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="828666" end="830646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=828666&end=830646" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+236+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	236-0				
 dovrei	236-1				
 metterlo	236-2				
@@ -2829,10 +2829,10 @@ qualche	236-4
 parte	236-5				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="830776" end="831463" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=830776&end=831463" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+237+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="830776" end="831463" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=830776&end=831463" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+237+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 certo	237-0				
 </transcription_unit>
-<transcription_unit begin="830960" end="833115" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=830960&end=833115" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+238+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="830960" end="833115" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=830960&end=833115" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+238+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quindi	238-0				
 forse	238-1				
 la	238-2				
@@ -2841,12 +2841,12 @@ potrebbe	238-4
 essere	238-5				
 anche	238-6				
 </transcription_unit>
-<transcription_unit begin="833768" end="835195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=833768&end=835195" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+239+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="833768" end="835195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=833768&end=835195" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+239+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 un	239-0				
 altro	239-1				
 sì	239-2				
 </transcription_unit>
-<transcription_unit begin="835431" end="838936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=835431&end=838936" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+240+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="835431" end="838936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=835431&end=838936" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+240+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mentre	240-0				
 per	240-1				
 te	240-2				
@@ -2861,7 +2861,7 @@ studio	240-10
 in	240-11				
 casa	240-12				
 </transcription_unit>
-<transcription_unit begin="839170" end="842716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=839170&end=842716" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+241+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="839170" end="842716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=839170&end=842716" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+241+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	241-0				
 quello	241-1				
 non	241-2				
@@ -2872,7 +2872,7 @@ nel	241-6
 senso	241-7				
 che	241-8				
 </transcription_unit>
-<transcription_unit begin="843076" end="849721" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=843076&end=849721" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+242+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="843076" end="849721" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=843076&end=849721" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+242+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mah	242-0				
 in	242-1				
 termini	242-2				
@@ -2898,7 +2898,7 @@ non	242-20
 un	242-22				
 problema	242-23				
 </transcription_unit>
-<transcription_unit begin="849958" end="856043" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=849958&end=856043" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+243+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="849958" end="856043" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=849958&end=856043" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+243+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	243-0				
 forse	243-1				
 più	243-2				
@@ -2929,10 +2929,10 @@ metterla	243-26
 e	243-27				
 quindi	243-28				
 </transcription_unit>
-<transcription_unit begin="857971" end="858495" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=857971&end=858495" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+244+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="857971" end="858495" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=857971&end=858495" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+244+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	244-0				
 </transcription_unit>
-<transcription_unit begin="859683" end="862743" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=859683&end=862743" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+245+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="859683" end="862743" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=859683&end=862743" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+245+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	245-0				
 però	245-1				
 con	245-2				
@@ -2940,7 +2940,7 @@ disponibilità	245-3
 infinita	245-4				
 diciamo	245-5				
 </transcription_unit>
-<transcription_unit begin="862226" end="866646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=862226&end=866646" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+246+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="862226" end="866646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=862226&end=866646" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+246+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	246-0				
 sì	246-1				
 lì	246-2				
@@ -2957,15 +2957,15 @@ li	246-12
 uso	246-13				
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="866645" end="867998" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=866645&end=867998" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+248+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="866645" end="867998" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=866645&end=867998" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+248+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 la	248-0				
 palestra	248-1				
 </transcription_unit>
-<transcription_unit begin="867006" end="868405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=867006&end=868405" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+249+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="867006" end="868405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=867006&end=868405" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+249+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 la	249-0				
 palestra	249-1				
 </transcription_unit>
-<transcription_unit begin="869046" end="871936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=869046&end=871936" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+250+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="869046" end="871936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=869046&end=871936" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+250+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 no	250-0				
 diciamo	250-1				
 che	250-2				
@@ -2975,7 +2975,7 @@ sono	250-5
 cose	250-6				
 mh	250-7				
 </transcription_unit>
-<transcription_unit begin="872283" end="876571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=872283&end=876571" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+251+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="872283" end="876571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=872283&end=876571" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+251+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	251-0				
 non	251-1				
 so	251-2				
@@ -2997,10 +2997,10 @@ soldi	251-16
 certo	251-17				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="877201" end="878548" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=877201&end=878548" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+253+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="877201" end="878548" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=877201&end=878548" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+253+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	253-0				
 </transcription_unit>
-<transcription_unit begin="878958" end="885363" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=878958&end=885363" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+254+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="878958" end="885363" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=878958&end=885363" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+254+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 poi	254-0				
 non	254-1				
 lo	254-2				
@@ -3024,14 +3024,14 @@ di	254-19
 più	254-20				
 ecco	254-21				
 </transcription_unit>
-<transcription_unit begin="885485" end="887296" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=885485&end=887296" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+255+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="885485" end="887296" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=885485&end=887296" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+255+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 certo	255-0				
 ci	255-1				
 passeresti	255-2				
 molto	255-3				
 tempo	255-4				
 </transcription_unit>
-<transcription_unit begin="887438" end="893135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=887438&end=893135" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+256+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="887438" end="893135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=887438&end=893135" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+256+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	256-0				
 e	256-1				
 tra	256-2				
@@ -3064,7 +3064,7 @@ cioè	256-27
 alla	256-28				
 fine	256-29				
 </transcription_unit>
-<transcription_unit begin="893491" end="896646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=893491&end=896646" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+257+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="893491" end="896646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=893491&end=896646" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+257+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 probabilmente	257-0				
 lo	257-1				
 userei	257-2				
@@ -3076,7 +3076,7 @@ anno	257-6
 forse	257-7				
 no	257-8				
 </transcription_unit>
-<transcription_unit begin="897176" end="900022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=897176&end=900022" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+258+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="897176" end="900022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=897176&end=900022" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+258+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	258-0				
 mh	258-1				
 mi	258-2				
@@ -3087,7 +3087,7 @@ in	258-6
 cui	258-7				
 potrei	258-8				
 </transcription_unit>
-<transcription_unit begin="900268" end="905131" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=900268&end=905131" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+259+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="900268" end="905131" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=900268&end=905131" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+259+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 uh	259-0				
 eh	259-1				
 uno	259-2				
@@ -3108,10 +3108,10 @@ con	259-15
 le	259-16				
 piante	259-17				
 </transcription_unit>
-<transcription_unit begin="901046" end="902403" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=901046&end=902403" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+260+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="901046" end="902403" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=901046&end=902403" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+260+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 investire	260-0				
 </transcription_unit>
-<transcription_unit begin="905235" end="911524" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=905235&end=911524" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+261+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="905235" end="911524" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=905235&end=911524" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+261+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	261-0				
 sì	261-1				
 sì	261-2				
@@ -3129,7 +3129,7 @@ fuori	261-13
 anzi	261-14				
 eh	261-15				
 </transcription_unit>
-<transcription_unit begin="909098" end="911658" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=909098&end=911658" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+262+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="909098" end="911658" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=909098&end=911658" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+262+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ah	262-0				
 <pause/>
 ah	262-2				
@@ -3137,7 +3137,7 @@ beh	262-3
 certo	262-4				
 certo	262-5				
 </transcription_unit>
-<transcription_unit begin="911633" end="915207" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=911633&end=915207" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+263+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="911633" end="915207" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=911633&end=915207" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+263+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 forse	263-0				
 però	263-1				
 magari	263-2				
@@ -3151,7 +3151,7 @@ coperta	263-9
 non	263-10				
 so	263-11				
 </transcription_unit>
-<transcription_unit begin="914977" end="918600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=914977&end=918600" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+264+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="914977" end="918600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=914977&end=918600" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+264+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	264-0				
 ma	264-1				
 metti	264-2				
@@ -3166,22 +3166,22 @@ nei	264-9
 locali	264-10				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="917151" end="918191" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=917151&end=918191" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+265+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="917151" end="918191" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=917151&end=918191" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+265+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	265-0				
 esatto	265-1				
 </transcription_unit>
-<transcription_unit begin="918865" end="920688" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=918865&end=920688" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+266+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="918865" end="920688" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=918865&end=920688" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+266+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 crei	266-0				
 il	266-1				
 tuo	266-2				
 pub	266-3				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="921091" end="921800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=921091&end=921800" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+267+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="921091" end="921800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=921091&end=921800" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+267+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 in	267-0				
 casa	267-1				
 </transcription_unit>
-<transcription_unit begin="923090" end="924996" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=923090&end=924996" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+268+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="923090" end="924996" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=923090&end=924996" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+268+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	268-0				
 invece	268-1				
 come	268-2				
@@ -3189,7 +3189,7 @@ zone	268-3
 di	268-4				
 torino	268-5				
 </transcription_unit>
-<transcription_unit begin="925798" end="930658" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=925798&end=930658" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+269+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="925798" end="930658" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=925798&end=930658" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+269+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	269-0				
 allora	269-1				
 zone	269-2				
@@ -3204,7 +3204,7 @@ zone	269-10
 molto	269-11				
 carine	269-12				
 </transcription_unit>
-<transcription_unit begin="930805" end="936520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=930805&end=936520" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+270+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="930805" end="936520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=930805&end=936520" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+270+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	270-0				
 che	270-1				
 sto	270-2				
@@ -3227,7 +3227,7 @@ settimana	270-17
 fa	270-18				
 e	270-19				
 </transcription_unit>
-<transcription_unit begin="936520" end="937912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=936520&end=937912" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+271+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="936520" end="937912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=936520&end=937912" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+271+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 come	271-0				
 fai	271-1				
 a	271-2				
@@ -3236,7 +3236,7 @@ conoscere	271-4
 san	271-5				
 paolo	271-6				
 </transcription_unit>
-<transcription_unit begin="937912" end="951183" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=937912&end=951183" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+272+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="937912" end="951183" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=937912&end=951183" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+272+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 no	272-0				
 la	272-1				
 conosco	272-2				
@@ -3285,7 +3285,7 @@ altra	272-42
 città	272-43				
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="951390" end="954134" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=951390&end=954134" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+274+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="951390" end="954134" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=951390&end=954134" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+274+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 poi	274-0				
 vabbè	274-1				
 io	274-2				
@@ -3301,7 +3301,7 @@ a	274-10
 torino	274-11				
 quindi	274-12				
 </transcription_unit>
-<transcription_unit begin="953850" end="956330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=953850&end=956330" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+275+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="953850" end="956330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=953850&end=956330" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+275+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ti	275-0				
 prendi	275-1				
 in	275-2				
@@ -3316,7 +3316,7 @@ da	275-9
 san	275-10				
 paolo	275-11				
 </transcription_unit>
-<transcription_unit begin="956650" end="961146" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=956650&end=961146" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+276+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="956650" end="961146" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=956650&end=961146" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+276+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 no	276-0				
 ma	276-1				
 allora	276-2				
@@ -3334,12 +3334,12 @@ zone	276-13
 carine	276-14				
 mh	276-15				
 </transcription_unit>
-<transcription_unit begin="961925" end="962841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=961925&end=962841" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+277+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="961925" end="962841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=961925&end=962841" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+277+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 che	277-0				
 vanno	277-1				
 da	277-2				
 </transcription_unit>
-<transcription_unit begin="962973" end="966195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=962973&end=966195" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+278+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="962973" end="966195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=962973&end=966195" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+278+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tutta	278-0				
 la	278-1				
 parte	278-2				
@@ -3352,7 +3352,7 @@ al	278-7
 valentino	278-8				
 a	278-9				
 </transcription_unit>
-<transcription_unit begin="966786" end="973622" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=966786&end=973622" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+279+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="966786" end="973622" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=966786&end=973622" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+279+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	279-0				
 tutta	279-1				
 la	279-2				
@@ -3375,14 +3375,14 @@ architettura	279-18
 di	279-19				
 palazzi	279-20				
 </transcription_unit>
-<transcription_unit begin="972460" end="973938" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=972460&end=973938" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+280+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="972460" end="973938" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=972460&end=973938" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+280+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	280-0				
 sì	280-1				
 sì	280-2				
 sì	280-3				
 certo	280-4				
 </transcription_unit>
-<transcription_unit begin="974946" end="984177" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=974946&end=984177" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+281+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="974946" end="984177" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=974946&end=984177" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+281+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 per	281-0				
 vivere	281-1				
 in	281-2				
@@ -3419,7 +3419,7 @@ una	281-31
 zona	281-32				
 tipo	281-33				
 </transcription_unit>
-<transcription_unit begin="984880" end="992600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=984880&end=992600" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+282+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="984880" end="992600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=984880&end=992600" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+282+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	282-0				
 mh	282-1				
 quelle	282-2				
@@ -3446,7 +3446,7 @@ c'	282-21
 è	282-22				
 niente	282-23				
 </transcription_unit>
-<transcription_unit begin="993210" end="998710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=993210&end=998710" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+283+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="993210" end="998710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=993210&end=998710" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+283+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	283-0				
 però	283-1				
 per	283-2				
@@ -3463,7 +3463,7 @@ quelle	283-12
 villone	283-13				
 stupende	283-14				
 </transcription_unit>
-<transcription_unit begin="998868" end="1001565" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=998868&end=1001565" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+284+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="998868" end="1001565" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=998868&end=1001565" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+284+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	284-0				
 pur	284-1				
 non	284-2				
@@ -3473,7 +3473,7 @@ non	284-5
 sarebbe	284-6				
 male	284-7				
 </transcription_unit>
-<transcription_unit begin="1002166" end="1006121" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1002166&end=1006121" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+285+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1002166" end="1006121" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1002166&end=1006121" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+285+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 neanche	285-0				
 lì	285-1				
 no	285-2				
@@ -3490,13 +3490,13 @@ mi	285-12
 piace	285-13				
 molto	285-14				
 </transcription_unit>
-<transcription_unit begin="1006278" end="1006611" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1006278&end=1006611" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+286+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1006278" end="1006611" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1006278&end=1006611" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+286+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	286-0				
 </transcription_unit>
-<transcription_unit begin="1007716" end="1009456" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1007716&end=1009456" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+287+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1007716" end="1009456" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1007716&end=1009456" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+287+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	287-0				
 </transcription_unit>
-<transcription_unit begin="1009650" end="1013220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1009650&end=1013220" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+288+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1009650" end="1013220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1009650&end=1013220" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+288+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	288-0				
 devo	288-1				
 dire	288-2				
@@ -3509,7 +3509,7 @@ ancora	288-8
 abbastanza	288-9				
 centrali	288-10				
 </transcription_unit>
-<transcription_unit begin="1013523" end="1018587" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1013523&end=1018587" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+289+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1013523" end="1018587" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1013523&end=1018587" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+289+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	289-0				
 tutto	289-1				
 sommato	289-2				
@@ -3529,7 +3529,7 @@ mia	289-15
 vita	289-16				
 non	289-17				
 </transcription_unit>
-<transcription_unit begin="1018955" end="1020834" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1018955&end=1020834" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+290+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1018955" end="1020834" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1018955&end=1020834" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+290+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ora	290-0				
 lo	290-1				
 sto	290-2				
@@ -3539,7 +3539,7 @@ nel	290-5
 senso	290-6				
 che	290-7				
 </transcription_unit>
-<transcription_unit begin="1020905" end="1025896" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1020905&end=1025896" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+291+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1020905" end="1025896" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1020905&end=1025896" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+291+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quando	291-0				
 me	291-1				
 ne	291-2				
@@ -3562,20 +3562,20 @@ quindi	291-18
 sei	291-19				
 legata	291-20				
 </transcription_unit>
-<transcription_unit begin="1023339" end="1023880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1023339&end=1023880" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+292+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1023339" end="1023880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1023339&end=1023880" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+292+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	292-0				
 </transcription_unit>
-<transcription_unit begin="1026315" end="1027714" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1026315&end=1027714" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+293+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1026315" end="1027714" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1026315&end=1027714" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+293+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 affettivamente	293-0				
 però	293-1				
 non	293-2				
 </transcription_unit>
-<transcription_unit begin="1028268" end="1029449" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1028268&end=1029449" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+294+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1028268" end="1029449" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1028268&end=1029449" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+294+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 non	294-0				
 mi	294-1				
 sembrava	294-2				
 </transcription_unit>
-<transcription_unit begin="1029641" end="1032204" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1029641&end=1032204" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+295+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1029641" end="1032204" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1029641&end=1032204" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+295+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 chissà	295-0				
 che	295-1				
 adesso	295-2				
@@ -3583,7 +3583,7 @@ effettivamente	295-3
 quando	295-4				
 torno	295-5				
 </transcription_unit>
-<transcription_unit begin="1032454" end="1037211" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1032454&end=1037211" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+296+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1032454" end="1037211" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1032454&end=1037211" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+296+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	296-0				
 la	296-1				
 considero	296-2				
@@ -3596,10 +3596,10 @@ mh	296-8
 dove	296-9				
 vivrei	296-10				
 </transcription_unit>
-<transcription_unit begin="1035175" end="1035605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1035175&end=1035605" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+297+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1035175" end="1035605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1035175&end=1035605" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+297+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	297-0				
 </transcription_unit>
-<transcription_unit begin="1036954" end="1039211" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1036954&end=1039211" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+298+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1036954" end="1039211" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1036954&end=1039211" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+298+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 x	298-0				
 x	298-1				
 non	298-2				
@@ -3611,7 +3611,7 @@ tanto	298-7
 ben	298-8				
 collegata	298-9				
 </transcription_unit>
-<transcription_unit begin="1039556" end="1042598" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1039556&end=1042598" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+299+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1039556" end="1042598" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1039556&end=1042598" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+299+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	299-0				
 lì	299-1				
 forse	299-2				
@@ -3625,11 +3625,11 @@ senso	299-9
 che	299-10				
 effettivamente	299-11				
 </transcription_unit>
-<transcription_unit begin="1042931" end="1044405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1042931&end=1044405" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+300+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1042931" end="1044405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1042931&end=1044405" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+300+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 già	300-0				
 da	300-1				
 </transcription_unit>
-<transcription_unit begin="1044621" end="1047560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1044621&end=1047560" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+301+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1044621" end="1047560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1044621&end=1047560" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+301+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 verso	301-0				
 piazza	301-1				
 d'	301-2				
@@ -3647,17 +3647,17 @@ che	301-11
 il	301-12				
 quattro	301-13				
 </transcription_unit>
-<transcription_unit begin="1047855" end="1049255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1047855&end=1049255" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+302+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1047855" end="1049255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1047855&end=1049255" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+302+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 effettivamente	302-0				
 il	302-1				
 quattro	302-2				
 è	302-3				
 comodo	302-4				
 </transcription_unit>
-<transcription_unit begin="1048713" end="1049100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1048713&end=1049100" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+303+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1048713" end="1049100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1048713&end=1049100" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+303+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	303-0				
 </transcription_unit>
-<transcription_unit begin="1049405" end="1054053" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1049405&end=1054053" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+304+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1049405" end="1054053" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1049405&end=1054053" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+304+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	304-0				
 già	304-1				
 devi	304-2				
@@ -3676,11 +3676,11 @@ verso	304-13
 corso	304-14				
 orbassano	304-15				
 </transcription_unit>
-<transcription_unit begin="1054540" end="1055256" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1054540&end=1055256" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+305+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1054540" end="1055256" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1054540&end=1055256" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+305+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 x	305-0				
 xx	305-1				
 </transcription_unit>
-<transcription_unit begin="1054786" end="1057933" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1054786&end=1057933" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+306+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1054786" end="1057933" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1054786&end=1057933" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+306+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 in	306-0				
 realtà	306-1				
 poi	306-2				
@@ -3692,7 +3692,7 @@ ci	306-7
 metto	306-8				
 un	306-9				
 </transcription_unit>
-<transcription_unit begin="1058155" end="1060956" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1058155&end=1060956" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+307+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1058155" end="1060956" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1058155&end=1060956" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+307+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mezz'	307-0				
 <g/>
 ora	307-1				
@@ -3708,31 +3708,31 @@ più	307-9
 o	307-10				
 meno	307-11				
 </transcription_unit>
-<transcription_unit begin="1059922" end="1060456" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1059922&end=1060456" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+308+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1059922" end="1060456" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1059922&end=1060456" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+308+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	308-0				
 </transcription_unit>
-<transcription_unit begin="1062141" end="1063400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1062141&end=1063400" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+309+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1062141" end="1063400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1062141&end=1063400" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+309+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 coi	309-0				
 mezzi	309-1				
 in	309-2				
 pullman	309-3				
 </transcription_unit>
-<transcription_unit begin="1063017" end="1063886" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1063017&end=1063886" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+310+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1063017" end="1063886" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1063017&end=1063886" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+310+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	310-0				
 coi	310-1				
 mezzi	310-2				
 </transcription_unit>
-<transcription_unit begin="1064280" end="1064716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1064280&end=1064716" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+311+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1064280" end="1064716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1064280&end=1064716" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+311+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	311-0				
 </transcription_unit>
-<transcription_unit begin="1064280" end="1065803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1064280&end=1065803" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+312+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1064280" end="1065803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1064280&end=1065803" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+312+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 nel	312-0				
 senso	312-1				
 che	312-2				
 alla	312-3				
 fine	312-4				
 </transcription_unit>
-<transcription_unit begin="1067006" end="1071656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1067006&end=1071656" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+313+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1067006" end="1071656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1067006&end=1071656" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+313+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 s~	313-0				
 probabilmente	313-1				
 avessi	313-2				
@@ -3754,13 +3754,13 @@ di	313-17
 più	313-18				
 eh	313-19				
 </transcription_unit>
-<transcription_unit begin="1071751" end="1072018" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1071751&end=1072018" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+314+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1071751" end="1072018" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1071751&end=1072018" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+314+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	314-0				
 </transcription_unit>
-<transcription_unit begin="1072095" end="1072533" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1072095&end=1072533" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+315+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1072095" end="1072533" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1072095&end=1072533" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+315+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	315-0				
 </transcription_unit>
-<transcription_unit begin="1072625" end="1075022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1072625&end=1075022" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+316+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1072625" end="1075022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1072625&end=1075022" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+316+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	316-0				
 invece	316-1				
 vivresti	316-2				
@@ -3768,7 +3768,7 @@ volentieri	316-3
 in	316-4				
 una	316-5				
 </transcription_unit>
-<transcription_unit begin="1075231" end="1078008" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1075231&end=1078008" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+317+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1075231" end="1078008" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1075231&end=1078008" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+317+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 in	317-0				
 un	317-1				
 quartiere	317-2				
@@ -3777,7 +3777,7 @@ riqualificato	317-4
 tipo	317-5				
 barriera	317-6				
 </transcription_unit>
-<transcription_unit begin="1078430" end="1085841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1078430&end=1085841" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+318+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1078430" end="1085841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1078430&end=1085841" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+318+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	318-0				
 sì	318-1				
 ti	318-2				
@@ -3802,7 +3802,7 @@ mh	318-20
 riqualificando	318-21				
 ma	318-22				
 </transcription_unit>
-<transcription_unit begin="1086411" end="1091044" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1086411&end=1091044" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+319+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1086411" end="1091044" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1086411&end=1091044" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+319+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 dove	319-0				
 tutto	319-1				
 sommato	319-2				
@@ -3816,7 +3816,7 @@ zone	319-9
 secondo	319-10				
 me	319-11				
 </transcription_unit>
-<transcription_unit begin="1091315" end="1093930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1091315&end=1093930" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+320+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1091315" end="1093930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1091315&end=1093930" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+320+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	320-0				
 io	320-1				
 non	320-2				
@@ -3827,7 +3827,7 @@ sto	320-6
 degrado	320-7				
 forse	320-8				
 </transcription_unit>
-<transcription_unit begin="1094210" end="1097595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1094210&end=1097595" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+321+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1094210" end="1097595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1094210&end=1097595" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+321+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 no	321-0				
 ma	321-1				
 infatti	321-2				
@@ -3843,11 +3843,11 @@ torino	321-11
 bene	321-12				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1097595" end="1098811" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1097595&end=1098811" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+322+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1097595" end="1098811" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1097595&end=1098811" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+322+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ssì	322-0				
 non	322-1				
 </transcription_unit>
-<transcription_unit begin="1098045" end="1100411" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1098045&end=1100411" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+323+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1098045" end="1100411" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1098045&end=1100411" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+323+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 de~	323-0				
 dei	323-1				
 fricchettoni	323-2				
@@ -3856,7 +3856,7 @@ i	323-4
 soldi	323-5				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1100126" end="1102608" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1100126&end=1102608" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+324+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1100126" end="1102608" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1100126&end=1102608" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+324+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	324-0				
 esatto	324-1				
 cioè	324-2				
@@ -3867,7 +3867,7 @@ zone	324-6
 effettivamente	324-7				
 che	324-8				
 </transcription_unit>
-<transcription_unit begin="1103031" end="1109690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1103031&end=1109690" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+325+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1103031" end="1109690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1103031&end=1109690" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+325+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 soprattutto	325-0				
 di	325-1				
 giorno	325-2				
@@ -3894,7 +3894,7 @@ non	325-22
 ci	325-23				
 andare	325-24				
 </transcription_unit>
-<transcription_unit begin="1109981" end="1116671" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1109981&end=1116671" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+326+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1109981" end="1116671" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1109981&end=1116671" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+326+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	326-0				
 che	326-1				
 bisogno	326-2				
@@ -3917,13 +3917,13 @@ con	326-18
 una	326-19				
 sua	326-20				
 </transcription_unit>
-<transcription_unit begin="1116025" end="1116620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1116025&end=1116620" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+327+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1116025" end="1116620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1116025&end=1116620" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+327+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	327-0				
 </transcription_unit>
-<transcription_unit begin="1117101" end="1118700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1117101&end=1118700" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+328+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1117101" end="1118700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1117101&end=1118700" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+328+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 identità	328-0				
 </transcription_unit>
-<transcription_unit begin="1119286" end="1121022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1119286&end=1121022" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+329+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1119286" end="1121022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1119286&end=1121022" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+329+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 che	329-0				
 è	329-1				
 giusto	329-2				
@@ -3931,7 +3931,7 @@ mantenere	329-3
 cioè	329-4				
 non	329-5				
 </transcription_unit>
-<transcription_unit begin="1121375" end="1123323" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1121375&end=1123323" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+330+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1121375" end="1123323" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1121375&end=1123323" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+330+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 dicono	330-0				
 che	330-1				
 è	330-2				
@@ -3939,14 +3939,14 @@ tranqullissima	330-3
 in	330-4				
 realtà	330-5				
 </transcription_unit>
-<transcription_unit begin="1123500" end="1123965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1123500&end=1123965" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+331+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1123500" end="1123965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1123500&end=1123965" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+331+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 di	331-0				
 sera	331-1				
 </transcription_unit>
-<transcription_unit begin="1124186" end="1124443" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1124186&end=1124443" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+332+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1124186" end="1124443" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1124186&end=1124443" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+332+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	332-0				
 </transcription_unit>
-<transcription_unit begin="1124647" end="1126616" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1124647&end=1126616" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+333+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1124647" end="1126616" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1124647&end=1126616" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+333+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	333-0				
 io	333-1				
 ho	333-2				
@@ -3957,11 +3957,11 @@ vivono	333-6
 lì	333-7				
 adesso	333-8				
 </transcription_unit>
-<transcription_unit begin="1126616" end="1127050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1126616&end=1127050" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+334+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1126616" end="1127050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1126616&end=1127050" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+334+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ah	334-0				
 ah	334-1				
 </transcription_unit>
-<transcription_unit begin="1127156" end="1130411" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1127156&end=1130411" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+335+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1127156" end="1130411" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1127156&end=1130411" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+335+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	335-0				
 niente	335-1				
 dice	335-2				
@@ -3973,7 +3973,7 @@ cane	335-7
 la	335-8				
 notte	335-9				
 </transcription_unit>
-<transcription_unit begin="1130457" end="1132653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1130457&end=1132653" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+336+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1130457" end="1132653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1130457&end=1132653" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+336+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	336-0				
 sì	336-1				
 sì	336-2				
@@ -3983,10 +3983,10 @@ infatti	336-5
 secondo	336-6				
 me	336-7				
 </transcription_unit>
-<transcription_unit begin="1131000" end="1131640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1131000&end=1131640" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+337+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1131000" end="1131640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1131000&end=1131640" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+337+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	337-0				
 </transcription_unit>
-<transcription_unit begin="1132798" end="1139686" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1132798&end=1139686" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+338+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1132798" end="1139686" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1132798&end=1139686" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+338+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 cioè	338-0				
 allora	338-1				
 di	338-2				
@@ -4017,12 +4017,12 @@ ti	338-25
 rendi	338-26				
 conto	338-27				
 </transcription_unit>
-<transcription_unit begin="1140175" end="1141788" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1140175&end=1141788" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+339+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1140175" end="1141788" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1140175&end=1141788" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+339+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 da	339-0				
 fuori	339-1				
 se	339-2				
 </transcription_unit>
-<transcription_unit begin="1142313" end="1144033" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1142313&end=1144033" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+340+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1142313" end="1144033" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1142313&end=1144033" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+340+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 come	340-0				
 è	340-1				
 considerata	340-2				
@@ -4030,10 +4030,10 @@ la	340-3
 zona	340-4				
 no	340-5				
 </transcription_unit>
-<transcription_unit begin="1144295" end="1144738" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1144295&end=1144738" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+341+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1144295" end="1144738" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1144295&end=1144738" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+341+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 credo	341-0				
 </transcription_unit>
-<transcription_unit begin="1144738" end="1148811" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1144738&end=1148811" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+342+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1144738" end="1148811" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1144738&end=1148811" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+342+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	342-0				
 no	342-1				
 certo	342-2				
@@ -4048,7 +4048,7 @@ mh	342-10
 sei	342-11				
 mesi	342-12				
 </transcription_unit>
-<transcription_unit begin="1149293" end="1155171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1149293&end=1155171" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+343+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1149293" end="1155171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1149293&end=1155171" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+343+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	343-0				
 boh	343-1				
 lì	343-2				
@@ -4063,7 +4063,7 @@ po'	343-10
 spiacevole	343-11				
 ma	343-12				
 </transcription_unit>
-<transcription_unit begin="1155376" end="1160544" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1155376&end=1160544" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+344+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1155376" end="1160544" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1155376&end=1160544" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+344+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 una	344-0				
 volta	344-1				
 poi	344-2				
@@ -4080,17 +4080,17 @@ tira	344-12
 dritto	344-13				
 non	344-14				
 </transcription_unit>
-<transcription_unit begin="1156460" end="1156943" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1156460&end=1156943" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+345+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1156460" end="1156943" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1156460&end=1156943" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+345+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	345-0				
 </transcription_unit>
-<transcription_unit begin="1160544" end="1162321" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1160544&end=1162321" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+346+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1160544" end="1162321" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1160544&end=1162321" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+346+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	346-0				
 ma	346-1				
 ti	346-2				
 dico	346-3				
 in	346-4				
 </transcription_unit>
-<transcription_unit begin="1162446" end="1166098" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1162446&end=1166098" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+347+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1162446" end="1166098" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1162446&end=1166098" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+347+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 poi	347-0				
 sai	347-1				
 credo	347-2				
@@ -4102,7 +4102,7 @@ vissuto	347-6
 fuori	347-7				
 eh	347-8				
 </transcription_unit>
-<transcription_unit begin="1166794" end="1169171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1166794&end=1169171" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+348+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1166794" end="1169171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1166794&end=1169171" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+348+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ti	348-0				
 fa	348-1				
 un	348-2				
@@ -4113,7 +4113,7 @@ percezione	348-6
 della	348-7				
 cioè	348-8				
 </transcription_unit>
-<transcription_unit begin="1169291" end="1174176" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1169291&end=1174176" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+349+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1169291" end="1174176" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1169291&end=1174176" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+349+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ho	349-0				
 amici	349-1				
 che	349-2				
@@ -4131,7 +4131,7 @@ me	349-13
 a	349-14				
 uscire	349-15				
 </transcription_unit>
-<transcription_unit begin="1174586" end="1176941" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1174586&end=1176941" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+350+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1174586" end="1176941" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1174586&end=1176941" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+350+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 la	350-0				
 sera	350-1				
 tornare	350-2				
@@ -4139,10 +4139,10 @@ la	350-3
 sera	350-4				
 tardi	350-5				
 </transcription_unit>
-<transcription_unit begin="1175661" end="1176789" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1175661&end=1176789" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+351+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1175661" end="1176789" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1175661&end=1176789" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+351+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 addirittura	351-0				
 </transcription_unit>
-<transcription_unit begin="1177705" end="1188771" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1177705&end=1188771" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+352+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1177705" end="1188771" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1177705&end=1188771" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+352+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	352-0				
 perché	352-1				
 probabilmente	352-2				
@@ -4182,13 +4182,13 @@ tutto	352-35
 può	352-36				
 cioè	352-37				
 </transcription_unit>
-<transcription_unit begin="1190040" end="1191311" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1190040&end=1191311" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+353+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1190040" end="1191311" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1190040&end=1191311" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+353+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 però	353-0				
 ti	353-1				
 dico	353-2				
 no	353-3				
 </transcription_unit>
-<transcription_unit begin="1191485" end="1194633" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1191485&end=1194633" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+354+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1191485" end="1194633" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1191485&end=1194633" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+354+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 qualche	354-0				
 anno	354-1				
 fa	354-2				
@@ -4202,16 +4202,16 @@ casa	354-9
 mia	354-10				
 eh	354-11				
 </transcription_unit>
-<transcription_unit begin="1194622" end="1195244" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1194622&end=1195244" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+355+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1194622" end="1195244" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1194622&end=1195244" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+355+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ah	355-0				
 minchia	355-1				
 </transcription_unit>
-<transcription_unit begin="1195095" end="1196706" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1195095&end=1196706" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+356+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1195095" end="1196706" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1195095&end=1196706" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+356+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ed	356-0				
 era	356-1				
 comunque	356-2				
 </transcription_unit>
-<transcription_unit begin="1197243" end="1199936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1197243&end=1199936" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+357+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1197243" end="1199936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1197243&end=1199936" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+357+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 una	357-0				
 una	357-1				
 zona	357-2				
@@ -4220,10 +4220,10 @@ quindi	357-4
 alla	357-5				
 fine	357-6				
 </transcription_unit>
-<transcription_unit begin="1200355" end="1200870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1200355&end=1200870" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+358+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1200355" end="1200870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1200355&end=1200870" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+358+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	358-0				
 </transcription_unit>
-<transcription_unit begin="1201311" end="1203713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1201311&end=1203713" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+359+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1201311" end="1203713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1201311&end=1203713" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+359+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 no	359-0				
 no	359-1				
 ci	359-2				
@@ -4233,7 +4233,7 @@ zone	359-5
 secondo	359-6				
 me	359-7				
 </transcription_unit>
-<transcription_unit begin="1204178" end="1207113" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1204178&end=1207113" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+360+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1204178" end="1207113" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1204178&end=1207113" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+360+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	360-0				
 tu	360-1				
 tipo	360-2				
@@ -4249,7 +4249,7 @@ l'	360-10
 hai	360-11				
 scelta	360-12				
 </transcription_unit>
-<transcription_unit begin="1207725" end="1218848" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1207725&end=1218848" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+361+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1207725" end="1218848" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1207725&end=1218848" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+361+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	361-0				
 in	361-1				
 realtà	361-2				
@@ -4293,20 +4293,20 @@ prima	361-37
 neanche	361-38				
 tante	361-39				
 </transcription_unit>
-<transcription_unit begin="1217833" end="1218444" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1217833&end=1218444" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+362+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1217833" end="1218444" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1217833&end=1218444" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+362+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	362-0				
 </transcription_unit>
-<transcription_unit begin="1219840" end="1221323" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1219840&end=1221323" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+363+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1219840" end="1221323" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1219840&end=1221323" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+363+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 e	363-0				
 diciamo	363-1				
 che	363-2				
 </transcription_unit>
-<transcription_unit begin="1221725" end="1222189" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1221725&end=1222189" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+364+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1221725" end="1222189" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1221725&end=1222189" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+364+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 l'	364-0				
 <g/>
 avevo	364-1				
 </transcription_unit>
-<transcription_unit begin="1222540" end="1227620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1222540&end=1227620" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+365+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1222540" end="1227620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1222540&end=1227620" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+365+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 considerata	365-0				
 più	365-1				
 che	365-2				
@@ -4326,7 +4326,7 @@ allo	365-15
 stesso	365-16				
 tempo	365-17				
 </transcription_unit>
-<transcription_unit begin="1227935" end="1237111" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1227935&end=1237111" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+366+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1227935" end="1237111" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1227935&end=1237111" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+366+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	366-0				
 mh	366-1				
 che	366-2				
@@ -4356,15 +4356,15 @@ questo	366-25
 è	366-26				
 capitata	366-27				
 </transcription_unit>
-<transcription_unit begin="1231426" end="1231935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1231426&end=1231935" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+367+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1231426" end="1231935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1231426&end=1231935" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+367+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	367-0				
 </transcription_unit>
-<transcription_unit begin="1237579" end="1238686" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1237579&end=1238686" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+368+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1237579" end="1238686" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1237579&end=1238686" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+368+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 direi	368-0				
 molto	368-1				
 bene	368-2				
 </transcription_unit>
-<transcription_unit begin="1239741" end="1243621" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1239741&end=1243621" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+369+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1239741" end="1243621" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1239741&end=1243621" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+369+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	369-0				
 poi	369-1				
 vabbè	369-2				
@@ -4376,7 +4376,7 @@ xx	369-7
 un	369-8				
 budget	369-9				
 </transcription_unit>
-<transcription_unit begin="1242013" end="1243775" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1242013&end=1243775" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+370+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1242013" end="1243775" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1242013&end=1243775" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+370+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tramite	370-0				
 agenzia	370-1				
 però	370-2				
@@ -4385,10 +4385,10 @@ l'	370-3
 hai	370-4				
 trovata	370-5				
 </transcription_unit>
-<transcription_unit begin="1243960" end="1244296" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1243960&end=1244296" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+371+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1243960" end="1244296" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1243960&end=1244296" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+371+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	371-0				
 </transcription_unit>
-<transcription_unit begin="1244581" end="1251063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1244581&end=1251063" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+372+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1244581" end="1251063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1244581&end=1251063" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+372+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	372-0				
 sì	372-1				
 ho	372-2				
@@ -4407,14 +4407,14 @@ poi	372-14
 ho	372-15				
 contattato	372-16				
 </transcription_unit>
-<transcription_unit begin="1249189" end="1249748" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1249189&end=1249748" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+373+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1249189" end="1249748" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1249189&end=1249748" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+373+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	373-0				
 </transcription_unit>
-<transcription_unit begin="1251398" end="1252090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1251398&end=1252090" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+374+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1251398" end="1252090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1251398&end=1252090" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+374+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 più	374-0				
 agenzie	374-1				
 </transcription_unit>
-<transcription_unit begin="1252331" end="1253833" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1252331&end=1253833" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+375+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1252331" end="1253833" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1252331&end=1253833" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+375+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mhmh	375-0				
 e	375-1				
 il	375-2				
@@ -4423,20 +4423,20 @@ proprietario	375-3
 un	375-5				
 privato	375-6				
 </transcription_unit>
-<transcription_unit begin="1254165" end="1254473" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1254165&end=1254473" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+376+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1254165" end="1254473" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1254165&end=1254473" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+376+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	376-0				
 </transcription_unit>
-<transcription_unit begin="1255089" end="1255933" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1255089&end=1255933" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+377+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1255089" end="1255933" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1255089&end=1255933" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+377+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 capito	377-0				
 </transcription_unit>
-<transcription_unit begin="1257680" end="1260344" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1257680&end=1260344" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+378+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1257680" end="1260344" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1257680&end=1260344" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+378+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 problemi	378-0				
 che	378-1				
 son	378-2				
 venuti	378-3				
 fuori	378-4				
 </transcription_unit>
-<transcription_unit begin="1261161" end="1263236" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1261161&end=1263236" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+379+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1261161" end="1263236" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1261161&end=1263236" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+379+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 no	379-0				
 ti	379-1				
 dico	379-2				
@@ -4444,10 +4444,10 @@ per	379-3
 adesso	379-4				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1264175" end="1265493" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1264175&end=1265493" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+380+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1264175" end="1265493" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1264175&end=1265493" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+380+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	380-0				
 </transcription_unit>
-<transcription_unit begin="1266133" end="1269413" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1266133&end=1269413" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+381+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1266133" end="1269413" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1266133&end=1269413" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+381+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 per	381-0				
 adesso	381-1				
 tutto	381-2				
@@ -4458,7 +4458,7 @@ sono	381-6
 le	381-7				
 solite	381-8				
 </transcription_unit>
-<transcription_unit begin="1269605" end="1274489" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1269605&end=1274489" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+382+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1269605" end="1274489" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1269605&end=1274489" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+382+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tipo	382-0				
 nuove	382-1				
 spese	382-2				
@@ -4468,7 +4468,7 @@ da	382-5
 pagare	382-6				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1274648" end="1277522" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1274648&end=1277522" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+384+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1274648" end="1277522" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1274648&end=1277522" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+384+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tassa	384-0				
 rifiuti	384-1				
 queste	384-2				
@@ -4476,7 +4476,7 @@ cose	384-3
 qui	384-4				
 xx	384-5				
 </transcription_unit>
-<transcription_unit begin="1276415" end="1277713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1276415&end=1277713" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+385+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1276415" end="1277713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1276415&end=1277713" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+385+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ah	385-0				
 perché	385-1				
 l'	385-2				
@@ -4484,13 +4484,13 @@ l'	385-2
 hai	385-3				
 comprata	385-4				
 </transcription_unit>
-<transcription_unit begin="1277713" end="1278877" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1277713&end=1278877" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+386+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1277713" end="1278877" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1277713&end=1278877" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+386+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	386-0				
 sì	386-1				
 ho	386-2				
 comprato	386-3				
 </transcription_unit>
-<transcription_unit begin="1278286" end="1280311" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1278286&end=1280311" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+387+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1278286" end="1280311" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1278286&end=1280311" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+387+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ah	387-0				
 aspetta	387-1				
 me	387-2				
@@ -4501,7 +4501,7 @@ perso	387-5
 sto	387-6				
 pezzo	387-7				
 </transcription_unit>
-<transcription_unit begin="1280289" end="1282205" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1280289&end=1282205" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+388+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1280289" end="1282205" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1280289&end=1282205" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+388+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	388-0				
 sì	388-1				
 l'	388-2				
@@ -4516,7 +4516,7 @@ l'	388-7
 ho	388-8				
 comprata	388-9				
 </transcription_unit>
-<transcription_unit begin="1280976" end="1282786" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1280976&end=1282786" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+389+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1280976" end="1282786" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1280976&end=1282786" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+389+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quindi	389-0				
 in	389-1				
 realtà	389-2				
@@ -4526,14 +4526,14 @@ starci	389-5
 un	389-6				
 pochino	389-7				
 </transcription_unit>
-<transcription_unit begin="1283025" end="1284900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1283025&end=1284900" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+390+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1283025" end="1284900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1283025&end=1284900" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+390+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ma	390-0				
 allora	390-1				
 eh	390-2				
 in	390-3				
 realtà	390-4				
 </transcription_unit>
-<transcription_unit begin="1285488" end="1290400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1285488&end=1290400" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+391+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1285488" end="1290400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1285488&end=1290400" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+391+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	391-0				
 il	391-1				
 mio	391-2				
@@ -4556,7 +4556,7 @@ l'	391-18
 <g/>
 altro	391-19				
 </transcription_unit>
-<transcription_unit begin="1290556" end="1294845" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1290556&end=1294845" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+392+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1290556" end="1294845" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1290556&end=1294845" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+392+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 relativamente	392-0				
 cari	392-1				
 considerando	392-2				
@@ -4571,10 +4571,10 @@ affitto	392-9
 costava	392-10				
 parecchio	392-11				
 </transcription_unit>
-<transcription_unit begin="1293822" end="1294200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1293822&end=1294200" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+393+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1293822" end="1294200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1293822&end=1294200" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+393+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 mh	393-0				
 </transcription_unit>
-<transcription_unit begin="1295265" end="1302518" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1295265&end=1302518" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+394+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1295265" end="1302518" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1295265&end=1302518" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+394+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 eh	394-0				
 e	394-1				
 quindi	394-2				
@@ -4605,11 +4605,11 @@ un	394-26
 mutuo	394-27				
 eh	394-28				
 </transcription_unit>
-<transcription_unit begin="1301378" end="1301901" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1301378&end=1301901" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+395+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1301378" end="1301901" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1301378&end=1301901" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+395+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 ah	395-0				
 beh	395-1				
 </transcription_unit>
-<transcription_unit begin="1302845" end="1305813" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1302845&end=1305813" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+396+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1302845" end="1305813" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1302845&end=1305813" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+396+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 certo	396-0				
 certo	396-1				
 eh	396-2				
@@ -4617,7 +4617,7 @@ no	396-3
 potendo	396-4				
 xxx	396-5				
 </transcription_unit>
-<transcription_unit begin="1304515" end="1314511" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1304515&end=1314511" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+397+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1304515" end="1314511" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1304515&end=1314511" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+397+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 certo	397-0				
 resta	397-1				
 una	397-2				
@@ -4644,14 +4644,14 @@ opzione	397-22
 per	397-23				
 adesso	397-24				
 </transcription_unit>
-<transcription_unit begin="1314140" end="1315673" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1314140&end=1315673" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+398+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1314140" end="1315673" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1314140&end=1315673" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+398+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 quindi	398-0				
 punti	398-1				
 ad	398-2				
 affittarla	398-3				
 poi	398-4				
 </transcription_unit>
-<transcription_unit begin="1316215" end="1318860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1316215&end=1318860" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+399+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1316215" end="1318860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1316215&end=1318860" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+399+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	399-0				
 eventualmente	399-1				
 magari	399-2				
@@ -4659,17 +4659,17 @@ la	399-3
 la	399-4				
 riaffitterò	399-5				
 </transcription_unit>
-<transcription_unit begin="1318906" end="1319207" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1318906&end=1319207" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+400+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1318906" end="1319207" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1318906&end=1319207" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+400+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 sì	400-0				
 </transcription_unit>
-<transcription_unit begin="1320720" end="1321600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1320720&end=1321600" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+401+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1320720" end="1321600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1320720&end=1321600" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+401+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 capito	401-0				
 </transcription_unit>
-<transcription_unit begin="1321840" end="1322628" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1321840&end=1322628" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+402+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1321840" end="1322628" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1321840&end=1322628" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+402+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 va	402-0				
 bene	402-1				
 </transcription_unit>
-<transcription_unit begin="1323273" end="1324098" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1323273&end=1324098" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+403+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
+<transcription_unit begin="1323273" end="1324098" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1323273&end=1324098" participant_code="TO082" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+403+%C2%B7+TO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 tha'	403-0				
 <g/>
 s	403-1				

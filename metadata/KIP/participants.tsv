@@ -1,187 +1,187 @@
-code	occupation	gender	conversations	school-region	age-range
-BO002	studenti	F	BOA3001	toscana	21-25
-BO003	studenti	F	BOA3001	emilia-romagna	21-25
-BO005	studenti	F	BOA1025	estero	21-25
-BO007	studenti	F	BOA3002	toscana	21-25
-BO008	studenti	M	BOA3002	puglia	21-25
-BO009	studenti	F	BOA3002	emilia-romagna	21-25
-BO010	studenti	F	BOA3002	emilia-romagna	21-25
-BO013	professioni-intellettuali	M	BOD1001	emilia-romagna	51-55
-BO014	studenti	F	BOD2001	emilia-romagna	21-25
-BO016	studenti	F	BOA3003	emilia-romagna	21-25
-BO017	studenti	F	BOA3003	emilia-romagna	21-25
-BO018	studenti	F	BOA3003	toscana	21-25
-BO019	studenti	F	BOA3003	lombardia	21-25
-BO020	studenti	F	BOA1001	campania	21-25
-BO021	studenti	F	BOA3004;BOA3006;BOD2005;BOA3007	campania	21-25
-BO026	professioni-intellettuali	F	BOA1001;BOA1002;BOA1003;BOA1004;BOA1005;BOA1006;BOA1007;BOA1008;BOA1009;BOA1010;BOA1011;BOA1012;BOA1013;BOA1014;BOA1015	basilicata	56-60
-BO027	studenti	F	BOA1004	marche	26-30
-BO028	studenti	F	BOA1002	molise	21-25
-BO029	studenti	F	BOA1002	sicilia	21-25
-BO030	studenti	F	BOA1002	sicilia	21-25
-BO031	studenti	F	BOA1002	sicilia	21-25
-BO032	studenti	F	BOA1002;BOA1003	emilia-romagna	21-25
-BO033	studenti	F	BOA1005	lazio	21-25
-BO034	studenti	F	BOA1006	veneto	21-25
-BO035	studenti	F	BOA1007	emilia-romagna	21-25
-BO036	studenti	M	BOA1008	calabria	26-30
-BO037	studenti	F	BOA1009	trentino-alto-adige	21-25
-BO038	studenti	F	BOA1010	campania	21-25
-BO039	studenti	F	BOA1010	marche	21-25
-BO040	studenti	F	BOA1011	basilicata	21-25
-BO041	studenti	F	BOA1011	puglia	26-30
-BO042	studenti	F	BOA1012	veneto	21-25
-BO043	studenti	F	BOA1013	abruzzo	21-25
-BO044	studenti	F	BOA1014	sicilia	26-30
-BO045	studenti	F	BOA1015	sardegna	26-30
-BO046	studenti	F	BOA3004	trentino-alto-adige	21-25
-BO047	studenti	M	BOA3004	puglia	21-25
-BO048	studenti	F	BOA3004;BOA3006;BOA3007	piemonte	21-25
-BO049	studenti	F	BOD2006;BOD2007;BOD2008;BOD2010;BOD2011	emilia-romagna	21-25
-BO051	studenti	M	BOD2006	emilia-romagna	26-30
-BO052	studenti	M	BOD2007	emilia-romagna	21-25
-BO053	studenti	M	BOD2008	emilia-romagna	21-25
-BO054	studenti	F	BOD2009	emilia-romagna	21-25
-BO056	studenti	M	BOD2009	emilia-romagna	21-25
-BO057	studenti	F	BOD2003	calabria	21-25
-BO070	studenti	F	BOD2003	N/A	N/A
-BO071	studenti	M	BOA3006;BOA3007	lombardia	21-25
-BO072	studenti	M	BOD2005;BOA3006;BOA3007	calabria	21-25
-BO073	studenti	F	BOD2005	basilicata	21-25
-BO074	studenti	M	BOD2010	emilia-romagna	21-25
-BO075	studenti	M	BOD2011	emilia-romagna	21-25
-BO082	professioni-intellettuali	M	BOA1016;BOA1017;BOA1018	emilia-romagna	41-45
-BO083	studenti	F	BOA1016	emilia-romagna	21-25
-BO084	studenti	F	BOA1017	veneto	21-25
-BO085	studenti	F	BOA1018	lombardia	21-25
-BO086	studenti	F	BOA3015	estero	21-25
-BO087	professioni-intellettuali	M	BOC1001;BOC1002;BOC1003;BOC1004	emilia-romagna	41-45
-BO088	studenti	F	BOC1001	emilia-romagna	21-25
-BO089	studenti	F	BOC1002	marche	21-25
-BO090	studenti	M	BOC1003	sicilia	21-25
-BO091	studenti	M	BOC1004	emilia-romagna	21-25
-BO092	professioni-intellettuali	M	BOC1006;BOD1003	emilia-romagna	61-65
-BO093	professioni-intellettuali	F	BOD1004	emilia-romagna	41-45
-BO094	professioni-intellettuali	F	BOD1005	toscana	66-70
-BO095	studenti	F	BOA3010;BOA3011;BOA3012;BOA3013	sicilia	21-25
-BO096	studenti	F	BOA3010	sicilia	21-25
-BO097	studenti	F	BOA3011;BOA3012;BOA3013	lombardia	21-25
-BO098	studenti	M	BOD2013	emilia-romagna	21-25
-BO099	professioni-intellettuali	F	BOD1006	emilia-romagna	66-70
-BO100	professioni-intellettuali	M	BOD1007	piemonte	31-35
-BO102	professioni-intellettuali	M	BOD1009	estero	31-35
-BO103	professioni-intellettuali	M	BOD1010	lazio	51-55
-BO104	professioni-intellettuali	F	BOC1005;BOC1007	emilia-romagna	36-40
-BO105	studenti	F	BOC1005	emilia-romagna	21-25
-BO112	professioni-intellettuali	F	BOD1011	emilia-romagna	51-55
-BO113	studenti	M	BOD2014	emilia-romagna	21-25
-BO114	studenti	F	BOD2015	veneto	21-25
-BO115	studenti	M	BOA3015;BOD2013;BOD2014;BOD2015	emilia-romagna	21-25
-BO117	professioni-intellettuali	F	BOC1008;BOC1009;BOA1025	lombardia	36-40
-BO118	studenti	F	BOD2018	marche	21-25
-BO119	studenti	F	BOD2016;BOD2017;BOD2019	umbria	21-25
-BO120	studenti	M	BOD2016	puglia	26-30
-BO121	studenti	M	BOD2017	abruzzo	21-25
-BO122	studenti	M	BOD2019	umbria	21-25
-BO139	studenti	M	BOA3016;BOA3017;BOA3018	emilia-romagna	21-25
-BO140	studenti	F	BOD2018	marche	26-30
-BO141	studenti	F	BOC1008	emilia-romagna	21-25
-BO142	studenti	F	BOC1009	toscana	21-25
-BO143	studenti	F	BOC1006	N/A	N/A
-BO144	studenti	F	BOC1007	emilia-romagna	21-25
-BO145	studenti	F	BOA3017;BOA3018	emilia-romagna	21-25
-BO146	studenti	M	BOA3017	marche	21-25
-BO147	studenti	M	BOA3017	marche	21-25
-BO148	studenti	F	BOA3016	lombardia	21-25
-BO149	studenti	M	BOA3019	emilia-romagna	21-25
-BO150	studenti	M	BOA3019	emilia-romagna	21-25
-BO151	studenti	M	BOA3019	emilia-romagna	21-25
-BO152	studenti	F	BOA3019;BOA3020	emilia-romagna	21-25
-BO153	studenti	F	BOA3020	emilia-romagna	21-25
-BO154	studenti	M	BOA3020	veneto	21-25
-BO155	studenti	F	BOA3021	emilia-romagna	21-25
-BO156	studenti	M	BOA3021	emilia-romagna	21-25
-BO157	studenti	M	BOA3021	emilia-romagna	21-25
-BO158	studenti	M	BOA3021	emilia-romagna	21-25
-T0032	studenti	M	TOA3005	piemonte	21-25
-TO002	professioni-intellettuali	M	TOC1001	toscana	46-50
-TO003	studenti	M	TOC1001	piemonte	21-25
-TO004	professioni-intellettuali	M	TOD1002	N/A	N/A
-TO006	professioni-intellettuali	M	TOC1002;TOC1003	piemonte	56-60
-TO007	studenti	M	TOC1002	piemonte	21-25
-TO008	studenti	M	TOC1003	piemonte	31-35
-TO017	professioni-intellettuali	M	TOD1005;TOD1005bis	piemonte	31-35
-TO018	professioni-intellettuali	M	TOC1004	piemonte	61-65
-TO019	studenti	F	TOC1004	sicilia	21-25
-TO020	professioni-intellettuali	F	TOC1004	piemonte	41-45
-TO021	studenti	F	TOC1005	piemonte	21-25
-TO022	studenti	F	TOC1006	campania	21-25
-TO023	studenti	M	TOC1007	piemonte	21-25
-TO024	professioni-intellettuali	F	TOC1005;TOC1006;TOC1007	piemonte	56-60
-TO026	professioni-intellettuali	M	TOA1001;TOA1002	piemonte	41-45
-TO027	studenti	M	TOA1001	piemonte	21-25
-TO028	studenti	F	TOA1002	piemonte	21-25
-TO029	studenti	F	TOA3001;TOA3002;TOA3003	piemonte	21-25
-TO030	studenti	F	TOA3005;TOA3006	liguria	21-25
-TO031	studenti	M	TOA3004	piemonte	21-25
-TO033	studenti	F	TOA3001	piemonte	21-25
-TO034	studenti	F	TOA3001	puglia	26-30
-TO035	studenti	M	TOA3002	piemonte	21-25
-TO036	studenti	F	TOA3003	lombardia	21-25
-TO037	studenti	F	TOA3003	piemonte	21-25
-TO038	studenti	M	TOA3004	piemonte	21-25
-TO039	studenti	M	TOA3004	piemonte	21-25
-TO040	studenti	F	TOA3004	piemonte	21-25
-TO041	studenti	F	TOD2005	piemonte	21-25
-TO042	studenti	M	TOD2006	piemonte	21-25
-TO043	studenti	F	TOD2007	piemonte	21-25
-TO044	studenti	F	TOD2008	piemonte	21-25
-TO045	studenti	F	TOD2009	piemonte	21-25
-TO046	studenti	M	TOD2010	piemonte	21-25
-TO047	studenti	F	TOD2011	piemonte	21-25
-TO048	studenti	F	TOA3007;TOA3008;TOA3009	sicilia	21-25
-TO050	studenti	M	TOA3007;TOA3008	campania	21-25
-TO051	studenti	F	TOA3008	calabria	26-30
-TO052	studenti	M	TOA3008;TOA3009	sicilia	26-30
-TO053	studenti	F	TOA3009	sicilia	21-25
-TO054	studenti	F	TOA3006	N/A	N/A
-TO055	studenti	F	TOD2005;TOD2007;TOD2008;TOD2009;TOD2010;TOD2011	piemonte	21-25
-TO056	studenti	F	TOD2012	piemonte	31-35
-TO057	studenti	F	TOD2013	calabria	26-30
-TO058	studenti	F	TOD2013	lombardia	21-25
-TO059	studenti	F	TOD2014	umbria	21-25
-TO060	studenti	F	TOD2014	marche	21-25
-TO061	studenti	F	TOA1003	valle-d-aosta	21-25
-TO062	professioni-intellettuali	F	TOD1008	valle-d-aosta	51-55
-TO065	professioni-intellettuali	M	TOA1003	piemonte	51-55
-TO068	professioni-intellettuali	F	TOD1014	sicilia	36-40
-TO069	professioni-intellettuali	M	TOD1015	calabria	46-50
-TO070	professioni-intellettuali	F	TOD1016	piemonte	46-50
-TO071	studenti	M	TOD2012;TOD2013;TOD2014;TOD2015;TOD2016;TOA1003	abruzzo	31-35
-TO072	studenti	F	TOA1004	piemonte	21-25
-TO073	studenti	F	TOD2015;TOA1004;TOD2015	piemonte	21-25
-TO074	professioni-intellettuali	M	TOA1004;TOA1006	piemonte	41-45
-TO075	professioni-intellettuali	M	TOA1005	friuli-venezia-giulia	41-45
-TO076	studenti	F	TOA1005	liguria	21-25
-TO077	professioni-intellettuali	M	TOD1017	piemonte	61-65
-TO078	studenti	F	TOA1006	piemonte	21-25
-TO079	studenti	M	TOA1006	piemonte	21-25
-TO080	studenti	F	TOD2016	lombardia	21-25
-TO081	studenti	F	TOD2002	piemonte	21-25
-TO082	studenti	F	TOD2001	piemonte	21-25
-TO083	studenti	F	TOD2003	piemonte	21-25
-TO084	studenti	F	TOD2004	piemonte	21-25
-TO085	studenti	F	TOA3010;TOA3011;TOA3012;TOA3013;TOA3014	lombardia	21-25
-TO086	studenti	F	TOA3010;TOA3011	piemonte	21-25
-TO087	studenti	F	TOA3011	piemonte	21-25
-TO088	studenti	F	TOA3011	piemonte	21-25
-TO089	studenti	F	TOA3012	piemonte	21-25
-TO090	studenti	F	TOA3012	piemonte	21-25
-TO091	studenti	F	TOA3014;TOA3012	umbria	21-25
-TO092	studenti	F	TOA3013	lombardia	21-25
-TO093	studenti	M	TOA3013	puglia	21-25
-TO094	studenti	F	TOA3013	lombardia	21-25
-TO095	studenti	F	TOA3014	umbria	21-25
-TO999	professioni-intellettuali	M	TOD2001;TOD2002;TOD2003;TOD2004;TOD2006;BOD2001;BOA1025;BOD1001	piemonte	26-30
-TO049	N/A	N/A	TOA3007	N/A	N/A
-??	N/A	N/A	BOA1002;BOA1004;BOA1016;BOA3001;BOA3002;BOA3004;BOA3006;BOA3010;BOA3016;BOA3019;BOC1002;BOC1003;BOC1004;BOC1005;BOC1007;BOC1009;BOD1001;BOD1003;BOD1004;BOD1005;BOD1006;BOD1010;BOD1011;BOD2005;BOD2006;BOD2014;TOA1001;TOA1002;TOA1003;TOA1004;TOA1005;TOA3001;TOA3004;TOA3012;TOA3014;TOC1001;TOC1002;TOC1003;TOC1004;TOC1007;TOD1002;TOD1005;TOD1005bis;TOD1008;TOD1014;TOD1015;TOD1016;TOD2002;TOD2010;TOD2013;TOD2014;TOD2015	N/A	N/A
+code	occupation	gender	conversations	school-region	age-range	study-level
+BO002	studenti	F	BOA3001	toscana	21-25	laurea-in-corso
+BO003	studenti	F	BOA3001	emilia-romagna	21-25	laurea-in-corso
+BO005	studenti	F	BOA1025	estero	21-25	laurea-in-corso
+BO007	studenti	F	BOA3002	toscana	21-25	laurea-in-corso
+BO008	studenti	M	BOA3002	puglia	21-25	laurea-in-corso
+BO009	studenti	F	BOA3002	emilia-romagna	21-25	laurea-in-corso
+BO010	studenti	F	BOA3002	emilia-romagna	21-25	laurea-in-corso
+BO013	professioni-intellettuali	M	BOD1001	emilia-romagna	51-55	dottorato-di-ricerca
+BO014	studenti	F	BOD2001	emilia-romagna	21-25	laurea-in-corso
+BO016	studenti	F	BOA3003	emilia-romagna	21-25	laurea-in-corso
+BO017	studenti	F	BOA3003	emilia-romagna	21-25	laurea-in-corso
+BO018	studenti	F	BOA3003	toscana	21-25	laurea-in-corso
+BO019	studenti	F	BOA3003	lombardia	21-25	laurea-in-corso
+BO020	studenti	F	BOA1001	campania	21-25	laurea-in-corso
+BO021	studenti	F	BOA3004;BOA3006;BOD2005;BOA3007	campania	21-25	laurea-in-corso
+BO026	professioni-intellettuali	F	BOA1001;BOA1002;BOA1003;BOA1004;BOA1005;BOA1006;BOA1007;BOA1008;BOA1009;BOA1010;BOA1011;BOA1012;BOA1013;BOA1014;BOA1015	basilicata	56-60	dottorato-di-ricerca
+BO027	studenti	F	BOA1004	marche	26-30	laurea-in-corso
+BO028	studenti	F	BOA1002	molise	21-25	laurea-in-corso
+BO029	studenti	F	BOA1002	sicilia	21-25	laurea-in-corso
+BO030	studenti	F	BOA1002	sicilia	21-25	laurea-in-corso
+BO031	studenti	F	BOA1002	sicilia	21-25	laurea-in-corso
+BO032	studenti	F	BOA1002;BOA1003	emilia-romagna	21-25	laurea-in-corso
+BO033	studenti	F	BOA1005	lazio	21-25	laurea-in-corso
+BO034	studenti	F	BOA1006	veneto	21-25	laurea-in-corso
+BO035	studenti	F	BOA1007	emilia-romagna	21-25	laurea-in-corso
+BO036	studenti	M	BOA1008	calabria	26-30	laurea-in-corso
+BO037	studenti	F	BOA1009	trentino-alto-adige	21-25	laurea-in-corso
+BO038	studenti	F	BOA1010	campania	21-25	laurea-in-corso
+BO039	studenti	F	BOA1010	marche	21-25	laurea-in-corso
+BO040	studenti	F	BOA1011	basilicata	21-25	laurea-in-corso
+BO041	studenti	F	BOA1011	puglia	26-30	laurea-in-corso
+BO042	studenti	F	BOA1012	veneto	21-25	laurea-in-corso
+BO043	studenti	F	BOA1013	abruzzo	21-25	laurea-in-corso
+BO044	studenti	F	BOA1014	sicilia	26-30	laurea-in-corso
+BO045	studenti	F	BOA1015	sardegna	26-30	laurea-in-corso
+BO046	studenti	F	BOA3004	trentino-alto-adige	21-25	laurea-in-corso
+BO047	studenti	M	BOA3004	puglia	21-25	laurea-in-corso
+BO048	studenti	F	BOA3004;BOA3006;BOA3007	piemonte	21-25	laurea-in-corso
+BO049	studenti	F	BOD2006;BOD2007;BOD2008;BOD2010;BOD2011	emilia-romagna	21-25	laurea-in-corso
+BO051	studenti	M	BOD2006	emilia-romagna	26-30	laurea-in-corso
+BO052	studenti	M	BOD2007	emilia-romagna	21-25	laurea-in-corso
+BO053	studenti	M	BOD2008	emilia-romagna	21-25	laurea-in-corso
+BO054	studenti	F	BOD2009	emilia-romagna	21-25	laurea-in-corso
+BO056	studenti	M	BOD2009	emilia-romagna	21-25	laurea-in-corso
+BO057	studenti	F	BOD2003	calabria	21-25	laurea-in-corso
+BO070	studenti	F	BOD2003	N/A	N/A	laurea-in-corso
+BO071	studenti	M	BOA3006;BOA3007	lombardia	21-25	laurea-in-corso
+BO072	studenti	M	BOD2005;BOA3006;BOA3007	calabria	21-25	laurea-in-corso
+BO073	studenti	F	BOD2005	basilicata	21-25	laurea-in-corso
+BO074	studenti	M	BOD2010	emilia-romagna	21-25	laurea-in-corso
+BO075	studenti	M	BOD2011	emilia-romagna	21-25	laurea-in-corso
+BO082	professioni-intellettuali	M	BOA1016;BOA1017;BOA1018	emilia-romagna	41-45	dottorato-di-ricerca
+BO083	studenti	F	BOA1016	emilia-romagna	21-25	laurea-in-corso
+BO084	studenti	F	BOA1017	veneto	21-25	laurea-in-corso
+BO085	studenti	F	BOA1018	lombardia	21-25	laurea-in-corso
+BO086	studenti	F	BOA3015	estero	21-25	laurea-in-corso
+BO087	professioni-intellettuali	M	BOC1001;BOC1002;BOC1003;BOC1004	emilia-romagna	41-45	dottorato-di-ricerca
+BO088	studenti	F	BOC1001	emilia-romagna	21-25	laurea-in-corso
+BO089	studenti	F	BOC1002	marche	21-25	laurea-in-corso
+BO090	studenti	M	BOC1003	sicilia	21-25	laurea-in-corso
+BO091	studenti	M	BOC1004	emilia-romagna	21-25	laurea-in-corso
+BO092	professioni-intellettuali	M	BOC1006;BOD1003	emilia-romagna	61-65	dottorato-di-ricerca
+BO093	professioni-intellettuali	F	BOD1004	emilia-romagna	41-45	dottorato-di-ricerca
+BO094	professioni-intellettuali	F	BOD1005	toscana	66-70	dottorato-di-ricerca
+BO095	studenti	F	BOA3010;BOA3011;BOA3012;BOA3013	sicilia	21-25	laurea-in-corso
+BO096	studenti	F	BOA3010	sicilia	21-25	laurea-in-corso
+BO097	studenti	F	BOA3011;BOA3012;BOA3013	lombardia	21-25	laurea-in-corso
+BO098	studenti	M	BOD2013	emilia-romagna	21-25	laurea-in-corso
+BO099	professioni-intellettuali	F	BOD1006	emilia-romagna	66-70	dottorato-di-ricerca
+BO100	professioni-intellettuali	M	BOD1007	piemonte	31-35	dottorato-di-ricerca
+BO102	professioni-intellettuali	M	BOD1009	estero	31-35	dottorato-di-ricerca
+BO103	professioni-intellettuali	M	BOD1010	lazio	51-55	dottorato-di-ricerca
+BO104	professioni-intellettuali	F	BOC1005;BOC1007	emilia-romagna	36-40	dottorato-di-ricerca
+BO105	studenti	F	BOC1005	emilia-romagna	21-25	laurea-in-corso
+BO112	professioni-intellettuali	F	BOD1011	emilia-romagna	51-55	dottorato-di-ricerca
+BO113	studenti	M	BOD2014	emilia-romagna	21-25	laurea-in-corso
+BO114	studenti	F	BOD2015	veneto	21-25	laurea-in-corso
+BO115	studenti	M	BOA3015;BOD2013;BOD2014;BOD2015	emilia-romagna	21-25	laurea-in-corso
+BO117	professioni-intellettuali	F	BOC1008;BOC1009;BOA1025	lombardia	36-40	dottorato-di-ricerca
+BO118	studenti	F	BOD2018	marche	21-25	laurea-in-corso
+BO119	studenti	F	BOD2016;BOD2017;BOD2019	umbria	21-25	laurea-in-corso
+BO120	studenti	M	BOD2016	puglia	26-30	laurea-in-corso
+BO121	studenti	M	BOD2017	abruzzo	21-25	laurea-in-corso
+BO122	studenti	M	BOD2019	umbria	21-25	laurea-in-corso
+BO139	studenti	M	BOA3016;BOA3017;BOA3018	emilia-romagna	21-25	laurea-in-corso
+BO140	studenti	F	BOD2018	marche	26-30	laurea-in-corso
+BO141	studenti	F	BOC1008	emilia-romagna	21-25	laurea-in-corso
+BO142	studenti	F	BOC1009	toscana	21-25	laurea-in-corso
+BO143	studenti	F	BOC1006	N/A	N/A	laurea-in-corso
+BO144	studenti	F	BOC1007	emilia-romagna	21-25	laurea-in-corso
+BO145	studenti	F	BOA3017;BOA3018	emilia-romagna	21-25	laurea-in-corso
+BO146	studenti	M	BOA3017	marche	21-25	laurea-in-corso
+BO147	studenti	M	BOA3017	marche	21-25	laurea-in-corso
+BO148	studenti	F	BOA3016	lombardia	21-25	laurea-in-corso
+BO149	studenti	M	BOA3019	emilia-romagna	21-25	laurea-in-corso
+BO150	studenti	M	BOA3019	emilia-romagna	21-25	laurea-in-corso
+BO151	studenti	M	BOA3019	emilia-romagna	21-25	laurea-in-corso
+BO152	studenti	F	BOA3019;BOA3020	emilia-romagna	21-25	laurea-in-corso
+BO153	studenti	F	BOA3020	emilia-romagna	21-25	laurea-in-corso
+BO154	studenti	M	BOA3020	veneto	21-25	laurea-in-corso
+BO155	studenti	F	BOA3021	emilia-romagna	21-25	laurea-in-corso
+BO156	studenti	M	BOA3021	emilia-romagna	21-25	laurea-in-corso
+BO157	studenti	M	BOA3021	emilia-romagna	21-25	laurea-in-corso
+BO158	studenti	M	BOA3021	emilia-romagna	21-25	laurea-in-corso
+T0032	studenti	M	TOA3005	piemonte	21-25	laurea-in-corso
+TO002	professioni-intellettuali	M	TOC1001	toscana	46-50	dottorato-di-ricerca
+TO003	studenti	M	TOC1001	piemonte	21-25	laurea-in-corso
+TO004	professioni-intellettuali	M	TOD1002	N/A	N/A	dottorato-di-ricerca
+TO006	professioni-intellettuali	M	TOC1002;TOC1003	piemonte	56-60	dottorato-di-ricerca
+TO007	studenti	M	TOC1002	piemonte	21-25	laurea-in-corso
+TO008	studenti	M	TOC1003	piemonte	31-35	laurea-in-corso
+TO017	professioni-intellettuali	M	TOD1005;TOD1005bis	piemonte	31-35	dottorato-di-ricerca
+TO018	professioni-intellettuali	M	TOC1004	piemonte	61-65	dottorato-di-ricerca
+TO019	studenti	F	TOC1004	sicilia	21-25	laurea-in-corso
+TO020	professioni-intellettuali	F	TOC1004	piemonte	41-45	dottorato-di-ricerca
+TO021	studenti	F	TOC1005	piemonte	21-25	laurea-in-corso
+TO022	studenti	F	TOC1006	campania	21-25	laurea-in-corso
+TO023	studenti	M	TOC1007	piemonte	21-25	laurea-in-corso
+TO024	professioni-intellettuali	F	TOC1005;TOC1006;TOC1007	piemonte	56-60	dottorato-di-ricerca
+TO026	professioni-intellettuali	M	TOA1001;TOA1002	piemonte	41-45	dottorato-di-ricerca
+TO027	studenti	M	TOA1001	piemonte	21-25	laurea-in-corso
+TO028	studenti	F	TOA1002	piemonte	21-25	laurea-in-corso
+TO029	studenti	F	TOA3001;TOA3002;TOA3003	piemonte	21-25	laurea-in-corso
+TO030	studenti	F	TOA3005;TOA3006	liguria	21-25	laurea-in-corso
+TO031	studenti	M	TOA3004	piemonte	21-25	laurea-in-corso
+TO033	studenti	F	TOA3001	piemonte	21-25	laurea-in-corso
+TO034	studenti	F	TOA3001	puglia	26-30	laurea-in-corso
+TO035	studenti	M	TOA3002	piemonte	21-25	laurea-in-corso
+TO036	studenti	F	TOA3003	lombardia	21-25	laurea-in-corso
+TO037	studenti	F	TOA3003	piemonte	21-25	laurea-in-corso
+TO038	studenti	M	TOA3004	piemonte	21-25	laurea-in-corso
+TO039	studenti	M	TOA3004	piemonte	21-25	laurea-in-corso
+TO040	studenti	F	TOA3004	piemonte	21-25	laurea-in-corso
+TO041	studenti	F	TOD2005	piemonte	21-25	laurea-in-corso
+TO042	studenti	M	TOD2006	piemonte	21-25	laurea-in-corso
+TO043	studenti	F	TOD2007	piemonte	21-25	laurea-in-corso
+TO044	studenti	F	TOD2008	piemonte	21-25	laurea-in-corso
+TO045	studenti	F	TOD2009	piemonte	21-25	laurea-in-corso
+TO046	studenti	M	TOD2010	piemonte	21-25	laurea-in-corso
+TO047	studenti	F	TOD2011	piemonte	21-25	laurea-in-corso
+TO048	studenti	F	TOA3007;TOA3008;TOA3009	sicilia	21-25	laurea-in-corso
+TO050	studenti	M	TOA3007;TOA3008	campania	21-25	laurea-in-corso
+TO051	studenti	F	TOA3008	calabria	26-30	laurea-in-corso
+TO052	studenti	M	TOA3008;TOA3009	sicilia	26-30	laurea-in-corso
+TO053	studenti	F	TOA3009	sicilia	21-25	laurea-in-corso
+TO054	studenti	F	TOA3006	N/A	N/A	laurea-in-corso
+TO055	studenti	F	TOD2005;TOD2007;TOD2008;TOD2009;TOD2010;TOD2011	piemonte	21-25	laurea-in-corso
+TO056	studenti	F	TOD2012	piemonte	31-35	laurea-in-corso
+TO057	studenti	F	TOD2013	calabria	26-30	laurea-in-corso
+TO058	studenti	F	TOD2013	lombardia	21-25	laurea-in-corso
+TO059	studenti	F	TOD2014	umbria	21-25	laurea-in-corso
+TO060	studenti	F	TOD2014	marche	21-25	laurea-in-corso
+TO061	studenti	F	TOA1003	valle-d-aosta	21-25	laurea-in-corso
+TO062	professioni-intellettuali	F	TOD1008	valle-d-aosta	51-55	dottorato-di-ricerca
+TO065	professioni-intellettuali	M	TOA1003	piemonte	51-55	dottorato-di-ricerca
+TO068	professioni-intellettuali	F	TOD1014	sicilia	36-40	dottorato-di-ricerca
+TO069	professioni-intellettuali	M	TOD1015	calabria	46-50	dottorato-di-ricerca
+TO070	professioni-intellettuali	F	TOD1016	piemonte	46-50	dottorato-di-ricerca
+TO071	studenti	M	TOD2012;TOD2013;TOD2014;TOD2015;TOD2016;TOA1003	abruzzo	31-35	laurea-in-corso
+TO072	studenti	F	TOA1004	piemonte	21-25	laurea-in-corso
+TO073	studenti	F	TOD2015;TOA1004;TOD2015	piemonte	21-25	laurea-in-corso
+TO074	professioni-intellettuali	M	TOA1004;TOA1006	piemonte	41-45	dottorato-di-ricerca
+TO075	professioni-intellettuali	M	TOA1005	friuli-venezia-giulia	41-45	dottorato-di-ricerca
+TO076	studenti	F	TOA1005	liguria	21-25	laurea-in-corso
+TO077	professioni-intellettuali	M	TOD1017	piemonte	61-65	dottorato-di-ricerca
+TO078	studenti	F	TOA1006	piemonte	21-25	laurea-in-corso
+TO079	studenti	M	TOA1006	piemonte	21-25	laurea-in-corso
+TO080	studenti	F	TOD2016	lombardia	21-25	laurea-in-corso
+TO081	studenti	F	TOD2002	piemonte	21-25	laurea-in-corso
+TO082	studenti	F	TOD2001	piemonte	21-25	laurea-in-corso
+TO083	studenti	F	TOD2003	piemonte	21-25	laurea-in-corso
+TO084	studenti	F	TOD2004	piemonte	21-25	laurea-in-corso
+TO085	studenti	F	TOA3010;TOA3011;TOA3012;TOA3013;TOA3014	lombardia	21-25	laurea-in-corso
+TO086	studenti	F	TOA3010;TOA3011	piemonte	21-25	laurea-in-corso
+TO087	studenti	F	TOA3011	piemonte	21-25	laurea-in-corso
+TO088	studenti	F	TOA3011	piemonte	21-25	laurea-in-corso
+TO089	studenti	F	TOA3012	piemonte	21-25	laurea-in-corso
+TO090	studenti	F	TOA3012	piemonte	21-25	laurea-in-corso
+TO091	studenti	F	TOA3014;TOA3012	umbria	21-25	laurea-in-corso
+TO092	studenti	F	TOA3013	lombardia	21-25	laurea-in-corso
+TO093	studenti	M	TOA3013	puglia	21-25	laurea-in-corso
+TO094	studenti	F	TOA3013	lombardia	21-25	laurea-in-corso
+TO095	studenti	F	TOA3014	umbria	21-25	laurea-in-corso
+TO999	professioni-intellettuali	M	TOD2001;TOD2002;TOD2003;TOD2004;TOD2006;BOD2001;BOA1025;BOD1001	piemonte	26-30	dottorato-di-ricerca
+TO049	N/A	N/A	TOA3007	N/A	N/A	N/A
+??	N/A	N/A	BOA1002;BOA1004;BOA1016;BOA3001;BOA3002;BOA3004;BOA3006;BOA3010;BOA3016;BOA3019;BOC1002;BOC1003;BOC1004;BOC1005;BOC1007;BOC1009;BOD1001;BOD1003;BOD1004;BOD1005;BOD1006;BOD1010;BOD1011;BOD2005;BOD2006;BOD2014;TOA1001;TOA1002;TOA1003;TOA1004;TOA1005;TOA3001;TOA3004;TOA3012;TOA3014;TOC1001;TOC1002;TOC1003;TOC1004;TOC1007;TOD1002;TOD1005;TOD1005bis;TOD1008;TOD1014;TOD1015;TOD1016;TOD2002;TOD2010;TOD2013;TOD2014;TOD2015	N/A	N/A	N/A

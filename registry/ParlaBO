@@ -12,6 +12,9 @@ ATTRIBUTE word
 ATTRIBUTE token_id {
     LABEL "Token ID"
 }
+ATTRIBUTE span {
+    LABEL "Trascrizione (span)"
+}
 ATTRIBUTE lemma {
     LABEL "Lemma"
 }

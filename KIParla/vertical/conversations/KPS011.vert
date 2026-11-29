@@ -1,7056 +1,7056 @@
 <conversation code="KPS011" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPS011.html" type="conversazione-libera" duration="00:36:14" duration_range="30-60 min" participants_number="4" participants="PKP039,PKP040,PKP041,PKP048" year="2020" linguistic_annotation="no">
 <transcription_unit begin="850" end="2930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=850&end=2930" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+0+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-madonna	0-0		
-sto	0-1		
-diventa~	0-2		
-sto	0-3		
-diventando	0-4		
-una	0-5		
-lagna	0-6		
+madonna	0-0	madonna		
+sto	0-1	sto		
+diventa~	0-2	diventa~		
+sto	0-3	sto		
+diventando	0-4	diventando		
+una	0-5	una		
+lagna	0-6	lagna		
 </transcription_unit>
 <transcription_unit begin="3360" end="3970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=3360&end=3970" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	1-0		
-no	1-1		
-è	1-2		
+no	1-0	no		
+no	1-1	no		
+è	1-2	è		
 </transcription_unit>
 <transcription_unit begin="4270" end="4713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=4270&end=4713" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+2+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	2-0		
-così	2-1		
+è	2-0	è		
+così	2-1	co[sì]		
 </transcription_unit>
 <transcription_unit begin="4464" end="6300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=4464&end=6300" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+3+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	3-0		
-vabbè	3-1		
-meno	3-2		
-male	3-3		
-son	3-4		
-contenta	3-5		
-allora	3-6		
+ah	3-0	[ah		
+vabbè	3-1	vabbè]		
+meno	3-2	meno		
+male	3-3	male		
+son	3-4	son		
+contenta	3-5	contenta		
+allora	3-6	allora		
 </transcription_unit>
 <transcription_unit begin="8940" end="9280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=8940&end=9280" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+4+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tieni	4-0		
+tieni	4-0	tieni		
 </transcription_unit>
 <transcription_unit begin="11333" end="12333" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=11333&end=12333" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+5+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-papi	5-0		
-il	5-1		
-tuo	5-2		
-piatto	5-3		
+papi	5-0	papi		
+il	5-1	il		
+tuo	5-2	tuo		
+piatto	5-3	piatto		
 </transcription_unit>
 <transcription_unit begin="14338" end="16560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=14338&end=16560" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+6+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-laura	6-0		
-tu	6-1		
-vuoi	6-2		
-qua	6-3		
-prima	6-4		
-che	6-5		
-lo	6-6		
-chiudo	6-7		
+laura	6-0	laura		
+tu	6-1	tu		
+vuoi	6-2	vuoi		
+qua	6-3	qua?		
+prima	6-4	prima		
+che	6-5	che		
+lo	6-6	lo		
+chiudo	6-7	chiudo?		
 </transcription_unit>
 <transcription_unit begin="16580" end="16870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=16580&end=16870" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+7+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	7-0		
+sì	7-0	sì		
 </transcription_unit>
 <transcription_unit begin="16880" end="18710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=16880&end=18710" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+8+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-o	8-0		
-pecorino	8-1		
-c'	8-2		
+o	8-0	o		
+pecorino	8-1	pec[ori:no		
+c'	8-2	c'		
 <g/>
-è	8-3		
-anche	8-4		
-il	8-5		
-pecorino	8-6		
-eh	8-7		
+è	8-3	è		
+anche	8-4	anche		
+il	8-5	il		
+pecorino	8-6	pecorino		
+eh	8-7	eh]		
 </transcription_unit>
 <transcription_unit begin="17330" end="18620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=17330&end=18620" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+9+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-scusa	9-0		
-che	9-1		
-ti	9-2		
-passo	9-3		
-davanti	9-4		
+scusa	9-0	[scusa		
+che	9-1	che		
+ti	9-2	ti		
+passo	9-3	passo		
+davanti	9-4	davanti]		
 </transcription_unit>
 <transcription_unit begin="18465" end="19060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=18465&end=19060" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+10+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	10-0		
-no	10-1		
-no	10-2		
+no	10-0	[no]		
+no	10-1	no		
+no	10-2	no		
 </transcription_unit>
 <transcription_unit begin="21250" end="25700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=21250&end=25700" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+11+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-certo	11-0		
-che	11-1		
-d~	11-2		
-devo	11-3		
-vedere	11-4		
-quella	11-5		
-caciottina	11-6		
-che	11-7		
-m'	11-8		
+certo	11-0	certo		
+che	11-1	che		
+d~	11-2	(d~		
+devo	11-3	devo)		
+vedere	11-4	vedere		
+quella	11-5	quella		
+caciottina	11-6	caciottina		
+che	11-7	che		
+m'	11-8	m'		
 <g/>
-ha	11-9		
-portato	11-10		
-paolo	11-11		
-devo	11-12		
-ancora	11-13		
-farla	11-14		
+ha	11-9	ha		
+portato	11-10	portato		
+paolo	11-11	paolo		
+devo	11-12	devo		
+ancora	11-13	ancora		
+farla	11-14	farla		
 </transcription_unit>
 <transcription_unit begin="27606" end="28800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=27606&end=28800" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+12+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-noi	12-0		
-ce	12-1		
-la	12-2		
-siamo	12-3		
-mangiata	12-4		
+noi	12-0	noi		
+ce	12-1	ce		
+la	12-2	la		
+siamo	12-3	siamo		
+mangiata	12-4	mangia[ta]		
 </transcription_unit>
 <transcription_unit begin="28600" end="30080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=28600&end=30080" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+13+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	13-0		
+l'	13-0	[l'		
 <g/>
-avete	13-1		
-mangiata	13-2		
-o	13-3		
-grattugiata	13-4		
+avete	13-1	a]vete		
+mangiata	13-2	mangiata		
+o	13-3	o		
+grattugiata	13-4	grattugiata,		
 </transcription_unit>
 <transcription_unit begin="30400" end="33020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=30400&end=33020" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+14+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-abbiamo	14-0		
-iniziato	14-1		
-a	14-2		
-grattugiarla	14-3		
-poi	14-4		
-ce	14-5		
-la	14-6		
-siamo	14-7		
-mangiata	14-8		
+abbiamo	14-0	abbiamo		
+iniziato	14-1	iniziato		
+a	14-2	a		
+grattugiarla	14-3	grattugia:rla		
+poi	14-4	[poi]		
+ce	14-5	ce		
+la	14-6	la		
+siamo	14-7	siamo		
+mangiata	14-8	mangia[ta]		
 </transcription_unit>
 <transcription_unit begin="31980" end="32259" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=31980&end=32259" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+15+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	15-0		
+eh	15-0	[eh]		
 </transcription_unit>
 <transcription_unit begin="32759" end="33800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=32759&end=33800" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+16+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mangiata	16-0		
-eh	16-1		
+mangiata	16-0	[man]giata		
+eh	16-1	eh		
 </transcription_unit>
 <transcription_unit begin="43510" end="44420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=43510&end=44420" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+17+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-buon	17-0		
-appetito	17-1		
+buon	17-0	buon		
+appetito	17-1	appetito		
 </transcription_unit>
 <transcription_unit begin="44700" end="45529" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=44700&end=45529" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+18+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-buon	18-0		
-appetito	18-1		
+buon	18-0	buon		
+appetito	18-1	appetito:		
 </transcription_unit>
 <transcription_unit begin="45800" end="46710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=45800&end=46710" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+19+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-piatto	19-0		
-pulito	19-1		
+piatto	19-0	piatto		
+pulito	19-1	pulito		
 </transcription_unit>
 <transcription_unit begin="48600" end="51040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=48600&end=51040" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+20+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	20-0		
-so	20-1		
-chi	20-2		
-dice~	20-3		
-eh	20-4		
-questo	20-5		
-dicevi	20-6		
-tu	20-7		
+non	20-0	non		
+so	20-1	so		
+chi	20-2	chi		
+dice~	20-3	dice~		
+eh	20-4	eh		
+questo	20-5	questo		
+dicevi	20-6	di[cevi		
+tu	20-7	tu:]		
 </transcription_unit>
 <transcription_unit begin="50200" end="53400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=50200&end=53400" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+21+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	21-0		
-no	21-1		
-la	21-2		
-sua	21-3		
-maestra	21-4		
-della	21-5		
-scuola	21-6		
-materna	21-7		
+la	21-0	[la::		
+no	21-1	no]		
+la	21-2	la		
+sua	21-3	[sua:]		
+maestra	21-4	maestra::		
+della	21-5	della		
+scuola	21-6	scuola		
+materna	21-7	materna		
 </transcription_unit>
 <transcription_unit begin="51200" end="51540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=51200&end=51540" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+22+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	22-0		
+sì	22-0	[sì]		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="53900" end="55050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=53900&end=55050" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+24+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	24-0		
-bianchini	24-1		
+la	24-0	la		
+bianchini	24-1	bianchini		
 </transcription_unit>
 <transcription_unit begin="56090" end="58030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=56090&end=58030" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+25+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-buon	25-0		
-appetito	25-1		
-piatto	25-2		
-pulito	25-3		
+buon	25-0	buon		
+appetito	25-1	appetito:		
+piatto	25-2	piatto		
+pulito	25-3	pulito:		
 </transcription_unit>
 <transcription_unit begin="60000" end="61290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=60000&end=61290" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+26+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	26-0		
-fa~	26-1		
-e	26-2		
-si	26-3		
-faceva	26-4		
+e	26-0	e		
+fa~	26-1	fa~		
+e	26-2	e		
+si	26-3	si		
+faceva	26-4	faceva:::		
 </transcription_unit>
 <transcription_unit begin="61550" end="62510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=61550&end=62510" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+27+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	27-0		
-mangiavano	27-1		
-tutto	27-2		
+e	27-0	(e)		
+mangiavano	27-1	mangiavano		
+tutto	27-2	tutto		
 </transcription_unit>
 <transcription_unit begin="63330" end="64940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=63330&end=64940" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+28+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-con	28-0		
-questa	28-1		
-frase	28-2		
-magica	28-3		
+con	28-0	con		
+questa	28-1	questa:::		
+frase	28-2	frase		
+magica	28-3	magica,		
 </transcription_unit>
 <transcription_unit begin="66000" end="66760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=66000&end=66760" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+29+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	29-0		
+come	29-0	come::		
 </transcription_unit>
 <transcription_unit begin="67750" end="70210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=67750&end=70210" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+30+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-valentina	30-0		
+valentina	30-0	valentina:		
 <pause/>
-cosa	30-2		
-fai	30-3		
-a	30-4		
-scuola	30-5		
-pappa	30-6		
+cosa	30-2	cosa		
+fai	30-3	fai		
+a	30-4	a		
+scuola	30-5	scuola?		
+pappa	30-6	>pappa<		
 </transcription_unit>
 <transcription_unit begin="70340" end="71460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=70340&end=71460" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+31+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	31-0		
-merenda	31-1		
+la	31-0	la		
+merenda	31-1	merenda		
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="71470" end="72330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=71470&end=72330" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+32+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-gioia	32-1		
+gioia	32-1	gio:ia:		
 </transcription_unit>
 <transcription_unit begin="73410" end="74410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=73410&end=74410" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+33+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	33-0		
-pigghiato	33-1		
-vedi	33-2		
-eh	33-3		
-il	33-4		
-fuoco	33-5		
+è	33-0	è		
+pigghiato	33-1	pigghiato		
+vedi	33-2	(vedi)		
+eh	33-3	eh		
+il	33-4	(il		
+fuoco	33-5	fuoco)		
 </transcription_unit>
 <transcription_unit begin="74570" end="75380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=74570&end=75380" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+34+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	34-0		
-andato	34-1		
+è	34-0	è		
+andato	34-1	andato		
 </transcription_unit>
 <transcription_unit begin="77337" end="79050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=77337&end=79050" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+35+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	35-0		
-ha	35-1		
-preso	35-2		
-il	35-3		
-fuoco	35-4		
+mh	35-0	mh::		
+ha	35-1	ha		
+preso	35-2	preso		
+il	35-3	il		
+fuoco	35-4	fuo[co]		
 </transcription_unit>
 <transcription_unit begin="78984" end="83060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=78984&end=83060" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+36+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	36-0		
-sto	36-1		
-cristiano	36-2		
-non	36-3		
-capisco	36-4		
-se	36-5		
-non	36-6		
-c'	36-7		
+ma	36-0	[ma]		
+sto	36-1	sto		
+cristiano	36-2	cristiano		
+non	36-3	non		
+capisco	36-4	capisco		
+se	36-5	se		
+non	36-6	non		
+c'	36-7	c'		
 <g/>
-ha	36-8		
-collo	36-9		
-se	36-10		
-ha	36-11		
-le	36-12		
-spalle	36-13		
-più	36-14		
-alte	36-15		
-del	36-16		
-collo	36-17		
+ha	36-8	ha		
+collo	36-9	co:llo		
+se	36-10	se		
+ha	36-11	ha		
+le	36-12	le		
+spalle	36-13	spalle		
+più	36-14	(più		
+alte	36-15	alte		
+del	36-16	del)		
+collo	36-17	collo		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="83335" end="84560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=83335&end=84560" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+38+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sembra	38-0		
-piccolino	38-1		
+sembra	38-0	sembra		
+piccolino	38-1	piccoli:no		
 </transcription_unit>
 <transcription_unit begin="89550" end="93080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=89550&end=93080" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+39+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-questa	39-0		
-è	39-1		
-fanatica	39-2		
-eh	39-3		
-si	39-4		
-fa	39-5		
-fare	39-6		
-tutte	39-7		
-le	39-8		
-cose	39-9		
-come	39-10		
-il	39-11		
-vestito	39-12		
+questa	39-0	questa		
+è	39-1	è		
+fanatica	39-2	fanatica		
+eh	39-3	eh		
+si	39-4	si		
+fa	39-5	fa		
+fare	39-6	fare		
+tutte	39-7	tutte		
+le	39-8	le::		
+cose	39-9	cose:		
+come	39-10	come		
+il	39-11	il		
+vestito	39-12	vestito		
 </transcription_unit>
 <transcription_unit begin="95530" end="96720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=95530&end=96720" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+40+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ne	40-0		
-hai	40-1		
-fatto	40-2		
-tanto	40-3		
+ne	40-0	ne		
+hai	40-1	hai		
+fatto	40-2	fatto		
+tanto	40-3	tanto		
 </transcription_unit>
 <transcription_unit begin="97240" end="98960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=97240&end=98960" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+41+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dopo	41-0		
-mi	41-1		
-dici	41-2		
-dopo	41-3		
-mi	41-4		
-dici	41-5		
-a	41-6		
-me	41-7		
+dopo	41-0	dopo		
+mi	41-1	[mi		
+dici	41-2	dici		
+dopo	41-3	do]po		
+mi	41-4	mi		
+dici	41-5	dici		
+a	41-6	a		
+me	41-7	me		
 </transcription_unit>
 <transcription_unit begin="97440" end="98100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=97440&end=98100" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+42+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-apposta	42-0		
+apposta	42-0	[apposta]		
 </transcription_unit>
 <transcription_unit begin="98990" end="100040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=98990&end=100040" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+43+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	43-0		
-l'	43-1		
+no	43-0	no		
+l'	43-1	l'		
 <g/>
-ho	43-2		
-fatta	43-3		
-apposta	43-4		
+ho	43-2	ho		
+fatta	43-3	fatta		
+apposta	43-4	apposta		
 </transcription_unit>
 <transcription_unit begin="100187" end="101187" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=100187&end=101187" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+44+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	44-0		
-basta	44-1		
-allora	44-2		
+ah	44-0	ah		
+basta	44-1	basta		
+allora	44-2	allora		
 </transcription_unit>
 <transcription_unit begin="101990" end="103410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=101990&end=103410" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+45+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cosa	45-0		
-n~	45-1		
+cosa	45-0	cosa,		
+n~	45-1	n~		
 <pause/>
-fatto	45-3		
-tanto	45-4		
+fatto	45-3	fatto		
+tanto	45-4	tanto?		
 </transcription_unit>
 <transcription_unit begin="103410" end="103650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=103410&end=103650" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+46+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	46-0		
+mh	46-0	mh		
 </transcription_unit>
 <transcription_unit begin="105890" end="107210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=105890&end=107210" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+47+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-stasera	47-0		
-fallo	47-1		
-rimanere	47-2		
-beppe	47-3		
+stasera	47-0	stasera		
+fallo	47-1	fallo		
+rimanere	47-2	rimanere		
+beppe	47-3	beppe		
 </transcription_unit>
 <transcription_unit begin="107640" end="109190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=107640&end=109190" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+48+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	48-0		
-xx	48-1		
-xxx	48-2		
-dai	48-3		
+x	48-0	x		
+xx	48-1	xx		
+xxx	48-2	[xxx]		
+dai	48-3	dai		
 </transcription_unit>
 <transcription_unit begin="108360" end="108980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=108360&end=108980" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+49+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sta	49-0		
-l'	49-1		
+sta	49-0	[sta		
+l'	49-1	l'		
 <g/>
-insalatona	49-2		
+insalatona	49-2	insalatona]		
 </transcription_unit>
 <transcription_unit begin="109190" end="110380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=109190&end=110380" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+50+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma'	50-0		
-e	50-1		
-che	50-2		
-deve	50-3		
-rimanere	50-4		
+ma'	50-0	ma'		
+e	50-1	e		
+che	50-2	che		
+deve	50-3	deve		
+rimanere	50-4	rimanere,		
 </transcription_unit>
 <transcription_unit begin="110740" end="112520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=110740&end=112520" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+51+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	51-0		
-ieri	51-1		
-sera	51-2		
-alle	51-3		
-nove	51-4		
-e	51-5		
-mezzo	51-6		
-se	51-7		
-n'	51-8		
+beh	51-0	beh		
+ieri	51-1	ieri		
+sera	51-2	sera		
+alle	51-3	alle		
+nove	51-4	nove		
+e	51-5	e		
+mezzo	51-6	mezzo		
+se	51-7	se		
+n'	51-8	n'		
 <g/>
-è	51-9		
-andato	51-10		
-via	51-11		
+è	51-9	è		
+andato	51-10	andato		
+via	51-11	vi[a]		
 </transcription_unit>
 <transcription_unit begin="112200" end="114020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=112200&end=114020" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+52+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	52-0		
-infatti	52-1		
-ieri	52-2		
-gli	52-3		
-è	52-4		
-costato	52-5		
+e	52-0	[e		
+infatti	52-1	inf]atti		
+ieri	52-2	ieri		
+gli	52-3	gli		
+è	52-4	è		
+costato	52-5	costato		
 </transcription_unit>
 <transcription_unit begin="114070" end="115220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=114070&end=115220" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+53+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	53-0		
-l'	53-1		
+perché	53-0	perché?		
+l'	53-1	l'		
 <g/>
-hanno	53-2		
-fermato	53-3		
+hanno	53-2	hanno		
+fermato	53-3	fermato?		
 </transcription_unit>
 <transcription_unit begin="115840" end="119500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=115840&end=119500" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+54+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	54-0		
-però	54-1		
-n~	54-2		
-n~	54-3		
-n~	54-4		
-non	54-5		
-gli	54-6		
-fa	54-7		
-piacere	54-8		
-dover	54-9		
-andare	54-10		
-velocemente	54-11		
-a	54-12		
-casa	54-13		
+no	54-0	no:		
+però	54-1	però		
+n~	54-2	n~		
+n~	54-3	n~		
+n~	54-4	[n~]		
+non	54-5	non		
+gli	54-6	gli		
+fa	54-7	fa		
+piacere	54-8	piacere		
+dover	54-9	dover		
+andare	54-10	andare		
+velocemente	54-11	velocemente		
+a	54-12	a		
+casa	54-13	casa		
 </transcription_unit>
 <transcription_unit begin="116690" end="116900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=116690&end=116900" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+55+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	55-0		
+ah	55-0	[ah],		
 </transcription_unit>
 <transcription_unit begin="120650" end="121120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=120650&end=121120" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+56+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vabbè	56-0		
+vabbè	56-0	°vabbè°		
 </transcription_unit>
 <transcription_unit begin="121880" end="124510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=121880&end=124510" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+57+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-anche	57-0		
-perché	57-1		
-a	57-2		
-quell'	57-3		
+anche	57-0	anche		
+perché	57-1	perché		
+a	57-2	a		
+quell'	57-3	quell'		
 <g/>
-ora	57-4		
-vanno	57-5		
-tutti	57-6		
-velocemente	57-7		
-a	57-8		
-casa	57-9		
+ora	57-4	ora		
+vanno	57-5	vanno		
+tutti	57-6	tutti		
+velocemente	57-7	velocemente		
+a	57-8	a		
+casa	57-9	casa		
 </transcription_unit>
 <transcription_unit begin="130449" end="133360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=130449&end=133360" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+58+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-certo	58-0		
-xxxx	58-1		
-che	58-2		
-quel	58-3		
-tacchino	58-4		
-a	58-5		
-tre	58-6		
-euro	58-7		
-al	58-8		
-chilo	58-9		
-eh	58-10		
+certo	58-0	certo		
+xxxx	58-1	xxxx		
+che	58-2	che		
+quel	58-3	quel		
+tacchino	58-4	tacchino		
+a	58-5	a		
+tre	58-6	tre		
+euro	58-7	euro		
+al	58-8	al		
+chilo	58-9	chilo		
+eh	58-10	eh		
 </transcription_unit>
 <transcription_unit begin="134200" end="134450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=134200&end=134450" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+59+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	59-0		
+mh	59-0	mh		
 </transcription_unit>
 <transcription_unit begin="134594" end="136340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=134594&end=136340" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+60+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-era	60-0		
-un	60-1		
-peccato	60-2		
-non	60-3		
-comprarlo	60-4		
+era	60-0	era		
+un	60-1	un		
+peccato	60-2	peccato		
+non	60-3	non		
+comprarlo	60-4	comprarlo		
 </transcription_unit>
 <transcription_unit begin="137740" end="138026" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=137740&end=138026" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+61+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	61-0		
+eh	61-0	eh		
 </transcription_unit>
 <transcription_unit begin="138650" end="141230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=138650&end=141230" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+62+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quella	62-0		
-volta	62-1		
-lo	62-2		
-facesti	62-3		
-al	62-4		
-forno	62-5		
+quella	62-0	quella		
+volta	62-1	volta		
+lo	62-2	lo		
+facesti	62-3	facesti		
+al	62-4	al		
+forno	62-5	forno		
 <pause/>
-era	62-7		
-buonissimo	62-8		
+era	62-7	era		
+buonissimo	62-8	buonissimo		
 </transcription_unit>
 <transcription_unit begin="142990" end="144080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=142990&end=144080" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+63+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quello	63-0		
-che	63-1		
-avevo	63-2		
-fatto	63-3		
-io	63-4		
+quello	63-0	quello		
+che	63-1	che		
+avevo	63-2	avevo		
+fatto	63-3	fatto		
+io	63-4	i[o]?		
 </transcription_unit>
 <transcription_unit begin="143950" end="144950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=143950&end=144950" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+64+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-al	64-0		
-forno	64-1		
-l'	64-2		
+al	64-0	[a]l		
+forno	64-1	for[no		
+l'	64-2	l'		
 <g/>
-avevi	64-3		
-f~	64-4		
+avevi	64-3	avevi		
+f~	64-4	f~]		
 </transcription_unit>
 <transcription_unit begin="144480" end="145350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=144480&end=145350" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+65+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-nel	65-0		
-saccotto	65-1		
+nel	65-0	[nel		
+saccotto	65-1	sacc]otto		
 </transcription_unit>
 <transcription_unit begin="145770" end="150220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=145770&end=150220" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+66+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	66-0		
-prima	66-1		
-la	66-2		
-seconda	66-3		
-volta	66-4		
-nel	66-5		
-saccotto	66-6		
-la	66-7		
-prima	66-8		
-volta	66-9		
-non	66-10		
-so	66-11		
-come	66-12		
-l'	66-13		
+la	66-0	la		
+prima	66-1	prima		
+la	66-2	la		
+seconda	66-3	seconda		
+volta	66-4	volta		
+nel	66-5	nel		
+saccotto	66-6	saccotto		
+la	66-7	la		
+prima	66-8	prima		
+volta	66-9	volta		
+non	66-10	non		
+so	66-11	so		
+come	66-12	come		
+l'	66-13	l'		
 <g/>
-avevi	66-14		
-fatto	66-15		
-se	66-16		
-sempre	66-17		
-nel	66-18		
-saccotto	66-19		
+avevi	66-14	avevi		
+fatto	66-15	fa:tto		
+se	66-16	se		
+sempre	66-17	sempre		
+nel	66-18	nel		
+saccotto	66-19	saccotto		
 </transcription_unit>
 <transcription_unit begin="150220" end="152290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=150220&end=152290" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+67+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-so	67-0		
-che	67-1		
-venne	67-2		
+so	67-0	so		
+che	67-1	che		
+venne	67-2	venne		
 <pause/>
-buonissimo	67-4		
+buonissimo	67-4	buonissimo		
 </transcription_unit>
 <transcription_unit begin="152408" end="155290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=152408&end=155290" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+68+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	68-0		
-mi	68-1		
-dite	68-2		
-perché	68-3		
-cambio	68-4		
-sempre	68-5		
-hai	68-6		
-visto	68-7		
-ieri	68-8		
-le	68-9		
-fettine	68-10		
+non	68-0	non		
+mi	68-1	mi		
+dite	68-2	dite		
+perché	68-3	perché		
+cambio	68-4	cambio		
+sempre	68-5	sempre		
+hai	68-6	hai		
+visto	68-7	visto		
+ieri	68-8	ieri		
+le	68-9	le		
+fettine	68-10	fettine?		
 </transcription_unit>
 <transcription_unit begin="155549" end="156220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=155549&end=156220" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+69+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-buone	69-0		
+buone	69-0	buo:ne		
 </transcription_unit>
 <transcription_unit begin="157260" end="157500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=157260&end=157500" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+70+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	70-0		
+mh	70-0	mh:		
 </transcription_unit>
 <transcription_unit begin="158370" end="158910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=158370&end=158910" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+71+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	71-0		
+perché	71-0	perché:		
 </transcription_unit>
 <transcription_unit begin="159070" end="160510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=159070&end=160510" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+72+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-farina	72-0		
-di	72-1		
+farina	72-0	<fari:na		
+di	72-1	di		
 <pause/>
-riso	72-3		
+riso	72-3	riso>		
 </transcription_unit>
 <transcription_unit begin="160945" end="161248" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=160945&end=161248" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+73+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	73-0		
+no	73-0	n[o]		
 </transcription_unit>
 <transcription_unit begin="161030" end="163330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=161030&end=163330" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+74+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	74-0		
-no	74-1		
+no	74-0	[n]o		
+no	74-1	no		
 <pause/>
-il	74-3		
-pane	74-4		
-grattuggiato	74-5		
+il	74-3	il		
+pane	74-4	pane		
+grattuggiato	74-5	grattuggiato:		
 </transcription_unit>
 <transcription_unit begin="163320" end="163610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=163320&end=163610" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+75+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	75-0		
+ah	75-0	ah		
 </transcription_unit>
 <transcription_unit begin="163793" end="167800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=163793&end=167800" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+76+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	76-0		
-messo	76-1		
-dentro	76-2		
+ho	76-0	ho		
+messo	76-1	messo		
+dentro	76-2	dentro:		
 <pause/>
-il	76-4		
+il	76-4	il::		
 <pause/>
-parmigiano	76-6		
-pepe	76-7		
-sale	76-8		
+parmigiano	76-6	parmigia:no,		
+pepe	76-7	pepe,		
+sale	76-8	sale,		
 </transcription_unit>
 <transcription_unit begin="168880" end="171460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=168880&end=171460" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+77+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	77-0		
-poco	77-1		
-demh	77-2		
-di	77-3		
-olio	77-4		
+un	77-0	un		
+poco	77-1	poco		
+demh	77-2	de:::mh		
+di	77-3	di		
+olio	77-4	o:lio:,		
 </transcription_unit>
 <transcription_unit begin="171750" end="172250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=171750&end=172250" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+78+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	78-0		
+mh	78-0	mh:		
 </transcription_unit>
 <transcription_unit begin="173520" end="175050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=173520&end=175050" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+79+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-farina	79-0		
-non	79-1		
-ce	79-2		
-n'	79-3		
+farina	79-0	farina		
+non	79-1	non		
+ce	79-2	ce		
+n'	79-3	n'		
 <g/>
-era	79-4		
-proprio	79-5		
+era	79-4	era		
+proprio	79-5	proprio?		
 </transcription_unit>
 <transcription_unit begin="175214" end="175560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=175214&end=175560" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+80+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	80-0		
+ah	80-0	a[h]		
 </transcription_unit>
 <transcription_unit begin="175430" end="175810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=175430&end=175810" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+81+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-okay	81-0		
+okay	81-0	[ok]ay		
 </transcription_unit>
 <transcription_unit begin="176390" end="177480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=176390&end=177480" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+82+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	82-0		
-po'	82-1		
-di	82-2		
-di	82-3		
-aglio	82-4		
+un	82-0	un		
+po'	82-1	po'		
+di	82-2	di::		
+di	82-3	di		
+aglio	82-4	a[glio]		
 </transcription_unit>
 <transcription_unit begin="177387" end="180020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=177387&end=180020" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+83+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sembri	83-0		
-l'	83-1		
+sembri	83-0	[(>sembri<)]		
+l'	83-1	l'		
 <g/>
-antonietta	83-2		
-buzzi	83-3		
-guarda	83-4		
-quando	83-5		
-era	83-6		
-più	83-7		
-giovane	83-8		
+antonietta	83-2	antonietta		
+buzzi	83-3	buzzi		
+guarda	83-4	guarda		
+quando	83-5	quando		
+era	83-6	era		
+più	83-7	più		
+giovane	83-8	giovane		
 </transcription_unit>
 <transcription_unit begin="180214" end="181020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=180214&end=181020" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+84+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	84-0		
-vero	84-1		
+è	84-0	è		
+vero	84-1	vero		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="182170" end="182980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=182170&end=182980" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+85+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-questa	85-0		
-chi	85-1		
-è	85-2		
+questa	85-0	questa		
+chi	85-1	chi		
+è	85-2	è?		
 </transcription_unit>
 <transcription_unit begin="183540" end="184540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=183540&end=184540" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+86+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	86-0		
-ministra	86-1		
+la	86-0	la:		
+ministra	86-1	[mi]nistr[a::]		
 </transcription_unit>
 <transcription_unit begin="183780" end="184230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=183780&end=184230" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+87+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	87-0		
+no	87-0	[no]		
 </transcription_unit>
 <transcription_unit begin="184440" end="185310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=184440&end=185310" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+88+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-serracchiani	88-0		
+serracchiani	88-0	[se]rracchiani		
 </transcription_unit>
 <transcription_unit begin="186160" end="188460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=186160&end=188460" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+89+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	89-0		
-è	89-1		
-una	89-2		
-faccia	89-3		
-a	89-4		
-mbeh	89-5		
-xx	89-6		
-politica	89-7		
+no	89-0	no		
+è	89-1	è		
+una	89-2	una		
+faccia	89-3	faccia::		
+a	89-4	a		
+mbeh	89-5	mbeh		
+xx	89-6	x[x		
+politica	89-7	politica]		
 </transcription_unit>
 <transcription_unit begin="187690" end="188430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=187690&end=188430" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+90+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	90-0		
-ministra	90-1		
+no	90-0	[no		
+ministra	90-1	ministra]		
 </transcription_unit>
 <transcription_unit begin="189490" end="190230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=189490&end=190230" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+91+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-deputato	91-0		
-del	91-1		
-pd	91-2		
+deputato	91-0	(deputato)		
+del	91-1	del		
+pd	91-2	p[d]		
 </transcription_unit>
 <transcription_unit begin="190130" end="191720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=190130&end=191720" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+92+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-deputato	92-0		
-sì	92-1		
-una	92-2		
-deputata	92-3		
+deputato	92-0	[de]puta:to		
+sì	92-1	sì		
+una	92-2	una		
+deputata	92-3	deputata		
 </transcription_unit>
 <transcription_unit begin="195420" end="199120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=195420&end=199120" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+93+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cos'	93-0		
+cos'	93-0	cos'		
 <g/>
-ha	93-1		
-fatto	93-2		
-la	93-3		
-xxxx	93-4		
-che	93-5		
-sentivo	93-6		
-al	93-7		
-telegiornale	93-8		
-che	93-9		
-dicevano	93-10		
+ha	93-1	ha		
+fatto	93-2	fatto		
+la	93-3	la		
+xxxx	93-4	xxxx,		
+che	93-5	che		
+sentivo	93-6	sentivo		
+al	93-7	al		
+telegiornale	93-8	telegiorna:le		
+che	93-9	che		
+dicevano	93-10	[dicevano::]		
 </transcription_unit>
 <transcription_unit begin="198365" end="199371" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=198365&end=199371" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+94+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	94-0		
-non	94-1		
-lo	94-2		
-so	94-3		
+xx	94-0	[°xx		
+non	94-1	non		
+lo	94-2	lo]		
+so	94-3	so°		
 </transcription_unit>
 <transcription_unit begin="223240" end="224000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=223240&end=224000" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+95+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vuoi	95-0		
-coca	95-1		
-cola	95-2		
+vuoi	95-0	vuoi		
+coca	95-1	[coca		
+cola	95-2	cola]?		
 </transcription_unit>
 <transcription_unit begin="223540" end="224160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=223540&end=224160" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+96+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	96-0		
-secondo	96-1		
-voi	96-2		
+ma	96-0	[ma		
+secondo	96-1	secondo		
+voi	96-2	vo]i		
 </transcription_unit>
 <transcription_unit begin="225040" end="226630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=225040&end=226630" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+97+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	97-0		
-alcune	97-1		
-case	97-2		
-abbandonate	97-3		
+perché	97-0	perché		
+alcune	97-1	alcune		
+case	97-2	case		
+abbandonate	97-3	abbandona:te		
 </transcription_unit>
 <transcription_unit begin="226720" end="227014" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=226720&end=227014" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+98+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	98-0		
+mh	98-0	mh		
 </transcription_unit>
 <transcription_unit begin="227370" end="229570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=227370&end=229570" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+99+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-hanno	99-0		
-i	99-1		
-vestiti	99-2		
-dentro	99-3		
-tutto	99-4		
+hanno	99-0	hanno		
+i	99-1	<i		
+vestiti	99-2	vesti:ti		
+dentro	99-3	de:ntro		
+tutto	99-4	tutto>		
 </transcription_unit>
 <transcription_unit begin="231590" end="232200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=231590&end=232200" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+100+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	100-0		
-come	100-1		
+e	100-0	e		
+come	100-1	come?		
 </transcription_unit>
 <transcription_unit begin="232730" end="234040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=232730&end=234040" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+101+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-queste	101-0		
-qua	101-1		
-che	101-2		
-mh	101-3		
+queste	101-0	queste		
+qua	101-1	qua		
+che	101-2	che::		
+mh	101-3	mh		
 </transcription_unit>
 <transcription_unit begin="234049" end="236240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=234049&end=236240" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+102+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-queste	102-0		
-xx	102-1		
-xx	102-2		
-alcune	102-3		
+queste	102-0	que::ste		
+xx	102-1	xx		
+xx	102-2	[xx		
+alcune	102-3	alcune]		
 </transcription_unit>
 <transcription_unit begin="235272" end="237570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=235272&end=237570" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+103+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	103-0		
-magari	103-1		
-chi	103-2		
-se	103-3		
-n'	103-4		
+beh	103-0	[beh		
+magari	103-1	magari		
+chi	103-2	chi		
+se	103-3	se		
+n'	103-4	n'		
 <g/>
-è	103-5		
-andato	103-6		
-via	103-7		
-di	103-8		
-corsa	103-9		
+è	103-5	è		
+andato	103-6	anda]to		
+via	103-7	via		
+di	103-8	di		
+corsa	103-9	co:rsa		
 </transcription_unit>
 <transcription_unit begin="237560" end="238010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=237560&end=238010" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+104+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	104-0		
+eh	104-0	e::h		
 </transcription_unit>
 <transcription_unit begin="239960" end="240420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=239960&end=240420" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+105+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oppure	105-0		
+oppure	105-0	[oppure]		
 </transcription_unit>
 <transcription_unit begin="239970" end="241700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=239970&end=241700" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+106+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	106-0		
-mi	106-1		
-ricordo	106-2		
-una	106-3		
-volta	106-4		
-a	106-5		
-mitrano	106-6		
+io	106-0	[io		
+mi	106-1	mi		
+ricordo	106-2	rico]rdo		
+una	106-3	una		
+volta	106-4	volta		
+a	106-5	a		
+mitrano	106-6	(mitra:no)		
 </transcription_unit>
 <transcription_unit begin="241790" end="242090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=241790&end=242090" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+107+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	107-0		
+mh	107-0	mh		
 </transcription_unit>
 <transcription_unit begin="242910" end="247610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=242910&end=247610" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+108+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	108-0		
-caterina	108-1		
-entrò	108-2		
-dentro	108-3		
-un	108-4		
-coso	108-5		
-dovevamo	108-6		
-andarla	108-7		
-a	108-8		
-recuperare	108-9		
-e	108-10		
-c'	108-11		
+che	108-0	che::		
+caterina	108-1	caterina::		
+entrò	108-2	entrò		
+dentro	108-3	dentro		
+un	108-4	un		
+coso	108-5	co:so		
+dovevamo	108-6	dovevamo		
+andarla	108-7	andarla		
+a	108-8	a		
+recuperare	108-9	recupera:re		
+e	108-10	e		
+c'	108-11	c'		
 <g/>
-erano	108-12		
+erano	108-12	erano		
 </transcription_unit>
 <transcription_unit begin="248260" end="251220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=248260&end=251220" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+109+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-nella	109-0		
-tovaglia	109-1		
-messe	109-2		
-le	109-3		
-tazzine	109-4		
+nella	109-0	nella		
+tovaglia	109-1	tovaglia		
+messe	109-2	messe		
+le	109-3	le		
+tazzine	109-4	tazzine		
 <pause/>
-sul	109-6		
-tavolo	109-7		
+sul	109-6	[sul		
+tavolo	109-7	tavo][lo]		
 </transcription_unit>
 <transcription_unit begin="250450" end="252430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=250450&end=252430" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+110+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	110-0		
-xx	110-1		
-xxxxx	110-2		
+xx	110-0	[xx]		
+xx	110-1	[xx]		
+xxxxx	110-2	[xxxxx]		
 </transcription_unit>
 <transcription_unit begin="251090" end="253360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=251090&end=253360" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+111+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vabbè	111-0		
-qualcuno	111-1		
-l'	111-2		
+vabbè	111-0	[va][bbè		
+qualcuno	111-1	qualcuno		
+l'	111-2	l'		
 <g/>
-avrà	111-3		
-fatto	111-4		
-apposta	111-5		
+avrà	111-3	avrà		
+fatto	111-4	fa]tto		
+apposta	111-5	apposta		
 </transcription_unit>
 <transcription_unit begin="254380" end="256940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=254380&end=256940" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+112+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-o	112-0		
-magari	112-1		
-gente	112-2		
-che	112-3		
-abusivamente	112-4		
-l'	112-5		
+o	112-0	o		
+magari	112-1	magari		
+gente	112-2	gente		
+che	112-3	che		
+abusivamente	112-4	abusivamente		
+l'	112-5	l'		
 <g/>
-ha	112-6		
-occupata	112-7		
-e	112-8		
-poi	112-9		
+ha	112-6	ha		
+occupata	112-7	occupa:ta		
+e	112-8	e		
+poi	112-9	po:i		
 </transcription_unit>
 <transcription_unit begin="257190" end="261279" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=257190&end=261279" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+113+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-però	113-0		
-dico	113-1		
-questo	113-2		
-qua	113-3		
-mo	113-4		
-stava	113-5		
-vedendo	113-6		
-questa	113-7		
-questa	113-8		
-casa	113-9		
-abbandonata	113-10		
+però	113-0	però		
+dico	113-1	dico		
+questo	113-2	questo		
+qua	113-3	qua		
+mo	113-4	mo		
+stava	113-5	stava		
+vedendo	113-6	vedendo		
+questa	113-7	questa		
+questa	113-8	questa::		
+casa	113-9	casa		
+abbandonata	113-10	abbandona:ta:,		
 </transcription_unit>
 <transcription_unit begin="261800" end="265440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=261800&end=265440" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+114+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	114-0		
-c'	114-1		
+e	114-0	e		
+c'	114-1	c'		
 <g/>
-erano	114-2		
-i	114-3		
-vestiti	114-4		
-negli	114-5		
-armadi	114-6		
+erano	114-2	erano		
+i	114-3	i		
+vestiti	114-4	vestiti		
+negli	114-5	negli		
+armadi	114-6	arma:di:,		
 <pause/>
-residui	114-8		
-di	114-9		
-rossetto	114-10		
+residui	114-8	[residui		
+di	114-9	di]		
+rossetto	114-10	rosse:tto		
 </transcription_unit>
 <transcription_unit begin="263734" end="264490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=263734&end=264490" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+115+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-metti	115-0		
-che	115-1		
-qualcuno	115-2		
+metti	115-0	[metti		
+che	115-1	che		
+qualcuno	115-2	qualcuno]		
 </transcription_unit>
 <transcription_unit begin="265430" end="267240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=265430&end=267240" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+116+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	116-0		
-capito	116-1		
-metti	116-2		
-che	116-3		
-uno	116-4		
-vive	116-5		
-solo	116-6		
-no	116-7		
+ho	116-0	ho		
+capito	116-1	capito		
+metti	116-2	metti		
+che	116-3	che		
+uno	116-4	uno		
+vive	116-5	vive		
+solo	116-6	solo		
+no	116-7	no		
 </transcription_unit>
 <transcription_unit begin="268020" end="269140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=268020&end=269140" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+117+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-va	117-0		
-in	117-1		
-ospedale	117-2		
-e	117-3		
-muore	117-4		
+va	117-0	va		
+in	117-1	in		
+ospedale	117-2	ospedale		
+e	117-3	e		
+muore	117-4	muore		
 </transcription_unit>
 <transcription_unit begin="269237" end="271320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=269237&end=271320" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+118+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	118-0		
-infatti	118-1		
-pure	118-2		
-io	118-3		
-ho	118-4		
-pensato	118-5		
-questa	118-6		
-cosa	118-7		
+no	118-0	no:		
+infatti	118-1	infa:tti		
+pure	118-2	pure		
+io	118-3	io		
+ho	118-4	ho		
+pensato	118-5	pensato		
+questa	118-6	questa		
+cosa	118-7	cosa		
 </transcription_unit>
 <transcription_unit begin="272393" end="275300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=272393&end=275300" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+119+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-però	119-0		
-quella	119-1		
-è	119-2		
-una	119-3		
-villona	119-4		
+però	119-0	però		
+quella	119-1	quella		
+è	119-2	è		
+una	119-3	una		
+villona	119-4	vi[llona]		
 <pause/>
-quella	119-6		
-era	119-7		
-una	119-8		
-villona	119-9		
+quella	119-6	quella		
+era	119-7	era		
+una	119-8	una		
+villona	119-9	villona		
 </transcription_unit>
 <transcription_unit begin="273170" end="274380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=273170&end=274380" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+120+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-chi	120-0		
-si	120-1		
-occupa	120-2		
-di	120-3		
+chi	120-0	[chi		
+si	120-1	si		
+occupa	120-2	occupa		
+di	120-3	di:::]		
 </transcription_unit>
 <transcription_unit begin="278248" end="280570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=278248&end=280570" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+121+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	121-0		
-da	121-1		
-sempre	121-2		
-l'	121-3		
+mi	121-0	[mi		
+da	121-1	da		
+sempre	121-2	sempre		
+l'	121-3	l'		
 <g/>
-idea	121-4		
-che	121-5		
-qualcuno	121-6		
-sia	121-7		
+idea	121-4	idea		
+che	121-5	che		
+qualcuno	121-6	qualcuno		
+sia	121-7	sia]::		
 </transcription_unit>
 <transcription_unit begin="278260" end="280070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=278260&end=280070" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+122+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-può	122-0		
-darsi	122-1		
-pure	122-2		
-che	122-3		
-era	122-4		
-xx	122-5		
+può	122-0	[può		
+darsi	122-1	darsi		
+pure	122-2	pure		
+che	122-3	che		
+era	122-4	era:		
+xx	122-5	xx]		
 </transcription_unit>
 <transcription_unit begin="280550" end="282330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=280550&end=282330" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+123+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-può	123-0		
-darsi	123-1		
-che	123-2		
-le	123-3		
-lasciano	123-4		
-pure	123-5		
-per	123-6		
-folklore	123-7		
+può	123-0	può		
+darsi	123-1	darsi		
+che	123-2	che		
+le	123-3	le		
+lasciano	123-4	lascia[no		
+pure	123-5	pure		
+per	123-6	per		
+folklore	123-7	folklo]re		
 </transcription_unit>
 <transcription_unit begin="281240" end="282190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=281240&end=282190" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+124+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-scappato	124-0		
-via	124-1		
+scappato	124-0	[scappato		
+via	124-1	via]		
 </transcription_unit>
 <transcription_unit begin="285660" end="287120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=285660&end=287120" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+125+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	125-0		
-penso	125-1		
-che	125-2		
-sia	125-3		
-stato	125-4		
-un	125-5		
-delitto	125-6		
+io	125-0	io		
+penso	125-1	penso		
+che	125-2	che		
+sia	125-3	sia		
+stato	125-4	stato		
+un	125-5	un		
+delitto	125-6	delitto		
 </transcription_unit>
 <transcription_unit begin="288380" end="291780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=288380&end=291780" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+126+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	126-0		
+sì	126-0	sì		
 <pause/>
-una	126-2		
-una	126-3		
-villa	126-4		
-di	126-5		
-venti	126-6		
-persone	126-7		
-forse	126-8		
+una	126-2	una		
+una	126-3	una		
+villa	126-4	villa		
+di	126-5	di::		
+venti	126-6	venti		
+persone	126-7	persone		
+forse	126-8	forse,		
 </transcription_unit>
 <transcription_unit begin="291990" end="292990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=291990&end=292990" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+127+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-agatha	127-0		
-christie	127-1		
+agatha	127-0	agatha		
+christie	127-1	christie		
 </transcription_unit>
 <transcription_unit begin="294990" end="295762" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=294990&end=295762" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+128+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-veramente	128-0		
+veramente	128-0	veramente		
 </transcription_unit>
 <transcription_unit begin="295762" end="296590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=295762&end=296590" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+129+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	129-0		
-aperta	129-1		
-da	129-2		
-un	129-3		
-po'	129-4		
+è	129-0	(è		
+aperta	129-1	aperta		
+da	129-2	da		
+un	129-3	un		
+po'	129-4	po')		
 </transcription_unit>
 <transcription_unit begin="304857" end="307600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=304857&end=307600" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+130+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	130-0		
-sto	130-1		
-vedendo	130-2		
-su	130-3		
-netflix	130-4		
-una	130-5		
-serie	130-6		
-è	130-7		
-iniziata	130-8		
-così	130-9		
+mi	130-0	mi		
+sto	130-1	sto		
+vedendo	130-2	vedendo		
+su	130-3	su		
+netflix	130-4	netflix		
+una	130-5	una		
+serie	130-6	se:rie		
+è	130-7	è		
+iniziata	130-8	iniziata		
+così	130-9	così		
 </transcription_unit>
 <transcription_unit begin="309057" end="309813" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=309057&end=309813" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+131+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	131-0		
-si	131-1		
-chiama	131-2		
+come	131-0	>come<		
+si	131-1	si		
+chiama	131-2	chiama:?		
 </transcription_unit>
 <transcription_unit begin="310030" end="312058" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=310030&end=312058" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+132+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ambilived	132-0		
+ambilived	132-0	am:::bili::ved		
 </transcription_unit>
 <transcription_unit begin="312089" end="312812" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=312089&end=312812" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+133+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	133-0		
-si	133-1		
-dice	133-2		
+come	133-0	°come		
+si	133-1	si		
+dice	133-2	dice?°		
 </transcription_unit>
 <transcription_unit begin="312885" end="313710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=312885&end=313710" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+134+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-unbelievable	134-0		
+unbelievable	134-0	unbelievab[le]		
 </transcription_unit>
 <transcription_unit begin="313610" end="314050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=313610&end=314050" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+135+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-unbeliev~	135-0		
+unbeliev~	135-0	[un]believ~		
 </transcription_unit>
 <transcription_unit begin="314030" end="315597" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=314030&end=315597" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+136+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-unbeliev~	136-0		
-ah	136-1		
-anbelievable	136-2		
+unbeliev~	136-0	unbeliev~		
+ah	136-1	a:h		
+anbelievable	136-2	anbelievable		
 </transcription_unit>
 <transcription_unit begin="315645" end="316128" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=315645&end=316128" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+137+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	137-0		
+xx	137-0	x[x:]		
 </transcription_unit>
 <transcription_unit begin="316000" end="316855" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=316000&end=316855" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+138+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	138-0		
-un	138-1		
-delitto	138-2		
-no	138-3		
+è	138-0	[è]		
+un	138-1	un		
+delitto	138-2	delitto		
+no	138-3	no?		
 </transcription_unit>
 <transcription_unit begin="317007" end="317367" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=317007&end=317367" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+139+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	139-0		
+mh	139-0	mh		
 </transcription_unit>
 <transcription_unit begin="317412" end="317729" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=317412&end=317729" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+140+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	140-0		
+mh	140-0	mh		
 </transcription_unit>
 <transcription_unit begin="318385" end="319321" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=318385&end=319321" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+141+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	141-0		
-è	141-1		
-una	141-2		
-ragazza	141-3		
-che	141-4		
+no	141-0	no		
+è	141-1	è		
+una	141-2	una		
+ragazza	141-3	ragaz[za		
+che	141-4	che]		
 </transcription_unit>
 <transcription_unit begin="319010" end="320105" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=319010&end=320105" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+142+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-in	142-0		
-tribunale	142-1		
+in	142-0	[in		
+tribunale	142-1	tribu]na::le		
 </transcription_unit>
 <transcription_unit begin="320098" end="320884" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=320098&end=320884" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+143+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-incredibile	143-0		
+incredibile	143-0	incredibile		
 </transcription_unit>
 <transcription_unit begin="321066" end="323120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=321066&end=323120" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+144+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-una	144-0		
-ragazza	144-1		
-che	144-2		
+una	144-0	una		
+ragazza	144-1	ragazza		
+che	144-2	che:		
 <pause/>
-subisce	144-4		
-uno	144-5		
-stupro	144-6		
+subisce	144-4	subisce		
+uno	144-5	uno		
+stupro	144-6	stupro,		
 </transcription_unit>
 <transcription_unit begin="324732" end="328402" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=324732&end=328402" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+145+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-però	145-0		
-poi	145-1		
-viene	145-2		
-talmente	145-3		
-inquisita	145-4		
-fatto	145-5		
-che	145-6		
-lei	145-7		
-alla	145-8		
-fine	145-9		
-dice	145-10		
-che	145-11		
-era	145-12		
-una	145-13		
-bugia	145-14		
+però	145-0	però		
+poi	145-1	poi		
+viene	145-2	viene		
+talmente	145-3	talmente		
+inquisita	145-4	inquisi::ta,		
+fatto	145-5	fatto,		
+che	145-6	che		
+lei	145-7	lei		
+alla	145-8	alla		
+fine	145-9	fine		
+dice	145-10	dice		
+che	145-11	che		
+era	145-12	era		
+una	145-13	una		
+bugia	145-14	bugia		
 </transcription_unit>
 <transcription_unit begin="328391" end="328636" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=328391&end=328636" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+146+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	146-0		
+mh	146-0	[mh]		
 </transcription_unit>
 <transcription_unit begin="328402" end="329523" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=328402&end=329523" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+147+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-se	147-0		
-l'	147-1		
+se	147-0	[se		
+l'	147-1	l'		
 <g/>
-era	147-2		
-inventato	147-3		
+era	147-2	]era		
+inventato	147-3	inve[nta:to]		
 </transcription_unit>
 <transcription_unit begin="329017" end="330056" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=329017&end=330056" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+148+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxx	148-0		
-giusto	148-1		
+xxx	148-0	[xxx]		
+giusto	148-1	giusto		
 </transcription_unit>
 <transcription_unit begin="330541" end="332032" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=330541&end=332032" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+149+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	149-0		
-nel	149-1		
-cioè	149-2		
+perché	149-0	perché:::		
+nel	149-1	nel		
+cioè	149-2	cioè		
 </transcription_unit>
 <transcription_unit begin="332191" end="334550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=332191&end=334550" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+150+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	150-0		
-al	150-1		
-solito	150-2		
-da	150-3		
-vittima	150-4		
-passi	150-5		
-per	150-6		
+come	150-0	come		
+al	150-1	al		
+solito	150-2	solito		
+da	150-3	da		
+vittima	150-4	vi:ttima		
+passi	150-5	passi		
+per	150-6	per:		
 </transcription_unit>
 <transcription_unit begin="335982" end="337018" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=335982&end=337018" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+151+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tedesco	151-0		
-è	151-1		
-mi	151-2		
-sa	151-3		
+tedesco	151-0	tedesco		
+è	151-1	è		
+mi	151-2	mi		
+sa	151-3	sa		
 </transcription_unit>
 <transcription_unit begin="337235" end="337614" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=337235&end=337614" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+152+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	152-0		
+sì	152-0	sì:		
 </transcription_unit>
 <transcription_unit begin="338539" end="340033" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=338539&end=340033" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+153+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-pensavo	153-0		
-fosse	153-1		
-inglese	153-2		
-invece	153-3		
-no	153-4		
+pensavo	153-0	pensavo		
+fosse	153-1	(f)osse		
+inglese	153-2	ingle:se		
+invece	153-3	invece		
+no	153-4	no		
 </transcription_unit>
 <transcription_unit begin="341270" end="343080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=341270&end=343080" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+154+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tu	154-0		
-lo	154-1		
-vuoi	154-2		
-già	154-3		
-che	154-4		
-ce	154-5		
-l'	154-6		
+tu	154-0	tu		
+lo	154-1	lo		
+vuoi	154-2	[vuo]:i:		
+già	154-3	già		
+che	154-4	che		
+ce	154-5	ce		
+l'	154-6	l'		
 <g/>
-ho	154-7		
-in	154-8		
-mano	154-9		
+ho	154-7	ho		
+in	154-8	in		
+mano	154-9	mano?		
 </transcription_unit>
 <transcription_unit begin="341441" end="341809" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=341441&end=341809" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+155+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	155-0		
+x	155-0	[x]		
 </transcription_unit>
 <transcription_unit begin="343090" end="343498" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=343090&end=343498" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+156+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tieni	156-0		
+tieni	156-0	(°tieni°)		
 </transcription_unit>
 <transcription_unit begin="343719" end="344379" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=343719&end=344379" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+157+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	157-0		
+eh	157-0	[e:::h]		
 </transcription_unit>
 <transcription_unit begin="343924" end="344903" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=343924&end=344903" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+158+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-uh	158-0		
-ecco	158-1		
-ho	158-2		
-fatto	158-3		
+uh	158-0	[uh		
+ecco	158-1	e:]cco		
+ho	158-2	ho		
+fatto	158-3	fatto		
 </transcription_unit>
 <transcription_unit begin="345070" end="346248" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=345070&end=346248" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+159+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fa	159-0		
-niente	159-1		
-non	159-2		
-fa	159-3		
-niente	159-4		
+fa	159-0	[fa		
+niente	159-1	nie:nte		
+non	159-2	non		
+fa	159-3	fa		
+niente	159-4	niente]		
 </transcription_unit>
 <transcription_unit begin="345078" end="346629" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=345078&end=346629" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+160+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-faccio	160-0		
-tanto	160-1		
-la	160-2		
-campata	160-3		
+faccio	160-0	[faccio		
+tanto	160-1	tanto		
+la	160-2	la		
+campata	160-3	campa]:ta:,		
 </transcription_unit>
 <transcription_unit begin="346974" end="347459" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=346974&end=347459" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+161+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fa	161-0		
-niente	161-1		
+fa	161-0	fa		
+niente	161-1	niente		
 </transcription_unit>
 <transcription_unit begin="347459" end="348784" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=347459&end=348784" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+162+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	162-0		
-poi	162-1		
-ho	162-2		
-perso	162-3		
-agliofa	162-4		
+e	162-0	e		
+poi	162-1	poi		
+ho	162-2	ho		
+perso	162-3	perso		
+agliofa	162-4	(agliofa)		
 </transcription_unit>
 <transcription_unit begin="348980" end="350544" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=348980&end=350544" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+163+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	163-0		
-fa	163-1		
-niente	163-2		
-quello	163-3		
-si	163-4		
-asciuga	163-5		
+non	163-0	(non)		
+fa	163-1	fa		
+niente	163-2	nie:n[te		
+quello	163-3	que]llo		
+si	163-4	si		
+asciuga	163-5	asciuga		
 </transcription_unit>
 <transcription_unit begin="349570" end="349853" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=349570&end=349853" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+164+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	164-0		
+eh	164-0	[eh]		
 </transcription_unit>
 <transcription_unit begin="350685" end="351503" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=350685&end=351503" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+165+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ti	165-0		
-conosco	165-1		
+ti	165-0	ti		
+conosco	165-1	conosco:		
 </transcription_unit>
 <transcription_unit begin="352049" end="353760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=352049&end=353760" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+166+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-questa	166-0		
-tovaglia	166-1		
-si	166-2		
-pulisce	166-3		
-facile	166-4		
+questa	166-0	questa		
+tovaglia	166-1	tovaglia		
+si	166-2	si		
+pulisce	166-3	pulisce		
+facile	166-4	facile		
 </transcription_unit>
 <transcription_unit begin="354859" end="355638" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=354859&end=355638" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+167+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ehm	167-0		
+ehm	167-0	e::hm::		
 </transcription_unit>
 <transcription_unit begin="355793" end="357606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=355793&end=357606" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+168+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	168-0		
-invece	168-1		
-a	168-2		
-distanza	168-3		
-di	168-4		
-mh	168-5		
+poi	168-0	poi		
+invece	168-1	invece		
+a	168-2	a		
+distanza	168-3	distanza		
+di	168-4	di:::		
+mh	168-5	m::h		
 </transcription_unit>
 <transcription_unit begin="359274" end="362113" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=359274&end=362113" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+169+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-isolati	169-0		
-di	169-1		
-zona	169-2		
-così	169-3		
-ne	169-4		
-succede	169-5		
-un	169-6		
-altro	169-7		
+isolati	169-0	isola:ti		
+di	169-1	di		
+zona	169-2	zo:na		
+così	169-3	così		
+ne	169-4	ne		
+succede	169-5	succede		
+un	169-6	un		
+altro	169-7	a:ltro,		
 </transcription_unit>
 <transcription_unit begin="375928" end="377667" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=375928&end=377667" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+170+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	170-0		
-c'	170-1		
+non	170-0	non		
+c'	170-1	c'		
 <g/>
-abbiamo	170-2		
-neanche	170-3		
-la	170-4		
-giulia	170-5		
-no	170-6		
+abbiamo	170-2	abbiamo		
+neanche	170-3	neanche		
+la	170-4	la		
+giulia	170-5	giulia		
+no	170-6	no?		
 </transcription_unit>
 <transcription_unit begin="378522" end="378800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=378522&end=378800" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+171+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	171-0		
+mh	171-0	mh		
 </transcription_unit>
 <transcription_unit begin="379884" end="384800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=379884&end=384800" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+172+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fra	172-0		
-paolo	172-1		
-stamattina	172-2		
-mi	172-3		
-ha	172-4		
-mandato	172-5		
-gli	172-6		
-auguri	172-7		
-ciao	172-8		
-giuli~	172-9		
-auguri	172-10		
-giulia	172-11		
+fra	172-0	fra		
+paolo	172-1	paolo		
+stamattina	172-2	stamattina		
+mi	172-3	mi		
+ha	172-4	ha		
+mandato	172-5	mandato		
+gli	172-6	gli		
+auguri	172-7	auguri		
+ciao	172-8	cia:o:		
+giuli~	172-9	giuli~		
+auguri	172-10	auguri		
+giulia	172-11	giuli:[a:::],		
 </transcription_unit>
 <transcription_unit begin="384531" end="385152" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=384531&end=385152" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+173+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	173-0		
-beh	173-1		
-sì	173-2		
+eh	173-0	[eh		
+beh	173-1	beh]		
+sì	173-2	sì		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="386316" end="387627" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=386316&end=387627" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+175+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	175-0		
-che	175-1		
-gli	175-2		
-mando	175-3		
-sempre	175-4		
+è	175-0	è		
+che	175-1	che		
+gli	175-2	gli		
+mando	175-3	mando		
+sempre	175-4	sempre::		
 </transcription_unit>
 <transcription_unit begin="388086" end="389991" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=388086&end=389991" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+176+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	176-0		
-lo	176-1		
-dice	176-2		
-perché	176-3		
-è	176-4		
-xxxxx	176-5		
-della	176-6		
-luce	176-7		
+ma	176-0	ma		
+lo	176-1	lo		
+dice	176-2	dice		
+perché	176-3	perché		
+è	176-4	è		
+xxxxx	176-5	xxxxx		
+della	176-6	della		
+luce	176-7	luce?		
 </transcription_unit>
 <transcription_unit begin="390213" end="390787" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=390213&end=390787" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+177+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	177-0		
+no	177-0	n[o::]		
 </transcription_unit>
 <transcription_unit begin="390525" end="391685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=390525&end=391685" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+178+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	178-0		
-oggi	178-1		
-è	178-2		
-santa	178-3		
-lucia	178-4		
+no	178-0	[no		
+oggi	178-1	o]ggi		
+è	178-2	è		
+santa	178-3	santa		
+lucia	178-4	lucia		
 </transcription_unit>
 <transcription_unit begin="391900" end="392923" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=391900&end=392923" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+179+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oggi	179-0		
-è	179-1		
-santa	179-2		
-lucia	179-3		
+oggi	179-0	oggi		
+è	179-1	è		
+santa	179-2	santa		
+lucia	179-3	lucia		
 </transcription_unit>
 <transcription_unit begin="393740" end="396367" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=393740&end=396367" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+180+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	180-0		
-può	180-1		
-darsi	180-2		
-che	180-3		
-hanno	180-4		
-poi	180-5		
-detto	180-6		
-no	180-7		
-ma	180-8		
-è	180-9		
-capitato	180-10		
-di	180-11		
-domenica	180-12		
+ah	180-0	ah		
+può	180-1	può		
+darsi	180-2	darsi		
+che	180-3	che		
+hanno	180-4	hanno		
+poi	180-5	poi		
+detto	180-6	detto		
+no	180-7	no		
+ma	180-8	ma		
+è	180-9	è		
+capitato	180-10	capitato		
+di	180-11	di		
+domenica	180-12	domenica		
 </transcription_unit>
 <transcription_unit begin="396753" end="397224" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=396753&end=397224" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+181+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	181-0		
-no	181-1		
+eh	181-0	eh		
+no	181-1	no		
 </transcription_unit>
 <transcription_unit begin="397503" end="402870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=397503&end=402870" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+182+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-però	182-0		
-nel	182-1		
-nell'	182-2		
+però	182-0	però::		
+nel	182-1	nel:::		
+nell'	182-2	nell'		
 <g/>
-episodio	182-3		
-della	182-4		
-bibbia	182-5		
-santa	182-6		
-lucia	182-7		
-per	182-8		
-legge	182-9		
-è	182-10		
-la	182-11		
-patrona	182-12		
-dei	182-13		
-ciechi	182-14		
+episodio	182-3	episodio::		
+della	182-4	della		
+bibbia	182-5	bibbia		
+santa	182-6	santa		
+lucia	182-7	lucia		
+per	182-8	(per		
+legge	182-9	legge)		
+è	182-10	è		
+la	182-11	la		
+patrona	182-12	patrona		
+dei	182-13	dei		
+ciechi	182-14	ciechi		
 </transcription_unit>
 <transcription_unit begin="403091" end="405051" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=403091&end=405051" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+183+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	183-0		
-è	183-1		
-vero	183-2		
-che	183-3		
-le	183-4		
-hanno	183-5		
-tolto	183-6		
-gli	183-7		
-occhi	183-8		
-eh	183-9		
+non	183-0	non		
+è	183-1	è		
+vero	183-2	vero		
+che	183-3	che		
+le	183-4	le		
+hanno	183-5	hanno		
+tolto	183-6	tolto		
+gli	183-7	gli		
+occhi	183-8	occhi		
+eh	183-9	eh		
 </transcription_unit>
 <transcription_unit begin="405156" end="406660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=405156&end=406660" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+184+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	184-0		
+l'	184-0	l'		
 <g/>
-ha	184-1		
-scritto	184-2		
-ieri	184-3		
-fra	184-4		
-paolo	184-5		
+ha	184-1	ha		
+scritto	184-2	scr[itto		
+ieri	184-3	ieri		
+fra	184-4	fra		
+paolo	184-5	p]a[olo]		
 </transcription_unit>
 <transcription_unit begin="405393" end="406317" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=405393&end=406317" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+185+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	185-0		
-me	185-1		
-lo	185-2		
-ricordo	185-3		
+no	185-0	[no:		
+me	185-1	me		
+lo	185-2	lo		
+ricordo	185-3	ricordo]		
 </transcription_unit>
 <transcription_unit begin="406470" end="407823" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=406470&end=407823" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+186+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	186-0		
-lo	186-1		
-dice	186-2		
-ogni	186-3		
-anno	186-4		
+no	186-0	[no]		
+lo	186-1	lo		
+dice	186-2	dice		
+ogni	186-3	[ogni		
+anno	186-4	anno]		
 </transcription_unit>
 <transcription_unit begin="407133" end="408780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=407133&end=408780" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+187+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ogni	187-0		
-anno	187-1		
-che	187-2		
-va	187-3		
-quando	187-4		
-xxx	187-5		
+ogni	187-0	[ogni		
+anno	187-1	anno		
+che	187-2	che		
+va	187-3	va]		
+quando	187-4	qua[ndo		
+xxx	187-5	xxx]		
 </transcription_unit>
 <transcription_unit begin="408040" end="409039" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=408040&end=409039" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+188+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-'sta	188-0		
-storia	188-1		
-che	188-2		
+'sta	188-0	['STA		
+storia	188-1	STO:RIA]		
+che	188-2	CHE		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="409064" end="410650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=409064&end=410650" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+189+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dice	189-1		
-deve	189-2		
-finire	189-3		
+dice	189-1	dice		
+deve	189-2	deve		
+finire	189-3	[finire]		
 </transcription_unit>
 <transcription_unit begin="410001" end="410889" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=410001&end=410889" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+190+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	190-0		
-dà	190-1		
-la	190-2		
-luce	190-3		
+perché	190-0	[perché		
+dà	190-1	dà		
+la	190-2	la		
+luce	190-3	l]uce		
 </transcription_unit>
 <transcription_unit begin="412160" end="415060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=412160&end=415060" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+191+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	191-0		
-le	191-1		
-le	191-2		
-il	191-3		
-solstizio	191-4		
-vabbè	191-5		
+perché	191-0	perché::		
+le	191-1	le:::		
+le	191-2	le::		
+il	191-3	[il:		
+solstizio	191-4	solsti]zio		
+vabbè	191-5	vabbè		
 </transcription_unit>
 <transcription_unit begin="413689" end="414478" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=413689&end=414478" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+192+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	192-0		
-xx	192-1		
+x	192-0	[x		
+xx	192-1	xx]		
 </transcription_unit>
 <transcription_unit begin="415060" end="417140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=415060&end=417140" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+193+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	193-0		
-altro	193-1		
-giorno	193-2		
-xxx	193-3		
-andare	193-4		
-via	193-5		
+che	193-0	che		
+altro	193-1	altro		
+giorno	193-2	giorno		
+xxx	193-3	x[xx		
+andare	193-4	(andare)		
+via	193-5	via]		
 </transcription_unit>
 <transcription_unit begin="415916" end="417093" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=415916&end=417093" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+194+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-equinozio	194-0		
-dice	194-1		
-anzi	194-2		
+equinozio	194-0	[equino:zio		
+dice	194-1	(dice		
+anzi	194-2	anzi)]		
 </transcription_unit>
 <transcription_unit begin="417175" end="418592" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=417175&end=418592" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+195+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sicuramente	195-0		
-un	195-1		
-collegamento	195-2		
-c'	195-3		
+sicuramente	195-0	sicuramente		
+un	195-1	un::		
+collegamento	195-2	collegamento		
+c'	195-3	c'		
 <g/>
-è	195-4		
+è	195-4	è		
 </transcription_unit>
 <transcription_unit begin="418618" end="419310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=418618&end=419310" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+196+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	196-0		
-credo	196-1		
+sì	196-0	sì		
+credo	196-1	(cre[do)]		
 </transcription_unit>
 <transcription_unit begin="418989" end="421960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=418989&end=421960" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+197+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	197-0		
-con	197-1		
-la	197-2		
-cosa	197-3		
-del	197-4		
-che	197-5		
-vi	197-6		
-chiude	197-7		
-la	197-8		
-mh	197-9		
+sì	197-0	[sì:]		
+con	197-1	con		
+la	197-2	la:		
+cosa	197-3	cosa		
+del	197-4	del:		
+che	197-5	che		
+vi	197-6	vi		
+chiude	197-7	chiude		
+la	197-8	la::		
+mh	197-9	[m:h]		
 </transcription_unit>
 <transcription_unit begin="421820" end="424409" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=421820&end=424409" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+198+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	198-0		
-ho	198-1		
-scoperto	198-2		
-che	198-3		
-al	198-4		
-nord	198-5		
-si	198-6		
-festeggia	198-7		
-santa	198-8		
-lucia	198-9		
+e	198-0	[e		
+ho	198-1	ho]		
+scoperto	198-2	scoperto		
+che	198-3	che		
+al	198-4	al		
+nord	198-5	nor[d		
+si	198-6	si		
+festeggia	198-7	feste]ggia		
+santa	198-8	sa[nta		
+lucia	198-9	lucia]		
 </transcription_unit>
 <transcription_unit begin="422800" end="423470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=422800&end=423470" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+199+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	199-0		
-si	199-1		
-di~	199-2		
+come	199-0	[(come		
+si	199-1	si		
+di~	199-2	di~)]		
 </transcription_unit>
 <transcription_unit begin="423829" end="424422" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=423829&end=424422" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+200+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	200-0		
+sì	200-0	[sì:::]		
 </transcription_unit>
 <transcription_unit begin="424505" end="425231" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=424505&end=425231" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+201+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	201-0		
-hai	201-1		
-voglia	201-2		
+sì	201-0	sì:		
+hai	201-1	ha(i)		
+voglia	201-2	voglia		
 </transcription_unit>
 <transcription_unit begin="427329" end="427647" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=427329&end=427647" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+202+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-qual	202-0		
+qual	202-0	(qual)		
 </transcription_unit>
 <transcription_unit begin="430263" end="432310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=430263&end=432310" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+203+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	203-0		
-perché	203-1		
-è	203-2		
-legato	203-3		
-alla	203-4		
-civiltà	203-5		
-contadina	203-6		
-no	203-7		
+ma	203-0	ma		
+perché	203-1	perché		
+è	203-2	è		
+legato	203-3	legato		
+alla	203-4	alla		
+civiltà	203-5	civiltà		
+contadina	203-6	contadina		
+no	203-7	no?		
 </transcription_unit>
 <transcription_unit begin="432456" end="437024" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=432456&end=437024" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+204+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-c'	204-0		
+c'	204-0	(c'		
 <g/>
-era	204-1		
+era	204-1	era:)		
 <pause/>
-il	204-3		
-detto	204-4		
-in	204-5		
-veneto	204-6		
-santa	204-7		
-lucia	204-8		
-è	204-9		
-la	204-10		
-giornata	204-11		
-più	204-12		
-corta	204-13		
-che	204-14		
-sia	204-15		
+il	204-3	il		
+detto	204-4	(detto)		
+in	204-5	in		
+veneto	204-6	veneto		
+santa	204-7	santa		
+lucia	204-8	lucia		
+è	204-9	è		
+la	204-10	la		
+giornata	204-11	giornata		
+più	204-12	più		
+corta	204-13	corta		
+che	204-14	che		
+sia	204-15	sia		
 </transcription_unit>
 <transcription_unit begin="437423" end="439940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=437423&end=439940" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+205+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	205-0		
-invece	205-1		
-no	205-2		
-la	205-3		
-g~	205-4		
-più	205-5		
-corta	205-6		
-che	205-7		
-sia	205-8		
-domani	205-9		
+e	205-0	e		
+invece	205-1	invece		
+no	205-2	no		
+la	205-3	la		
+g~	205-4	g~		
+più	205-5	più		
+corta	205-6	corta		
+che	205-7	che		
+sia	205-8	sia		
+domani	205-9	doma:ni:		
 </transcription_unit>
 <transcription_unit begin="440226" end="440556" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=440226&end=440556" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+206+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	206-0		
+xx	206-0	xx?		
 </transcription_unit>
 <transcription_unit begin="440556" end="442000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=440556&end=442000" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+207+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vabbèperché	207-0		
-poi	207-1		
-si	207-2		
-sposta	207-3		
+vabbèperché	207-0	vabbè::perché		
+poi	207-1	poi		
+si	207-2	si		
+sposta	207-3	sposta		
 </transcription_unit>
 <transcription_unit begin="442030" end="443169" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=442030&end=443169" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+208+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-il	208-0		
-sole	208-1		
-non	208-2		
-è	208-3		
-mica	208-4		
-xx	208-5		
+il	208-0	il		
+sole	208-1	sole		
+non	208-2	non		
+è	208-3	è		
+mica	208-4	mica		
+xx	208-5	[x:x]		
 </transcription_unit>
 <transcription_unit begin="442739" end="445464" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=442739&end=445464" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+209+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	209-0		
-letto	209-1		
-che	209-2		
-in	209-3		
-veneto	209-4		
-è	209-5		
-la	209-6		
-festa	209-7		
-dei	209-8		
-fidanzati	209-9		
+ho	209-0	[ho		
+letto	209-1	letto		
+che	209-2	ch]e		
+in	209-3	in		
+veneto	209-4	veneto		
+è	209-5	è:		
+la	209-6	la:		
+festa	209-7	festa		
+dei	209-8	dei		
+fidanzati	209-9	fidanzati		
 </transcription_unit>
 <transcription_unit begin="445896" end="446398" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=445896&end=446398" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+210+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	210-0		
-sì	210-1		
+ah	210-0	ah		
+sì	210-1	sì:?		
 </transcription_unit>
 <transcription_unit begin="447556" end="448890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=447556&end=448890" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+211+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	211-0		
-allora	211-1		
-vai	211-2		
-x	211-3		
-paese	211-4		
-vai	211-5		
-là	211-6		
-eh	211-7		
+e	211-0	e		
+allora	211-1	allora		
+vai	211-2	vai		
+x	211-3	x		
+paese	211-4	pae:se		
+vai	211-5	[(vai		
+là	211-6	là)		
+eh	211-7	e:h]		
 </transcription_unit>
 <transcription_unit begin="448370" end="451480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=448370&end=451480" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+212+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-invece	212-0		
-qua	212-1		
-si	212-2		
-dice	212-3		
-santa	212-4		
-lucia	212-5		
-tanta	212-6		
-la	212-7		
-notte	212-8		
-e	212-9		
-tanta	212-10		
-la	212-11		
-dia	212-12		
+invece	212-0	[invece		
+qua	212-1	qua]		
+si	212-2	si		
+dice	212-3	dice		
+santa	212-4	santa		
+lucia	212-5	lucia		
+tanta	212-6	tanta		
+la	212-7	la		
+notte	212-8	notte		
+e	212-9	e		
+tanta	212-10	tanta		
+la	212-11	la		
+dia	212-12	dia		
 </transcription_unit>
 <transcription_unit begin="457407" end="459450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=457407&end=459450" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+213+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-allora	213-0		
-siccome	213-1		
-gli	213-2		
-mando	213-3		
-il	213-4		
-pupazzo	213-5		
+allora	213-0	allora		
+siccome	213-1	siccome		
+gli	213-2	gli		
+mando	213-3	mando		
+il	213-4	il		
+pupazzo	213-5	pupazzo::		
 </transcription_unit>
 <transcription_unit begin="459583" end="460650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=459583&end=460650" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+214+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-allora	214-0		
-giulia	214-1		
+allora	214-0	allora		
+giulia	214-1	giuli:a::		
 </transcription_unit>
 <transcription_unit begin="461180" end="462840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=461180&end=462840" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+215+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	215-0		
-lui	215-1		
-auguri	215-2		
-giulia	215-3		
+e	215-0	e		
+lui	215-1	lui		
+auguri	215-2	auguri		
+giulia	215-3	giuli:a::		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="462889" end="464030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=462889&end=464030" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+216+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	216-1		
-bello	216-2		
+che	216-1	che		
+bello	216-2	bello		
 </transcription_unit>
 <transcription_unit begin="467338" end="469512" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=467338&end=469512" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+217+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	217-0		
-potrebbero	217-1		
-mandarlo	217-2		
-qua	217-3		
-tanto	217-4		
-sta	217-5		
-bene	217-6		
+non	217-0	non		
+potrebbero	217-1	potrebbero		
+mandarlo	217-2	mandarlo		
+qua	217-3	qua		
+tanto	217-4	tanto		
+sta	217-5	sta		
+bene	217-6	bene?		
 </transcription_unit>
 <transcription_unit begin="470710" end="472510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=470710&end=472510" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+218+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxxx	218-0		
-giovane	218-1		
-aveva	218-2		
+xxxxxx	218-0	xxxxxx		
+giovane	218-1	gio:[vane		
+aveva	218-2	>(aveva)<]		
 </transcription_unit>
 <transcription_unit begin="471922" end="473291" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=471922&end=473291" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+219+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lui	219-0		
-là	219-1		
-sta	219-2		
-ancora	219-3		
-meglio	219-4		
+lui	219-0	[lui		
+là	219-1	là		
+sta	219-2	sta]		
+ancora	219-3	ancora		
+meglio	219-4	meglio		
 </transcription_unit>
 <transcription_unit begin="473575" end="473850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=473575&end=473850" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+220+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	220-0		
+eh	220-0	eh		
 </transcription_unit>
 <transcription_unit begin="474063" end="475450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=474063&end=475450" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+221+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	221-0		
-l'	221-1		
+non	221-0	non		
+l'	221-1	l'		
 <g/>
-ho	221-2		
-staccato	221-3		
-il	221-4		
-gas	221-5		
+ho	221-2	ho		
+staccato	221-3	staccato		
+il	221-4	il		
+gas	221-5	(gas)?		
 </transcription_unit>
 <transcription_unit begin="475641" end="476361" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=475641&end=476361" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+222+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	222-0		
-è	222-1		
-xx	222-2		
+ma	222-0	ma		
+è	222-1	è		
+xx	222-2	xx?		
 </transcription_unit>
 <transcription_unit begin="477276" end="479340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=477276&end=479340" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+223+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dove	223-0		
-stava	223-1		
-stava	223-2		
-sicuramente	223-3		
-xxx	223-4		
-qua	223-5		
+dove	223-0	dove		
+stava	223-1	stava		
+stava	223-2	stava		
+sicuramente	223-3	sicuramente		
+xxx	223-4	xx[x		
+qua	223-5	qua]		
 </transcription_unit>
 <transcription_unit begin="478830" end="479701" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=478830&end=479701" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+224+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-stava	224-0		
-bene	224-1		
-sì	224-2		
+stava	224-0	[stava		
+bene	224-1	be:]ne		
+sì	224-2	sì		
 </transcription_unit>
 <transcription_unit begin="480500" end="481416" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=480500&end=481416" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+225+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sai	225-0		
-ma	225-1		
-quando	225-2		
-io	225-3		
+sai	225-0	(sai)		
+ma	225-1	ma		
+quando	225-2	quando		
+io	225-3	io		
 </transcription_unit>
 <transcription_unit begin="481543" end="483472" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=481543&end=483472" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+226+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-con	226-0		
-le	226-1		
-categorie	226-2		
-professionali	226-3		
-del	226-4		
-tennis	226-5		
+con	226-0	con		
+le	226-1	le		
+categorie	226-2	categorie		
+professionali	226-3	professionali		
+del	226-4	del		
+tennis	226-5	(tennis)?		
 </transcription_unit>
 <transcription_unit begin="483712" end="485697" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=483712&end=485697" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+227+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tutta	227-0		
-sta	227-1		
-ripresa	227-2		
-sto	227-3		
-anno	227-4		
-sabbatico	227-5		
+tutta	227-0	tutta		
+sta	227-1	sta		
+ripresa	227-2	ripre:sa		
+sto	227-3	sto		
+anno	227-4	anno		
+sabbatico	227-5	sabba:tico		
 </transcription_unit>
 <transcription_unit begin="486209" end="486853" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=486209&end=486853" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+228+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	228-0		
-non	228-1		
-vuole	228-2		
+ma	228-0	(ma		
+non	228-1	non		
+vuole	228-2	vuole)?		
 </transcription_unit>
 <transcription_unit begin="486856" end="487765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=486856&end=487765" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+229+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sta	229-0		
-male	229-1		
-pa'::	229-2		
+sta	229-0	sta		
+male	229-1	ma:le		
+pa'::	229-2	pa'::		
 </transcription_unit>
 <transcription_unit begin="487955" end="489489" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=487955&end=489489" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+230+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-deve	230-0		
-fare	230-1		
-un'	230-2		
+deve	230-0	deve		
+fare	230-1	fare		
+un'	230-2	un'		
 <g/>
-altra	230-3		
-operazione	230-4		
+altra	230-3	altra		
+operazione	230-4	operazio:ne:		
 </transcription_unit>
 <transcription_unit begin="491027" end="493240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=491027&end=493240" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+231+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	231-0		
-lui	231-1		
-stava	231-2		
-non	231-3		
-stava	231-4		
-mh	231-5		
+ma	231-0	ma		
+lui	231-1	lui		
+stava	231-2	stava:::		
+non	231-3	non		
+stava	231-4	stava:::		
+mh	231-5	m:h		
 </transcription_unit>
 <transcription_unit begin="493310" end="495580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=493310&end=495580" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+232+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	232-0		
+l'	232-0	l'		
 <g/>
-hanno	232-1		
-messo	232-2		
-all'	232-3		
+hanno	232-1	hanno		
+messo	232-2	messo::		
+all'	232-3	all'		
 <g/>
-ospedale	232-4		
-xxx	232-5		
+ospedale	232-4	ospedale		
+xxx	232-5	xxx		
 </transcription_unit>
 <transcription_unit begin="498390" end="499670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=498390&end=499670" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+233+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-solo	233-0		
-che	233-1		
-mo	233-2		
-si	233-3		
-doveva	233-4		
-operare	233-5		
+solo	233-0	solo		
+che	233-1	che		
+mo	233-2	mo		
+si	233-3	si		
+doveva	233-4	doveva		
+operare	233-5	operare:,		
 </transcription_unit>
 <transcription_unit begin="500532" end="502770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=500532&end=502770" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+234+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	234-0		
-col	234-1		
-covid	234-2		
-x	234-3		
-siamo	234-4		
-xxxx	234-5		
+e	234-0	e		
+col	234-1	col		
+covid	234-2	co:vid		
+x	234-3	x:		
+siamo	234-4	[siamo		
+xxxx	234-5	xxxx]		
 </transcription_unit>
 <transcription_unit begin="501718" end="503357" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=501718&end=503357" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+235+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	235-0		
-ho	235-1		
-capito	235-2		
-che	235-3		
-stava	235-4		
-a	235-5		
-santa	235-6		
-para	235-7		
+io	235-0	[io		
+ho	235-1	(ho		
+capito	235-2	capito)		
+che	235-3	che		
+stava	235-4	stava		
+a	235-5	a		
+santa	235-6	san]ta		
+para	235-7	(para)		
 </transcription_unit>
 <transcription_unit begin="504022" end="504770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=504022&end=504770" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+236+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	236-0		
-insiste	236-1		
+e	236-0	e		
+insiste	236-1	insiste		
 </transcription_unit>
 <transcription_unit begin="504801" end="507210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=504801&end=507210" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+237+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-però	237-0		
-sta	237-1		
-in	237-2		
-un	237-3		
-ospedale	237-4		
-non	237-5		
-sta	237-6		
-a	237-7		
-santa	237-8		
-para	237-9		
+però	237-0	però		
+sta	237-1	sta:		
+in	237-2	in		
+un	237-3	un		
+ospedale	237-4	ospedale		
+non	237-5	non		
+sta	237-6	sta		
+a	237-7	a		
+santa	237-8	santa		
+para	237-9	(para)		
 </transcription_unit>
 <transcription_unit begin="507637" end="509517" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=507637&end=509517" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+238+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-va	238-0		
-a	238-1		
-fare	238-2		
-il	238-3		
-coso	238-4		
-in	238-5		
-un	238-6		
-ospedale	238-7		
-di	238-8		
-bari	238-9		
+va	238-0	va		
+a	238-1	a		
+fare	238-2	fare		
+il	238-3	il		
+coso	238-4	coso		
+in	238-5	in		
+un	238-6	un		
+ospedale	238-7	ospedale		
+di	238-8	di		
+bari	238-9	(bari)		
 </transcription_unit>
 <transcription_unit begin="512152" end="513046" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=512152&end=513046" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+239+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fatto	239-0		
-il	239-1		
-danno	239-2		
+fatto	239-0	fa[tto		
+il	239-1	il		
+danno	239-2	da:nno:]		
 </transcription_unit>
 <transcription_unit begin="512357" end="513486" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=512357&end=513486" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+240+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	240-0		
-distruggerlo	240-1		
+non	240-0	[non		
+distruggerlo	240-1	distru]ggerlo		
 </transcription_unit>
 <transcription_unit begin="513744" end="514041" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=513744&end=514041" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+241+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	241-0		
+no	241-0	no		
 </transcription_unit>
 <transcription_unit begin="515144" end="516147" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=515144&end=516147" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+242+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	242-0		
-le	242-1		
-zucchine	242-2		
+x	242-0	x		
+le	242-1	(l)e		
+zucchine	242-2	zucchi:ne		
 </transcription_unit>
 <transcription_unit begin="518100" end="519345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=518100&end=519345" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+243+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	243-0		
+xx	243-0	xx		
 <pause/>
-i	243-2		
-zucchini	243-3		
+i	243-2	i		
+zucchini	243-3	zucchini		
 </transcription_unit>
 <transcription_unit begin="521116" end="521770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=521116&end=521770" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+244+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ancora	244-0		
+ancora	244-0	ancora?		
 </transcription_unit>
 <transcription_unit begin="522183" end="522590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=522183&end=522590" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+245+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-scusa	245-0		
-ma	245-1		
+scusa	245-0	scusa		
+ma	245-1	ma		
 </transcription_unit>
 <transcription_unit begin="522594" end="523873" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=522594&end=523873" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+246+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	246-0		
+sì	246-0	sì		
 <pause/>
-anche	246-2		
-mezzi	246-3		
+anche	246-2	anche		
+mezzi	246-3	me:zzi		
 </transcription_unit>
 <transcription_unit begin="524078" end="525077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=524078&end=525077" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+247+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	247-0		
-ora	247-1		
-x	247-2		
-grazie	247-3		
+per	247-0	per		
+ora	247-1	ora		
+x	247-2	x		
+grazie	247-3	grazie		
 </transcription_unit>
 <transcription_unit begin="528630" end="529925" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=528630&end=529925" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+248+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	248-0		
-penso	248-1		
-che	248-2		
-xxxx	248-3		
+io	248-0	io		
+penso	248-1	penso		
+che	248-2	che		
+xxxx	248-3	[xxxx]		
 </transcription_unit>
 <transcription_unit begin="529132" end="530370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=529132&end=530370" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+249+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	249-0		
-no	249-1		
-questo	249-2		
-è	249-3		
-america	249-4		
+no	249-0	[no:		
+no	249-1	no:		
+questo	249-2	questo		
+è	249-3	è]		
+america	249-4	america		
 </transcription_unit>
 <transcription_unit begin="530368" end="531250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=530368&end=531250" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+250+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	250-0		
-questo	250-1		
-è	250-2		
-america	250-3		
+x	250-0	x		
+questo	250-1	questo		
+è	250-2	è		
+america	250-3	america		
 </transcription_unit>
 <transcription_unit begin="532054" end="532417" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=532054&end=532417" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+251+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	251-0		
+ah	251-0	a:h		
 </transcription_unit>
 <transcription_unit begin="532910" end="534080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=532910&end=534080" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+252+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	252-0		
-qua	252-1		
-non	252-2		
-è	252-3		
-italia	252-4		
+ma	252-0	ma		
+qua	252-1	qua		
+non	252-2	non		
+è	252-3	è		
+italia	252-4	italia		
 </transcription_unit>
 <transcription_unit begin="534310" end="534870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=534310&end=534870" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+253+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	253-0		
-è	253-1		
-america	253-2		
+no	253-0	[no		
+è	253-1	è]		
+america	253-2	america		
 </transcription_unit>
 <transcription_unit begin="534320" end="534520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=534320&end=534520" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+254+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	254-0		
+no	254-0	[no:]		
 </transcription_unit>
 <transcription_unit begin="534881" end="535202" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=534881&end=535202" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+255+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	255-0		
+eh	255-0	eh		
 </transcription_unit>
 <transcription_unit begin="536845" end="537830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=536845&end=537830" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+256+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-prima	256-0		
-che	256-1		
-x	256-2		
-ci	256-3		
-arrivo	256-4		
+prima	256-0	prima		
+che	256-1	(che		
+x	256-2	x		
+ci	256-3	ci		
+arrivo	256-4	arrivo)		
 </transcription_unit>
 <transcription_unit begin="540162" end="542458" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=540162&end=542458" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+257+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mado'	257-0		
-di	257-1		
-spalle	257-2		
-alla	257-3		
-televisione	257-4		
-l'	257-5		
+mado'	257-0	mado'		
+di	257-1	di		
+spalle	257-2	spalle		
+alla	257-3	alla		
+televisione	257-4	televisione		
+l'	257-5	l'		
 <g/>
-abbiamo	257-6		
-vista	257-7		
+abbiamo	257-6	abbiamo		
+vista	257-7	vista		
 </transcription_unit>
 <transcription_unit begin="542866" end="543684" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=542866&end=543684" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+258+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxx	258-0		
+xxxx	258-0	x[xxx]		
 </transcription_unit>
 <transcription_unit begin="543005" end="543680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=543005&end=543680" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+259+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-in	259-0		
-castigo	259-1		
+in	259-0	[(in		
+castigo	259-1	castigo)]		
 </transcription_unit>
 <transcription_unit begin="545880" end="547019" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=545880&end=547019" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+260+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-possiamo	260-0		
-pure	260-1		
-spegnere	260-2		
+possiamo	260-0	possiamo		
+pure	260-1	pure		
+spegnere	260-2	spegnere		
 </transcription_unit>
 <transcription_unit begin="552920" end="554240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=552920&end=554240" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+261+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sarebbero	261-0		
-puliti	261-1		
-i	261-2		
-piatti	261-3		
+sarebbero	261-0	sarebbero		
+puliti	261-1	puli:ti		
+i	261-2	i		
+piatti	261-3	pia:tti?		
 </transcription_unit>
 <transcription_unit begin="554290" end="555335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=554290&end=555335" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+262+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	262-0		
-son	262-1		
-pure	262-2		
-caldi	262-3		
+ma	262-0	ma		
+son	262-1	son		
+pure	262-2	pure		
+caldi	262-3	caldi?		
 </transcription_unit>
 <transcription_unit begin="557547" end="558804" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=557547&end=558804" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+263+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-o	263-0		
-il	263-1		
-nonno	263-2		
-diceva	263-3		
-così	263-4		
+o	263-0	(o)		
+il	263-1	il		
+nonno	263-2	nonno		
+diceva	263-3	diceva		
+così	263-4	così		
 </transcription_unit>
 <transcription_unit begin="558960" end="560883" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=558960&end=560883" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+264+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	264-0		
-mi	264-1		
-cambiare	264-2		
-il	264-3		
-piatto	264-4		
-che	264-5		
-mo	264-6		
-è	264-7		
-caldo	264-8		
+non	264-0	non		
+mi	264-1	mi		
+cambiare	264-2	cambiare		
+il	264-3	il		
+piatto	264-4	piatto		
+che	264-5	che		
+mo	264-6	mo		
+è	264-7	è		
+caldo	264-8	caldo		
 </transcription_unit>
 <transcription_unit begin="561446" end="562291" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=561446&end=562291" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+265+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	265-0		
-questo	265-1		
-è	265-2		
-vero	265-3		
+sì	265-0	sì		
+questo	265-1	questo		
+è	265-2	è		
+vero	265-3	vero		
 </transcription_unit>
 <transcription_unit begin="563033" end="563692" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=563033&end=563692" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+266+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-d'	266-0		
+d'	266-0	d'		
 <g/>
-inverno	266-1		
+inverno	266-1	inverno		
 </transcription_unit>
 <transcription_unit begin="565637" end="567697" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=565637&end=567697" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+267+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oddio	267-0		
-il	267-1		
-mio	267-2		
-faceva	267-3		
-presto	267-4		
-a	267-5		
-raffreddarsi	267-6		
-eh	267-7		
+oddio	267-0	oddio		
+il	267-1	il		
+mio	267-2	mio		
+faceva	267-3	faceva		
+presto	267-4	presto		
+a	267-5	a		
+raffreddarsi	267-6	raffreddar:si		
+eh	267-7	eh		
 </transcription_unit>
 <transcription_unit begin="568152" end="572669" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=568152&end=572669" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+268+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	268-0		
-dispiace	268-1		
-facio	268-2		
-quando	268-3		
-viene	268-4		
-ieri	268-5		
-appena	268-6		
-entrato	268-7		
-ah	268-8		
-che	268-9		
-bel	268-10		
-caldo	268-11		
-in	268-12		
-questa	268-13		
-casa	268-14		
+mi	268-0	mi		
+dispiace	268-1	dispiace		
+facio	268-2	facio		
+quando	268-3	quando		
+viene	268-4	viene		
+ieri	268-5	ieri		
+appena	268-6	appena		
+entrato	268-7	entrato		
+ah	268-8	<a::h		
+che	268-9	che		
+bel	268-10	bel		
+caldo	268-11	caldo		
+in	268-12	in		
+questa	268-13	questa		
+casa	268-14	casa>		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="572745" end="573571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=572745&end=573571" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+270+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fabio	270-0		
-questo	270-1		
+fabio	270-0	fabio		
+questo	270-1	questo?		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="574570" end="575611" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=574570&end=575611" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+272+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	272-0		
-è	272-1		
-il	272-2		
-camino	272-3		
-no	272-4		
+perché	272-0	perché		
+è	272-1	(è)		
+il	272-2	il		
+camino	272-3	camino		
+no	272-4	no:?		
 </transcription_unit>
 <transcription_unit begin="575611" end="577630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=575611&end=577630" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+273+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	273-0		
-perché	273-1		
-c'	273-2		
+no	273-0	no::		
+perché	273-1	perché		
+c'	273-2	c'		
 <g/>
-ha	273-3		
-la	273-4		
-casa	273-5		
-sua	273-6		
-che	273-7		
-è	273-8		
-fredda	273-9		
+ha	273-3	ha		
+la	273-4	la		
+casa	273-5	casa		
+sua	273-6	sua		
+che	273-7	che		
+è	273-8	è		
+fredda	273-9	fre:dda		
 </transcription_unit>
 <transcription_unit begin="577630" end="581510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=577630&end=581510" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+274+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	274-0		
-i	274-1		
-la	274-2		
-la	274-3		
-caldaia	274-4		
-non	274-5		
-funziona	274-6		
-il	274-7		
-camino	274-8		
-manco	274-9		
+e	274-0	e		
+i	274-1	i:::		
+la	274-2	la		
+la	274-3	la		
+caldaia	274-4	caldaia		
+non	274-5	non		
+funziona	274-6	funzio:[na,		
+il	274-7	il		
+camino	274-8	camino:		
+manco	274-9	ma:]nco		
 </transcription_unit>
 <transcription_unit begin="579785" end="580991" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=579785&end=580991" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+275+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	275-0		
-beh	275-1		
-okay	275-2		
+ah	275-0	[a:::h		
+beh	275-1	(beh		
+okay	275-2	okay)]		
 </transcription_unit>
 <transcription_unit begin="582820" end="584384" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=582820&end=584384" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+276+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-com'	276-0		
+com'	276-0	com'		
 <g/>
-è	276-1		
-che	276-2		
-si	276-3		
-chiama	276-4		
-xxx	276-5		
+è	276-1	è		
+che	276-2	che		
+si	276-3	si		
+chiama	276-4	chia[ma		
+xxx	276-5	xxx]		
 </transcription_unit>
 <transcription_unit begin="583357" end="586790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=583357&end=586790" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+277+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	277-0		
-più	277-1		
-grande	277-2		
-della	277-3		
-nostra	277-4		
-no	277-5		
-gli	277-6		
-spazi	277-7		
-son	277-8		
-più	277-9		
-grandi	277-10		
-secondo	277-11		
-me	277-12		
+è	277-0	[è		
+più	277-1	più		
+grande	277-2	gra:nde		
+della	277-3	della		
+nostra	277-4	no]stra		
+no	277-5	no		
+gli	277-6	gli		
+spazi	277-7	spazi		
+son	277-8	son		
+più	277-9	più		
+grandi	277-10	gra:ndi		
+secondo	277-11	°secondo		
+me	277-12	[me°]		
 </transcription_unit>
 <transcription_unit begin="586581" end="589254" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=586581&end=589254" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+278+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	278-0		
-laura	278-1		
-noi	278-2		
-abbiamo	278-3		
-fatto	278-4		
-tante	278-5		
-accortezze	278-6		
+beh	278-0	[beh]		
+laura	278-1	laura		
+noi	278-2	noi		
+abbiamo	278-3	abbiamo		
+fatto	278-4	fatto		
+tante	278-5	tante		
+accortezze	278-6	(accorte[zze)]		
 </transcription_unit>
 <transcription_unit begin="588850" end="594970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=588850&end=594970" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+279+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	279-0		
-laura	279-1		
-se	279-2		
-non	279-3		
-cucini	279-4		
-tanto	279-5		
-quando	279-6		
-tua	279-7		
-mamma	279-8		
-tante	279-9		
-volte	279-10		
-viene	279-11		
-da	279-12		
-me	279-13		
-com'	279-14		
+poi	279-0	[poi		
+laura	279-1	lau]ra		
+se	279-2	se		
+non	279-3	non		
+cucini	279-4	cucini		
+tanto	279-5	ta:nto		
+quando	279-6	quando		
+tua	279-7	tua		
+mamma	279-8	mamma		
+tante	279-9	>tante		
+volte	279-10	volte		
+viene	279-11	viene		
+da	279-12	da		
+me	279-13	me<		
+com'	279-14	com'		
 <g/>
-è	279-15		
-calda	279-16		
-la	279-17		
-cucina	279-18		
-e	279-19		
-per	279-20		
-forza	279-21		
-quando	279-22		
-cucini	279-23		
+è	279-15	è		
+calda	279-16	calda		
+la	279-17	la		
+cucina	279-18	cucina		
+e	279-19	e		
+per	279-20	per		
+forza	279-21	forza		
+quando	279-22	quando		
+cucini	279-23	cucini:		
 </transcription_unit>
 <transcription_unit begin="595383" end="596690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=595383&end=596690" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+280+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-il	280-0		
-vapore	280-1		
+il	280-0	<il		
+vapore	280-1	vapo:re:::>		
 </transcription_unit>
 <transcription_unit begin="596680" end="598600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=596680&end=598600" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+281+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vabbè	281-0		
-ma	281-1		
-noi	281-2		
-abbiamo	281-3		
-cambiato	281-4		
-le	281-5		
+vabbè	281-0	[vabbè		
+ma	281-1	ma		
+noi	281-2	noi		
+abbiamo	281-3	abbiamo]		
+cambiato	281-4	cambiat[o		
+le	281-5	le:::]		
 </transcription_unit>
 <transcription_unit begin="596718" end="597523" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=596718&end=597523" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+282+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-le	282-0		
-fiamme	282-1		
+le	282-0	[<le		
+fiamme	282-1	fia:mme>]		
 </transcription_unit>
 <transcription_unit begin="597895" end="598571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=597895&end=598571" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+283+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-le	283-0		
-fiamme	283-1		
+le	283-0	[le		
+fiamme	283-1	fiamme]?		
 </transcription_unit>
 <transcription_unit begin="599168" end="599880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=599168&end=599880" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+284+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fuoco	284-0		
-fiamme	284-1		
+fuoco	284-0	fuoco		
+fiamme	284-1	fiamme		
 </transcription_unit>
 <transcription_unit begin="600635" end="602237" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=600635&end=602237" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+285+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-abbiamo	285-0		
-cambiato	285-1		
-gli	285-2		
-infissi	285-3		
+abbiamo	285-0	abbiamo		
+cambiato	285-1	cambiato		
+gli	285-2	gli		
+infissi	285-3	infi:ssi		
 </transcription_unit>
 <transcription_unit begin="605095" end="605432" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=605095&end=605432" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+286+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	286-0		
+x	286-0	x		
 </transcription_unit>
 <transcription_unit begin="606348" end="607781" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=606348&end=607781" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+287+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dice	287-0		
-no	287-1		
-non	287-2		
-xxxxx	287-3		
+dice	287-0	dice		
+no	287-1	no		
+non	287-2	non		
+xxxxx	287-3	xxxxx		
 </transcription_unit>
 <transcription_unit begin="608529" end="610002" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=608529&end=610002" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+288+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quest'	288-0		
+quest'	288-0	quest'		
 <g/>
-inverno	288-1		
-stiamo	288-2		
-proprio	288-3		
-bene	288-4		
+inverno	288-1	inverno		
+stiamo	288-2	stiamo		
+proprio	288-3	proprio		
+bene	288-4	bene		
 </transcription_unit>
 <transcription_unit begin="610580" end="611198" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=610580&end=611198" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+289+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	289-0		
-freddo	289-1		
+a	289-0	a		
+freddo	289-1	freddo		
 </transcription_unit>
 <transcription_unit begin="611784" end="614000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=611784&end=614000" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+290+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	290-0		
+sì	290-0	°sì		
 <pause/>
-vabbè	290-2		
-quest'	290-3		
+vabbè	290-2	vabbè		
+quest'	290-3	quest'		
 <g/>
-anno	290-4		
-non	290-5		
-c'	290-6		
+anno	290-4	a[nno		
+non	290-5	non		
+c'	290-6	c'		
 <g/>
-è	290-7		
-poi	290-8		
-neanche	290-9		
-tanto	290-10		
-freddo	290-11		
-eh	290-12		
+è	290-7	è		
+poi	290-8	poi		
+neanche	290-9	ne]anche		
+tanto	290-10	tanto		
+freddo	290-11	freddo		
+eh	290-12	eh°		
 </transcription_unit>
 <transcription_unit begin="612587" end="613117" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=612587&end=613117" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+291+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	291-0		
-po'	291-1		
+un	291-0	[(un		
+po'	291-1	po')]		
 </transcription_unit>
 <transcription_unit begin="614167" end="617146" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=614167&end=617146" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+292+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	292-0		
-rispetto	292-1		
-agli	292-2		
-altri	292-3		
-anni	292-4		
-io	292-5		
-non	292-6		
-sto	292-7		
-soffrendo	292-8		
-tanto	292-9		
-il	292-10		
-freddo	292-11		
+beh	292-0	be:h		
+rispetto	292-1	rispetto		
+agli	292-2	agli		
+altri	292-3	altri		
+anni	292-4	anni:		
+io	292-5	io		
+non	292-6	non		
+sto	292-7	sto		
+soffrendo	292-8	soffrendo		
+tanto	292-9	tanto		
+il	292-10	il		
+freddo	292-11	fre[ddo]		
 </transcription_unit>
 <transcription_unit begin="616837" end="619170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=616837&end=619170" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+293+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	293-0		
-mo	293-1		
-le	293-2		
-devo	293-3		
-fare	293-4		
-un	293-5		
-regalo	293-6		
-per	293-7		
-natale	293-8		
-e	293-9		
-xxx	293-10		
+e	293-0	[e		
+mo	293-1	mo		
+le	293-2	le]		
+devo	293-3	devo		
+fare	293-4	fare		
+un	293-5	un		
+regalo	293-6	regalo		
+per	293-7	per		
+natale	293-8	natale		
+e	293-9	[e		
+xxx	293-10	xxx]		
 </transcription_unit>
 <transcription_unit begin="618458" end="620024" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=618458&end=620024" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+294+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-gli	294-0		
-amici	294-1		
-miei	294-2		
-mo	294-3		
-che	294-4		
-son	294-5		
-tornati	294-6		
+gli	294-0	[GLI		
+amici	294-1	AMICI		
+miei	294-2	MIE:I		
+mo	294-3	(mo]		
+che	294-4	[che		
+son	294-5	son		
+tornati	294-6	tornati)]		
 </transcription_unit>
 <transcription_unit begin="619195" end="622187" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=619195&end=622187" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+295+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	295-0		
+l'	295-0	[l'		
 <g/>
-anno	295-1		
-scorso	295-2		
-c'	295-3		
+anno	295-1	anno		
+scorso	295-2	scorso		
+c'	295-3	c'		
 <g/>
-ho	295-4		
-fatto	295-5		
-le	295-6		
-pantofoline	295-7		
-e	295-8		
-mole	295-9		
-porta	295-10		
-sempre	295-11		
+ho	295-4	ho		
+fatto	295-5	fatt]o		
+le	295-6	le		
+pantofoline	295-7	pantofoline		
+e	295-8	e		
+mole	295-9	mole		
+porta	295-10	porta		
+sempre	295-11	sempre:		
 </transcription_unit>
 <transcription_unit begin="622396" end="626720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=622396&end=626720" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+296+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-col	296-0		
-col	296-1		
-tacco	296-2		
-schia~	296-3		
-col	296-4		
-calcagno	296-5		
-schiacciato	296-6		
-a	296-7		
-modi	296-8		
-ciabatta	296-9		
-sta	296-10		
-fessacchiotta	296-11		
+col	296-0	col		
+col	296-1	col		
+tacco	296-2	ta:cco		
+schia~	296-3	schia~		
+col	296-4	col		
+calcagno	296-5	calcagno		
+schiacciato	296-6	schiacciato		
+a	296-7	[a		
+modi	296-8	modi		
+ciabatta	296-9	ciabatta		
+sta	296-10	sta]		
+fessacchiotta	296-11	fessacchiotta		
 </transcription_unit>
 <transcription_unit begin="625136" end="626033" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=625136&end=626033" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+297+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxx	297-0		
+xxx	297-0	[xx:x]		
 </transcription_unit>
 <transcription_unit begin="626660" end="629482" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=626660&end=629482" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+298+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	298-0		
-sono	298-1		
-di	298-2		
+che	298-0	che		
+sono	298-1	sono		
+di	298-2	di		
 <pause/>
-tu	298-4		
-gliele	298-5		
-hai	298-6		
-prese	298-7		
-per	298-8		
-stare	298-9		
-sicura	298-10		
+tu	298-4	tu		
+gliele	298-5	gliele		
+hai	298-6	hai		
+prese	298-7	prese		
+per	298-8	per		
+stare	298-9	stare		
+sicura	298-10	[sicu:ra]?		
 </transcription_unit>
 <transcription_unit begin="628917" end="631261" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=628917&end=631261" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+299+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-madonna	299-0		
-che	299-1		
-si	299-2		
-vola	299-3		
-con	299-4		
-quel	299-5		
-mondo	299-6		
-fuori	299-7		
-xxx	299-8		
+madonna	299-0	[madonna		
+che	299-1	che		
+si	299-2	s]i		
+vola	299-3	vo:la		
+con	299-4	con		
+quel	299-5	quel		
+mondo	299-6	(mondo)		
+fuori	299-7	fuo[ri		
+xxx	299-8	xxx]		
 </transcription_unit>
 <transcription_unit begin="630680" end="632430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=630680&end=632430" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+300+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	300-0		
-stare	300-1		
-sicura	300-2		
-sulle	300-3		
-scale	300-4		
+per	300-0	[per		
+stare	300-1	stare		
+sicura	300-2	si]cura		
+sulle	300-3	sulle		
+scale	300-4	sca:le,		
 </transcription_unit>
 <transcription_unit begin="632439" end="635730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=632439&end=635730" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+301+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	301-0		
-lei	301-1		
-se	301-2		
-le	301-3		
-mette	301-4		
-in	301-5		
-quella	301-6		
-maniera	301-7		
-che	301-8		
-non	301-9		
-ho	301-10		
-ancora	301-11		
-capito	301-12		
-questa	301-13		
-roba	301-14		
+e	301-0	e		
+lei	301-1	lei		
+se	301-2	se		
+le	301-3	le		
+mette	301-4	mette		
+in	301-5	in		
+quella	301-6	quella		
+maniera	301-7	manie[ra		
+che	301-8	che		
+non	301-9	non		
+ho	301-10	ho		
+ancora	301-11	ancora		
+capito	301-12	capito		
+questa	301-13	questa		
+roba	301-14	(roba)]		
 </transcription_unit>
 <transcription_unit begin="633759" end="635640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=633759&end=635640" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+302+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-adesso	302-0		
-ci	302-1		
-sto	302-2		
-facendo	302-3		
-le	302-4		
-scarpine	302-5		
+adesso	302-0	[adesso		
+ci	302-1	ci		
+sto	302-2	sto		
+facendo	302-3	facendo		
+le	302-4	le		
+scarpine	302-5	scarpi:ne]		
 </transcription_unit>
 <transcription_unit begin="635700" end="638485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=635700&end=638485" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+303+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	303-0		
-quando	303-1		
-è	303-2		
-seduta	303-3		
-così	303-4		
-che	303-5		
-c'	303-6		
+che	303-0	che		
+quando	303-1	quando		
+è	303-2	è		
+seduta	303-3	seduta		
+così	303-4	così		
+che	303-5	che		
+c'	303-6	c'		
 <g/>
-ha	303-7		
-le	303-8		
-calzette	303-9		
-fine	303-10		
+ha	303-7	ha		
+le	303-8	le		
+calzette	303-9	calzette		
+fine	303-10	fine::		
 </transcription_unit>
 <transcription_unit begin="639450" end="640597" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=639450&end=640597" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+304+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	304-0		
-se	304-1		
-le	304-2		
-metterà	304-3		
-mamma	304-4		
+non	304-0	non		
+se	304-1	se		
+le	304-2	le		
+metterà	304-3	metterà		
+mamma	304-4	mamma		
 </transcription_unit>
 <transcription_unit begin="640669" end="641969" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=640669&end=641969" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+305+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	305-0		
-se	305-1		
-le	305-2		
-me~	305-3		
-ma	305-4		
-no	305-5		
+non	305-0	(non		
+se	305-1	[se		
+le	305-2	le		
+me~	305-3	me~		
+ma	305-4	ma])		
+no	305-5	no::		
 </transcription_unit>
 <transcription_unit begin="640820" end="641499" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=640820&end=641499" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+306+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	306-0		
-no	306-1		
+ah	306-0	[ah		
+no	306-1	no::]?		
 </transcription_unit>
 <transcription_unit begin="642404" end="643341" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=642404&end=643341" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+307+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	307-0		
-fai	307-1		
-a	307-2		
-sape~	307-3		
+come	307-0	come		
+fai	307-1	fai		
+a	307-2	a		
+sape~	307-3	sa[(pe)~]		
 </transcription_unit>
 <transcription_unit begin="642977" end="644180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=642977&end=644180" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+308+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mia	308-0		
-suocera	308-1		
-è	308-2		
-vanitosa	308-3		
+mia	308-0	[mia		
+suocera	308-1	suoce]ra		
+è	308-2	è		
+vanitosa	308-3	vanito:sa		
 </transcription_unit>
 <transcription_unit begin="644292" end="646110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=644292&end=646110" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+309+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	309-0		
-non	309-1		
-si	309-2		
-poteva	309-3		
-mettere	309-4		
-i	309-5		
-panta~	309-6		
+perché	309-0	perché		
+non	309-1	non		
+si	309-2	si		
+poteva	309-3	poteva		
+mettere	309-4	mettere		
+i	309-5	i		
+panta~	309-6	panta::~		
 </transcription_unit>
 <transcription_unit begin="646648" end="648210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=646648&end=648210" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+310+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-i	310-0		
-pantaloni	310-1		
-quando	310-2		
-s'	310-3		
+i	310-0	i		
+pantaloni	310-1	p[antalo]ni		
+quando	310-2	quando		
+s'	310-3	s'		
 <g/>
-è	310-4		
-rotta	310-5		
-la	310-6		
-sì	310-7		
+è	310-4	[è		
+rotta	310-5	(rotta		
+la	310-6	la		
+sì	310-7	sì)]		
 </transcription_unit>
 <transcription_unit begin="646724" end="647160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=646724&end=647160" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+311+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	311-0		
+sì	311-0	[sì::]		
 </transcription_unit>
 <transcription_unit begin="647603" end="648174" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=647603&end=648174" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+312+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	312-0		
-no	312-1		
+come	312-0	[come		
+no	312-1	no]		
 </transcription_unit>
 <transcription_unit begin="648223" end="648550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=648223&end=648550" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+313+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	313-0		
+eh	313-0	e:::h		
 </transcription_unit>
 <transcription_unit begin="648573" end="648883" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=648573&end=648883" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+314+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	314-0		
+eh	314-0	eh		
 </transcription_unit>
 <transcription_unit begin="650947" end="651805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=650947&end=651805" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+315+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	315-0		
-uno	315-1		
-basta	315-2		
+per	315-0	per		
+uno	315-1	uno		
+basta	315-2	ba[sta]		
 </transcription_unit>
 <transcription_unit begin="651581" end="652880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=651581&end=652880" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+316+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-stavo	316-0		
-dicendo	316-1		
-gli	316-2		
-amici	316-3		
-miei	316-4		
+stavo	316-0	>[stavo		
+dicendo	316-1	di]cendo<		
+gli	316-2	gli		
+amici	316-3	amici		
+miei	316-4	mie:i		
 </transcription_unit>
 <transcription_unit begin="653820" end="657316" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=653820&end=657316" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+317+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quando	317-0		
-sono	317-1		
-tornati	317-2		
-da	317-3		
-milano	317-4		
-samo	317-5		
-sentito	317-6		
-un	317-7		
-freddo	317-8		
-assurdo	317-9		
+quando	317-0	quando		
+sono	317-1	sono		
+tornati	317-2	tornati		
+da	317-3	da		
+milano	317-4	milano,		
+samo	317-5	(samo		
+sentito	317-6	sentito)		
+un	317-7	<un		
+freddo	317-8	fre:ddo>		
+assurdo	317-9	assurdo		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="657850" end="660640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=657850&end=660640" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+319+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	319-0		
-che	319-1		
-le	319-2		
-case	319-3		
-di	319-4		
-milano	319-5		
-sono	319-6		
-più	319-7		
-calde	319-8		
-e	319-9		
-le	319-10		
-case	319-11		
-loro	319-12		
+beh	319-0	beh		
+che	319-1	che		
+le	319-2	le		
+case	319-3	case		
+di	319-4	di		
+milano	319-5	milano		
+sono	319-6	sono		
+più	319-7	più		
+calde	319-8	calde		
+e	319-9	e:::		
+le	319-10	[>le		
+case	319-11	case<		
+loro	319-12	(lo:ro)]		
 </transcription_unit>
 <transcription_unit begin="659950" end="661642" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=659950&end=661642" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+320+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-senti	320-0		
-te	320-1		
-ne	320-2		
-ho	320-3		
-fatto	320-4		
-abbastanza	320-5		
+senti	320-0	[senti:		
+te	320-1	te		
+ne	320-2	ne		
+ho	320-3	ho]		
+fatto	320-4	fatt(o)		
+abbastanza	320-5	abbastanza?		
 </transcription_unit>
 <transcription_unit begin="663600" end="666390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=663600&end=666390" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+321+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tua	321-0		
-madre	321-1		
-te	321-2		
-lo	321-3		
-fa	321-4		
-i	321-5		
-zucchino	321-6		
-e	321-7		
-ti	321-8		
-ha	321-9		
-xxxxxxxx	321-10		
+tua	321-0	tua		
+madre	321-1	madre		
+te	321-2	te		
+lo	321-3	lo		
+fa	321-4	fa		
+i	321-5	i		
+zucchino	321-6	zucchino		
+e	321-7	e		
+ti	321-8	ti		
+ha	321-9	ha		
+xxxxxxxx	321-10	xxxxxxx[x]		
 </transcription_unit>
 <transcription_unit begin="666271" end="666979" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=666271&end=666979" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+322+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-i	322-0		
-zucchini	322-1		
+i	322-0	[i]		
+zucchini	322-1	zucchini?		
 </transcription_unit>
 <transcription_unit begin="671940" end="672894" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=671940&end=672894" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+323+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	323-0		
-come	323-1		
-lo	323-2		
-trascrivi	323-3		
+xx	323-0	xx		
+come	323-1	come		
+lo	323-2	(lo)		
+trascrivi	323-3	trascri:vi?		
 </transcription_unit>
 <transcription_unit begin="673082" end="675640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=673082&end=675640" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+324+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	324-0		
-alla	324-1		
-fine	324-2		
-alla	324-3		
-mamma	324-4		
-e	324-5		
-do	324-6		
-do	324-7		
-da	324-8		
-mangiare	324-9		
-carne	324-10		
+poi	324-0	poi		
+alla	324-1	alla		
+fine	324-2	fine		
+alla	324-3	alla		
+mamma	324-4	(mamma		
+e	324-5	e		
+do	324-6	do:)		
+do	324-7	do		
+da	324-8	[da		
+mangiare	324-9	mangiare		
+carne	324-10	ca:rne]		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="675640" end="677018" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=675640&end=677018" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+326+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	326-0		
-non	326-1		
-non	326-2		
-trascriverò	326-3		
-io	326-4		
+non	326-0	non		
+non	326-1	non		
+non	326-2	non		
+trascriverò	326-3	trascriverò		
+io	326-4	io		
 </transcription_unit>
 <transcription_unit begin="679040" end="681391" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=679040&end=681391" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+327+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-guarda	327-0		
-che	327-1		
-cosa	327-2		
-mi	327-3		
-basta	327-4		
-le	327-5		
-zucchine	327-6		
-almeno	327-7		
+guarda	327-0	guarda		
+che	327-1	che		
+cosa	327-2	cosa		
+mi	327-3	mi		
+basta	327-4	basta		
+le	327-5	le		
+zucchine	327-6	zucchi[ne		
+almeno	327-7	(almeno)]		
 </transcription_unit>
 <transcription_unit begin="680780" end="681698" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=680780&end=681698" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+328+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-questo	328-0		
-è	328-1		
-xx	328-2		
-sì	328-3		
+questo	328-0	[questo		
+è	328-1	è		
+xx	328-2	x:]x		
+sì	328-3	sì		
 </transcription_unit>
 <transcription_unit begin="688070" end="688500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=688070&end=688500" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+329+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lo	329-0		
-vuoi	329-1		
+lo	329-0	lo		
+vuoi	329-1	vuoi?		
 </transcription_unit>
 <transcription_unit begin="689673" end="690095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=689673&end=690095" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+330+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lo	330-0		
-vuoi	330-1		
+lo	330-0	lo		
+vuoi	330-1	vuoi?		
 </transcription_unit>
 <transcription_unit begin="690229" end="691247" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=690229&end=691247" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+331+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	331-0		
-pezzetto	331-1		
+un	331-0	un		
+pezzetto	331-1	pezze:tto:		
 </transcription_unit>
 <transcription_unit begin="691773" end="692780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=691773&end=692780" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+332+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ce	332-0		
-n'	332-1		
+ce	332-0	ce		
+n'	332-1	n'		
 <g/>
-è	332-2		
-per	332-3		
-tutti	332-4		
+è	332-2	è:		
+per	332-3	per		
+tutti	332-4	tutti?		
 </transcription_unit>
 <transcription_unit begin="692981" end="693219" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=692981&end=693219" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+333+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	333-0		
+sì	333-0	sì		
 </transcription_unit>
 <transcription_unit begin="693245" end="693930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=693245&end=693930" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+334+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-allora	334-0		
-sì	334-1		
+allora	334-0	allora		
+sì	334-1	sì:		
 </transcription_unit>
 <transcription_unit begin="700874" end="703513" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=700874&end=703513" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+335+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	335-0		
-mo	335-1		
-laura	335-2		
-ritornando	335-3		
-a	335-4		
-quelle	335-5		
-di	335-6		
-ieri	335-7		
-a	335-8		
-soccio	335-9		
+e	335-0	e		
+mo	335-1	mo		
+laura	335-2	laura		
+ritornando	335-3	ritornando		
+a	335-4	a		
+quelle	335-5	quelle		
+di	335-6	di		
+ieri	335-7	ie:ri:		
+a	335-8	a		
+soccio	335-9	(soccio),		
 </transcription_unit>
 <transcription_unit begin="704618" end="705814" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=704618&end=705814" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+336+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-scaldo	336-0		
-la	336-1		
-padella	336-2		
+scaldo	336-0	scaldo		
+la	336-1	la		
+padella	336-2	padella		
 </transcription_unit>
 <transcription_unit begin="706481" end="707844" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=706481&end=707844" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+337+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-calda	337-0		
-calda	337-1		
-calda	337-2		
-calda	337-3		
+calda	337-0	>calda		
+calda	337-1	calda		
+calda	337-2	calda		
+calda	337-3	calda<		
 </transcription_unit>
 <transcription_unit begin="708232" end="709593" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=708232&end=709593" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+338+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	338-0		
-metto	338-1		
-un	338-2		
-po'	338-3		
-di	338-4		
-sale	338-5		
+e	338-0	e		
+metto	338-1	metto		
+un	338-2	un		
+po'	338-3	po'		
+di	338-4	di		
+sale	338-5	sale:,		
 </transcription_unit>
 <transcription_unit begin="710377" end="711106" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=710377&end=711106" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+339+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sulla	339-0		
-padella	339-1		
+sulla	339-0	sulla		
+padella	339-1	padella		
 </transcription_unit>
 <transcription_unit begin="711546" end="712837" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=711546&end=712837" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+340+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	340-0		
-calo	340-1		
-con	340-2		
-le	340-3		
-fettine	340-4		
+e	340-0	e		
+calo	340-1	calo		
+con	340-2	con		
+le	340-3	le		
+fettine	340-4	fettine		
 </transcription_unit>
 <transcription_unit begin="713016" end="714416" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=713016&end=714416" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+341+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	341-0		
-le	341-1		
-faccio	341-2		
-tutte	341-3		
-impanate	341-4		
-bene	341-5		
+e	341-0	e		
+le	341-1	le		
+faccio	341-2	facc[io		
+tutte	341-3	tutte		
+impanate	341-4	(impanate		
+bene	341-5	bene)]		
 </transcription_unit>
 <transcription_unit begin="713381" end="716300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=713381&end=716300" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+342+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-così	342-0		
-impanate	342-1		
-nel	342-2		
-pan	342-3		
-grattato	342-4		
-con	342-5		
-i	342-6		
-gli	342-7		
-aromi	342-8		
-no	342-9		
+così	342-0	[così		
+impanate	342-1	impanate		
+nel	342-2	<nel]		
+pan	342-3	[pan		
+grattato	342-4	gratta:to		
+con	342-5	con		
+i	342-6	i>]		
+gli	342-7	gli		
+aromi	342-8	aro:mi		
+no	342-9	no?		
 </transcription_unit>
 <transcription_unit begin="714470" end="715661" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=714470&end=715661" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+343+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-piano	343-0		
-piano	343-1		
-piano	343-2		
+piano	343-0	[(pia:no		
+piano	343-1	piano		
+piano	343-2	piano)]		
 </transcription_unit>
 <transcription_unit begin="716296" end="720409" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=716296&end=720409" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+344+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-senza	344-0		
-olio	344-1		
-senza	344-2		
-no	344-3		
-metto	344-4		
-l'	344-5		
+senza	344-0	<SENZA		
+olio	344-1	O:LIO		
+senza	344-2	SENZA>		
+no	344-3	no		
+metto	344-4	metto		
+l'	344-5	l'		
 <g/>
-aglio	344-6		
-dent~	344-7		
-cioè	344-8		
-l'	344-9		
+aglio	344-6	a:glio		
+dent~	344-7	dent~		
+cioè	344-8	cioè		
+l'	344-9	l'		
 <g/>
-aglio	344-10		
-quello	344-11		
-sì	344-12		
-ogni	344-13		
-tanto	344-14		
-sì	344-15		
+aglio	344-10	aglio		
+quello	344-11	quell[o		
+sì	344-12	sì		
+ogni	344-13	ogni		
+tanto	344-14	ta]nto		
+sì	344-15	sì		
 </transcription_unit>
 <transcription_unit begin="719100" end="719808" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=719100&end=719808" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+345+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vabbè	345-0		
-sì	345-1		
+vabbè	345-0	[vabbè		
+sì	345-1	sì]		
 </transcription_unit>
 <transcription_unit begin="720619" end="721829" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=720619&end=721829" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+346+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	346-0		
-ho	346-1		
-visto	346-2		
-pure	346-3		
+ma	346-0	ma		
+ho	346-1	ho		
+visto	346-2	visto		
+pure	346-3	pure:::		
 </transcription_unit>
 <transcription_unit begin="721969" end="723600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=721969&end=723600" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+347+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-le	347-0		
-erbette	347-1		
-stavano	347-2		
-cos'	347-3		
+le	347-0	le		
+erbette	347-1	erbette		
+stavano	347-2	stavano		
+cos'	347-3	cos'		
 <g/>
-erano	347-4		
+erano	347-4	erano?		
 </transcription_unit>
 <transcription_unit begin="723667" end="724495" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=723667&end=724495" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+348+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	348-0		
-prezzemolo	348-1		
+sì	348-0	sì:		
+prezzemolo	348-1	prezz[emolo]		
 </transcription_unit>
 <transcription_unit begin="724076" end="724900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=724076&end=724900" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+349+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sarà	349-0		
-prezzemolo	349-1		
+sarà	349-0	[sarà		
+prezzemolo	349-1	pre]zzemolo		
 </transcription_unit>
 <transcription_unit begin="724900" end="725856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=724900&end=725856" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+350+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-prezzemolo	350-0		
-fresco	350-1		
+prezzemolo	350-0	>prezzemolo<		
+fresco	350-1	fresco		
 </transcription_unit>
 <transcription_unit begin="726283" end="727251" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=726283&end=727251" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+351+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	351-0		
-aiutato	351-1		
-a	351-2		
-spelarlo	351-3		
+ho	351-0	ho		
+aiutato	351-1	>(aiutato)<		
+a	351-2	a		
+spelarlo	351-3	spelarlo		
 </transcription_unit>
 <transcription_unit begin="729903" end="730352" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=729903&end=730352" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+352+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	352-0		
-poi	352-1		
+e	352-0	[(e		
+poi	352-1	poi)]		
 </transcription_unit>
 <transcription_unit begin="729910" end="730727" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=729910&end=730727" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+353+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-madonna	353-0		
-che	353-1		
-buone	353-2		
+madonna	353-0	[>(madonna)<		
+che	353-1	che]		
+buone	353-2	buone		
 </transcription_unit>
 <transcription_unit begin="731063" end="732060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=731063&end=732060" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+354+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	354-0		
-guardato	354-1		
+ho	354-0	ho		
+guardato	354-1	guardato:		
 </transcription_unit>
 <transcription_unit begin="732078" end="732380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=732078&end=732380" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+355+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	355-0		
+ma	355-0	ma		
 </transcription_unit>
 <transcription_unit begin="733524" end="736130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=733524&end=736130" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+356+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	356-0		
-guardato	356-1		
-un	356-2		
-attimino	356-3		
-il	356-4		
-giornale	356-5		
-nuovo	356-6		
+ho	356-0	ho		
+guardato	356-1	guardato::		
+un	356-2	un		
+attimino	356-3	attimino		
+il	356-4	il		
+giornale	356-5	giornale		
+nuovo	356-6	nuovo		
 </transcription_unit>
 <transcription_unit begin="736217" end="738608" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=736217&end=738608" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+357+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-c'	357-0		
+c'	357-0	c'		
 <g/>
-è	357-1		
-una	357-2		
-ricetta	357-3		
-per	357-4		
-la	357-5		
-vigilia	357-6		
-di	357-7		
-natale	357-8		
+è	357-1	è		
+una	357-2	una		
+ricetta	357-3	ricetta		
+per	357-4	per:		
+la	357-5	la		
+vigilia	357-6	v[igilia		
+di	357-7	di		
+natale	357-8	nat]ale		
 </transcription_unit>
 <transcription_unit begin="737437" end="738262" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=737437&end=738262" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+358+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-una	358-0		
-ricetta	358-1		
+una	358-0	[°una		
+ricetta	358-1	ricetta?°]		
 </transcription_unit>
 <transcription_unit begin="761974" end="763959" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=761974&end=763959" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+359+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ti	359-0		
-ho	359-1		
-detto	359-2		
-che	359-3		
-ieri	359-4		
-sera	359-5		
-alle	359-6		
-nove	359-7		
-e	359-8		
-un	359-9		
-quarto	359-10		
+ti	359-0	ti		
+ho	359-1	ho		
+detto	359-2	detto		
+che	359-3	che		
+ieri	359-4	ieri		
+sera	359-5	sera		
+alle	359-6	alle		
+nove	359-7	nove		
+e	359-8	e		
+un	359-9	un		
+quarto	359-10	quarto,		
 </transcription_unit>
 <transcription_unit begin="764511" end="765505" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=764511&end=765505" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+360+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	360-0		
-suona	360-1		
-il	360-2		
-telefono	360-3		
+mi	360-0	mi		
+suona	360-1	suona		
+il	360-2	il		
+telefono	360-3	telefono		
 </transcription_unit>
 <transcription_unit begin="766383" end="768970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=766383&end=768970" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+361+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	361-0		
-volevo	361-1		
-rispondere	361-2		
-perché	361-3		
-avevo	361-4		
-paura	361-5		
-fosse	361-6		
-zia	361-7		
-maria	361-8		
+non	361-0	non		
+volevo	361-1	volevo		
+rispondere	361-2	rispondere		
+perché	361-3	perché		
+avevo	361-4	avevo		
+paura	361-5	paura		
+fosse	361-6	fosse		
+zia	361-7	zia		
+maria	361-8	maria		
 </transcription_unit>
 <transcription_unit begin="769411" end="772370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=769411&end=772370" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+362+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	362-0		
-lei	362-1		
-alle	362-2		
-nove	362-3		
-e	362-4		
-mezza	362-5		
-alle	362-6		
-nove	362-7		
-nove	362-8		
-e	362-9		
-mezza	362-10		
-lei	362-11		
-telefona	362-12		
+perché	362-0	perché		
+lei	362-1	lei		
+alle	362-2	alle		
+nove	362-3	nove		
+e	362-4	e		
+mezza	362-5	mezza::		
+alle	362-6	alle		
+nove	362-7	nove		
+nove	362-8	nove		
+e	362-9	e		
+mezza	362-10	mezza		
+lei	362-11	lei		
+telefona	362-12	tele:fona		
 </transcription_unit>
 <transcription_unit begin="772390" end="772974" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=772390&end=772974" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+363+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-isea	363-0		
+isea	363-0	(ise:a)		
 </transcription_unit>
 <transcription_unit begin="773017" end="773393" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=773017&end=773393" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+364+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	364-0		
+mh	364-0	m:h		
 </transcription_unit>
 <transcription_unit begin="773540" end="776564" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=773540&end=776564" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+365+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	365-0		
-sì	365-1		
-xxx	365-2		
-finito	365-3		
-tutto	365-4		
-e	365-5		
-bom	365-6		
+sì	365-0	sì		
+sì	365-1	sì		
+xxx	365-2	xxx,		
+finito	365-3	finito		
+tutto	365-4	tu:tto		
+e	365-5	e::		
+bom	365-6	bom		
 </transcription_unit>
 <transcription_unit begin="777337" end="778468" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=777337&end=778468" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+366+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	366-0		
-invece	366-1		
-era	366-2		
-eleonora	366-3		
+e	366-0	e		
+invece	366-1	invece		
+era	366-2	era		
+eleonora	366-3	eleonora		
 </transcription_unit>
 <transcription_unit begin="779667" end="781990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=779667&end=781990" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+367+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	367-0		
-detto	367-1		
-sono	367-2		
-passata	367-3		
-davanti	367-4		
-a	367-5		
-casa	367-6		
-eh	367-7		
+ha	367-0	ha		
+detto	367-1	detto		
+sono	367-2	sono		
+passata	367-3	passa:ta		
+davanti	367-4	davanti		
+a	367-5	a		
+casa	367-6	ca:sa		
+eh	367-7	eh		
 </transcription_unit>
 <transcription_unit begin="781990" end="784134" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=781990&end=784134" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+368+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-madonna	368-0		
-che	368-1		
-bella	368-2		
-la	368-3		
-casa	368-4		
-vostra	368-5		
+madonna	368-0	mado:nna		
+che	368-1	che		
+bella	368-2	be:lla		
+la	368-3	la		
+casa	368-4	casa		
+vostra	368-5	vo:stra		
 </transcription_unit>
 <transcription_unit begin="784587" end="786495" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=784587&end=786495" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+369+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	369-0		
-detto	369-1		
-sta	369-2		
-bene	369-3		
-da	369-4		
-fare	369-5		
-un	369-6		
-filmino	369-7		
+ha	369-0	ha		
+detto	369-1	detto		
+sta	369-2	sta		
+bene	369-3	bene		
+da	369-4	da		
+fare	369-5	fare		
+un	369-6	un		
+filmino	369-7	filmino:		
 </transcription_unit>
 <transcription_unit begin="786566" end="789540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=786566&end=789540" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+370+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-anche	370-0		
-i	370-1		
-miei	370-2		
-amici	370-3		
-hanno	370-4		
-detto	370-5		
-che	370-6		
-le	370-7		
-tue	370-8		
-luci	370-9		
-sono	370-10		
-molto	370-11		
-belle	370-12		
+anche	370-0	anche:		
+i	370-1	i		
+miei	370-2	miei		
+amici	370-3	amici		
+hanno	370-4	hanno		
+detto	370-5	detto		
+che	370-6	che		
+le	370-7	le		
+tue	370-8	tue		
+luci	370-9	luci		
+sono	370-10	sono		
+molto	370-11	molto		
+belle	370-12	belle		
 </transcription_unit>
 <transcription_unit begin="789549" end="790397" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=789549&end=790397" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+371+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	371-0		
-x	371-1		
-belle	371-2		
+x	371-0	x		
+x	371-1	x		
+belle	371-2	belle		
 </transcription_unit>
 <transcription_unit begin="791018" end="791324" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=791018&end=791324" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+372+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	372-0		
+oh	372-0	oh		
 </transcription_unit>
 <transcription_unit begin="792556" end="793451" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=792556&end=793451" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+373+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-i	373-0		
-miei	373-1		
-amici	373-2		
+i	373-0	I		
+miei	373-1	MIEI		
+amici	373-2	AMICI		
 </transcription_unit>
 <transcription_unit begin="793568" end="793887" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=793568&end=793887" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+374+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	374-0		
+eh	374-0	e:h		
 </transcription_unit>
 <transcription_unit begin="794002" end="796923" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=794002&end=796923" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+375+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-hanno	375-0		
-detto	375-1		
+hanno	375-0	HANNO		
+detto	375-1	DETTO		
 <pause/>
-che	375-3		
-le	375-4		
-tue	375-5		
-luci	375-6		
+che	375-3	CHE		
+le	375-4	LE		
+tue	375-5	TUE		
+luci	375-6	LUCI		
 <pause/>
-sono	375-8		
-molto	375-9		
-belle	375-10		
+sono	375-8	SONO		
+molto	375-9	MOLTO		
+belle	375-10	BELLE		
 </transcription_unit>
 <transcription_unit begin="796927" end="798032" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=796927&end=798032" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+376+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-uh	376-0		
+uh	376-0	[u:::h]		
 </transcription_unit>
 <transcription_unit begin="797060" end="799070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=797060&end=799070" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+377+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quelle	377-0		
-del	377-1		
-balcone	377-2		
-o	377-3		
-quelle	377-4		
-dell'	377-5		
+quelle	377-0	[quelle		
+del	377-1	del		
+balcone	377-2	balcone		
+o	377-3	o]		
+quelle	377-4	quelle		
+dell'	377-5	dell'		
 <g/>
-archetto	377-6		
+archetto	377-6	arche[tto]?		
 </transcription_unit>
 <transcription_unit begin="798990" end="799770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=798990&end=799770" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+378+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-del	378-0		
-balcone	378-1		
+del	378-0	[de]l		
+balcone	378-1	balco:n[e]		
 </transcription_unit>
 <transcription_unit begin="799660" end="800531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=799660&end=800531" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+379+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sono	379-0		
-tutte	379-1		
-uguali	379-2		
+sono	379-0	[so]no		
+tutte	379-1	tutte		
+uguali	379-2	uguali		
 </transcription_unit>
 <transcription_unit begin="800770" end="801180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=800770&end=801180" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+380+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-belle	380-0		
+belle	380-0	belle		
 </transcription_unit>
 <transcription_unit begin="801918" end="803540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=801918&end=803540" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+381+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	381-0		
-allora	381-1		
-mi	381-2		
-sono	381-3		
-servita	381-4		
-xxx	381-5		
+ma	381-0	ma		
+allora	381-1	allora		
+mi	381-2	mi		
+sono	381-3	sono		
+servita	381-4	servita		
+xxx	381-5	xxx		
 </transcription_unit>
 <transcription_unit begin="803734" end="804115" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=803734&end=804115" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+382+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	382-0		
+eh	382-0	eh?		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="804149" end="805960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=804149&end=805960" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+383+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-alla	383-1		
-boutique	383-2		
+alla	383-1	alla		
+boutique	383-2	boutique		
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="808139" end="809265" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=808139&end=809265" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+386+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxxx	386-0		
+xxxxxx	386-0	xxxx[xx]		
 </transcription_unit>
 <transcription_unit begin="808639" end="809970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=808639&end=809970" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+387+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-si	387-0		
-vedono	387-1		
-da	387-2		
-lontano	387-3		
-poi	387-4		
+si	387-0	[si		
+vedono	387-1	vedono		
+da	387-2	da]		
+lontano	387-3	lontano		
+poi	387-4	poi		
 </transcription_unit>
 <transcription_unit begin="811870" end="812844" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=811870&end=812844" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+388+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sul	388-0		
-tetto	388-1		
-ho	388-2		
-messo	388-3		
-la	388-4		
-xx	388-5		
+sul	388-0	>sul		
+tetto	388-1	tetto		
+ho	388-2	ho		
+messo	388-3	messo		
+la	388-4	la		
+xx	388-5	xx<		
 </transcription_unit>
 <transcription_unit begin="814022" end="817062" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=814022&end=817062" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+389+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mamma	389-0		
-mia	389-1		
-xxx	389-2		
-spazio	389-3		
-libero	389-4		
-laura	389-5		
+mamma	389-0	<mamma		
+mia	389-1	mia		
+xxx	389-2	xxx		
+spazio	389-3	(spazio		
+libero	389-4	libero)		
+laura	389-5	laura		
 </transcription_unit>
 <transcription_unit begin="817357" end="817844" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=817357&end=817844" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+390+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	390-0		
+mh	390-0	m::h		
 </transcription_unit>
 <transcription_unit begin="820085" end="821404" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=820085&end=821404" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+391+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	391-0		
+l'	391-0	l'		
 <g/>
-altro	391-1		
-giorno	391-2		
-è	391-3		
-venuto	391-4		
-stefano	391-5		
+altro	391-1	altro		
+giorno	391-2	giorno		
+è	391-3	è		
+venuto	391-4	venuto		
+stefano	391-5	stefano		
 </transcription_unit>
 <transcription_unit begin="821410" end="823050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=821410&end=823050" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+392+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-chi	392-0		
-quello	392-1		
-che	392-2		
-teneva	392-3		
-il	392-4		
-bar	392-5		
-dell'	392-6		
+chi	392-0	(chi		
+quello	392-1	quello		
+che	392-2	che		
+teneva	392-3	teneva		
+il	392-4	[il		
+bar	392-5	bar		
+dell'	392-6	de]ll'		
 <g/>
-università	392-7		
+università	392-7	università?)		
 </transcription_unit>
 <transcription_unit begin="822004" end="822493" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=822004&end=822493" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+393+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	393-0		
-si	393-1		
-è	393-2		
+mi	393-0	[(mi		
+si	393-1	si		
+è	393-2	è)]		
 </transcription_unit>
 <transcription_unit begin="823415" end="824850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=823415&end=824850" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+394+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tua	394-0		
-zia	394-1		
-l'	394-2		
+tua	394-0	tua		
+zia	394-1	zi:a		
+l'	394-2	l'		
 <g/>
-hanno	394-3		
-fregata	394-4		
+hanno	394-3	hanno		
+fregata	394-4	fregata		
 </transcription_unit>
 <transcription_unit begin="826027" end="829260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=826027&end=829260" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+395+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	395-0		
-quello	395-1		
-di	395-2		
-sopra	395-3		
-ha	395-4		
-gia'	395-5		
-in	395-6		
-messo	395-7		
-la	395-8		
-messo	395-9		
-la	395-10		
-stella	395-11		
-prima	395-12		
-di	395-13		
-lei	395-14		
+che	395-0	che		
+quello	395-1	quello		
+di	395-2	di		
+sopra	395-3	sopra		
+ha	395-4	HA		
+gia'	395-5	GIA'		
+in	395-6	(IN)		
+messo	395-7	MESSO		
+la	395-8	LA		
+messo	395-9	MESSO		
+la	395-10	LA		
+stella	395-11	STE:LLA		
+prima	395-12	PRIMA		
+di	395-13	DI		
+lei	395-14	LE:I		
 </transcription_unit>
 <transcription_unit begin="829309" end="830984" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=829309&end=830984" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+396+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	396-0		
+oh	396-0	O:::H		
 <nvb descr="ride"/>
-ha	396-2		
-detto	396-3		
+ha	396-2	ha		
+detto	396-3	detto		
 </transcription_unit>
 <transcription_unit begin="831451" end="832712" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=831451&end=832712" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+397+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	397-0		
-detto	397-1		
-xxxx	397-2		
+ha	397-0	ha		
+detto	397-1	detto		
+xxxx	397-2	[xxxx]		
 </transcription_unit>
 <transcription_unit begin="831726" end="833860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=831726&end=833860" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+398+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	398-0		
-lanciato	398-1		
-il	398-2		
-guanto	398-3		
-della	398-4		
-sfida	398-5		
+ha	398-0	[ha		
+lanciato	398-1	lanciato		
+il	398-2	il		
+guanto	398-3	gua:]nto		
+della	398-4	della		
+sfida	398-5	sfida		
 </transcription_unit>
 <transcription_unit begin="834610" end="841569" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=834610&end=841569" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+399+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	399-0		
-dappertutto	399-1		
-le	399-2		
-batterie	399-3		
-erano	399-4		
-nelle	399-5		
-scale	399-6		
-niel	399-7		
-del	399-8		
-la	399-9		
-porta	399-10		
-ma	399-11		
-anche	399-12		
-troppo	399-13		
-esagerata	399-14		
+ma	399-0	ma		
+dappertutto	399-1	dappertu:tto		
+le	399-2	le		
+batterie	399-3	batterie		
+erano	399-4	erano		
+nelle	399-5	nelle		
+scale	399-6	sca::le,		
+niel	399-7	(niel		
+del	399-8	del)		
+la	399-9	la		
+porta	399-10	po::rta,		
+ma	399-11	ma		
+anche	399-12	anche		
+troppo	399-13	tro::ppo		
+esagerata	399-14	esagera:ta::		
 </transcription_unit>
 <transcription_unit begin="842014" end="842943" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=842014&end=842943" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+400+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lo	400-0		
-è	400-1		
-sempre	400-2		
-stata	400-3		
+lo	400-0	(lo)		
+è	400-1	è		
+sempre	400-2	sempre		
+stata	400-3	stata		
 </transcription_unit>
 <transcription_unit begin="843053" end="844275" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=843053&end=844275" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+401+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sempre	401-0		
-sì	401-1		
-sempre	401-2		
-stata	401-3		
+sempre	401-0	se:mpre		
+sì	401-1	sì		
+sempre	401-2	sempre		
+stata	401-3	stata		
 </transcription_unit>
 <transcription_unit begin="844539" end="845810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=844539&end=845810" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+402+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	402-0		
-mia	402-1		
-madre	402-2		
-era	402-3		
-così	402-4		
+e	402-0	e		
+mia	402-1	mia		
+madre	402-2	ma:dre		
+era	402-3	era		
+così	402-4	così		
 </transcription_unit>
 <transcription_unit begin="846279" end="848291" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=846279&end=848291" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+403+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	403-0		
-mia	403-1		
-madre	403-2		
-a	403-3		
-quei	403-4		
-tempi	403-5		
-laura	403-6		
+oh	403-0	oh		
+mia	403-1	mia		
+madre	403-2	madre		
+a	403-3	a		
+quei	403-4	quei		
+tempi	403-5	te:mpi		
+laura	403-6	laura:		
 </transcription_unit>
 <transcription_unit begin="848830" end="854349" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=848830&end=854349" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+404+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	404-0		
-metteva	404-1		
-la	404-2		
-la	404-3		
-la	404-4		
-l	404-5		
-la	404-6		
-xx	404-7		
-come	404-8		
-si	404-9		
-chiama	404-10		
-la	404-11		
-mamma	404-12		
-tua	404-13		
-la	404-14		
-conosce	404-15		
-la	404-16		
-casa	404-17		
-mia	404-18		
-dove	404-19		
-vivevo	404-20		
+mi	404-0	mi		
+metteva	404-1	metteva		
+la	404-2	la		
+la	404-3	la		
+la	404-4	la		
+l	404-5	l:		
+la	404-6	la		
+xx	404-7	xx		
+come	404-8	come		
+si	404-9	si		
+chiama	404-10	chiama		
+la	404-11	la		
+mamma	404-12	mamma		
+tua	404-13	tua		
+la	404-14	la		
+conosce	404-15	conosce		
+la	404-16	la		
+casa	404-17	casa		
+mia	404-18	mia		
+dove	404-19	dove		
+vivevo	404-20	vivevo		
 </transcription_unit>
 <transcription_unit begin="855294" end="857330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=855294&end=857330" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+405+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	405-0		
-tavola	405-1		
-che	405-2		
-si	405-3		
-faceva	405-4		
-x	405-5		
-il	405-6		
-bucato	405-7		
+la	405-0	la		
+tavola	405-1	tavola		
+che	405-2	che		
+si	405-3	si		
+faceva	405-4	faceva		
+x	405-5	x:		
+il	405-6	il		
+bucato	405-7	bucato		
 </transcription_unit>
 <transcription_unit begin="857330" end="858190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=857330&end=858190" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+406+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quella	406-0		
-di	406-1		
-xx	406-2		
+quella	406-0	quella		
+di	406-1	di		
+xx	406-2	xx		
 </transcription_unit>
 <transcription_unit begin="858575" end="864300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=858575&end=864300" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+407+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	407-0		
-poi	407-1		
-ci	407-2		
-mandava	407-3		
-a	407-4		
-noi	407-5		
-a	407-6		
-raccogliere	407-7		
-il	407-8		
-muschio	407-9		
-perché	407-10		
-lì	407-11		
-c'	407-12		
+e	407-0	e		
+poi	407-1	poi		
+ci	407-2	ci		
+mandava	407-3	mandava		
+a	407-4	a		
+noi	407-5	noi		
+a	407-6	a		
+raccogliere	407-7	raccogliere		
+il	407-8	il		
+muschio	407-9	muschio		
+perché	407-10	perché		
+lì	407-11	lì		
+c'	407-12	c'		
 <g/>
-era	407-13		
-già	407-14		
-il	407-15		
-muschio	407-16		
-x	407-17		
-in	407-18		
-campagna	407-19		
-dentro	407-20		
-i	407-21		
-fossi	407-22		
-così	407-23		
+era	407-13	era		
+già	407-14	già		
+il	407-15	il		
+muschio	407-16	mus[chio]		
+x	407-17	x		
+in	407-18	(in		
+campagna	407-19	campa:gna),		
+dentro	407-20	dentro		
+i	407-21	i		
+fossi	407-22	fo:ssi,		
+così	407-23	così		
 </transcription_unit>
 <transcription_unit begin="861902" end="862240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=861902&end=862240" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+408+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	408-0		
+eh	408-0	[e:h]		
 </transcription_unit>
 <transcription_unit begin="864772" end="868124" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=864772&end=868124" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+409+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	409-0		
-con	409-1		
-le	409-2		
-pietre	409-3		
-il	409-4		
-tutto	409-5		
-ma	409-6		
-era	409-7		
-brava	409-8		
-brava	409-9		
-brava	409-10		
+poi	409-0	poi		
+con	409-1	con		
+le	409-2	le		
+pietre	409-3	pie::tre,		
+il	409-4	il		
+tutto	409-5	tutto		
+ma	409-6	ma		
+era	409-7	era		
+brava	409-8	bra:va		
+brava	409-9	bra:va		
+brava	409-10	brava		
 </transcription_unit>
 <transcription_unit begin="868313" end="869190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=868313&end=869190" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+410+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	410-0		
-quei	410-1		
-tempi	410-2		
+a	410-0	a		
+quei	410-1	quei		
+tempi	410-2	tempi		
 </transcription_unit>
 <transcription_unit begin="880023" end="881078" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=880023&end=881078" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+411+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-conta	411-0		
-che	411-1		
-è	411-2		
-xx	411-3		
+conta	411-0	(conta		
+che	411-1	che		
+è	411-2	è		
+xx	411-3	xx		
 </transcription_unit>
 <transcription_unit begin="882275" end="885610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=882275&end=885610" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+412+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	412-0		
-giuliana	412-1		
-che	412-2		
-s'	412-3		
+xx	412-0	xx		
+giuliana	412-1	(giuliana)		
+che	412-2	che		
+s'	412-3	s'		
 <g/>
-è	412-4		
-persa	412-5		
-per	412-6		
-strada	412-7		
-lì	412-8		
-non	412-9		
-so	412-10		
-perché	412-11		
-qua	412-12		
+è	412-4	è		
+persa	412-5	persa		
+per	412-6	per		
+strada	412-7	strada		
+lì	412-8	lì		
+non	412-9	non		
+so	412-10	so		
+perché	412-11	perché		
+qua	412-12	(qua)		
 </transcription_unit>
 <transcription_unit begin="886327" end="887501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=886327&end=887501" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+413+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	413-0		
-zia	413-1		
-michela	413-2		
-era	413-3		
-brava	413-4		
+beh	413-0	beh		
+zia	413-1	zia		
+michela	413-2	michela		
+era	413-3	era		
+brava	413-4	brava		
 </transcription_unit>
 <transcription_unit begin="888040" end="890100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=888040&end=890100" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+414+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quand'	414-0		
+quand'	414-0	>quand'		
 <g/>
-era	414-1		
-ragazza	414-2		
-dipingeva	414-3		
-le	414-4		
-bottiglie	414-5		
+era	414-1	era		
+ragazza	414-2	ragazza<		
+dipingeva	414-3	dipingeva		
+le	414-4	le		
+bottiglie	414-5	botti:glie		
 </transcription_unit>
 <transcription_unit begin="890113" end="890582" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=890113&end=890582" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+415+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	415-0		
+mh	415-0	m::h		
 </transcription_unit>
 <transcription_unit begin="891952" end="893631" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=891952&end=893631" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+416+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dipingeva	416-0		
-le	416-1		
-bottiglie	416-2		
-laura	416-3		
+dipingeva	416-0	DIPINGEVA		
+le	416-1	LE		
+bottiglie	416-2	BOTTIGLIE		
+laura	416-3	LAURA:		
 </transcription_unit>
 <transcription_unit begin="893856" end="894981" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=893856&end=894981" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+417+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxx	417-0		
+xxxx	417-0	xxxx		
 </transcription_unit>
 <transcription_unit begin="898747" end="900362" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=898747&end=900362" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+418+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-nasci	418-0		
-con	418-1		
-l'	418-2		
+nasci	418-0	na:sci		
+con	418-1	con		
+l'	418-2	l'		
 <g/>
-istinto	418-3		
+istinto	418-3	istinto		
 </transcription_unit>
 <transcription_unit begin="900539" end="901865" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=900539&end=901865" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+419+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	419-0		
-è	419-1		
-che	419-2		
-xx	419-3		
+no	419-0	no::		
+è	419-1	è		
+che	419-2	che		
+xx	419-3	xx		
 </transcription_unit>
 <transcription_unit begin="902487" end="904150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=902487&end=904150" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+420+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxxxxxxxx	420-0		
+xxxxxxxxxxx	420-0	xxxxxxxxxxx		
 </transcription_unit>
 <transcription_unit begin="917378" end="919766" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=917378&end=919766" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+421+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	421-0		
-se	421-1		
-vedi	421-2		
-quella	421-3		
-scatola	421-4		
-che	421-5		
-deve	421-6		
-regalare	421-7		
+che	421-0	che		
+se	421-1	se		
+vedi	421-2	vedi		
+quella	421-3	quella		
+scatola	421-4	scatola		
+che	421-5	che		
+deve	421-6	deve		
+regalare	421-7	regala:re		
 </transcription_unit>
 <transcription_unit begin="922400" end="925797" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=922400&end=925797" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+422+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	422-0		
-detto	422-1		
-chi	422-2		
-te	422-3		
-l'	422-4		
+ho	422-0	>ho		
+detto	422-1	detto		
+chi	422-2	chi		
+te	422-3	te		
+l'	422-4	l'		
 <g/>
-ha	422-5		
-data	422-6		
-la	422-7		
-scatola	422-8		
-dice	422-9		
-la	422-10		
-merceria	422-11		
-ho	422-12		
-levato	422-13		
-un	422-14		
-pigiama	422-15		
+ha	422-5	ha		
+data	422-6	da:ta<		
+la	422-7	la		
+scatola	422-8	sca:tola		
+dice	422-9	dice		
+la	422-10	la		
+merceria	422-11	merceri:a		
+ho	422-12	ho		
+levato	422-13	levato		
+un	422-14	un		
+pigiama	422-15	pigiama:,		
 </transcription_unit>
 <transcription_unit begin="925983" end="926376" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=925983&end=926376" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+423+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	423-0		
+mh	423-0	mh		
 </transcription_unit>
 <transcription_unit begin="926464" end="929669" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=926464&end=929669" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+424+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	424-0		
-dare	424-1		
+per	424-0	per		
+dare	424-1	dare		
 <pause/>
-la	424-3		
-scatola	424-4		
-metà	424-5		
-dentro	424-6		
-poi	424-7		
-con	424-8		
-la	424-9		
-carta	424-10		
-che	424-11		
-copre	424-12		
+la	424-3	la		
+scatola	424-4	sca:tola		
+metà	424-5	>metà		
+dentro	424-6	dentro		
+poi	424-7	poi<		
+con	424-8	con		
+la	424-9	la		
+carta	424-10	ca:rta		
+che	424-11	che		
+copre	424-12	co:pre		
 </transcription_unit>
 <transcription_unit begin="929691" end="930978" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=929691&end=930978" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+425+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	425-0		
-c'	425-1		
+poi	425-0	poi		
+c'	425-1	c'		
 <g/>
-è	425-2		
-una	425-3		
-bambolina	425-4		
+è	425-2	è		
+una	425-3	una		
+bambolina	425-4	bamboli:na:		
 </transcription_unit>
 <transcription_unit begin="931459" end="933341" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=931459&end=933341" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+426+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxx	426-0		
-quelle	426-1		
-di	426-2		
-ceramica	426-3		
+xxxxx	426-0	xxxxx		
+quelle	426-1	quelle		
+di	426-2	di		
+ceramica	426-3	cera:mica		
 </transcription_unit>
 <transcription_unit begin="933635" end="936314" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=933635&end=936314" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+427+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	427-0		
-detto	427-1		
-una	427-2		
-vecchia	427-3		
-bomboniera	427-4		
-che	427-5		
-conservavo	427-6		
+ha	427-0	>ha		
+detto	427-1	detto<		
+una	427-2	una		
+vecchia	427-3	vecchia		
+bomboniera	427-4	bomboniera		
+che	427-5	che		
+conservavo	427-6	conserva:vo:,		
 </transcription_unit>
 <transcription_unit begin="936919" end="940302" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=936919&end=940302" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+428+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	428-0		
-l'	428-1		
+e	428-0	e		
+l'	428-1	l'		
 <g/>
-ha	428-2		
-messa	428-3		
-assieme	428-4		
-ai	428-5		
-sei	428-6		
-gioielli	428-7		
-che	428-8		
-ha	428-9		
-fatto	428-10		
-guarda	428-11		
-laura	428-12		
+ha	428-2	ha		
+messa	428-3	messa		
+assieme	428-4	assieme		
+ai	428-5	ai		
+sei	428-6	sei		
+gioielli	428-7	gioielli		
+che	428-8	che		
+ha	428-9	ha		
+fatto	428-10	fatto		
+guarda	428-11	guarda		
+laura	428-12	laura:		
 </transcription_unit>
 <transcription_unit begin="941565" end="943299" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=941565&end=943299" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+429+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	429-0		
-riconosco	429-1		
-quando	429-2		
-uno	429-3		
-è	429-4		
-bravo	429-5		
+io	429-0	io		
+riconosco	429-1	riconosco		
+quando	429-2	quando		
+uno	429-3	uno		
+è	429-4	è		
+bravo	429-5	bravo		
 </transcription_unit>
 <transcription_unit begin="947760" end="949890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=947760&end=949890" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+430+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ieri	430-0		
-mi	430-1		
-è	430-2		
-uscito	430-3		
-il	430-4		
-ricordo	430-5		
-che	430-6		
-mh	430-7		
+ieri	430-0	ieri		
+mi	430-1	mi		
+è	430-2	è		
+uscito	430-3	uscito		
+il	430-4	il		
+ricordo	430-5	ricordo		
+che	430-6	che:		
+mh	430-7	m::h		
 </transcription_unit>
 <transcription_unit begin="951410" end="953756" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=951410&end=953756" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+431+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	431-0		
-duemilequattordici	431-1		
-quindi	431-2		
-quanti	431-3		
-anni	431-4		
-fa	431-5		
+e	431-0	e::		
+duemilequattordici	431-1	duemilequattordici		
+quindi	431-2	quindi		
+quanti	431-3	quanti		
+anni	431-4	anni		
+fa	431-5	fa?		
 </transcription_unit>
 <transcription_unit begin="954638" end="955067" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=954638&end=955067" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+432+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sei	432-0		
+sei	432-0	sei		
 </transcription_unit>
 <transcription_unit begin="955797" end="956502" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=955797&end=956502" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+433+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxx	433-0		
+xxxx	433-0	xxxx		
 </transcription_unit>
 <transcription_unit begin="956760" end="957047" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=956760&end=957047" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+434+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	434-0		
+mh	434-0	mh		
 </transcription_unit>
 <transcription_unit begin="957395" end="958325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=957395&end=958325" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+435+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fa	435-0		
-venire	435-1		
-l'	435-2		
+fa	435-0	(fa		
+venire	435-1	venire		
+l'	435-2	l'		
 <g/>
-invidia	435-3		
+invidia	435-3	invidia)		
 </transcription_unit>
 <transcription_unit begin="959835" end="961894" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=959835&end=961894" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+436+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	436-0		
-il	436-1		
-giorno	436-2		
-dopo	436-3		
-c'	436-4		
+che	436-0	che		
+il	436-1	il		
+giorno	436-2	giorno		
+dopo	436-3	dopo		
+c'	436-4	c'		
 <g/>
-avevate	436-5		
-una	436-6		
-xxx	436-7		
+avevate	436-5	avevate		
+una	436-6	una		
+xxx	436-7	xxx		
 </transcription_unit>
 <transcription_unit begin="962850" end="963887" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=962850&end=963887" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+437+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	437-0		
-a	437-1		
-te	437-2		
-non	437-3		
-andò	437-4		
-bene	437-5		
+e	437-0	e		
+a	437-1	a		
+te	437-2	te		
+non	437-3	non		
+andò	437-4	andò		
+bene	437-5	bene		
 </transcription_unit>
 <transcription_unit begin="964023" end="964959" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=964023&end=964959" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+438+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-matematica	438-0		
+matematica	438-0	matema:tica		
 </transcription_unit>
 <transcription_unit begin="965856" end="967283" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=965856&end=967283" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+439+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-il	439-0		
-giorno	439-1		
-dopo	439-2		
-o	439-3		
-il	439-4		
-giorno	439-5		
-stesso	439-6		
+il	439-0	IL		
+giorno	439-1	GIORNO		
+dopo	439-2	DOPO		
+o	439-3	O		
+il	439-4	IL		
+giorno	439-5	GIORNO		
+stesso	439-6	STE:SSO?		
 </transcription_unit>
 <transcription_unit begin="967484" end="968157" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=967484&end=968157" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+440+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-il	440-0		
-giorno	440-1		
-dopo	440-2		
+il	440-0	il		
+giorno	440-1	giorno		
+dopo	440-2	dopo		
 </transcription_unit>
 <transcription_unit begin="969705" end="971340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=969705&end=971340" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+441+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	441-0		
-la	441-1		
-matematica	441-2		
-del	441-3		
-biennio	441-4		
+beh	441-0	beh		
+la	441-1	la		
+matematica	441-2	matematica		
+del	441-3	del		
+biennio	441-4	biennio::		
 </transcription_unit>
 <transcription_unit begin="971346" end="971606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=971346&end=971606" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+442+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	442-0		
+oh	442-0	oh		
 </transcription_unit>
 <transcription_unit begin="972858" end="973649" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=972858&end=973649" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+443+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-bella	443-0		
-tosta	443-1		
+bella	443-0	bella		
+tosta	443-1	tosta		
 </transcription_unit>
 <transcription_unit begin="973700" end="975243" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=973700&end=975243" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+444+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	444-0		
-mo	444-1		
-io	444-2		
-lo	444-3		
-ricordo	444-4		
-che	444-5		
-aveva	444-6		
-tiziano	444-7		
+no	444-0	no		
+mo	444-1	>(mo		
+io	444-2	io		
+lo	444-3	lo		
+ricordo	444-4	ricordo		
+che	444-5	che		
+aveva	444-6	aveva)		
+tiziano	444-7	tiz[iano<]		
 </transcription_unit>
 <transcription_unit begin="974956" end="978820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=974956&end=978820" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+445+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	445-0		
-beh	445-1		
-non	445-2		
-è	445-3		
-che	445-4		
-la	445-5		
-matema~	445-6		
-la	445-7		
-professoressa	445-8		
-del	445-9		
-bienno	445-10		
-era	445-11		
-anche	445-12		
-quella	445-13		
-era	445-14		
-tosta	445-15		
+eh	445-0	[eh		
+beh	445-1	b]eh		
+non	445-2	non		
+è	445-3	è		
+che	445-4	che		
+la	445-5	la		
+matema~	445-6	matema~		
+la	445-7	la		
+professoressa	445-8	professoressa		
+del	445-9	del		
+bienno	445-10	bienno		
+era	445-11	era		
+anche	445-12	(anch[e		
+quella	445-13	quella)		
+era	445-14	era]		
+tosta	445-15	to[sta]		
 </transcription_unit>
 <transcription_unit begin="977559" end="978138" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=977559&end=978138" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+446+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	446-0		
+eh	446-0	[e::h]		
 </transcription_unit>
 <transcription_unit begin="978413" end="979041" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=978413&end=979041" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+447+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-brava	447-0		
+brava	447-0	[bra:v]a		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="980203" end="982064" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=980203&end=982064" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+449+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxx	449-0		
-michele	449-1		
-che	449-2		
-non	449-3		
-lo	449-4		
-conosce	449-5		
+xxxx	449-0	xxxx		
+michele	449-1	miche(le)		
+che	449-2	che		
+non	449-3	(non)		
+lo	449-4	lo		
+conosce	449-5	conosce:,		
 </transcription_unit>
 <transcription_unit begin="982138" end="984124" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=982138&end=984124" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+450+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	450-0		
-poi	450-1		
-gli	450-2		
-devo	450-3		
-dire	450-4		
+e	450-0	e		
+poi	450-1	poi		
+gli	450-2	gli		
+devo	450-3	devo		
+dire	450-4	dire:		
 <pause/>
-lo	450-6		
-devi	450-7		
-invitare	450-8		
+lo	450-6	lo		
+devi	450-7	devi		
+invitare	450-8	invitare:,		
 </transcription_unit>
 <transcription_unit begin="986316" end="987702" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=986316&end=987702" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+451+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	451-0		
-fra	451-1		
-poco	451-2		
-è	451-3		
-xxx	451-4		
+poi	451-0	poi		
+fra	451-1	fra		
+poco	451-2	poco		
+è	451-3	è		
+xxx	451-4	[xxx]		
 </transcription_unit>
 <transcription_unit begin="986924" end="987714" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=986924&end=987714" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+452+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	452-0		
-lubbiana	452-1		
+a	452-0	[(a		
+lubbiana	452-1	lubbiana)]		
 </transcription_unit>
 <transcription_unit begin="988304" end="989124" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=988304&end=989124" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+453+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	453-0		
-finiamo	453-1		
+e	453-0	e		
+finiamo	453-1	finia:mo		
 </transcription_unit>
 <transcription_unit begin="989349" end="990180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=989349&end=990180" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+454+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ovviamente	454-0		
+ovviamente	454-0	ovviame:nte		
 </transcription_unit>
 <transcription_unit begin="990319" end="991450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=990319&end=991450" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+455+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	455-0		
-mh	455-1		
+eh	455-0	e:::h		
+mh	455-1	[m:h]		
 </transcription_unit>
 <transcription_unit begin="990989" end="994420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=990989&end=994420" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+456+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	456-0		
+l'	456-0	[l'		
 <g/>
-ho	456-1		
-detto	456-2		
-pure	456-3		
-a	456-4		
-quella	456-5		
-della	456-6		
-xx	456-7		
-ho	456-8		
-detto	456-9		
-signora	456-10		
-poi	456-11		
-quando	456-12		
-finisce	456-13		
-la	456-14		
-pandemia	456-15		
+ho	456-1	ho		
+detto	456-2	detto]		
+pure	456-3	pure		
+a	456-4	a		
+quella	456-5	quella		
+della	456-6	della		
+xx	456-7	x:x		
+ho	456-8	ho		
+detto	456-9	detto		
+signora	456-10	>signora<		
+poi	456-11	poi		
+quando	456-12	quando		
+finisce	456-13	finisce		
+la	456-14	la		
+pandemia	456-15	pandemia		
 </transcription_unit>
 <transcription_unit begin="994960" end="996359" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=994960&end=996359" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+457+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-il	457-0		
-firmacopie	457-1		
-ho	457-2		
-detto	457-3		
+il	457-0	il		
+firmacopie	457-1	firmaco::pie		
+ho	457-2	ho		
+detto	457-3	detto		
 </transcription_unit>
 <transcription_unit begin="996574" end="998225" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=996574&end=998225" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+458+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fra	458-0		
-poco	458-1		
-saran	458-2		
-qua	458-3		
-che	458-4		
-staran	458-5		
+fra	458-0	fra		
+poco	458-1	poco		
+saran	458-2	saran		
+qua	458-3	qua		
+che	458-4	che		
+staran	458-5	(staran)		
 </transcription_unit>
 <transcription_unit begin="998269" end="1000864" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=998269&end=1000864" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+459+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sempre	459-0		
-a	459-1		
-lecce	459-2		
-e	459-3		
-a	459-4		
-bari	459-5		
-e	459-6		
-a	459-7		
-brindisi	459-8		
-xxxxxx	459-9		
+sempre	459-0	sempre		
+a	459-1	a		
+lecce	459-2	le:cce		
+e	459-3	e		
+a	459-4	a		
+bari	459-5	ba:ri		
+e	459-6	e		
+a	459-7	a		
+brindisi	459-8	brindisi		
+xxxxxx	459-9	xxxxxx		
 </transcription_unit>
 <transcription_unit begin="1000991" end="1002240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1000991&end=1002240" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+460+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sa	460-0		
-della	460-1		
-xxx	460-2		
+sa	460-0	sa		
+della	460-1	della		
+xxx	460-2	xxx?		
 </transcription_unit>
 <transcription_unit begin="1003870" end="1004786" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1003870&end=1004786" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+461+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ieri	461-0		
-massimo	461-1		
+ieri	461-0	ieri		
+massimo	461-1	massimo		
 </transcription_unit>
 <transcription_unit begin="1005353" end="1005670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1005353&end=1005670" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+462+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	462-0		
+mh	462-0	mh?		
 </transcription_unit>
 <transcription_unit begin="1007808" end="1008690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1007808&end=1008690" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+463+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	463-0		
-se	463-1		
-lo	463-2		
-sa	463-3		
-massimo	463-4		
+come	463-0	come		
+se	463-1	se		
+lo	463-2	lo		
+sa	463-3	sa		
+massimo	463-4	massimo?		
 </transcription_unit>
 <transcription_unit begin="1008743" end="1009497" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1008743&end=1009497" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+464+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-marcella	464-0		
+marcella	464-0	marcella		
 </transcription_unit>
 <transcription_unit begin="1010280" end="1010715" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1010280&end=1010715" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+465+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	465-0		
+ah	465-0	a::h		
 </transcription_unit>
 <transcription_unit begin="1010752" end="1011469" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1010752&end=1011469" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+466+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	466-0		
+xx	466-0	xx::		
 </transcription_unit>
 <transcription_unit begin="1011725" end="1013132" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1011725&end=1013132" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+467+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	467-0		
-giampaolo	467-1		
-non	467-2		
-doveva	467-3		
-venire	467-4		
+e	467-0	e		
+giampaolo	467-1	giampaolo		
+non	467-2	non		
+doveva	467-3	doveva		
+venire	467-4	(venire)		
 </transcription_unit>
 <transcription_unit begin="1015860" end="1016216" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1015860&end=1016216" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+468+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	468-0		
+x	468-0	x?		
 </transcription_unit>
 <transcription_unit begin="1017463" end="1022490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1017463&end=1022490" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+469+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	469-0		
-la	469-1		
-nonna	469-2		
-ha	469-3		
-detto	469-4		
-l'	469-5		
+eh	469-0	eh		
+la	469-1	la		
+nonna	469-2	nonna		
+ha	469-3	ha		
+detto	469-4	detto		
+l'	469-5	l'		
 <g/>
-astate	469-6		
-ah	469-7		
-m'	469-8		
+astate	469-6	(astate)		
+ah	469-7	ah		
+m'	469-8	m'		
 <g/>
-è	469-9		
-venuta	469-10		
-un'	469-11		
+è	469-9	è		
+venuta	469-10	venuta		
+un'	469-11	un'		
 <g/>
-ideona	469-12		
-per	469-13		
-il	469-14		
+ideona	469-12	ideona		
+per	469-13	(per		
+il	469-14	il)		
 <pause/>
-il	469-16		
-secret	469-17		
-santa	469-18		
-che	469-19		
-devo	469-20		
-fare	469-21		
-ad	469-22		
-elena	469-23		
+il	469-16	il		
+secret	469-17	secret		
+santa	469-18	santa		
+che	469-19	che		
+devo	469-20	devo		
+fare	469-21	fare		
+ad	469-22	ad		
+elena	469-23	elena		
 </transcription_unit>
 <transcription_unit begin="1023218" end="1023535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1023218&end=1023535" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+470+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	470-0		
+mh	470-0	mh		
 </transcription_unit>
 <transcription_unit begin="1024951" end="1025997" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1024951&end=1025997" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+471+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxxx	471-0		
+xxxxxx	471-0	xxxxxx		
 </transcription_unit>
 <transcription_unit begin="1026229" end="1027438" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1026229&end=1027438" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+472+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-devo	472-0		
-fare	472-1		
-una	472-2		
-scatola	472-3		
+devo	472-0	devo		
+fare	472-1	fare		
+una	472-2	una		
+scatola	472-3	sca:tola		
 </transcription_unit>
 <transcription_unit begin="1027468" end="1028308" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1027468&end=1028308" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+473+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tanto	473-0		
-non	473-1		
-la	473-2		
-senti	473-3		
+tanto	473-0	tanto		
+non	473-1	non		
+la	473-2	la		
+senti	473-3	(se[nti])		
 </transcription_unit>
 <transcription_unit begin="1027992" end="1028300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1027992&end=1028300" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+474+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	474-0		
+no	474-0	[no]		
 </transcription_unit>
 <transcription_unit begin="1030240" end="1034226" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1030240&end=1034226" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+475+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-devo	475-0		
-fare	475-1		
-siccome	475-2		
-xxx	475-3		
-dice	475-4		
-che	475-5		
-dev'	475-6		
+devo	475-0	devo		
+fare	475-1	fare		
+siccome	475-2	siccome		
+xxx	475-3	xxx		
+dice	475-4	dice		
+che	475-5	che		
+dev'	475-6	dev'		
 <g/>
-essere	475-7		
-divertente	475-8		
-ma	475-9		
-che	475-10		
-conosce	475-11		
-la	475-12		
-la	475-13		
-persona	475-14		
+essere	475-7	essere		
+divertente	475-8	divertente		
+ma	475-9	ma		
+che	475-10	che		
+conosce	475-11	conosce		
+la	475-12	la:		
+la	475-13	la		
+persona	475-14	person[a:]		
 </transcription_unit>
 <transcription_unit begin="1033867" end="1034450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1033867&end=1034450" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+476+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-certo	476-0		
+certo	476-0	[cer]to		
 </transcription_unit>
 <transcription_unit begin="1035950" end="1040550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1035950&end=1040550" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+477+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-devo	477-0		
-fare	477-1		
-una	477-2		
-scatola	477-3		
+devo	477-0	devo		
+fare	477-1	fare		
+una	477-2	una		
+scatola	477-3	scatola		
 <pause/>
-e	477-5		
-invece	477-6		
-di	477-7		
-chiamarla	477-8		
-scatola	477-9		
-di	477-10		
-pandora	477-11		
-devo	477-12		
-chiamarla	477-13		
-scatola	477-14		
-di	477-15		
+e	477-5	e		
+invece	477-6	invece		
+di	477-7	di		
+chiamarla	477-8	chiamarla		
+scatola	477-9	scatola		
+di	477-10	di		
+pandora	477-11	pando:ra,		
+devo	477-12	devo		
+chiamarla	477-13	chiamarla		
+scatola	477-14	scatola		
+di	477-15	[di:]		
 </transcription_unit>
 <transcription_unit begin="1040255" end="1040880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1040255&end=1040880" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+478+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-di	478-0		
-pandoro	478-1		
+di	478-0	[di		
+pandoro	478-1	pan]doro		
 </transcription_unit>
 <transcription_unit begin="1041111" end="1042575" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1041111&end=1042575" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+479+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ivandora	479-0		
-qualcosa	479-1		
-del	479-2		
-genere	479-3		
+ivandora	479-0	ivando:ra		
+qualcosa	479-1	qualcosa		
+del	479-2	del		
+genere	479-3	genere		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1042608" end="1043280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1042608&end=1043280" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+481+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	481-0		
-è	481-1		
-un	481-2		
-sito	481-3		
+che	481-0	che		
+è	481-1	è		
+un	481-2	un		
+sito	481-3	si:to,		
 </transcription_unit>
 <transcription_unit begin="1043309" end="1043990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1043309&end=1043990" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+482+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dove	482-0		
-marta	482-1		
+dove	482-0	dove		
+marta	482-1	marta:		
 </transcription_unit>
 <transcription_unit begin="1044019" end="1046624" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1044019&end=1046624" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+483+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	483-0		
-bagliato	483-1		
-a	483-2		
-co~	483-3		
-a	483-4		
-s'	483-5		
+ha	483-0	ha		
+bagliato	483-1	bagliato		
+a	483-2	a		
+co~	483-3	co~		
+a	483-4	a::		
+s'	483-5	s'		
 <g/>
-è	483-6		
-fatto	483-7		
-un	483-8		
-un	483-9		
-xxx	483-10		
+è	483-6	è		
+fatto	483-7	fatto		
+un	483-8	un:		
+un	483-9	un		
+xxx	483-10	xxx		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1047486" end="1050580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1047486&end=1050580" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+485+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	485-0		
-ha	485-1		
-comprato	485-2		
-cento	485-3		
-euro	485-4		
-di	485-5		
-agnello	485-6		
-che	485-7		
-gli	485-8		
-le	485-9		
-hanno	485-10		
-rubato	485-11		
-vabbè	485-12		
+che	485-0	che		
+ha	485-1	ha		
+comprato	485-2	comprato		
+cento	485-3	cento		
+euro	485-4	euro		
+di	485-5	di		
+agnello	485-6	(agnello)		
+che	485-7	che		
+gli	485-8	(gli)		
+le	485-9	le		
+hanno	485-10	hanno		
+rubato	485-11	rubato		
+vabbè	485-12	[vabbè]		
 </transcription_unit>
 <transcription_unit begin="1050268" end="1051570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1050268&end=1051570" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+486+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	486-0		
-amore	486-1		
+x	486-0	[x		
+amore	486-1	<a]m[o:::re>]		
 </transcription_unit>
 <transcription_unit begin="1050760" end="1051682" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1050760&end=1051682" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+487+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	487-0		
-devo	487-1		
-chiamare	487-2		
-così	487-3		
+la	487-0	[la		
+devo	487-1	devo		
+chiamare	487-2	chiamare		
+così	487-3	cos]ì		
 </transcription_unit>
 <transcription_unit begin="1051916" end="1052831" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1051916&end=1052831" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+488+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-peccato	488-0		
+peccato	488-0	<pecca:::[to]>		
 </transcription_unit>
 <transcription_unit begin="1052478" end="1054851" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1052478&end=1054851" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+489+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	489-0		
-poi	489-1		
-devo	489-2		
-dire	489-3		
-perché	489-4		
-solo	489-5		
-una	489-6		
-scatola	489-7		
-di	489-8		
-pandora	489-9		
-può	489-10		
+e	489-0	[e		
+poi	489-1	poi		
+devo	489-2	devo]		
+dire	489-3	dire		
+perché	489-4	(perché		
+solo	489-5	solo)		
+una	489-6	una		
+scatola	489-7	scatola		
+di	489-8	di		
+pandora	489-9	pandora		
+può	489-10	può		
 </transcription_unit>
 <transcription_unit begin="1055398" end="1057691" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1055398&end=1057691" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+490+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	490-0		
-contenere	490-1		
-una	490-2		
-personalità	490-3		
+e	490-0	e::		
+contenere	490-1	<contene:re		
+una	490-2	una		
+personalità	490-3	personalità>		
 </transcription_unit>
 <transcription_unit begin="1058079" end="1058949" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1058079&end=1058949" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+491+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-così	491-0		
-importante	491-1		
+così	491-0	così		
+importante	491-1	importante		
 </transcription_unit>
 <transcription_unit begin="1058949" end="1059656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1058949&end=1059656" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+492+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	492-0		
-lei	492-1		
+perché	492-0	perché		
+lei	492-1	le:i		
 </transcription_unit>
 <transcription_unit begin="1059937" end="1061570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1059937&end=1061570" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+493+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-una	493-0		
-volta	493-1		
-marco	493-2		
-stava	493-3		
+una	493-0	una		
+volta	493-1	volta		
+marco	493-2	marco:		
+stava	493-3	stava::		
 </transcription_unit>
 <transcription_unit begin="1061938" end="1064586" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1061938&end=1064586" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+494+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vicino	494-0		
-al	494-1		
-bagno	494-2		
-e	494-3		
-sentì	494-4		
-elena	494-5		
-che	494-6		
-di~	494-7		
-che	494-8		
-disse	494-9		
+vicino	494-0	vicino		
+al	494-1	al		
+bagno	494-2	ba:gno		
+e	494-3	e		
+sentì	494-4	sentì		
+elena	494-5	elena		
+che	494-6	che		
+di~	494-7	di:~		
+che	494-8	che		
+disse	494-9	disse		
 </transcription_unit>
 <transcription_unit begin="1065457" end="1066621" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1065457&end=1066621" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+495+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	495-0		
-certo	495-1		
-che	495-2		
-una	495-3		
+no	495-0	no		
+certo	495-1	certo		
+che	495-2	che:		
+una	495-3	una::		
 </transcription_unit>
 <transcription_unit begin="1066814" end="1068421" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1066814&end=1068421" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+496+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-una	496-0		
-personalità	496-1		
-come	496-2		
-la	496-3		
-mia	496-4		
+una	496-0	una		
+personalità	496-1	personalità		
+come	496-2	come		
+la	496-3	la		
+mia	496-4	mia::		
 </transcription_unit>
 <transcription_unit begin="1068502" end="1070228" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1068502&end=1070228" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+497+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cioè	497-0		
-ci	497-1		
-stava	497-2		
-xxxxndo	497-3		
+cioè	497-0	cioè		
+ci	497-1	ci		
+stava	497-2	stava:		
+xxxxndo	497-3	[xxxx]ndo		
 </transcription_unit>
 <transcription_unit begin="1069070" end="1069998" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1069070&end=1069998" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+498+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	498-0		
-ha	498-1		
-ha	498-2		
+a	498-0	[A::		
+ha	498-1	HA		
+ha	498-2	HA]		
 </transcription_unit>
 <transcription_unit begin="1070249" end="1071349" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1070249&end=1071349" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+499+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-stava	499-0		
-incensando	499-1		
+stava	499-0	stava		
+incensando	499-1	incensando		
 </transcription_unit>
 <transcription_unit begin="1071674" end="1073067" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1071674&end=1073067" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+500+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	500-0		
-dentro	500-1		
-devo	500-2		
-metterle	500-3		
+poi	500-0	poi		
+dentro	500-1	dentro		
+devo	500-2	devo		
+metterle	500-3	metterle		
 </transcription_unit>
 <transcription_unit begin="1074300" end="1077026" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1074300&end=1077026" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+501+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-le	501-0		
-due	501-1		
-pillole	501-2		
-per	501-3		
-fare	501-4		
-la	501-5		
-cacca	501-6		
+le	501-0	le::		
+due	501-1	due		
+pillole	501-2	pillole		
+per	501-3	per		
+fare	501-4	fare		
+la	501-5	la		
+cacca	501-6	ca:cca		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1077088" end="1077746" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1077088&end=1077746" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+503+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	503-0		
+perché	503-0	perché		
 </transcription_unit>
 <transcription_unit begin="1078460" end="1080183" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1078460&end=1080183" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+504+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	504-0		
-c'	504-1		
+perché	504-0	perché:		
+c'	504-1	c'		
 <g/>
-ha	504-2		
-un	504-3		
-po'	504-4		
-di	504-5		
-problemi	504-6		
+ha	504-2	ha		
+un	504-3	[un		
+po'	504-4	po'		
+di	504-5	di		
+problemi	504-6	proble]:mi		
 </transcription_unit>
 <transcription_unit begin="1078975" end="1080190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1078975&end=1080190" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+505+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	505-0		
-stitica	505-1		
+è	505-0	[è		
+stitica	505-1	stitica]		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1081010" end="1082050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1081010&end=1082050" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+506+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-i	506-0		
-pop	506-1		
-corn	506-2		
+i	506-0	i		
+pop	506-1	pop		
+corn	506-2	co::rn		
 </transcription_unit>
 <transcription_unit begin="1082075" end="1083580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1082075&end=1083580" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+507+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	507-0		
-una	507-1		
-volta	507-2		
-fece	507-3		
-una	507-4		
-figuraccia	507-5		
+perché	507-0	perché		
+una	507-1	una		
+volta	507-2	volta		
+fece	507-3	fece		
+una	507-4	una		
+figuraccia	507-5	figura:ccia		
 </transcription_unit>
 <transcription_unit begin="1083580" end="1088220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1083580&end=1088220" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+508+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	508-0		
-sbagliò	508-1		
-gruppo	508-2		
-di	508-3		
-whatsapp	508-4		
-e	508-5		
-scrisse	508-6		
-nel	508-7		
-guppo	508-8		
-di	508-9		
-whatsapp	508-10		
-della	508-11		
-persona	508-12		
-di	508-13		
-cui	508-14		
-stava	508-15		
-sparlando	508-16		
+che	508-0	che		
+sbagliò	508-1	sbagliò		
+gruppo	508-2	gru:ppo		
+di	508-3	di		
+whatsapp	508-4	whatsapp		
+e	508-5	e		
+scrisse	508-6	scrisse		
+nel	508-7	nel		
+guppo	508-8	guppo		
+di	508-9	di		
+whatsapp	508-10	whatsapp		
+della	508-11	della		
+persona	508-12	persona		
+di	508-13	di		
+cui	508-14	cui		
+stava	508-15	stava		
+sparlando	508-16	sparl[a:ndo]		
 </transcription_unit>
 <transcription_unit begin="1087885" end="1088949" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1087885&end=1088949" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+509+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-uh	509-0		
-gesù	509-1		
+uh	509-0	[U:::H]		
+gesù	509-1	GESÙ:::		
 </transcription_unit>
 <transcription_unit begin="1089122" end="1092500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1089122&end=1092500" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+510+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	510-0		
-mi	510-1		
-vado	510-2		
-a	510-3		
-prendere	510-4		
-i	510-5		
-pop	510-6		
-corn	510-7		
-così	510-8		
-gl~	510-9		
-glieli	510-10		
-butto	510-11		
-in	510-12		
-testa	510-13		
+e	510-0	[e:		
+mi	510-1	<mi		
+vado	510-2	vado		
+a	510-3	a		
+prendere	510-4	prendere]		
+i	510-5	i		
+pop	510-6	pop		
+corn	510-7	co:rn		
+così	510-8	così		
+gl~	510-9	gl~		
+glieli	510-10	glieli		
+butto	510-11	butto		
+in	510-12	in		
+testa	510-13	te:sta>		
 </transcription_unit>
 <transcription_unit begin="1089292" end="1090108" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1089292&end=1090108" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+511+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxx	511-0		
+xxx	511-0	[xxx]		
 </transcription_unit>
 <transcription_unit begin="1092500" end="1097190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1092500&end=1097190" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+512+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	512-0		
-vabbè	512-1		
-devo	512-2		
-mettere	512-3		
-tante	512-4		
-tante	512-5		
-cosette	512-6		
-così	512-7		
-che	512-8		
-sono	512-9		
-tutte	512-10		
-le	512-11		
-caratteristiche	512-12		
-che	512-13		
-ci	512-14		
-fanno	512-15		
-ridere	512-16		
+a	512-0	a		
+vabbè	512-1	vabbè		
+devo	512-2	devo		
+mettere	512-3	mettere		
+tante	512-4	tante::		
+tante	512-5	tante		
+cosette	512-6	cosette		
+così	512-7	così		
+che	512-8	che:		
+sono	512-9	sono		
+tutte	512-10	tutte		
+le	512-11	le		
+caratteristiche	512-12	caratteristiche		
+che	512-13	che		
+ci	512-14	ci		
+fanno	512-15	fanno		
+ridere	512-16	ridere		
 </transcription_unit>
 <transcription_unit begin="1098051" end="1098631" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1098051&end=1098631" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+513+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	513-0		
-poi	513-1		
+che	513-0	che		
+poi	513-1	po:i		
 </transcription_unit>
 <transcription_unit begin="1098650" end="1101160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1098650&end=1101160" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+514+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	514-0		
-lo	514-1		
-zainetto	514-2		
-di	514-3		
-xxx	514-4		
-quello	514-5		
-amore	514-6		
+e	514-0	e		
+lo	514-1	lo		
+zainetto	514-2	zainetto::		
+di	514-3	di::		
+xxx	514-4	[xxx		
+quello	514-5	que]llo		
+amore	514-6	amore		
 </transcription_unit>
 <transcription_unit begin="1099941" end="1100606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1099941&end=1100606" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+515+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	515-0		
+e	515-0	[e:::]		
 </transcription_unit>
 <transcription_unit begin="1102161" end="1102930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1102161&end=1102930" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+516+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	516-0		
+eh	516-0	e:::h		
 </transcription_unit>
 <transcription_unit begin="1102988" end="1108187" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1102988&end=1108187" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+517+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	517-0		
-avuto	517-1		
-il	517-2		
-compito	517-3		
-più	517-4		
-difficile	517-5		
-perché	517-6		
-elena	517-7		
-è	517-8		
-quella	517-9		
-con	517-10		
-le	517-11		
-aspettative	517-12		
-più	517-13		
-alte	517-14		
-di	517-15		
-tutti	517-16		
-sul	517-17		
-secret	517-18		
-santa	517-19		
+ho	517-0	ho		
+avuto	517-1	avuto		
+il	517-2	il		
+compito	517-3	compito		
+più	517-4	più		
+difficile	517-5	difficile		
+perché	517-6	perché:		
+elena	517-7	elena		
+è	517-8	è		
+quella	517-9	quella		
+con	517-10	con		
+le	517-11	le		
+aspettative	517-12	aspettative		
+più	517-13	più		
+alte	517-14	a:lte		
+di	517-15	di		
+tutti	517-16	tutti		
+sul	517-17	sul		
+secret	517-18	secret		
+santa	517-19	santa		
 </transcription_unit>
 <transcription_unit begin="1110700" end="1112024" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1110700&end=1112024" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+518+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-chissà	518-0		
-a	518-1		
-te	518-2		
-cosa	518-3		
-ti	518-4		
-faranno	518-5		
+chissà	518-0	chissà		
+a	518-1	a		
+te	518-2	te		
+cosa	518-3	cosa		
+ti	518-4	ti		
+faranno	518-5	faranno		
 </transcription_unit>
 <transcription_unit begin="1112663" end="1113537" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1112663&end=1113537" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+519+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-chissà	519-0		
-chi	519-1		
-mi	519-2		
-capita	519-3		
+chissà	519-0	chissà		
+chi	519-1	chi		
+mi	519-2	mi		
+capita	519-3	ca:pita		
 </transcription_unit>
 <transcription_unit begin="1124705" end="1125841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1124705&end=1125841" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+520+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	520-0		
+l'	520-0	(l'		
 <g/>
-han	520-1		
-fatto	520-2		
-prima	520-3		
-loro	520-4		
+han	520-1	han		
+fatto	520-2	fatto		
+prima	520-3	prima		
+loro	520-4	loro)		
 </transcription_unit>
 <transcription_unit begin="1126188" end="1127682" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1126188&end=1127682" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+521+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxxxxxxxx	521-0		
+xxxxxxxxxxx	521-0	xxxxxxxxxxx		
 </transcription_unit>
 <transcription_unit begin="1127790" end="1129149" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1127790&end=1129149" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+522+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-c'	522-0		
+c'	522-0	(c'		
 <g/>
-ha	522-1		
-provato	522-2		
-giulio	522-3		
-dei	522-4		
-xx	522-5		
+ha	522-1	ha		
+provato	522-2	provato)		
+giulio	522-3	giulio		
+dei	522-4	dei		
+xx	522-5	xx		
 </transcription_unit>
 <transcription_unit begin="1129624" end="1130614" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1129624&end=1130614" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+523+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	523-0		
-crollato	523-1		
-un	523-2		
-mito	523-3		
+è	523-0	è		
+crollato	523-1	crollato		
+un	523-2	un		
+mito	523-3	mito		
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="1131584" end="1132174" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1131584&end=1132174" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+526+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-anche	526-0		
+anche	526-0	(a:nche)		
 </transcription_unit>
 <transcription_unit begin="1137572" end="1139601" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1137572&end=1139601" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+527+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-paolo	527-0		
-è	527-1		
-xxxx	527-2		
-a	527-3		
-casa	527-4		
-di	527-5		
-tiziano	527-6		
+paolo	527-0	paolo		
+è	527-1	è		
+xxxx	527-2	xxxx		
+a	527-3	a		
+casa	527-4	casa		
+di	527-5	di		
+tiziano	527-6	tiziano:		
 </transcription_unit>
 <transcription_unit begin="1142511" end="1143838" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1142511&end=1143838" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+528+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	528-0		
-detto	528-1		
-no~	528-2		
-non	528-3		
-c'	528-4		
+ha	528-0	ha		
+detto	528-1	detto		
+no~	528-2	no~		
+non	528-3	non		
+c'	528-4	c'		
 <g/>
-è	528-5		
+è	528-5	è		
 </transcription_unit>
 <transcription_unit begin="1143989" end="1146378" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1143989&end=1146378" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+529+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	529-0		
-c'	529-1		
+non	529-0	non		
+c'	529-1	c'		
 <g/>
-è	529-2		
-verso	529-3		
-di	529-4		
-sconfiggere	529-5		
-il	529-6		
-coronavirus	529-7		
+è	529-2	è		
+verso	529-3	ve:rso		
+di	529-4	di		
+sconfiggere	529-5	sconfiggere		
+il	529-6	il		
+coronavirus	529-7	coronavi:rus:		
 </transcription_unit>
 <transcription_unit begin="1146778" end="1147257" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1146778&end=1147257" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+530+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	530-0		
+no	530-0	(no:?)		
 </transcription_unit>
 <transcription_unit begin="1147322" end="1150435" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1147322&end=1150435" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+531+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	531-0		
-detto	531-1		
-quella	531-2		
-vecchietta	531-3		
-non	531-4		
-so	531-5		
-quale	531-6		
-vecchietta	531-7		
-che	531-8		
-andava	531-9		
-per	531-10		
-non	531-11		
-lo	531-12		
-so	531-13		
+ha	531-0	ha		
+detto	531-1	detto		
+quella	531-2	quella		
+vecchietta	531-3	vecchie:tta		
+non	531-4	non		
+so	531-5	so		
+quale	531-6	quale		
+vecchietta	531-7	vecchie:tta		
+che	531-8	che		
+andava	531-9	andava		
+per	531-10	(pe:r)		
+non	531-11	non		
+lo	531-12	lo		
+so	531-13	so		
 </transcription_unit>
 <transcription_unit begin="1150813" end="1151982" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1150813&end=1151982" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+532+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	532-0		
-detto	532-1		
-è	532-2		
-morta	532-3		
-proprio	532-4		
+ho	532-0	(ho		
+detto	532-1	detto)		
+è	532-2	è		
+morta	532-3	morta		
+proprio	532-4	pro:prio?		
 </transcription_unit>
 <transcription_unit begin="1155120" end="1155431" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1155120&end=1155431" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+533+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-boh	533-0		
+boh	533-0	boh		
 </transcription_unit>
 <transcription_unit begin="1156561" end="1158656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1156561&end=1158656" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+534+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-penso	534-0		
-che	534-1		
-non	534-2		
-lo	534-3		
-prenoteranno	534-4		
-non	534-5		
-lo	534-6		
-so	534-7		
-io	534-8		
+penso	534-0	penso		
+che	534-1	che		
+non	534-2	non		
+lo	534-3	lo		
+prenoteranno	534-4	(prenoteranno)		
+non	534-5	non		
+lo	534-6	lo		
+so	534-7	s[o		
+io	534-8	io]		
 </transcription_unit>
 <transcription_unit begin="1158273" end="1159060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1158273&end=1159060" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+535+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	535-0		
-beh	535-1		
-eh	535-2		
+eh	535-0	[eh		
+beh	535-1	be:h]		
+eh	535-2	eh		
 </transcription_unit>
 <transcription_unit begin="1160683" end="1161270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1160683&end=1161270" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+536+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	536-0		
-dici	536-1		
+che	536-0	che		
+dici	536-1	dici?		
 </transcription_unit>
 <transcription_unit begin="1172482" end="1173714" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1172482&end=1173714" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+537+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	537-0		
-mi	537-1		
-ha	537-2		
-fatto	537-3		
-vedere	537-4		
-il	537-5		
-figlio	537-6		
+poi	537-0	poi		
+mi	537-1	mi		
+ha	537-2	ha		
+fatto	537-3	fatto		
+vedere	537-4	vedere		
+il	537-5	il		
+figlio	537-6	figlio		
 </transcription_unit>
 <transcription_unit begin="1175440" end="1178040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1175440&end=1178040" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+538+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	538-0		
-lo	538-1		
-conosco	538-2		
-quando	538-3		
-vado	538-4		
-quelle	538-5		
-poche	538-6		
-volte	538-7		
-da	538-8		
-sergio	538-9		
+io	538-0	io		
+lo	538-1	lo		
+conosco	538-2	conosco		
+quando	538-3	quando		
+vado	538-4	vado		
+quelle	538-5	quelle		
+poche	538-6	poche		
+volte	538-7	volte		
+da	538-8	da		
+sergio	538-9	sergio		
 </transcription_unit>
 <transcription_unit begin="1178211" end="1179536" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1178211&end=1179536" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+539+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-c'	539-0		
+c'	539-0	c'		
 <g/>
-è	539-1		
-un	539-2		
-gatto	539-3		
-bianco	539-4		
-e	539-5		
-nero	539-6		
+è	539-1	è		
+un	539-2	un		
+gatto	539-3	gatto		
+bianco	539-4	bianco		
+e	539-5	e		
+nero	539-6	nero		
 </transcription_unit>
 <transcription_unit begin="1179898" end="1180208" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1179898&end=1180208" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+540+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	540-0		
+mh	540-0	mh		
 </transcription_unit>
 <transcription_unit begin="1180538" end="1182027" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1180538&end=1182027" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+541+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	541-0		
-e	541-1		
-io	541-2		
-gli	541-3		
-porto	541-4		
-da	541-5		
-mangiare	541-6		
+eh	541-0	eh		
+e	541-1	e		
+io	541-2	io		
+gli	541-3	gli		
+porto	541-4	porto		
+da	541-5	da		
+mangiare	541-6	mangiare:,		
 </transcription_unit>
 <transcription_unit begin="1182617" end="1183159" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1182617&end=1183159" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+542+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	542-0		
+l'	542-0	l'		
 <g/>
-umido	542-1		
+umido	542-1	umido		
 </transcription_unit>
 <transcription_unit begin="1183953" end="1184967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1183953&end=1184967" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+543+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-le	543-0		
-metto	543-1		
-l'	543-2		
+le	543-0	le		
+metto	543-1	metto		
+l'	543-2	l'		
 <g/>
-acqua	543-3		
+acqua	543-3	acqua		
 </transcription_unit>
 <transcription_unit begin="1185925" end="1187670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1185925&end=1187670" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+544+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	544-0		
-ha	544-1		
-fatto	544-2		
-il	544-3		
-video	544-4		
-ieri	544-5		
+e	544-0	e::		
+ha	544-1	ha		
+fatto	544-2	fatto		
+il	544-3	il		
+video	544-4	video		
+ieri	544-5	ieri,		
 </transcription_unit>
 <transcription_unit begin="1187772" end="1188799" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1187772&end=1188799" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+545+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-o	545-0		
-ieri	545-1		
-quando	545-2		
-è	545-3		
-entrata	545-4		
+o	545-0	o		
+ieri	545-1	ieri		
+quando	545-2	quando		
+è	545-3	(è		
+entrata	545-4	entrata)		
 </transcription_unit>
 <transcription_unit begin="1188840" end="1189860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1188840&end=1189860" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+546+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	546-0		
-l'	546-1		
+sì	546-0	sì		
+l'	546-1	l'		
 <g/>
-abbiamo	546-2		
-visto	546-3		
+abbiamo	546-2	ab[biamo		
+visto	546-3	vi:sto]		
 </transcription_unit>
 <transcription_unit begin="1189130" end="1189900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1189130&end=1189900" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+547+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	547-0		
+l'	547-0	[l'		
 <g/>
-abbiamo	547-1		
-visto	547-2		
+abbiamo	547-1	abbiamo		
+visto	547-2	visto]		
 </transcription_unit>
 <transcription_unit begin="1189900" end="1190160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1189900&end=1190160" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+548+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	548-0		
+eh	548-0	eh		
 </transcription_unit>
 <transcription_unit begin="1190360" end="1192560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1190360&end=1192560" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+549+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	549-0		
-lei	549-1		
-chiamava	549-2		
-e	549-3		
-lui	549-4		
-la	549-5		
-seguiva	549-6		
+che	549-0	che		
+lei	549-1	lei		
+chiamava	549-2	chiama:va		
+e	549-3	e		
+lui	549-4	lui		
+la	549-5	la		
+seguiva	549-6	seguiva:		
 </transcription_unit>
 <transcription_unit begin="1192855" end="1195445" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1192855&end=1195445" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+550+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-con	550-0		
-sto	550-1		
-vi~	550-2		
-ha	550-3		
-fatto	550-4		
-il	550-5		
-video	550-6		
-di	550-7		
-questo	550-8		
-di	550-9		
-quello	550-10		
-e	550-11		
-quell'	550-12		
+con	550-0	con		
+sto	550-1	sto		
+vi~	550-2	(vi~		
+ha	550-3	ha		
+fatto	550-4	fatto		
+il	550-5	il		
+video	550-6	video)		
+di	550-7	di		
+questo	550-8	que:sto		
+di	550-9	di		
+quello	550-10	que:llo		
+e	550-11	e		
+quell'	550-12	quell'		
 <g/>
-altro	550-13		
+altro	550-13	al(tro)		
 </transcription_unit>
 <transcription_unit begin="1195975" end="1197796" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1195975&end=1197796" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+551+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	551-0		
-forza	551-1		
-l'	551-2		
+per	551-0	per		
+forza	551-1	forza		
+l'	551-2	l'		
 <g/>
-ha	551-3		
-consumato	551-4		
-il	551-5		
-telefono	551-6		
+ha	551-3	ha		
+consumato	551-4	consuma:to		
+il	551-5	(il		
+telefono	551-6	telefono)		
 </transcription_unit>
 <transcription_unit begin="1203630" end="1206470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1203630&end=1206470" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+552+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	552-0		
-tutti	552-1		
-i	552-2		
-pesci	552-3		
-la	552-4		
-fotografia	552-5		
-con	552-6		
-to	552-7		
-il	552-8		
-pesce	552-9		
+e	552-0	e		
+tutti	552-1	tutti		
+i	552-2	i		
+pesci	552-3	pe:sci		
+la	552-4	la		
+fotografia	552-5	fotografia		
+con	552-6	con		
+to	552-7	(to)		
+il	552-8	il		
+pesce	552-9	pe:sce		
 </transcription_unit>
 <transcription_unit begin="1206470" end="1209306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1206470&end=1209306" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+553+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	553-0		
-ma	553-1		
-non	553-2		
-parla'	553-3		
-sempre	553-4		
-se	553-5		
-no	553-6		
-non	553-7		
-ci	553-8		
-spicci	553-9		
-più	553-10		
-di	553-11		
-mangiare	553-12		
+ma	553-0	ma		
+ma	553-1	ma		
+non	553-2	non		
+parla'	553-3	parla'		
+sempre	553-4	sempre		
+se	553-5	se		
+no	553-6	no		
+non	553-7	non		
+ci	553-8	ci		
+spicci	553-9	spicci		
+più	553-10	più		
+di	553-11	di		
+mangiare	553-12	mangiare		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1210820" end="1211867" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1210820&end=1211867" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+555+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	555-0		
-sono	555-1		
-lenta	555-2		
+io	555-0	<io		
+sono	555-1	sono		
+lenta	555-2	lenta>		
 </transcription_unit>
 <transcription_unit begin="1212308" end="1213136" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1212308&end=1213136" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+556+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	556-0		
-tu	556-1		
-quanto	556-2		
-c'	556-3		
+poi	556-0	poi		
+tu	556-1	tu		
+quanto	556-2	quanto		
+c'	556-3	c'		
 <g/>
-hai	556-4		
-da	556-5		
-fare	556-6		
+hai	556-4	[hai		
+da	556-5	(da		
+fare	556-6	fare)]		
 </transcription_unit>
 <transcription_unit begin="1212767" end="1216403" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1212767&end=1216403" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+557+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ti	557-0		
-pare	557-1		
-che	557-2		
-pure	557-3		
-antonio	557-4		
-è	557-5		
-lento	557-6		
+ti	557-0	[(ti		
+pare	557-1	pa]re)		
+che	557-2	che		
+pure	557-3	pure		
+antonio	557-4	antonio		
+è	557-5	è		
+lento	557-6	lento		
 <pause/>
-ma	557-8		
-non	557-9		
-è	557-10		
-che	557-11		
-è	557-12		
-lento	557-13		
+ma	557-8	ma		
+non	557-9	non		
+è	557-10	è		
+che	557-11	che		
+è	557-12	è		
+lento	557-13	lento		
 <pause/>
-è	557-15		
-che	557-16		
-parla	557-17		
-sempre	557-18		
+è	557-15	è		
+che	557-16	che		
+parla	557-17	parla		
+sempre	557-18	sempre		
 </transcription_unit>
 <transcription_unit begin="1217460" end="1219061" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1217460&end=1219061" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+558+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	558-0		
-l'	558-1		
+e	558-0	e		
+l'	558-1	l'		
 <g/>
-altra	558-2		
-sera	558-3		
-papà	558-4		
-l'	558-5		
+altra	558-2	altra		
+sera	558-3	sera		
+papà	558-4	papà		
+l'	558-5	l'		
 <g/>
-ha	558-6		
-fregato	558-7		
+ha	558-6	ha		
+fregato	558-7	frega:to		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1220063" end="1220420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1220063&end=1220420" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+560+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	560-0		
+perché	560-0	perché?		
 </transcription_unit>
 <transcription_unit begin="1220420" end="1221478" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1220420&end=1221478" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+561+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	561-0		
-lui	561-1		
-parlava	561-2		
+perché	561-0	perché		
+lui	561-1	lui		
+parlava	561-2	parla:va		
 </transcription_unit>
 <transcription_unit begin="1221774" end="1223097" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1221774&end=1223097" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+562+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	562-0		
-papà	562-1		
-mangiava	562-2		
+e	562-0	e		
+papà	562-1	papà		
+mangiava	562-2	man[gia:va][:]		
 </transcription_unit>
 <transcription_unit begin="1222420" end="1222892" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1222420&end=1222892" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+563+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	563-0		
+ah	563-0	[a::h]		
 </transcription_unit>
 <transcription_unit begin="1222961" end="1225604" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1222961&end=1225604" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+564+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxx	564-0		
-xxxx	564-1		
-mangiava	564-2		
-tutta	564-3		
-quella	564-4		
-roba	564-5		
-lui	564-6		
+xxxx	564-0	[xx]xx		
+xxxx	564-1	xxxx		
+mangiava	564-2	mangiava		
+tutta	564-3	tutta		
+quella	564-4	quella		
+roba	564-5	roba		
+lui	564-6	lui		
 </transcription_unit>
 <transcription_unit begin="1226997" end="1228571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1226997&end=1228571" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+565+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mo	565-0		
+mo	565-0	mo:		
 <pause/>
-gliel'	565-2		
+gliel'	565-2	gliel'		
 <g/>
-abbiamo	565-3		
-fatto	565-4		
+abbiamo	565-3	abbiamo		
+fatto	565-4	fa:tto		
 </transcription_unit>
 <transcription_unit begin="1229939" end="1231605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1229939&end=1231605" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+566+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	566-0		
-nel	566-1		
-duemila	566-2		
-e	566-3		
+e	566-0	e::		
+nel	566-1	nel		
+duemila	566-2	duemila:::		
+e	566-3	e		
 </transcription_unit>
 <transcription_unit begin="1231917" end="1232605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1231917&end=1232605" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+567+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ventuno	567-0		
+ventuno	567-0	ven[tuno]		
 </transcription_unit>
 <transcription_unit begin="1232186" end="1233586" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1232186&end=1233586" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+568+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quarantasette	568-0		
+quarantasette	568-0	[quaranta]:::sette		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1237430" end="1238725" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1237430&end=1238725" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+570+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	570-0		
-avrò	570-1		
-quarantott'	570-2		
+io	570-0	io		
+avrò	570-1	avrò		
+quarantott'	570-2	quarantott'		
 <g/>
-anni	570-3		
+anni	570-3	anni		
 </transcription_unit>
 <transcription_unit begin="1238762" end="1240423" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1238762&end=1240423" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+571+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	571-0		
-io	571-1		
-non	571-2		
-ci	571-3		
-sarò	571-4		
+xx	571-0	xx:::		
+io	571-1	io		
+non	571-2	non		
+ci	571-3	ci		
+sarò	571-4	sarò::		
 </transcription_unit>
 <transcription_unit begin="1240987" end="1241855" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1240987&end=1241855" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+572+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	572-0		
-xx	572-1		
+è	572-0	è		
+xx	572-1	xx		
 </transcription_unit>
 <transcription_unit begin="1242876" end="1243821" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1242876&end=1243821" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+573+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quanto	573-0		
-ci	573-1		
-passiamo	573-2		
+quanto	573-0	quanto		
+ci	573-1	ci		
+passiamo	573-2	passiamo?		
 </transcription_unit>
 <transcription_unit begin="1244773" end="1245360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1244773&end=1245360" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+574+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-trentadue	574-0		
+trentadue	574-0	trentadue		
 </transcription_unit>
 <transcription_unit begin="1252163" end="1253354" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1252163&end=1253354" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+575+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-trentadue	575-0		
-anni	575-1		
-avrai	575-2		
+trentadue	575-0	trentadue		
+anni	575-1	a:[nni		
+avrai	575-2	avrai]?		
 </transcription_unit>
 <transcription_unit begin="1252813" end="1253729" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1252813&end=1253729" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+576+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxx	576-0		
+xxx	576-0	[x:x]x		
 </transcription_unit>
 <transcription_unit begin="1254016" end="1254490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1254016&end=1254490" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+577+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	577-0		
+x	577-0	x:		
 </transcription_unit>
 <transcription_unit begin="1255193" end="1255490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1255193&end=1255490" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+578+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	578-0		
+x	578-0	x		
 </transcription_unit>
 <transcription_unit begin="1261590" end="1262316" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1261590&end=1262316" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+579+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	579-0		
-il	579-1		
-xx	579-2		
+per	579-0	°(per		
+il	579-1	il)		
+xx	579-2	xx?°		
 </transcription_unit>
 <transcription_unit begin="1264238" end="1269447" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1264238&end=1269447" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+580+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-pomeriggio	580-0		
-mi	580-1		
-metto	580-2		
-nel	580-3		
-letto	580-4		
+pomeriggio	580-0	pomeriggio		
+mi	580-1	mi		
+metto	580-2	metto		
+nel	580-3	nel		
+letto	580-4	le:tto		
 <pause/>
-con	580-6		
-la	580-7		
-coperta	580-8		
+con	580-6	con		
+la	580-7	la		
+coperta	580-8	coper:ta		
 <pause/>
-con	580-10		
-xxx	580-11		
-il	580-12		
-materasso	580-13		
-caldo	580-14		
+con	580-10	con		
+xxx	580-11	xxx		
+il	580-12	il		
+materasso	580-13	materasso		
+caldo	580-14	caldo		
 </transcription_unit>
 <transcription_unit begin="1269757" end="1271372" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1269757&end=1271372" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+581+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	581-0		
-la	581-1		
-candela	581-2		
-non	581-3		
-te	581-4		
-l'	581-5		
+e	581-0	e		
+la	581-1	la		
+candela	581-2	candela		
+non	581-3	non		
+te	581-4	te		
+l'	581-5	l'		
 <g/>
-accendi	581-6		
+accendi	581-6	accendi?		
 </transcription_unit>
 <transcription_unit begin="1271589" end="1273977" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1271589&end=1273977" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+582+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-hai	582-0		
-visto	582-1		
-che	582-2		
-bel	582-3		
-regalo	582-4		
-che	582-5		
-t'	582-6		
+hai	582-0	hai		
+visto	582-1	visto		
+che	582-2	che		
+bel	582-3	bel		
+regalo	582-4	regalo		
+che	582-5	che		
+t'	582-6	t'		
 <g/>
-ha	582-7		
-fatto	582-8		
-la	582-9		
-suocera	582-10		
+ha	582-7	ha		
+fatto	582-8	fatto		
+la	582-9	la		
+suocera	582-10	s[uocera]		
 </transcription_unit>
 <transcription_unit begin="1273328" end="1275359" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1273328&end=1275359" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+583+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxx	583-0		
-non	583-1		
-ce	583-2		
-sta	583-3		
-la	583-4		
-candela	583-5		
+xxxx	583-0	[xxxx]		
+non	583-1	non		
+ce	583-2	ce		
+sta	583-3	sta		
+la	583-4	(la		
+candela	583-5	candela)		
 </transcription_unit>
 <transcription_unit begin="1275777" end="1276575" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1275777&end=1276575" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+584+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	584-0		
-gli	584-1		
-hai	584-2		
-regalato	584-3		
+che	584-0	che		
+gli	584-1	gli		
+hai	584-2	hai		
+regalato	584-3	regalato?		
 </transcription_unit>
 <transcription_unit begin="1276760" end="1278170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1276760&end=1278170" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+585+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxxx	585-0		
-ha	585-1		
-preso	585-2		
-i	585-3		
-fiori	585-4		
+xxxxxx	585-0	>xxxxxx		
+ha	585-1	(ha		
+preso	585-2	preso		
+i	585-3	i		
+fiori	585-4	fiori)<		
 </transcription_unit>
 <transcription_unit begin="1278500" end="1280553" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1278500&end=1280553" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+586+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxxxxxxxxxxx	586-0		
+xxxxxxxxxxxxxx	586-0	x[xxxxxxxxxxxxx]		
 </transcription_unit>
 <transcription_unit begin="1278590" end="1281038" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1278590&end=1281038" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+587+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxx	587-0		
-io	587-1		
-invece	587-2		
-a	587-3		
-tua	587-4		
-madre	587-5		
-uguale	587-6		
+xxx	587-0	[xxx		
+io	587-1	I:O		
+invece	587-2	invece		
+a	587-3	a		
+tua	587-4	tua		
+madre	587-5	ma]dre		
+uguale	587-6	°uguale°		
 </transcription_unit>
 <transcription_unit begin="1281860" end="1282493" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1281860&end=1282493" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+588+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-madun	588-0		
+madun	588-0	(madun)		
 </transcription_unit>
 <transcription_unit begin="1282881" end="1284771" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1282881&end=1284771" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+589+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-paolo	589-0		
-è	589-1		
-andato	589-2		
-a	589-3		
-posare	589-4		
-la	589-5		
-ca~	589-6		
-matrimoniale	589-7		
+paolo	589-0	(paolo		
+è	589-1	è		
+andato	589-2	andato		
+a	589-3	a		
+posare	589-4	posare		
+la	589-5	la		
+ca~	589-6	ca~)		
+matrimoniale	589-7	matrimonia:le?		
 </transcription_unit>
 <transcription_unit begin="1286001" end="1287154" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1286001&end=1287154" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+590+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mamma	590-0		
-stanotte	590-1		
+mamma	590-0	ma:mma		
+stanotte	590-1	stanotte		
 </transcription_unit>
 <transcription_unit begin="1287410" end="1288198" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1287410&end=1288198" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+591+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ch'	591-0		
+ch'	591-0	°ch'		
 <g/>
-è	591-1		
-successo	591-2		
+è	591-1	è		
+successo	591-2	successo°		
 </transcription_unit>
 <transcription_unit begin="1289410" end="1291902" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1289410&end=1291902" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+592+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	592-0		
-coperta	592-1		
-mia	592-2		
-s'	592-3		
+la	592-0	la		
+coperta	592-1	coperta		
+mia	592-2	mi:a		
+s'	592-3	s'		
 <g/>
-era	592-4		
-tolta	592-5		
-da	592-6		
+era	592-4	era		
+tolta	592-5	tol[ta		
+da	592-6	da:::]		
 </transcription_unit>
 <transcription_unit begin="1290861" end="1291913" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1290861&end=1291913" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+593+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-uh	593-0		
+uh	593-0	[u:::h]		
 </transcription_unit>
 <transcription_unit begin="1292631" end="1294824" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1292631&end=1294824" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+594+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-da	594-0		
-da	594-1		
-da	594-2		
-giù	594-3		
-da	594-4		
-di	594-5		
-lato	594-6		
+da	594-0	da		
+da	594-1	da		
+da	594-2	da		
+giù	594-3	giù::		
+da	594-4	da		
+di	594-5	di		
+lato	594-6	la::to::		
 </transcription_unit>
 <transcription_unit begin="1295608" end="1296632" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1295608&end=1296632" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+595+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-da	595-0		
-xxx	595-1		
+da	595-0	da		
+xxx	595-1	[xxx]		
 </transcription_unit>
 <transcription_unit begin="1295720" end="1297272" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1295720&end=1297272" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+596+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	596-0		
-un	596-1		
-certo	596-2		
-punto	596-3		
-mi	596-4		
-sono	596-5		
-alzata	596-6		
+a	596-0	[a		
+un	596-1	un		
+certo	596-2	certo		
+punto	596-3	punto		
+mi	596-4	mi		
+sono	596-5	sono		
+alzata	596-6	al]za:ta		
 </transcription_unit>
 <transcription_unit begin="1297387" end="1299380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1297387&end=1299380" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+597+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	597-0		
-so'	597-1		
-alzata	597-2		
+mi	597-0	mi		
+so'	597-1	so'		
+alzata	597-2	alzata		
 <pause/>
-e	597-4		
-ho	597-5		
-rifatto	597-6		
-il	597-7		
-letto	597-8		
+e	597-4	e:		
+ho	597-5	ho		
+rifatto	597-6	rifatto		
+il	597-7	il		
+letto	597-8	letto		
 </transcription_unit>
 <transcription_unit begin="1299411" end="1300668" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1299411&end=1300668" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+598+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	598-0		
-giusto	598-1		
-hai	598-2		
-fatto	598-3		
-bene	598-4		
+e	598-0	e		
+giusto	598-1	giu:sto		
+hai	598-2	hai		
+fatto	598-3	fatto		
+bene	598-4	bene		
 </transcription_unit>
 <transcription_unit begin="1300668" end="1302141" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1300668&end=1302141" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+599+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-se	599-0		
-no	599-1		
-non	599-2		
-prendevo	599-3		
-più	599-4		
-sonno	599-5		
+se	599-0	se		
+no	599-1	no:		
+non	599-2	non		
+prendevo	599-3	prendevo		
+più	599-4	più		
+sonno	599-5	sonno		
 </transcription_unit>
 <transcription_unit begin="1303188" end="1306208" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1303188&end=1306208" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+600+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mo	600-0		
-vediamo	600-1		
-che	600-2		
-se	600-3		
-no	600-4		
-gli	600-5		
-faccio	600-6		
-una	600-7		
-prolunga	600-8		
-così	600-9		
-te	600-10		
-lo	600-11		
-ribbalto	600-12		
+mo	600-0	mo		
+vediamo	600-1	vediamo		
+che	600-2	che		
+se	600-3	se		
+no	600-4	no		
+gli	600-5	gli		
+faccio	600-6	faccio		
+una	600-7	una		
+prolunga	600-8	prolunga		
+così	600-9	così		
+te	600-10	te		
+lo	600-11	lo		
+ribbalto	600-12	ribbalto		
 </transcription_unit>
 <transcription_unit begin="1308300" end="1309455" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1308300&end=1309455" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+601+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	601-0		
-è	601-1		
-che	601-2		
+no	601-0	no::		
+è	601-1	è		
+che	601-2	che::		
 </transcription_unit>
 <transcription_unit begin="1309472" end="1310750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1309472&end=1310750" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+602+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-son	602-0		
-scomoda	602-1		
-nel	602-2		
-letto	602-3		
-xxx	602-4		
+son	602-0	son		
+scomoda	602-1	scomoda		
+nel	602-2	nel		
+letto	602-3	letto		
+xxx	602-4	xxx		
 </transcription_unit>
 <transcription_unit begin="1310755" end="1312316" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1310755&end=1312316" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+603+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	603-0		
-ce	603-1		
-n'	603-2		
+io	603-0	io		
+ce	603-1	ce		
+n'	603-2	n'		
 <g/>
-ho	603-3		
-una	603-4		
-bianca	603-5		
+ho	603-3	ho		
+una	603-4	una		
+bianca	603-5	bianca:		
 </transcription_unit>
 <transcription_unit begin="1313010" end="1316716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1313010&end=1316716" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+604+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-se	604-0		
-tu	604-1		
-c'	604-2		
+se	604-0	se		
+tu	604-1	tu		
+c'	604-2	c'		
 <g/>
-hai	604-3		
-un	604-4		
-sacchetto	604-5		
-da	604-6		
-una	604-7		
-piazza	604-8		
-e	604-9		
-qualche	604-10		
-cosa	604-11		
+hai	604-3	hai:		
+un	604-4	u:n		
+sacchetto	604-5	sacchetto		
+da	604-6	da:		
+una	604-7	una		
+piazza	604-8	piazza		
+e	604-9	e:		
+qualche	604-10	qualche		
+cosa	604-11	cosa		
 </transcription_unit>
 <transcription_unit begin="1316716" end="1318950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1316716&end=1318950" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+605+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	605-0		
-ma	605-1		
+e	605-0	e		
+ma	605-1	ma		
 <pause/>
-mi	605-3		
-tengo	605-4		
-cose	605-5		
-che	605-6		
-c'	605-7		
+mi	605-3	mi		
+tengo	605-4	tengo:		
+cose	605-5	cose		
+che	605-6	che		
+c'	605-7	c'		
 <g/>
-ho	605-8		
-tutto	605-9		
+ho	605-8	ho		
+tutto	605-9	tutto		
 </transcription_unit>
 <transcription_unit begin="1319003" end="1320820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1319003&end=1320820" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+606+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-c'	606-0		
+c'	606-0	c'		
 <g/>
-ho	606-1		
-piumoni	606-2		
-trapunte	606-3		
-co~	606-4		
+ho	606-1	ho		
+piumoni	606-2	piumo:ni,		
+trapunte	606-3	trapu:nte,		
+co~	606-4	(c[o:~])		
 </transcription_unit>
 <transcription_unit begin="1320666" end="1321185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1320666&end=1321185" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+607+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-grazie	607-0		
+grazie	607-0	[gra]zie		
 </transcription_unit>
 <transcription_unit begin="1321776" end="1323730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1321776&end=1323730" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+608+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mo	608-0		
-poi	608-1		
-che	608-2		
-andiamo	608-3		
-a	608-4		
-svuotare	608-5		
+mo	608-0	mo		
+poi	608-1	po(i)		
+che	608-2	che		
+andiamo	608-3	andiamo		
+a	608-4	a		
+svuotare	608-5	svuotare:::		
 </transcription_unit>
 <transcription_unit begin="1324068" end="1325852" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1324068&end=1325852" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+609+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-bologna	609-0		
-altra	609-1		
-roba	609-2		
-arriva	609-3		
+bologna	609-0	bolo:gna		
+altra	609-1	altra		
+roba	609-2	roba		
+arriva	609-3	arri[va]		
 </transcription_unit>
 <transcription_unit begin="1325595" end="1326109" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1325595&end=1326109" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+610+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	610-0		
-no	610-1		
+no	610-0	[no:]		
+no	610-1	no		
 </transcription_unit>
 <transcription_unit begin="1326287" end="1327626" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1326287&end=1327626" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+611+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-solo	611-0		
-lenzuola	611-1		
+solo	611-0	solo::		
+lenzuola	611-1	lenzuo:la:,		
 </transcription_unit>
 <transcription_unit begin="1327890" end="1329600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1327890&end=1329600" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+612+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	612-0		
-coperte	612-1		
-piumoni	612-2		
+e	612-0	[e:		
+coperte	612-1	cope:]rte,		
+piumoni	612-2	piumo:ni,		
 </transcription_unit>
 <transcription_unit begin="1327928" end="1328698" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1327928&end=1328698" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+613+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	613-0		
-piumoni	613-1		
+e	613-0	[e		
+piumoni	613-1	piumo:ni]		
 </transcription_unit>
 <transcription_unit begin="1329657" end="1331455" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1329657&end=1331455" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+614+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	614-0		
-dico	614-1		
-solo	614-2		
-roba	614-3		
-così	614-4		
-ci	614-5		
-sarà	614-6		
+no	614-0	no:		
+dico	614-1	dico		
+solo	614-2	solo		
+roba	614-3	roba		
+così	614-4	così		
+ci	614-5	ci		
+sarà	614-6	sarà		
 </transcription_unit>
 <transcription_unit begin="1332261" end="1333078" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1332261&end=1333078" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+615+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-asciugamani	615-0		
+asciugamani	615-0	asciugama:ni,		
 </transcription_unit>
 <transcription_unit begin="1333078" end="1336654" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1333078&end=1336654" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+616+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-comunque	616-0		
-fa	616-1		
-ho	616-2		
-pensato	616-3		
-parliamo	616-4		
-con	616-5		
-maura	616-6		
-se	616-7		
-possiamo	616-8		
-lasciarle	616-9		
-da	616-10		
-lei	616-11		
+comunque	616-0	comunque		
+fa	616-1	fa		
+ho	616-2	ho		
+pensato	616-3	pensato		
+parliamo	616-4	parliamo		
+con	616-5	con		
+maura	616-6	mau:ra		
+se	616-7	se		
+possiamo	616-8	possiamo		
+lasciarle	616-9	lasciarle		
+da	616-10	da		
+lei	616-11	le:i		
 </transcription_unit>
 <transcription_unit begin="1338076" end="1342130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1338076&end=1342130" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+617+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-qualcosa	617-0		
-possiamo	617-1		
-pure	617-2		
-fare	617-3		
-il	617-4		
-pacchetto	617-5		
-e	617-6		
-mandare	617-7		
-ha	617-8		
-detto	617-9		
+qualcosa	617-0	qualcosa		
+possiamo	617-1	possiamo		
+pure	617-2	pure		
+fare	617-3	fa:re		
+il	617-4	il		
+pacchetto	617-5	pacchetto		
+e	617-6	e		
+mandare	617-7	mandare		
+ha	617-8	ha		
+detto	617-9	detto:::		
 </transcription_unit>
 <transcription_unit begin="1342452" end="1343940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1342452&end=1343940" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+618+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-giuseppe	618-0		
-so'	618-1		
-quindici	618-2		
-euro	618-3		
+giuseppe	618-0	giuseppe		
+so'	618-1	(so')		
+quindici	618-2	quindici		
+euro	618-3	euro		
 </transcription_unit>
 <transcription_unit begin="1344050" end="1344769" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1344050&end=1344769" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+619+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-trenta	619-0		
-chili	619-1		
+trenta	619-0	trenta		
+chili	619-1	chili		
 </transcription_unit>
 <transcription_unit begin="1346060" end="1346615" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1346060&end=1346615" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+620+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-va	620-0		
-bene	620-1		
+va	620-0	va		
+bene	620-1	bene		
 </transcription_unit>
 <transcription_unit begin="1346870" end="1347514" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1346870&end=1347514" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+621+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	621-0		
-sì	621-1		
+eh	621-0	eh		
+sì	621-1	sì		
 </transcription_unit>
 <transcription_unit begin="1347827" end="1349399" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1347827&end=1349399" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+622+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	622-0		
-la	622-1		
-xxxx	622-2		
-no	622-3		
+per	622-0	per		
+la	622-1	la		
+xxxx	622-2	xx[xx		
+no	622-3	no:]?		
 </transcription_unit>
 <transcription_unit begin="1348461" end="1349411" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1348461&end=1349411" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+623+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxx	623-0		
+xxxx	623-0	[xxxx]		
 </transcription_unit>
 <transcription_unit begin="1350198" end="1352680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1350198&end=1352680" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+624+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-chiederemo	624-0		
-anche	624-1		
-va	624-2		
-se	624-3		
-telefoniamo	624-4		
-già	624-5		
-da	624-6		
-qua	624-7		
+chiederemo	624-0	[chiedere:mo		
+anche	624-1	anche		
+va	624-2	va		
+se	624-3	se]		
+telefoniamo	624-4	telefoniamo		
+già	624-5	già		
+da	624-6	da		
+qua	624-7	qua		
 </transcription_unit>
 <transcription_unit begin="1350210" end="1351546" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1350210&end=1351546" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+625+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	625-0		
-servizio	625-1		
-xxxx	625-2		
+un	625-0	[(un		
+servizio	625-1	servizio)		
+xxxx	625-2	xxxx]?		
 </transcription_unit>
 <transcription_unit begin="1359110" end="1361399" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1359110&end=1361399" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+626+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	626-0		
-sono	626-1		
-stati	626-2		
-quiddro	626-3		
-xxx	626-4		
-la	626-5		
-crepa	626-6		
+ma	626-0	ma		
+sono	626-1	sono		
+stati	626-2	stati		
+quiddro	626-3	quiddro		
+xxx	626-4	xxx		
+la	626-5	la		
+crepa	626-6	crepa		
 </transcription_unit>
 <transcription_unit begin="1361579" end="1363850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1361579&end=1363850" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+627+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ti	627-0		
-ricordi	627-1		
-la	627-2		
-cre~	627-3		
+ti	627-0	ti		
+ricordi	627-1	ricordi		
+la	627-2	la		
+cre~	627-3	cre~		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1363959" end="1366880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1363959&end=1366880" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+628+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	628-0		
-non	628-1		
-quella	628-2		
-che	628-3		
-si	628-4		
-fece	628-5		
-da	628-6		
-sola	628-7		
-eh	628-8		
-vah	628-9		
-quella	628-10		
-quando	628-11		
+no	628-0	NO:		
+non	628-1	NON		
+quella	628-2	QUELLA		
+che	628-3	CHE		
+si	628-4	SI		
+fece	628-5	FECE		
+da	628-6	DA		
+sola	628-7	SOLA		
+eh	628-8	(eh		
+vah	628-9	vah)		
+quella	628-10	quella		
+quando	628-11	quando:::		
 </transcription_unit>
 <transcription_unit begin="1366926" end="1367953" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1366926&end=1367953" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+629+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sbattuto	629-0		
-la	629-1		
-porta	629-2		
+sbattuto	629-0	sbattuto		
+la	629-1	la		
+porta	629-2	porta		
 </transcription_unit>
 <transcription_unit begin="1368650" end="1373200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1368650&end=1373200" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+630+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	630-0		
-no	630-1		
-non	630-2		
-sto	630-3		
-un	630-4		
-po'	630-5		
-a	630-6		
-ridere	630-7		
-il	630-8		
-cagone	630-9		
-però	630-10		
+eh	630-0	eh		
+no	630-1	no		
+non	630-2	non		
+sto	630-3	sto		
+un	630-4	un		
+po'	630-5	po'		
+a	630-6	a		
+ridere	630-7	ridere		
+il	630-8	il		
+cagone	630-9	(cagone)		
+però	630-10	però		
 <pause/>
-x	630-12		
-quando	630-13		
-certe	630-14		
-volte	630-15		
-xxx	630-16		
+x	630-12	x		
+quando	630-13	quando		
+certe	630-14	certe		
+volte	630-15	volte		
+xxx	630-16	xxx		
 </transcription_unit>
 <transcription_unit begin="1373470" end="1373993" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1373470&end=1373993" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+631+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	631-0		
-va	631-1		
+ma	631-0	ma		
+va	631-1	va:		
 </transcription_unit>
 <transcription_unit begin="1374270" end="1375790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1374270&end=1375790" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+632+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	632-0		
-nel	632-1		
-fondo	632-2		
-sbagliato	632-3		
+eh	632-0	e::h		
+nel	632-1	nel		
+fondo	632-2	fondo		
+sbagliato	632-3	sbagliato		
 </transcription_unit>
 <transcription_unit begin="1375795" end="1376777" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1375795&end=1376777" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+633+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-chi	633-0		
-lo	633-1		
-fece	633-2		
-col	633-3		
-trapano	633-4		
+chi	633-0	chi		
+lo	633-1	lo		
+fece	633-2	fece		
+col	633-3	col		
+trapano	633-4	trapano?		
 </transcription_unit>
 <transcription_unit begin="1376822" end="1377485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1376822&end=1377485" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+634+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	634-0		
+eh	634-0	e:::h		
 </transcription_unit>
 <transcription_unit begin="1377508" end="1379340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1377508&end=1379340" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+635+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tipo	635-0		
-che	635-1		
-poi	635-2		
-l'	635-3		
+tipo	635-0	tipo:		
+che	635-1	che		
+poi	635-2	poi		
+l'	635-3	l'		
 <g/>
-hai	635-4		
-riempito	635-5		
-di	635-6		
+hai	635-4	hai		
+riempito	635-5	riempito		
+di	635-6	di::		
 </transcription_unit>
 <transcription_unit begin="1379744" end="1380510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1379744&end=1380510" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+636+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-di	636-0		
-stucco	636-1		
+di	636-0	di		
+stucco	636-1	stucco		
 </transcription_unit>
 <transcription_unit begin="1380652" end="1381003" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1380652&end=1381003" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+637+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	637-0		
+x	637-0	x		
 </transcription_unit>
 <transcription_unit begin="1381822" end="1382904" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1381822&end=1382904" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+638+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	638-0		
-cosa	638-1		
-stavano	638-2		
-mettendo	638-3		
+che	638-0	che		
+cosa	638-1	cosa		
+stavano	638-2	stavano		
+mettendo	638-3	mettendo?		
 </transcription_unit>
 <transcription_unit begin="1383148" end="1384319" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1383148&end=1384319" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+639+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	639-0		
-il	639-1		
-poggiatesta	639-2		
+e	639-0	e::		
+il	639-1	il		
+poggiatesta	639-2	poggiate:sta		
 </transcription_unit>
 <transcription_unit begin="1390030" end="1391417" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1390030&end=1391417" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+640+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quello	640-0		
-glielo	640-1		
-possiamo	640-2		
-pur	640-3		
-lasciare	640-4		
+quello	640-0	quello		
+glielo	640-1	glielo		
+possiamo	640-2	possiamo		
+pur	640-3	pur		
+lasciare	640-4	lasci[a:re]		
 </transcription_unit>
 <transcription_unit begin="1391150" end="1392182" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1391150&end=1392182" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+641+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-c'	641-0		
+c'	641-0	[(c'		
 <g/>
-è	641-1		
-un	641-2		
-po'	641-3		
+è	641-1	è		
+un	641-2	un		
+po'	641-3	po'		
 <g/>
-di	641-4		
-verdura	641-5		
+di	641-4	][di		
+verdura	641-5	verdura?)]		
 </transcription_unit>
 <transcription_unit begin="1391488" end="1393350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1391488&end=1393350" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+642+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-prendiamo	642-0		
-solamente	642-1		
-i	642-2		
+prendiamo	642-0	[prendiamo		
+solamente	642-1	solam]ente		
+i	642-2	i:::		
 </transcription_unit>
 <transcription_unit begin="1394384" end="1395420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1394384&end=1395420" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+643+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	643-0		
-certo	643-1		
+sì	643-0	sì:		
+certo	643-1	c[erto]		
 </transcription_unit>
 <transcription_unit begin="1394769" end="1397177" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1394769&end=1397177" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+644+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxx	644-0		
-e	644-1		
-l'	644-2		
+xxx	644-0	[xxx]		
+e	644-1	e:		
+l'	644-2	l'		
 <g/>
-asta	644-3		
-gliela	644-4		
-lasciamo	644-5		
+asta	644-3	asta		
+gliela	644-4	gliela		
+lasciamo	644-5	lasciamo		
 </transcription_unit>
 <transcription_unit begin="1402599" end="1403444" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1402599&end=1403444" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+645+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-deve	645-0		
-passare	645-1		
+deve	645-0	deve		
+passare	645-1	passare:		
 </transcription_unit>
 <transcription_unit begin="1403876" end="1404576" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1403876&end=1404576" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+646+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-massimo	646-0		
+massimo	646-0	massimo		
 </transcription_unit>
 <transcription_unit begin="1405091" end="1407730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1405091&end=1407730" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+647+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	647-0		
-tanto	647-1		
-se	647-2		
-gli	647-3		
-lasci	647-4		
-qualche	647-5		
-cosa	647-6		
-lui	647-7		
-te	647-8		
-lo	647-9		
-farà	647-10		
-pesare	647-11		
-come	647-12		
+ma	647-0	ma		
+tanto	647-1	tanto		
+se	647-2	se		
+gli	647-3	gli		
+lasci	647-4	lasci		
+qualche	647-5	qualche		
+cosa	647-6	cosa		
+lui	647-7	lui		
+te	647-8	te		
+lo	647-9	lo		
+farà	647-10	farà		
+pesare	647-11	pesare		
+come	647-12	come		
 </transcription_unit>
 <transcription_unit begin="1408265" end="1410259" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1408265&end=1410259" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+648+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-se	648-0		
-gli	648-1		
-stai	648-2		
-lasciando	648-3		
-un	648-4		
-i~	648-5		
-un	648-6		
-impiccio	648-7		
+se	648-0	se:		
+gli	648-1	gli		
+stai	648-2	stai		
+lasciando	648-3	lasciando		
+un	648-4	un		
+i~	648-5	(i~)		
+un	648-6	un		
+impiccio	648-7	impiccio		
 </transcription_unit>
 <transcription_unit begin="1410917" end="1412685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1410917&end=1412685" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+649+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-deve	649-0		
-passare	649-1		
-massimo	649-2		
-alle	649-3		
-tre	649-4		
-emmezzo	649-5		
+deve	649-0	deve		
+passare	649-1	passare		
+massimo	649-2	massimo		
+alle	649-3	alle		
+tre	649-4	tre		
+emmezzo	649-5	emmezzo		
 </transcription_unit>
 <transcription_unit begin="1413146" end="1413936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1413146&end=1413936" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+650+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cosa	650-0		
-deve	650-1		
-fare	650-2		
+cosa	650-0	(cosa		
+deve	650-1	dev[e		
+fare	650-2	fare?)]		
 </transcription_unit>
 <transcription_unit begin="1413536" end="1417966" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1413536&end=1417966" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+651+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	651-0		
-aveva	651-1		
-no	651-2		
-che	651-3		
-aveva	651-4		
-messo	651-5		
-la	651-6		
-madre	651-7		
-una	651-8		
-lotteria	651-9		
-con	651-10		
-tutti	651-11		
-i	651-12		
-prodotti	651-13		
+che	651-0	[che		
+aveva	651-1	aveva]		
+no	651-2	no:		
+che	651-3	che		
+aveva	651-4	aveva		
+messo	651-5	messo		
+la	651-6	la		
+madre	651-7	(ma:dre)		
+una	651-8	una		
+lotteria	651-9	lotteri:a		
+con	651-10	con		
+tutti	651-11	tutti		
+i	651-12	i		
+prodotti	651-13	prodotti:		
 </transcription_unit>
 <transcription_unit begin="1418436" end="1419460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1418436&end=1419460" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+652+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-del	652-0		
+del	652-0	del:::		
 </transcription_unit>
 <transcription_unit begin="1420050" end="1420733" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1420050&end=1420733" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+653+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-bust	653-0		
+bust	653-0	(bust)		
 </transcription_unit>
 <transcription_unit begin="1421988" end="1423699" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1421988&end=1423699" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+654+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	654-0		
-un	654-1		
-biglietto	654-2		
-due	654-3		
-euro	654-4		
+e	654-0	e::		
+un	654-1	un		
+biglietto	654-2	biglietto		
+due	654-3	due		
+euro	654-4	e:uro		
 </transcription_unit>
 <transcription_unit begin="1424836" end="1427430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1424836&end=1427430" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+655+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	655-0		
-biglietto	655-1		
-tre	655-2		
-euro	655-3		
-due	655-4		
-biglietti	655-5		
-cinque	655-6		
-euro	655-7		
+un	655-0	un		
+biglietto	655-1	biglietto		
+tre	655-2	tre		
+euro	655-3	e:uro		
+due	655-4	due		
+biglietti	655-5	biglietti		
+cinque	655-6	cinque		
+euro	655-7	euro		
 </transcription_unit>
 <transcription_unit begin="1427593" end="1427973" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1427593&end=1427973" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+656+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	656-0		
+mh	656-0	mh		
 </transcription_unit>
 <transcription_unit begin="1428668" end="1430960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1428668&end=1430960" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+657+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-allora	657-0		
-ho	657-1		
-detto	657-2		
-guarda	657-3		
-io	657-4		
-non	657-5		
-compro	657-6		
-xxx	657-7		
+allora	657-0	allora		
+ho	657-1	ho		
+detto	657-2	detto		
+guarda	657-3	guarda		
+io	657-4	io		
+non	657-5	non		
+compro	657-6	com[pro		
+xxx	657-7	xxx]		
 </transcription_unit>
 <transcription_unit begin="1430126" end="1430976" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1430126&end=1430976" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+658+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	658-0		
-affarone	658-1		
+che	658-0	[che		
+affarone	658-1	affaro:ne]		
 </transcription_unit>
 <transcription_unit begin="1431052" end="1432790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1431052&end=1432790" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+659+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-però	659-0		
-ho	659-1		
-detto	659-2		
-un	659-3		
-biglietto	659-4		
-te	659-5		
-lo	659-6		
-compro	659-7		
+però	659-0	però:		
+ho	659-1	ho		
+detto	659-2	detto		
+un	659-3	un		
+biglietto	659-4	biglietto		
+te	659-5	te		
+lo	659-6	lo		
+compro	659-7	compro		
 </transcription_unit>
 <transcription_unit begin="1433660" end="1435205" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1433660&end=1435205" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+660+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	660-0		
-quindi	660-1		
-passa	660-2		
-alle	660-3		
-tre	660-4		
-e	660-5		
-mezzo	660-6		
+e	660-0	e		
+quindi	660-1	quindi		
+passa	660-2	passa		
+alle	660-3	alle		
+tre	660-4	tre		
+e	660-5	e		
+mezzo	660-6	mezzo		
 </transcription_unit>
 <transcription_unit begin="1435452" end="1436560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1435452&end=1436560" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+661+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	661-0		
-lass	661-1		
-xxx	661-2		
+mi	661-0	(mi		
+lass	661-1	lass)		
+xxx	661-2	[xxx]		
 </transcription_unit>
 <transcription_unit begin="1436191" end="1439582" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1436191&end=1439582" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+662+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	662-0		
-perché	662-1		
-non	662-2		
-c'	662-3		
+io	662-0	[io		
+perché	662-1	perché]		
+non	662-2	non		
+c'	662-3	c'		
 <g/>
-ho	662-4		
-soldi	662-5		
-se	662-6		
-no	662-7		
-potevo	662-8		
-poi	662-9		
-dare	662-10		
-un	662-11		
-contributo	662-12		
-anch'	662-13		
+ho	662-4	ho		
+soldi	662-5	so:ldi		
+se	662-6	se		
+no	662-7	no		
+potevo	662-8	potevo		
+poi	662-9	[(poi)		
+dare	662-10	dare		
+un	662-11	un		
+contributo	662-12	contributo		
+anch'	662-13	anch'		
 <g/>
-io	662-14		
+io	662-14	io]		
 </transcription_unit>
 <transcription_unit begin="1437950" end="1439525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1437950&end=1439525" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+663+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	663-0		
-ma	663-1		
-prendi	663-2		
-xxx	663-3		
+no	663-0	[no:		
+ma	663-1	ma		
+prendi	663-2	prendi		
+xxx	663-3	xxx]		
 </transcription_unit>
 <transcription_unit begin="1442960" end="1444532" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1442960&end=1444532" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+664+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-una	664-0		
-volta	664-1		
-vincevo	664-2		
-sempre	664-3		
+una	664-0	una		
+volta	664-1	volta		
+vincevo	664-2	vince[vo		
+sempre	664-3	se:mpre]		
 </transcription_unit>
 <transcription_unit begin="1443730" end="1444972" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1443730&end=1444972" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+665+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	665-0		
-collana	665-1		
-è	665-2		
-mia	665-3		
-no	665-4		
+la	665-0	[(la		
+collana	665-1	collana)		
+è	665-2	è		
+mia	665-3	mi]a		
+no	665-4	no?		
 </transcription_unit>
 <transcription_unit begin="1445026" end="1445909" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1445026&end=1445909" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+666+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	666-0		
-questa	666-1		
-è	666-2		
-mia	666-3		
+no	666-0	no:		
+questa	666-1	questa		
+è	666-2	è		
+mia	666-3	mia		
 </transcription_unit>
 <transcription_unit begin="1446372" end="1447422" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1446372&end=1447422" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+667+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	667-0		
-che	667-1		
-cos'	667-2		
+per	667-0	per		
+che	667-1	che		
+cos'	667-2	cos'		
 <g/>
-è	667-3		
-allora	667-4		
+è	667-3	è		
+allora	667-4	(allo[ra)]?		
 </transcription_unit>
 <transcription_unit begin="1447172" end="1447956" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1447172&end=1447956" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+668+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	668-0		
-forse	668-1		
-è	668-2		
-tua	668-3		
+no	668-0	[no		
+forse	668-1	for]se		
+è	668-2	è		
+tua	668-3	tua		
 </transcription_unit>
 <transcription_unit begin="1447986" end="1448680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1447986&end=1448680" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+669+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	669-0		
-mia	669-1		
+è	669-0	°è		
+mia	669-1	mi:a:°		
 </transcription_unit>
 <transcription_unit begin="1448738" end="1451200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1448738&end=1451200" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+670+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	670-0		
-regalai	670-1		
-ai	670-2		
-venticinque	670-3		
-anni	670-4		
-di	670-5		
-matrimonio	670-6		
+la	670-0	la		
+regalai	670-1	regalai:		
+ai	670-2	ai::		
+venticinque	670-3	venticinque		
+anni	670-4	anni		
+di	670-5	di		
+matrimonio	670-6	>matrimonio<		
 </transcription_unit>
 <transcription_unit begin="1451227" end="1451922" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1451227&end=1451922" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+671+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	671-0		
-me	671-1		
-e	671-2		
-a	671-3		
-papà	671-4		
+a	671-0	a		
+me	671-1	me		
+e	671-2	e		
+a	671-3	a		
+papà	671-4	papà		
 </transcription_unit>
 <transcription_unit begin="1452664" end="1453070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1452664&end=1453070" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+672+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	672-0		
-chi	672-1		
+ma	672-0	ma		
+chi	672-1	chi?		
 </transcription_unit>
 <transcription_unit begin="1453482" end="1454396" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1453482&end=1454396" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+673+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-zia	673-0		
-mariella	673-1		
-chi	673-2		
+zia	673-0	zia		
+mariella	673-1	mariella		
+chi	673-2	chi		
 </transcription_unit>
 <transcription_unit begin="1455044" end="1456401" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1455044&end=1456401" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+674+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	674-0		
-papà	674-1		
-lu	674-2		
-braccialetto	674-3		
+a	674-0	a		
+papà	674-1	papà		
+lu	674-2	(lu)		
+braccialetto	674-3	braccial[e:tto]		
 </transcription_unit>
 <transcription_unit begin="1455935" end="1457152" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1455935&end=1457152" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+675+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	675-0		
-che	675-1		
-stai	675-2		
-dicendo	675-3		
+ma	675-0	[°ma		
+che	675-1	che		
+stai	675-2	stai]		
+dicendo	675-3	dic[e:ndo?°]		
 </transcription_unit>
 <transcription_unit begin="1456667" end="1457633" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1456667&end=1457633" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+676+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	676-0		
-me	676-1		
-il	676-2		
-braccialetto	676-3		
+a	676-0	[a		
+me	676-1	me		
+il	676-2	il		
+braccialetto	676-3	brac][cialetto]?		
 </transcription_unit>
 <transcription_unit begin="1457148" end="1457635" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1457148&end=1457635" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+677+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	677-0		
+sì	677-0	[sì::]		
 </transcription_unit>
 <transcription_unit begin="1457660" end="1458470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1457660&end=1458470" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+678+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxx	678-0		
+xxxxx	678-0	xxxxx		
 </transcription_unit>
 <transcription_unit begin="1458470" end="1460690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1458470&end=1460690" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+679+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	679-0		
-lei	679-1		
+a	679-0	a		
+lei	679-1	lei		
 <pause/>
-a	679-3		
-lui	679-4		
-il	679-5		
-braccialetto	679-6		
-e	679-7		
-a	679-8		
-me	679-9		
-la	679-10		
-collanina	679-11		
+a	679-3	a		
+lui	679-4	lui		
+il	679-5	il		
+braccialetto	679-6	braccialetto		
+e	679-7	e		
+a	679-8	a		
+me	679-9	me		
+la	679-10	la		
+collanina	679-11	collani[na]		
 </transcription_unit>
 <transcription_unit begin="1460518" end="1463268" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1460518&end=1463268" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+680+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	680-0		
-io	680-1		
-c'	680-2		
+ma	680-0	[ma		
+io	680-1	io]		
+c'	680-2	c'		
 <g/>
-ho	680-3		
-sia	680-4		
-un	680-5		
-braccialetto	680-6		
-di	680-7		
-oro	680-8		
-che	680-9		
-una	680-10		
-collanina	680-11		
-di	680-12		
-oro	680-13		
+ho	680-3	ho		
+sia	680-4	sia		
+un	680-5	un		
+braccialetto	680-6	braccialetto		
+di	680-7	di		
+oro	680-8	oro		
+che	680-9	che		
+una	680-10	una		
+collanina	680-11	collanina		
+di	680-12	di		
+oro	680-13	o[ro]		
 </transcription_unit>
 <transcription_unit begin="1463058" end="1465159" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1463058&end=1465159" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+681+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	681-0		
-forse	681-1		
-che	681-2		
-sono	681-3		
-quelli	681-4		
+eh	681-0	[eh]		
+forse	681-1	forse::		
+che	681-2	che		
+sono	681-3	sono		
+quelli	681-4	quelli:		
 </transcription_unit>
 <transcription_unit begin="1466890" end="1468520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1466890&end=1468520" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+682+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-pure	682-0		
-il	682-1		
-bracciale	682-2		
-xx	682-3		
-la	682-4		
-zia	682-5		
+pure	682-0	pure		
+il	682-1	il		
+bracciale	682-2	bracciale		
+xx	682-3	xx		
+la	682-4	[la		
+zia	682-5	zia],		
 </transcription_unit>
 <transcription_unit begin="1467932" end="1470030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1467932&end=1470030" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+683+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-anzi	683-0		
-adesso	683-1		
-che	683-2		
-lo	683-3		
-vedo	683-4		
-mi	683-5		
-sembra	683-6		
-che	683-7		
-sia	683-8		
-proprio	683-9		
-il	683-10		
-mio	683-11		
+anzi	683-0	[anzi		
+adesso	683-1	adesso		
+che	683-2	che]		
+lo	683-3	lo		
+vedo	683-4	vedo		
+mi	683-5	mi		
+sembra	683-6	sembra		
+che	683-7	che		
+sia	683-8	sia		
+proprio	683-9	proprio		
+il	683-10	il		
+mio	683-11	mio		
 </transcription_unit>
 <transcription_unit begin="1470405" end="1470766" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1470405&end=1470766" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+684+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-veh	684-0		
+veh	684-0	veh		
 </transcription_unit>
 <transcription_unit begin="1472330" end="1472754" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1472330&end=1472754" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+685+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	685-0		
+xx	685-0	x[x]		
 </transcription_unit>
 <transcription_unit begin="1472540" end="1474390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1472540&end=1474390" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+686+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tu	686-0		
-non	686-1		
-te	686-2		
-li	686-3		
-metti	686-4		
-i	686-5		
-gioielli	686-6		
-ma	686-7		
+tu	686-0	[tu		
+non	686-1	non]		
+te	686-2	te		
+li	686-3	li		
+metti	686-4	me:tti		
+i	686-5	i:		
+gioielli	686-6	gioielli		
+ma	686-7	ma		
 </transcription_unit>
 <transcription_unit begin="1474437" end="1475063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1474437&end=1475063" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+687+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-infatti	687-0		
-sì	687-1		
+infatti	687-0	°infatti		
+sì	687-1	sì°		
 </transcription_unit>
 <transcription_unit begin="1475240" end="1478710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1475240&end=1478710" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+688+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-per	688-0		
-la	688-1		
-zia	688-2		
-pure	688-3		
-i	688-4		
-braccialetti	688-5		
-xxx	688-6		
-il	688-7		
-braccialetto	688-8		
-di	688-9		
-sergio	688-10		
+per	688-0	per		
+la	688-1	la		
+zia	688-2	zia		
+pure	688-3	pure		
+i	688-4	i		
+braccialetti	688-5	braccialetti		
+xxx	688-6	[xxx]		
+il	688-7	il		
+braccialetto	688-8	braccialetto		
+di	688-9	di		
+sergio	688-10	sergio		
 </transcription_unit>
 <transcription_unit begin="1476616" end="1477570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1476616&end=1477570" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+689+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxx	689-0		
+xxxx	689-0	[xxxx]		
 </transcription_unit>
 <transcription_unit begin="1479228" end="1482175" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1479228&end=1482175" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+690+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	690-0		
-l'	690-1		
+e	690-0	e		
+l'	690-1	l'		
 <g/>
-ha	690-2		
-portato	690-3		
-a	690-4		
-far	690-5		
-allargare	690-6		
-per	690-7		
-stefano	690-8		
-fare	690-9		
-la	690-10		
+ha	690-2	ha		
+portato	690-3	porta:to		
+a	690-4	a		
+far	690-5	far		
+allargare	690-6	allarga:re		
+per	690-7	per		
+stefano	690-8	ste:fano,		
+fare	690-9	fare		
+la	690-10	la		
 </transcription_unit>
 <transcription_unit begin="1482366" end="1484270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1482366&end=1484270" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+691+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-là	691-0		
-dove	691-1		
-sei	691-2		
-andata	691-3		
-tu	691-4		
-hanno	691-5		
-spiegato	691-6		
+là	691-0	là		
+dove	691-1	dove		
+sei	691-2	sei		
+andata	691-3	andata		
+tu	691-4	tu		
+hanno	691-5	[(hanno		
+spiegato	691-6	spiegato)]		
 </transcription_unit>
 <transcription_unit begin="1483426" end="1486723" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1483426&end=1486723" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+692+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	692-0		
-ma	692-1		
-infatti	692-2		
-è	692-3		
-garbato	692-4		
-come	692-5		
-xxxxxxx	692-6		
+eh	692-0	[e:h		
+ma	692-1	ma:		
+infatti	692-2	in]fatti		
+è	692-3	è		
+garbato	692-4	garba:to		
+come	692-5	[(come)		
+xxxxxxx	692-6	xxxxxxx]		
 </transcription_unit>
 <transcription_unit begin="1485299" end="1487220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1485299&end=1487220" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+693+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	693-0		
-po'	693-1		
-ma	693-2		
+un	693-0	[(un		
+po'	693-1	po'		
+ma	693-2	ma:)		
 <pause/>
-hai	693-4		
-fatto	693-5		
-tre	693-6		
+hai	693-4	(hai		
+fatto	693-5	fa]tto		
+tre	693-6	tre?)		
 </transcription_unit>
 <transcription_unit begin="1487564" end="1489510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1487564&end=1489510" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+694+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-deve	694-0		
-andare	694-1		
-con	694-2		
-le	694-3		
-cose	694-4		
-sue	694-5		
-xxx	694-6		
+deve	694-0	(deve		
+andare	694-1	anda:re		
+con	694-2	con		
+le	694-3	le		
+cose	694-4	cose		
+sue	694-5	[sue)		
+xxx	694-6	xxx]		
 </transcription_unit>
 <transcription_unit begin="1488742" end="1489490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1488742&end=1489490" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+695+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	695-0		
-andrà	695-1		
-da	695-2		
-lei	695-3		
+eh	695-0	[(eh		
+andrà	695-1	andrà		
+da	695-2	da		
+lei	695-3	lei,)]		
 </transcription_unit>
 <transcription_unit begin="1492090" end="1493050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1492090&end=1493050" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+696+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	696-0		
-la	696-1		
-fasc	696-2		
+ma	696-0	(ma		
+la	696-1	la		
+fasc	696-2	fasc::)		
 </transcription_unit>
 <transcription_unit begin="1494190" end="1495850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1494190&end=1495850" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+697+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-parcheggiare	697-0		
-in	697-1		
-centro	697-2		
-fare	697-3		
+parcheggiare	697-0	parcheggiare		
+in	697-1	in		
+centro	697-2	ce:ntro,		
+fare	697-3	fa:re,		
 </transcription_unit>
 <transcription_unit begin="1495892" end="1496436" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1495892&end=1496436" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+698+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	698-0		
+mh	698-0	[m::h]		
 </transcription_unit>
 <transcription_unit begin="1495892" end="1496436" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1495892&end=1496436" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+699+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	699-0		
+mh	699-0	[m::h]		
 </transcription_unit>
 <transcription_unit begin="1496499" end="1497683" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1496499&end=1497683" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+700+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-m'	700-0		
+m'	700-0	m'		
 <g/>
-han	700-1		
-dato	700-2		
-io	700-3		
-il	700-4		
-xx	700-5		
+han	700-1	han		
+dato	700-2	dato		
+io	700-3	io::		
+il	700-4	il		
+xx	700-5	xx		
 </transcription_unit>
 <transcription_unit begin="1498269" end="1500520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1498269&end=1500520" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+701+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	701-0		
-m'	701-1		
+ah	701-0	a::h		
+m'	701-1	m'		
 <g/>
-ha	701-2		
-detto	701-3		
-quando	701-4		
-a	701-5		
-sono	701-6		
-andati	701-7		
-dall'	701-8		
+ha	701-2	ha		
+detto	701-3	detto		
+quando	701-4	quando		
+a	701-5	(a)		
+sono	701-6	sono		
+andati	701-7	andati		
+dall'	701-8	dall'		
 <g/>
-oculista	701-9		
+oculista	701-9	oculi:sta		
 </transcription_unit>
 <transcription_unit begin="1500937" end="1501770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1500937&end=1501770" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+702+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	702-0		
-può	702-1		
-essere	702-2		
+ah	702-0	a:::h		
+può	702-1	può		
+essere	702-2	essere		
 </transcription_unit>
 <transcription_unit begin="1501784" end="1503750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1501784&end=1503750" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+703+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-hanno	703-0		
-fatto	703-1		
+hanno	703-0	hanno		
+fatto	703-1	fatto		
 <pause/>
-messo	703-3		
-la	703-4		
-macchina	703-5		
-in	703-6		
-un	703-7		
-garage	703-8		
+messo	703-3	messo		
+la	703-4	la		
+macchina	703-5	macchina		
+in	703-6	in		
+un	703-7	un		
+garage	703-8	garage		
 </transcription_unit>
 <transcription_unit begin="1504807" end="1505656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1504807&end=1505656" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+704+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-figurati	704-0		
+figurati	704-0	°(figu:rati)°		
 </transcription_unit>
 <transcription_unit begin="1507600" end="1509220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1507600&end=1509220" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+705+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	705-0		
-lei	705-1		
-me	705-2		
-la	705-3		
-poteva	705-4		
-pure	705-5		
-dire	705-6		
-no	705-7		
+ma	705-0	ma		
+lei	705-1	lei		
+me	705-2	me		
+la	705-3	la		
+poteva	705-4	poteva		
+pure	705-5	pure		
+dire	705-6	di:re		
+no	705-7	no?		
 </transcription_unit>
 <transcription_unit begin="1509264" end="1513653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1509264&end=1513653" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+706+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-t'	706-0		
+t'	706-0	t'		
 <g/>
-accompagna~	706-1		
-beh	706-2		
-che	706-3		
-qua~	706-4		
-a	706-5		
-quante	706-6		
-volte	706-7		
-vado	706-8		
-vengo	706-9		
-vado	706-10		
-e	706-11		
-una	706-12		
-volta	706-13		
-di	706-14		
-più	706-15		
-che	706-16		
-dev'	706-17		
+accompagna~	706-1	accompagna~		
+beh	706-2	beh		
+che	706-3	che:		
+qua~	706-4	qua~		
+a	706-5	a		
+quante	706-6	quante		
+volte	706-7	volte		
+vado	706-8	va:do		
+vengo	706-9	ve:ngo		
+vado	706-10	va:do		
+e	706-11	e		
+una	706-12	una		
+volta	706-13	volta		
+di	706-14	di		
+più	706-15	più		
+che	706-16	che		
+dev'	706-17	dev'		
 <g/>
-essere	706-18		
+essere	706-18	e:ssere?		
 </transcription_unit>
 <transcription_unit begin="1514583" end="1514848" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1514583&end=1514848" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+707+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	707-0		
+eh	707-0	eh		
 </transcription_unit>
 <transcription_unit begin="1515110" end="1516881" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1515110&end=1516881" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+708+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-glielo	708-0		
-devo	708-1		
-dire	708-2		
-io	708-3		
-e	708-4		
-zi'	708-5		
-scusa	708-6		
-eh	708-7		
+glielo	708-0	glielo		
+devo	708-1	devo		
+dire	708-2	dire		
+io	708-3	(io)		
+e	708-4	e		
+zi'	708-5	zi'		
+scusa	708-6	scusa		
+eh	708-7	e:h		
 </transcription_unit>
 <transcription_unit begin="1519120" end="1520830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1519120&end=1520830" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+709+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-prima	709-0		
-quante	709-1		
-volte	709-2		
-uscivo	709-3		
-per	709-4		
-laura	709-5		
+prima	709-0	prima		
+quante	709-1	quante		
+volte	709-2	volte		
+uscivo	709-3	uscivo		
+per	709-4	per		
+laura	709-5	laura		
 </transcription_unit>
 <transcription_unit begin="1520966" end="1524111" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1520966&end=1524111" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+710+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-portala	710-0		
-di	710-1		
-qua	710-2		
-prendila	710-3		
-di	710-4		
-là	710-5		
-a	710-6		
-me	710-7		
-non	710-8		
-non	710-9		
-non	710-10		
-mi	710-11		
-costa	710-12		
-molto	710-13		
+portala	710-0	portala		
+di	710-1	di		
+qua	710-2	qua:,		
+prendila	710-3	prendila		
+di	710-4	di		
+là	710-5	là:,		
+a	710-6	a		
+me	710-7	me		
+non	710-8	non		
+non	710-9	non		
+non	710-10	non		
+mi	710-11	mi		
+costa	710-12	co:sta		
+molto	710-13	molto		
 </transcription_unit>
 <transcription_unit begin="1525373" end="1525870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1525373&end=1525870" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+711+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	711-0		
-mo	711-1		
+e	711-0	e		
+mo	711-1	mo		
 </transcription_unit>
 <transcription_unit begin="1526925" end="1527863" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1526925&end=1527863" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+712+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	712-0		
-mo	712-1		
-niente	712-2		
-più	712-3		
+e	712-0	e		
+mo	712-1	mo		
+niente	712-2	niente		
+più	712-3	più		
 </transcription_unit>
 <transcription_unit begin="1529259" end="1531464" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1529259&end=1531464" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+713+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	713-0		
-mo	713-1		
-datti	713-2		
-una	713-3		
-regolata	713-4		
-anche	713-5		
-a	713-6		
-te	713-7		
-a	713-8		
-uscire	713-9		
+e	713-0	e		
+mo	713-1	mo		
+datti	713-2	datti		
+una	713-3	una		
+regolata	713-4	regolata		
+anche	713-5	anche		
+a	713-6	a		
+te	713-7	te		
+a	713-8	a		
+uscire	713-9	uscire		
 </transcription_unit>
 <transcription_unit begin="1533106" end="1533501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1533106&end=1533501" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+714+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	714-0		
+eh	714-0	eh		
 </transcription_unit>
 <transcription_unit begin="1536658" end="1537945" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1536658&end=1537945" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+715+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-visto	715-0		
-che	715-1		
-fai	715-2		
-le	715-3		
+visto	715-0	visto		
+che	715-1	che		
+fai	715-2	fai		
+le	715-3	le::		
 </transcription_unit>
 <transcription_unit begin="1538136" end="1538798" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1538136&end=1538798" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+716+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	716-0		
+xx	716-0	xx		
 </transcription_unit>
 <nvb descr="telegiornale"/>
 <transcription_unit begin="1541292" end="1542280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1541292&end=1542280" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+718+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	718-0		
-a	718-1		
-ginosa	718-2		
+ah	718-0	°ah		
+a	718-1	a		
+ginosa	718-2	ginosa°		
 </transcription_unit>
 <transcription_unit begin="1542640" end="1543270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1542640&end=1543270" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+719+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cambia	719-0		
+cambia	719-0	°(cambia)°		
 </transcription_unit>
 <transcription_unit begin="1544850" end="1546704" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1544850&end=1546704" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+720+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-abbiamo	720-0		
-i	720-1		
-mandarini	720-2		
-buonissimi	720-3		
+abbiamo	720-0	(a)bbiamo::		
+i	720-1	i		
+mandarini	720-2	mandarini		
+buonissimi	720-3	buonissimi,		
 </transcription_unit>
 <transcription_unit begin="1555452" end="1556789" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1555452&end=1556789" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+721+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-guarda	721-0		
-ohi	721-1		
-ggiovane	721-2		
+guarda	721-0	guarda		
+ohi	721-1	OHI		
+ggiovane	721-2	>GGIOVANE::<		
 </transcription_unit>
 <transcription_unit begin="1557025" end="1557712" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1557025&end=1557712" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+722+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ecco	722-0		
-qui	722-1		
+ecco	722-0	°ecco		
+qui	722-1	qui°		
 </transcription_unit>
 <transcription_unit begin="1557713" end="1558911" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1557713&end=1558911" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+723+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	723-0		
-giovane	723-1		
-sì	723-2		
+eh	723-0	e::h		
+giovane	723-1	giovane		
+sì	723-2	sì		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1560533" end="1562360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1560533&end=1562360" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+725+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-stava	725-0		
-guardando	725-1		
-ancora	725-2		
-xxx	725-3		
+stava	725-0	stava		
+guardando	725-1	guar[dando		
+ancora	725-2	ancora		
+xxx	725-3	xxx]		
 </transcription_unit>
 <transcription_unit begin="1560831" end="1562555" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1560831&end=1562555" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+726+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mamma	726-0		
-che	726-1		
-barba	726-2		
-che	726-3		
-s~	726-4		
+mamma	726-0	[<ma:mma		
+che	726-1	che		
+barba	726-2	ba:rba		
+che	726-3	che]		
+s~	726-4	s~>		
 </transcription_unit>
 <transcription_unit begin="1562838" end="1564432" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1562838&end=1564432" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+727+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	727-0		
-non	727-1		
-si	727-2		
-guarda	727-3		
-allo	727-4		
-specchio	727-5		
+ma	727-0	ma		
+non	727-1	non		
+si	727-2	si		
+guarda	727-3	guarda		
+allo	727-4	allo		
+specchio	727-5	specchio?		
 </transcription_unit>
 <transcription_unit begin="1565400" end="1566856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1565400&end=1566856" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+728+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	728-0		
-quando	728-1		
-vedo	728-2		
-che	728-3		
-charly	728-4		
+come	728-0	come		
+quando	728-1	quando		
+vedo	728-2	vedo		
+che	728-3	(che		
+charly	728-4	cha:rly)		
 </transcription_unit>
 <transcription_unit begin="1567663" end="1571823" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1567663&end=1571823" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+729+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	729-0		
-scienziato	729-1		
+un	729-0	un		
+scienziato	729-1	scienziato		
 <pause/>
-com'	729-3		
+com'	729-3	com'		
 <g/>
-è	729-4		
+è	729-4	è:		
 <pause/>
-tutto	729-6		
+tutto	729-6	tutto		
 <pause/>
-ah	729-8		
-mamma	729-9		
-mi	729-10		
-sembra	729-11		
-un	729-12		
-giudeo	729-13		
+ah	729-8	ah		
+mamma	729-9	mamma		
+mi	729-10	mi		
+sembra	729-11	sembra		
+un	729-12	un		
+giudeo	729-13	giudeo		
 </transcription_unit>
 <transcription_unit begin="1573468" end="1574750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1573468&end=1574750" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+730+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-porca	730-0		
-miseria	730-1		
+porca	730-0	(por)ca		
+miseria	730-1	miseria		
 </transcription_unit>
 <transcription_unit begin="1575374" end="1575950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1575374&end=1575950" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+731+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	731-0		
-dire	731-1		
+x	731-0	x		
+dire	731-1	dire:		
 </transcription_unit>
 <transcription_unit begin="1576460" end="1576820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1576460&end=1576820" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+732+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	732-0		
+no	732-0	no		
 </transcription_unit>
 <transcription_unit begin="1578947" end="1580015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1578947&end=1580015" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+733+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vabbé	733-0		
-se	733-1		
-son	733-2		
-piccoli	733-3		
+vabbé	733-0	vabbé		
+se	733-1	se		
+son	733-2	(son		
+piccoli	733-3	pi:ccoli)		
 </transcription_unit>
 <transcription_unit begin="1580806" end="1582304" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1580806&end=1582304" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+734+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-si	734-0		
-può	734-1		
-mangiare	734-2		
-xx	734-3		
+si	734-0	°si		
+può	734-1	può		
+mangiare	734-2	mangia:re		
+xx	734-3	xx°		
 </transcription_unit>
 <transcription_unit begin="1582640" end="1583024" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1582640&end=1583024" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+735+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	735-0		
+xx	735-0	xx?		
 </transcription_unit>
 <transcription_unit begin="1584145" end="1586164" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1584145&end=1586164" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+736+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	736-0		
-xxxx	736-1		
-xx	736-2		
-frutta	736-3		
+mh	736-0	mh		
+xxxx	736-1	xxxx		
+xx	736-2	xx		
+frutta	736-3	frutta		
 </transcription_unit>
 <transcription_unit begin="1587649" end="1589258" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1587649&end=1589258" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+737+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ehi	737-0		
-che	737-1		
-belli	737-2		
-quei	737-3		
-piccini	737-4		
+ehi	737-0	ehi::		
+che	737-1	che		
+belli	737-2	belli		
+quei	737-3	quei		
+piccini	737-4	piccini		
 </transcription_unit>
 <transcription_unit begin="1589558" end="1593901" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1589558&end=1593901" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+738+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	738-0		
-bella	738-1		
-quante	738-2		
+che	738-0	che		
+bella	738-1	be:lla		
+quante	738-2	quante		
 <pause/>
-quante	738-4		
-chicchette	738-5		
-che	738-6		
-aveva	738-7		
-fatto	738-8		
-tesoro	738-9		
+quante	738-4	quante		
+chicchette	738-5	chicchette		
+che	738-6	che		
+aveva	738-7	ave[va		
+fatto	738-8	fa:tto		
+tesoro	738-9	teso]:ro		
 <pause/>
-quelle	738-11		
-esaggerate	738-12		
+quelle	738-11	(quelle)		
+esaggerate	738-12	esaggera:te:		
 </transcription_unit>
 <transcription_unit begin="1591494" end="1592363" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1591494&end=1592363" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+739+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	739-0		
-sì	739-1		
+eh	739-0	[e:::h		
+sì	739-1	sì]		
 </transcription_unit>
 <transcription_unit begin="1594504" end="1597380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1594504&end=1597380" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+740+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	740-0		
-eh	740-1		
-loro	740-2		
-per	740-3		
-tradizione	740-4		
-così	740-5		
-se	740-6		
-li	740-7		
-fanno	740-8		
-andar	740-9		
-bene	740-10		
+no	740-0	no:		
+eh	740-1	eh		
+loro	740-2	loro		
+per	740-3	per		
+tradizione	740-4	tradizione		
+così	740-5	così		
+se	740-6	se		
+li	740-7	li		
+fanno	740-8	[fa:nno		
+andar	740-9	(andar]		
+bene	740-10	bene)		
 </transcription_unit>
 <transcription_unit begin="1596324" end="1596982" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1596324&end=1596982" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+741+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	741-0		
-lo	741-1		
-so	741-2		
+eh	741-0	[eh		
+lo	741-1	lo		
+so	741-2	so]		
 </transcription_unit>
 <transcription_unit begin="1597810" end="1600590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1597810&end=1600590" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+742+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	742-0		
-mo	742-1		
-ti	742-2		
-devo	742-3		
-fare	742-4		
-vedere	742-5		
-un	742-6		
-video	742-7		
-della	742-8		
-figlia	742-9		
-di	742-10		
-cos~	742-11		
+ah	742-0	a::h		
+mo	742-1	mo		
+ti	742-2	ti		
+devo	742-3	devo		
+fare	742-4	fare		
+vedere	742-5	vedere		
+un	742-6	un		
+video	742-7	video		
+della	742-8	della		
+figlia	742-9	figlia		
+di	742-10	di		
+cos~	742-11	(cos~)		
 </transcription_unit>
 <transcription_unit begin="1600669" end="1602820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1600669&end=1602820" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+743+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mo	743-0		
-è	743-1		
-vecchio	743-2		
-quel	743-3		
-video	743-4		
-che	743-5		
-lei	743-6		
-canta	743-7		
+mo	743-0	mo		
+è	743-1	è		
+vecchio	743-2	vecchio		
+quel	743-3	quel		
+video	743-4	video		
+che	743-5	che		
+lei	743-6	lei		
+canta	743-7	canta:,		
 </transcription_unit>
 <transcription_unit begin="1604700" end="1605034" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1604700&end=1605034" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+744+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	744-0		
+x	744-0	x		
 </transcription_unit>
 <transcription_unit begin="1605856" end="1607239" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1605856&end=1607239" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+745+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quando	745-0		
-vedemmo	745-1		
-quel	745-2		
-matrimonio	745-3		
+quando	745-0	quando		
+vedemmo	745-1	vedemmo		
+quel	745-2	quel		
+matrimonio	745-3	(mat[rimonio)]		
 </transcription_unit>
 <transcription_unit begin="1606692" end="1608476" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1606692&end=1608476" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+746+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	746-0		
-c'	746-1		
+che	746-0	[che		
+c'	746-1	c'		
 <g/>
-è	746-2		
-la	746-3		
-canzone	746-4		
-you	746-5		
-make	746-6		
-me	746-7		
-feel	746-8		
+è	746-2	è		
+la	746-3	la		
+canzone	746-4	can]zone		
+you	746-5	you		
+make	746-6	make		
+me	746-7	me		
+feel	746-8	feel		
 </transcription_unit>
 <transcription_unit begin="1608609" end="1609383" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1608609&end=1609383" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+747+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	747-0		
-per~	747-1		
-x	747-2		
+sì	747-0	sì:		
+per~	747-1	per~		
+x	747-2	x		
 </transcription_unit>
 <nvb descr="canta_you_make_me_feel"/>
 <transcription_unit begin="1610071" end="1612180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1610071&end=1612180" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+749+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quando	749-0		
-la	749-1		
-cantava	749-2		
-normale	749-3		
-era	749-4		
-vecchio	749-5		
+quando	749-0	quando		
+la	749-1	la		
+cantava	749-2	cantava		
+normale	749-3	normale		
+era	749-4	era		
+vecchio	749-5	ve:cchio		
 </transcription_unit>
 <transcription_unit begin="1612269" end="1614500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1612269&end=1614500" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+750+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-però	750-0		
-ora	750-1		
+però	750-0	però		
+ora	750-1	ora		
 <pause/>
-la	750-3		
-canta	750-4		
+la	750-3	la		
+canta	750-4	can[ta		
 <pause/>
-aggiungendo	750-6		
-le	750-7		
-parole	750-8		
+aggiungendo	750-6	aggiungen]do		
+le	750-7	le		
+parole	750-8	parole		
 </transcription_unit>
 <transcription_unit begin="1613362" end="1613984" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1613362&end=1613984" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+751+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	751-0		
-mh	751-1		
+mh	751-0	[(mh		
+mh	751-1	mh)]		
 </transcription_unit>
 <transcription_unit begin="1614529" end="1616876" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1614529&end=1616876" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+752+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	752-0		
-voglio	752-1		
-andare	752-2		
-all'	752-3		
+non	752-0	NON		
+voglio	752-1	VOGLIO		
+andare	752-2	ANDARE		
+all'	752-3	ALL'		
 <g/>
-asilo	752-4		
-io	752-5		
-così	752-6		
-capisco	752-7		
+asilo	752-4	ASILO		
+io	752-5	IO		
+così	752-6	COSì		
+capisco	752-7	[CAPISCO]		
 </transcription_unit>
 <transcription_unit begin="1616047" end="1618890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1616047&end=1618890" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+753+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mamma	753-0		
-io	753-1		
-ho	753-2		
-capito	753-3		
-la	753-4		
-signora	753-5		
-ci	753-6		
-porta	753-7		
-all'	753-8		
+mamma	753-0	[(mamma)		
+io	753-1	io		
+ho	753-2	ho		
+capito	753-3	cap]ito:		
+la	753-4	la		
+signora	753-5	signora		
+ci	753-6	ci		
+porta	753-7	porta		
+all'	753-8	all'		
 <g/>
-asilo	753-9		
+asilo	753-9	asi[lo]		
 </transcription_unit>
 <transcription_unit begin="1618693" end="1621340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1618693&end=1621340" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+754+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	754-0		
-io	754-1		
-invece	754-2		
-ho	754-3		
-capito	754-4		
-non	754-5		
-voglio	754-6		
-andare	754-7		
-all'	754-8		
+no	754-0	[no:]		
+io	754-1	io		
+invece	754-2	invece		
+ho	754-3	ho		
+capito	754-4	capito		
+non	754-5	NON		
+voglio	754-6	VOGLIO		
+andare	754-7	ANDARE		
+all'	754-8	ALL'		
 <g/>
-asilo	754-9		
+asilo	754-9	ASILO		
 </transcription_unit>
 <transcription_unit begin="1621661" end="1626400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1621661&end=1626400" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+755+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-siccome	755-0		
-ha	755-1		
-detto	755-2		
-che	755-3		
-ultimamente	755-4		
-all'	755-5		
+siccome	755-0	siccome		
+ha	755-1	ha		
+detto	755-2	detto		
+che	755-3	che		
+ultimamente	755-4	ultimamente::		
+all'	755-5	all'		
 <g/>
-asilo	755-6		
-non	755-7		
-tanto	755-8		
-che	755-9		
-ci	755-10		
-vuole	755-11		
-andare	755-12		
-xxx	755-13		
+asilo	755-6	asilo::		
+non	755-7	(non)		
+tanto	755-8	tanto		
+che	755-9	che		
+ci	755-10	ci		
+vuole	755-11	vuole		
+andare	755-12	anda[re:,		
+xxx	755-13	xxx]		
 </transcription_unit>
 <transcription_unit begin="1625455" end="1627873" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1625455&end=1627873" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+756+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	756-0		
-ma	756-1		
-è	756-2		
-proprio	756-3		
-dal	756-4		
-primo	756-5		
-giorno	756-6		
-non	756-7		
-è	756-8		
-ultimamente	756-9		
+no	756-0	[no		
+ma	756-1	ma		
+è	756-2	è		
+proprio	756-3	proprio		
+dal	756-4	dal		
+primo	756-5	primo]		
+giorno	756-6	giorno		
+non	756-7	non		
+è	756-8	è		
+ultimamente	756-9	ultimam[ente]		
 </transcription_unit>
 <transcription_unit begin="1627549" end="1630418" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1627549&end=1630418" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+757+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	757-0		
-no	757-1		
-di	757-2		
-quest'	757-3		
+sì	757-0	[sì		
+no	757-1	NO]:		
+di	757-2	DI		
+quest'	757-3	QUEST'		
 <g/>
-anno	757-4		
-l'	757-5		
+anno	757-4	ANNO		
+l'	757-5	l'		
 <g/>
-anno	757-6		
-scorso	757-7		
-andava	757-8		
-volentieri	757-9		
+anno	757-6	anno		
+scorso	757-7	scorso		
+andava	757-8	andava		
+volentieri	757-9	vole[ntie:ri]		
 </transcription_unit>
 <transcription_unit begin="1629928" end="1630883" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1629928&end=1630883" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+758+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mi	758-0		
-sposto	758-1		
+mi	758-0	[mi		
+sposto	758-1	spo]:s[(to)]?		
 </transcription_unit>
 <transcription_unit begin="1630640" end="1632716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1630640&end=1632716" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+759+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxx	759-0		
-andare	759-1		
-la	759-2		
-televisione	759-3		
+xxxxx	759-0	[x][xxxx		
+andare	759-1	a]ndare		
+la	759-2	la		
+televisione	759-3	te[levisione]		
 </transcription_unit>
 <transcription_unit begin="1630650" end="1631480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1630650&end=1631480" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+760+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	760-0		
-spostate	760-1		
+sì	760-0	[sì]		
+spostate	760-1	[spo:stat(e:)]		
 </transcription_unit>
 <transcription_unit begin="1632088" end="1633328" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1632088&end=1633328" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+761+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ti	761-0		
-faccio	761-1		
-veder	761-2		
-'sta	761-3		
-cosa	761-4		
+ti	761-0	[ti		
+faccio	761-1	faccio		
+veder	761-2	veder		
+'sta	761-3	's]ta		
+cosa	761-4	cosa		
 </transcription_unit>
 <transcription_unit begin="1633573" end="1634520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1633573&end=1634520" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+762+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-su	762-0		
-instagram	762-1		
-x	762-2		
+su	762-0	su		
+instagram	762-1	instagram?		
+x	762-2	x		
 </transcription_unit>
 <transcription_unit begin="1635233" end="1636243" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1635233&end=1636243" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+763+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	763-0		
-su	763-1		
-facebook	763-2		
+no	763-0	no		
+su	763-1	su		
+facebook	763-2	facebook		
 </transcription_unit>
 <transcription_unit begin="1636263" end="1637979" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1636263&end=1637979" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+764+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-siamo	764-0		
-troppo	764-1		
-vicine	764-2		
-lau	764-3		
+siamo	764-0	siamo		
+troppo	764-1	troppo		
+vicine	764-2	vicine		
+lau	764-3	lau::?		
 </transcription_unit>
 <transcription_unit begin="1637979" end="1638630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1637979&end=1638630" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+765+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	765-0		
-insomma	765-1		
+eh	765-0	eh		
+insomma	765-1	insomma		
 </transcription_unit>
 <transcription_unit begin="1638686" end="1638990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1638686&end=1638990" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+766+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	766-0		
+xx	766-0	xx		
 </transcription_unit>
 <transcription_unit begin="1639334" end="1640893" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1639334&end=1640893" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+767+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	767-0		
-sembra	767-1		
-quello	767-2		
-del	767-3		
-x	767-4		
-uh	767-5		
+sì	767-0	sì		
+sembra	767-1	(sembra		
+quello	767-2	quello		
+del	767-3	del)		
+x	767-4	x		
+uh	767-5	uh		
 </transcription_unit>
 <transcription_unit begin="1642270" end="1644200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1642270&end=1644200" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+768+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-allora	768-0		
-vediamo	768-1		
-papà	768-2		
+allora	768-0	allora		
+vediamo	768-1	vediamo		
+papà	768-2	papà:		
 <pause/>
-togli	768-4		
-un	768-5		
-attimo	768-6		
+togli	768-4	togli		
+un	768-5	un		
+attimo	768-6	attimo		
 </transcription_unit>
 <transcription_unit begin="1644219" end="1644822" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1644219&end=1644822" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+769+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	769-0		
+l'	769-0	l'		
 <g/>
-audio	769-1		
+audio	769-1	audio		
 </transcription_unit>
 <transcription_unit begin="1647375" end="1648960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1647375&end=1648960" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+770+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	770-0		
-che	770-1		
-ho	770-2		
-sonno	770-3		
-però	770-4		
+xx	770-0	xx		
+che	770-1	che		
+ho	770-2	(ho)		
+sonno	770-3	sonno		
+però	770-4	però:		
 </transcription_unit>
 <transcription_unit begin="1649244" end="1651082" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1649244&end=1651082" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+771+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-giulia	771-0		
-bianchini	771-1		
-vediamo	771-2		
+giulia	771-0	°giulia		
+bianchini	771-1	(bianchini)		
+vediamo	771-2	vediamo°		
 </transcription_unit>
 <transcription_unit begin="1652908" end="1655210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1652908&end=1655210" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+772+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-qua	772-0		
-se	772-1		
-se	772-2		
-si	772-3		
-tocca	772-4		
-le	772-5		
-le	772-6		
-immagini	772-7		
-che	772-8		
-è	772-9		
-un	772-10		
-xx	772-11		
+qua	772-0	qua		
+se	772-1	se		
+se	772-2	(se)		
+si	772-3	si		
+tocca	772-4	to:cca		
+le	772-5	(le)		
+le	772-6	le		
+immagini	772-7	immagini		
+che	772-8	che		
+è	772-9	è		
+un	772-10	un		
+xx	772-11	xx		
 </transcription_unit>
 <nvb descr="riproduzione_video"/>
 <transcription_unit begin="1655334" end="1655965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1655334&end=1655965" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+774+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-guarda	774-0		
-ma	774-1		
+guarda	774-0	guarda		
+ma	774-1	ma:		
 </transcription_unit>
 <transcription_unit begin="1659605" end="1660170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1659605&end=1660170" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+775+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-aspett~	775-0		
+aspett~	775-0	aspett~		
 </transcription_unit>
 <transcription_unit begin="1660432" end="1660900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1660432&end=1660900" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+776+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-aspetta	776-0		
+aspetta	776-0	aspetta		
 </transcription_unit>
 <transcription_unit begin="1660940" end="1662780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1660940&end=1662780" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+777+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	777-0		
-non	777-1		
-capirà	777-2		
-niente	777-3		
-ma	777-4		
-no	777-5		
+ma	777-0	[ma		
+non	777-1	non		
+capirà	777-2	capirà		
+niente	777-3	nie:nte		
+ma	777-4	ma>]		
+no	777-5	(no:)		
 </transcription_unit>
 <transcription_unit begin="1660950" end="1662300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1660950&end=1662300" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+778+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	778-0		
-si	778-1		
-fa	778-2		
-a	778-3		
-ingrandirlo	778-4		
+come	778-0	[come		
+si	778-1	si		
+fa	778-2	fa		
+a	778-3	a		
+ingrandirlo	778-4	ingrandir(lo)]?		
 </transcription_unit>
 <transcription_unit begin="1663150" end="1664385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1663150&end=1664385" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+779+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	779-0		
-si	779-1		
-fa	779-2		
-a	779-3		
-ingrandirlo	779-4		
+come	779-0	come		
+si	779-1	si		
+fa	779-2	fa		
+a	779-3	a		
+ingrandirlo	779-4	ingrandirlo?		
 </transcription_unit>
 <nvb descr="riproduzione_video"/>
 <transcription_unit begin="1665402" end="1666620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1665402&end=1666620" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+781+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sh	781-0		
+sh	781-0	s:::h		
 </transcription_unit>
 <transcription_unit begin="1676660" end="1679097" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1676660&end=1679097" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+782+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ha	782-0		
-detto	782-1		
-il	782-2		
-signore	782-3		
-sta	782-4		
-portando	782-5		
-all'	782-6		
+ha	782-0	ha		
+detto	782-1	detto		
+il	782-2	il		
+signore	782-3	signore		
+sta	782-4	sta		
+portando	782-5	portando		
+all'	782-6	all'		
 <g/>
-asilo	782-7		
+asilo	782-7	asilo		
 </transcription_unit>
 <transcription_unit begin="1684810" end="1686060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1684810&end=1686060" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+783+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sentila	783-0		
-che	783-1		
-canta	783-2		
+sentila	783-0	(sentila)		
+che	783-1	che		
+canta	783-2	canta		
 </transcription_unit>
 <transcription_unit begin="1686380" end="1690484" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1686380&end=1690484" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+784+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lei	784-0		
-canta	784-1		
-in	784-2		
-inglese	784-3		
-e	784-4		
-lei	784-5		
-fa	784-6		
-no	784-7		
-no	784-8		
-no	784-9		
-no	784-10		
-all'	784-11		
+lei	784-0	LEI		
+canta	784-1	CANTA		
+in	784-2	IN		
+inglese	784-3	INGLESE		
+e	784-4	E		
+lei	784-5	LEI		
+fa	784-6	FA		
+no	784-7	NO		
+no	784-8	NO		
+no	784-9	NO		
+no	784-10	NO		
+all'	784-11	ALL'		
 <g/>
-asilo	784-12		
-no	784-13		
-no	784-14		
-no	784-15		
+asilo	784-12	ASILO		
+no	784-13	NO		
+no	784-14	NO		
+no	784-15	NO		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1693080" end="1698130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1693080&end=1698130" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+785+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	785-0		
-ha	785-1		
-detto	785-2		
-che	785-3		
-per	785-4		
-natale	785-5		
-voleva	785-6		
-venire	785-7		
-a	785-8		
-bari	785-9		
-ma	785-10		
+no	785-0	no		
+ha	785-1	ha		
+detto	785-2	detto		
+che	785-3	che		
+per	785-4	per		
+natale	785-5	natale		
+voleva	785-6	voleva		
+venire	785-7	venire		
+a	785-8	a		
+bari	785-9	(bari)		
+ma	785-10	ma		
 <pause/>
-di	785-12		
-sti	785-13		
-tempi	785-14		
-non	785-15		
-lo	785-16		
-so	785-17		
-se	785-18		
-potrà	785-19		
-venire	785-20		
+di	785-12	di		
+sti	785-13	sti		
+tempi	785-14	tempi		
+non	785-15	non		
+lo	785-16	lo		
+so	785-17	so		
+se	785-18	se		
+potrà	785-19	potrà		
+venire	785-20	venire		
 </transcription_unit>
 <transcription_unit begin="1700500" end="1701860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1700500&end=1701860" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+786+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	786-0		
-pagliaccia	786-1		
-che	786-2		
-è	786-3		
+che	786-0	(che)		
+pagliaccia	786-1	paglia:ccia		
+che	786-2	che		
+è	786-3	è		
 </transcription_unit>
 <nvb descr="riproduzione_video"/>
 <transcription_unit begin="1705320" end="1706281" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1705320&end=1706281" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+788+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vedila	788-0		
-vedila	788-1		
+vedila	788-0	vedila		
+vedila	788-1	vedila		
 </transcription_unit>
 <transcription_unit begin="1712172" end="1713169" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1712172&end=1713169" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+789+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-pagliaccia	789-0		
+pagliaccia	789-0	°paglia:cc(ia)°		
 </transcription_unit>
 <transcription_unit begin="1714855" end="1715670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1714855&end=1715670" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+790+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	790-0		
-roba	790-1		
+che	790-0	<che		
+roba	790-1	ro:ba>		
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="1722686" end="1725319" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1722686&end=1725319" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+793+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-i	793-0		
-maschietti	793-1		
-sempre	793-2		
-più	793-3		
-addormentati	793-4		
+i	793-0	i		
+maschietti	793-1	maschietti		
+sempre	793-2	sempre		
+più	793-3	più		
+addormentati	793-4	addormenta:ti		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1730757" end="1733210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1730757&end=1733210" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+794+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-chi	794-1		
-ci	794-2		
-ricorda	794-3		
-laura	794-4		
+chi	794-1	chi		
+ci	794-2	ci		
+ricorda	794-3	ricorda		
+laura	794-4	[laura]?		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1732032" end="1733244" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1732032&end=1733244" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+795+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-antonio	795-0		
+antonio	795-0	[(anto:]nio?)		
 </transcription_unit>
 <transcription_unit begin="1733248" end="1734570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1733248&end=1734570" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+796+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	796-0		
-antonio	796-1		
-e'	796-2		
-beppe	796-3		
+no	796-0	NO		
+antonio	796-1	ANTONIO		
+e'	796-2	E'		
+beppe	796-3	BE:PPE		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1735013" end="1735564" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1735013&end=1735564" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+798+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-anche	798-0		
+anche	798-0	anche		
 </transcription_unit>
 <transcription_unit begin="1737660" end="1739370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1737660&end=1739370" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+799+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	799-0		
-caro	799-1		
-che	799-2		
-è	799-3		
-beppe	799-4		
+che	799-0	<che		
+caro	799-1	ca:ro		
+che	799-2	che		
+è	799-3	è		
+beppe	799-4	beppe>		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1739370" end="1742423" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1739370&end=1742423" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+800+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-doveva	800-1		
-e	800-2		
-alla	800-3		
-fine	800-4		
-ci	800-5		
-ha	800-6		
-rinunciato	800-7		
+doveva	800-1	doveva		
+e	800-2	(e)		
+alla	800-3	alla		
+fine	800-4	fine		
+ci	800-5	ci		
+ha	800-6	ha		
+rinunciato	800-7	rinuncia:to		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1742661" end="1743615" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1742661&end=1743615" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+801+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tutte	801-0		
-femmine	801-1		
-poi	801-2		
+tutte	801-0	tutte		
+femmine	801-1	fe:mmine		
+poi	801-2	poi		
 </transcription_unit>
 <transcription_unit begin="1743923" end="1744746" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1743923&end=1744746" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+802+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-bello	802-0		
-mio	802-1		
+bello	802-0	<bello		
+mio	802-1	mi:o>		
 </transcription_unit>
 <transcription_unit begin="1747810" end="1748280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1747810&end=1748280" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+803+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lo	803-0		
-vuoi	803-1		
+lo	803-0	lo		
+vuoi	803-1	vuoi?		
 </transcription_unit>
 <transcription_unit begin="1748673" end="1749090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1748673&end=1749090" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+804+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ce	804-0		
-l'	804-1		
+ce	804-0	°ce		
+l'	804-1	l'		
 <g/>
-ho	804-2		
+ho	804-2	ho°		
 </transcription_unit>
 <transcription_unit begin="1750311" end="1751457" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1750311&end=1751457" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+805+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxx	805-0		
+xxxxx	805-0	°xxxxx?°		
 </transcription_unit>
 <transcription_unit begin="1753339" end="1754490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1753339&end=1754490" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+806+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	806-0		
-mangiato	806-1		
-troppo	806-2		
+ho	806-0	ho		
+mangiato	806-1	mangiato		
+troppo	806-2	troppo		
 </transcription_unit>
 <transcription_unit begin="1755380" end="1756061" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1755380&end=1756061" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+807+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-pizza	807-0		
+pizza	807-0	pizza		
 </transcription_unit>
 <transcription_unit begin="1757600" end="1758530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1757600&end=1758530" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+808+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-hai	808-0		
-mangiato	808-1		
-veloce	808-2		
+hai	808-0	hai		
+mangiato	808-1	mangiato		
+veloce	808-2	veloce		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1761414" end="1763493" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1761414&end=1763493" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+810+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-hai	810-0		
-mangiato	810-1		
-veloce	810-2		
-ha	810-3		
-detto	810-4		
-paolo	810-5		
+hai	810-0	hai		
+mangiato	810-1	mangiato		
+veloce	810-2	velo:ce		
+ha	810-3	°ha		
+detto	810-4	detto		
+paolo	810-5	(paolo)°		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1764980" end="1766089" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1764980&end=1766089" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+812+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	812-0		
-l'	812-1		
+io	812-0	io		
+l'	812-1	l'		
 <g/>
-altra	812-2		
-sera	812-3		
+altra	812-2	altra		
+sera	812-3	sera:		
 </transcription_unit>
 <transcription_unit begin="1767670" end="1771028" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1767670&end=1771028" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+813+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-avevo	813-0		
-finito	813-1		
-di	813-2		
-mangiare	813-3		
-la	813-4		
-fritta	813-5		
-e	813-6		
-tutto	813-7		
-alle	813-8		
-nove	813-9		
-e	813-10		
-un	813-11		
-quarto	813-12		
+avevo	813-0	>avevo		
+finito	813-1	finito<		
+di	813-2	di		
+mangiare	813-3	mangiare		
+la	813-4	la		
+fritta	813-5	fri:tta		
+e	813-6	e		
+tutto	813-7	tutto		
+alle	813-8	alle		
+nove	813-9	nove		
+e	813-10	e		
+un	813-11	un		
+quarto	813-12	qua:rto		
 </transcription_unit>
 <transcription_unit begin="1771294" end="1772120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1771294&end=1772120" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+814+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	814-0		
-che	814-1		
-ora	814-2		
-hai	814-3		
-iniziato	814-4		
+a	814-0	(a)		
+che	814-1	che		
+ora	814-2	ora		
+hai	814-3	hai		
+iniziato	814-4	iniziato?		
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="1773961" end="1774972" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1773961&end=1774972" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+817+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-alle	817-0		
-sette	817-1		
-e	817-2		
-mezza	817-3		
+alle	817-0	alle		
+sette	817-1	sette		
+e	817-2	e		
+mezza	817-3	mezza		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1774977" end="1776223" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1774977&end=1776223" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+819+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	819-0		
-me	819-1		
-l'	819-2		
+x	819-0	x		
+me	819-1	me		
+l'	819-2	l'		
 <g/>
-ha	819-3		
-portata	819-4		
-lei	819-5		
+ha	819-3	ha		
+portata	819-4	portata		
+lei	819-5	lei		
 </transcription_unit>
 <transcription_unit begin="1776445" end="1778880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1776445&end=1778880" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+820+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tanto	820-0		
+tanto	820-0	tanto		
 <pause/>
-qua	820-2		
-ho	820-3		
-fa~	820-4		
-finito	820-5		
-quello	820-6		
-che	820-7		
-dovevo	820-8		
-fare	820-9		
+qua	820-2	qua		
+ho	820-3	ho		
+fa~	820-4	fa~		
+finito	820-5	finito		
+quello	820-6	>quello		
+che	820-7	che		
+dovevo	820-8	dovevo		
+fare	820-9	fare:<		
 </transcription_unit>
 <transcription_unit begin="1779960" end="1782056" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1779960&end=1782056" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+821+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	821-0		
-ho	821-1		
-detto	821-2		
-boh	821-3		
-non	821-4		
-so	821-5		
-quando	821-6		
-xx	821-7		
+poi	821-0	poi		
+ho	821-1	ho		
+detto	821-2	detto		
+boh	821-3	bo:h		
+non	821-4	non		
+so	821-5	so		
+quando	821-6	(quando)		
+xx	821-7	xx		
 </transcription_unit>
 <transcription_unit begin="1782383" end="1784920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1782383&end=1784920" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+822+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-benissimo	822-0		
-ho	822-1		
-proprio	822-2		
-mangiato	822-3		
-bene	822-4		
-e	822-5		
-tanto	822-6		
+benissimo	822-0	beni:ssimo		
+ho	822-1	ho		
+proprio	822-2	proprio		
+mangiato	822-3	mangiato		
+bene	822-4	be:ne		
+e	822-5	(e		
+tanto	822-6	tanto)		
 </transcription_unit>
 <transcription_unit begin="1785526" end="1787603" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1785526&end=1787603" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+823+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	823-0		
-pure	823-1		
-a	823-2		
-mio	823-3		
-marito	823-4		
-è	823-5		
-andata	823-6		
-benissimo	823-7		
+oh	823-0	O::H		
+pure	823-1	PURE		
+a	823-2	A		
+mio	823-3	MIO		
+marito	823-4	MARITO		
+è	823-5	è		
+andata	823-6	andata		
+benissimo	823-7	benissimo		
 </transcription_unit>
 <transcription_unit begin="1787989" end="1789267" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1787989&end=1789267" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+824+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	824-0		
-l'	824-1		
+e	824-0	e		
+l'	824-1	(l'		
 <g/>
-ha	824-2		
-mangiato	824-3		
-veloce	824-4		
+ha	824-2	)ha		
+mangiato	824-3	mangiato		
+veloce	824-4	veloce		
 </transcription_unit>
 <transcription_unit begin="1793910" end="1795229" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1793910&end=1795229" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+825+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tua	825-0		
-figlia	825-1		
-se	825-2		
-l'	825-3		
+tua	825-0	tua		
+figlia	825-1	figlia		
+se	825-2	se		
+l'	825-3	l'		
 <g/>
-era	825-4		
-portata	825-5		
-no	825-6		
+era	825-4	era		
+portata	825-5	portata		
+no	825-6	no?		
 </transcription_unit>
 <transcription_unit begin="1796582" end="1796889" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1796582&end=1796889" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+826+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	826-0		
+no	826-0	no		
 </transcription_unit>
 <transcription_unit begin="1796938" end="1798972" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1796938&end=1798972" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+827+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tu	827-0		
-x	827-1		
-a	827-2		
-me	827-3		
-l'	827-4		
+tu	827-0	tu:::		
+x	827-1	x		
+a	827-2	a		
+me	827-3	me		
+l'	827-4	l'		
 <g/>
-ha	827-5		
-portata	827-6		
-lei	827-7		
+ha	827-5	ha		
+portata	827-6	portat[a		
+lei	827-7	le:i]		
 </transcription_unit>
 <transcription_unit begin="1798370" end="1800110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1798370&end=1800110" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+828+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-devi	828-0		
-litigare	828-1		
-con	828-2		
-me	828-3		
+devi	828-0	[devi		
+litigare	828-1	li]tigare		
+con	828-2	con		
+me	828-3	me?)		
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="1801020" end="1803803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1801020&end=1803803" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+830+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	830-0		
-io	830-1		
-te	830-2		
-l'	830-3		
+ma	830-0	ma		
+io	830-1	io		
+te	830-2	te		
+l'	830-3	l'		
 <g/>
-ho	830-4		
-detto	830-5		
-grazie	830-6		
-mi	830-7		
-stai	830-8		
-viziando	830-9		
+ho	830-4	ho		
+detto	830-5	detto		
+grazie	830-6	gra:zie		
+mi	830-7	mi		
+stai	830-8	stai		
+viziando	830-9	vizia:ndo::		
 </transcription_unit>
 <transcription_unit begin="1804056" end="1805010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1804056&end=1805010" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+831+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lo	831-0		
-riconosco	831-1		
+lo	831-0	lo		
+riconosco	831-1	ricono:sc[o]		
 </transcription_unit>
 <transcription_unit begin="1804910" end="1807440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1804910&end=1807440" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+832+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	832-0		
-pensa	832-1		
-che	832-2		
-a	832-3		
-sua	832-4		
-madre	832-5		
-non	832-6		
-gliel'	832-7		
+e	832-0	[e]		
+pensa	832-1	pensa		
+che	832-2	che		
+a	832-3	a		
+sua	832-4	sua		
+madre	832-5	madre		
+non	832-6	non		
+gliel'	832-7	gliel'		
 <g/>
-ha	832-8		
-manco	832-9		
-portata	832-10		
+ha	832-8	ha		
+manco	832-9	manco		
+portata	832-10	porta[(ta)]		
 </transcription_unit>
 <transcription_unit begin="1807255" end="1808040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1807255&end=1808040" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+833+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	833-0		
-se	833-1		
+x	833-0	[x]::		
+se	833-1	se?		
 </transcription_unit>
 <transcription_unit begin="1808248" end="1809130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1808248&end=1809130" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+834+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	834-0		
-non	834-1		
-c'	834-2		
+x	834-0	x:		
+non	834-1	non		
+c'	834-2	[c'		
 <g/>
-era	834-3		
+era	834-3	era]:		
 </transcription_unit>
 <transcription_unit begin="1808610" end="1809067" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1808610&end=1809067" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+835+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	835-0		
+x	835-0	[x:]		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1809724" end="1810100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1809724&end=1810100" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+837+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	837-0		
+mh	837-0	(mh)		
 </transcription_unit>
 <transcription_unit begin="1810773" end="1811128" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1810773&end=1811128" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+838+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	838-0		
+mh	838-0	(mh)		
 </transcription_unit>
 <transcription_unit begin="1811785" end="1814843" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1811785&end=1814843" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+839+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	839-0		
-ce	839-1		
-lo	839-2		
-diciamo	839-3		
-a	839-4		
-nonna	839-5		
-paola	839-6		
-se	839-7		
-no	839-8		
-si	839-9		
-offende	839-10		
-no	839-11		
+non	839-0	non		
+ce	839-1	ce		
+lo	839-2	lo		
+diciamo	839-3	diciamo		
+a	839-4	a		
+nonna	839-5	nonna		
+paola	839-6	paola		
+se	839-7	se		
+no	839-8	no		
+si	839-9	si		
+offende	839-10	offende		
+no	839-11	no::		
 </transcription_unit>
 <transcription_unit begin="1814918" end="1816261" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1814918&end=1816261" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+840+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	840-0		
-non	840-1		
-c'	840-2		
+ma	840-0	ma		
+non	840-1	non		
+c'	840-2	c'		
 <g/>
-era	840-3		
-era	840-4		
-chiuso	840-5		
+era	840-3	e:ra		
+era	840-4	era		
+chiuso	840-5	chiuso		
 </transcription_unit>
 <transcription_unit begin="1818630" end="1820191" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1818630&end=1820191" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+841+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-paola	841-0		
-dove	841-1		
-mangi	841-2		
+paola	841-0	paola		
+dove	841-1	dove		
+mangi	841-2	[ma:ngi::]?		
 </transcription_unit>
 <transcription_unit begin="1819265" end="1821895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1819265&end=1821895" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+842+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mh	842-0		
-non	842-1		
-si	842-2		
-offende	842-3		
-se	842-4		
-xxx	842-5		
-casa	842-6		
-xx	842-7		
-la	842-8		
-zia	842-9		
+mh	842-0	[m:h		
+non	842-1	non		
+si	842-2	si		
+offende	842-3	offe:nde]		
+se	842-4	se		
+xxx	842-5	xxx		
+casa	842-6	casa		
+xx	842-7	[xx		
+la	842-8	la]		
+zia	842-9	zia		
 </transcription_unit>
 <transcription_unit begin="1821005" end="1821601" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1821005&end=1821601" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+843+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-senti	843-0		
+senti	843-0	[(senti)]		
 </transcription_unit>
 <transcription_unit begin="1822198" end="1822734" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1822198&end=1822734" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+844+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-paolo	844-0		
+paolo	844-0	paolo:		
 </transcription_unit>
 <transcription_unit begin="1822901" end="1824345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1822901&end=1824345" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+845+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ormai	845-0		
-è	845-1		
-barzelletta	845-2		
+ormai	845-0	ormai		
+è	845-1	è		
+barzelletta	845-2	barzelletta:		
 </transcription_unit>
 <transcription_unit begin="1824528" end="1825810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1824528&end=1825810" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+846+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quando	846-0		
-c'	846-1		
+quando	846-0	quando		
+c'	846-1	c'		
 <g/>
-ho	846-2		
-portato	846-3		
-i	846-4		
-fiori	846-5		
+ho	846-2	ho		
+portato	846-3	portato		
+i	846-4	i		
+fiori	846-5	fiori:,		
 </transcription_unit>
 <transcription_unit begin="1826358" end="1827800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1826358&end=1827800" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+847+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-paola	847-0		
-dove	847-1		
-mangi	847-2		
+paola	847-0	paola		
+dove	847-1	dove		
+mangi	847-2	ma:ngi::?		
 </transcription_unit>
 <transcription_unit begin="1828448" end="1829770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1828448&end=1829770" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+848+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vado	848-0		
-su	848-1		
-da	848-2		
-fabrizia	848-3		
+vado	848-0	vado		
+su	848-1	su		
+da	848-2	da		
+fabrizia	848-3	fabri:zia		
 </transcription_unit>
 <transcription_unit begin="1829790" end="1831600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1829790&end=1831600" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+849+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-vado	849-0		
-su	849-1		
-per	849-2		
-stare	849-3		
-con	849-4		
-fabrizia	849-5		
+vado	849-0	vado		
+su	849-1	su		
+per	849-2	per		
+stare	849-3	stare		
+con	849-4	con		
+fabrizia	849-5	fabri:zia		
 </transcription_unit>
 <transcription_unit begin="1831600" end="1833090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1831600&end=1833090" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+850+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	850-0		
-io	850-1		
-non	850-2		
-mica	850-3		
-mangio	850-4		
+perché	850-0	perché		
+io	850-1	io		
+non	850-2	non		
+mica	850-3	mica		
+mangio	850-4	ma:ngio		
 </transcription_unit>
 <transcription_unit begin="1833158" end="1834950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1833158&end=1834950" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+851+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-fosse	851-0		
-per	851-1		
-me	851-2		
-non	851-3		
-mangerei	851-4		
-proprio	851-5		
+fosse	851-0	fosse		
+per	851-1	per		
+me	851-2	me		
+non	851-3	non		
+mangerei	851-4	mangerei		
+proprio	851-5	pro:prio		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1834970" end="1835440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1834970&end=1835440" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+853+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	853-0		
-no	853-1		
+no	853-0	no		
+no	853-1	no		
 </transcription_unit>
 <transcription_unit begin="1835600" end="1836420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1835600&end=1836420" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+854+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ormai	854-0		
-è	854-1		
+ormai	854-0	ormai		
+è	854-1	è::		
 </transcription_unit>
 <transcription_unit begin="1837123" end="1837640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1837123&end=1837640" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+855+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-bella	855-0		
+bella	855-0	°bella°		
 </transcription_unit>
 <transcription_unit begin="1845310" end="1846810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1845310&end=1846810" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+856+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	856-0		
-ma	856-1		
-è	856-2		
-tutto	856-3		
-english	856-4		
-questo	856-5		
-qua	856-6		
+oh	856-0	oh		
+ma	856-1	ma		
+è	856-2	è		
+tutto	856-3	tutto		
+english	856-4	(english)		
+questo	856-5	questo		
+qua	856-6	(qua)		
 </transcription_unit>
 <transcription_unit begin="1846830" end="1847858" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1846830&end=1847858" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+857+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-madonna	857-0		
-mia	857-1		
+madonna	857-0	°mado:nna		
+mia	857-1	mia°		
 </transcription_unit>
 <transcription_unit begin="1849485" end="1850259" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1849485&end=1850259" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+858+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	858-0		
+eh	858-0	e:::h		
 </transcription_unit>
 <transcription_unit begin="1850507" end="1852182" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1850507&end=1852182" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+859+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	859-0		
-ancora	859-1		
-vivo	859-2		
-questo	859-3		
-cirillo	859-4		
+è	859-0	è		
+ancora	859-1	ancora		
+vivo	859-2	vi:vo		
+questo	859-3	que:sto		
+cirillo	859-4	(cirillo)		
 </transcription_unit>
 <transcription_unit begin="1855329" end="1857310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1855329&end=1857310" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+860+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-veh	860-0		
-quanti	860-1		
-sono	860-2		
-quelli	860-3		
-che	860-4		
-non	860-5		
-giocano	860-6		
-oggi	860-7		
+veh	860-0	ve:h		
+quanti	860-1	quanti		
+sono	860-2	sono		
+quelli	860-3	quelli		
+che	860-4	che		
+non	860-5	non		
+giocano	860-6	giocano		
+oggi	860-7	oggi?		
 </transcription_unit>
 <transcription_unit begin="1859664" end="1860131" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1859664&end=1860131" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+861+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	861-0		
+xx	861-0	xx		
 </transcription_unit>
 <transcription_unit begin="1860412" end="1860735" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1860412&end=1860735" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+862+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	862-0		
+eh	862-0	eh?		
 </transcription_unit>
 <transcription_unit begin="1861268" end="1861930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1861268&end=1861930" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+863+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-uno	863-0		
-solo	863-1		
+uno	863-0	uno		
+solo	863-1	solo:?		
 </transcription_unit>
 <transcription_unit begin="1862074" end="1863049" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1862074&end=1863049" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+864+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-gli	864-0		
-altri	864-1		
-stanno	864-2		
-bene	864-3		
+gli	864-0	gli		
+altri	864-1	altri		
+stanno	864-2	stanno		
+bene	864-3	bene?		
 </transcription_unit>
 <transcription_unit begin="1865196" end="1868035" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1865196&end=1868035" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+865+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-hanno	865-0		
-fatto	865-1		
-meno	865-2		
-chiasso	865-3		
-per	865-4		
-coso	865-5		
+hanno	865-0	hanno		
+fatto	865-1	fatto		
+meno	865-2	meno		
+chiasso	865-3	chia:sso		
+per	865-4	per:::		
+coso	865-5	coso:		
 </transcription_unit>
 <transcription_unit begin="1868560" end="1869727" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1868560&end=1869727" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+866+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-rispetto	866-0		
-a	866-1		
-maradona	866-2		
+rispetto	866-0	rispetto		
+a	866-1	a		
+maradona	866-2	marado:na		
 </transcription_unit>
 <transcription_unit begin="1871058" end="1871507" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1871058&end=1871507" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+867+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	867-0		
-ma	867-1		
+beh	867-0	beh		
+ma	867-1	ma		
 </transcription_unit>
 <transcription_unit begin="1872837" end="1873400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1872837&end=1873400" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+868+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-era	868-0		
-proprio	868-1		
+era	868-0	era		
+proprio	868-1	proprio:		
 </transcription_unit>
 <transcription_unit begin="1873400" end="1874600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1873400&end=1874600" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+869+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-a	869-0		
-parte	869-1		
-ch'	869-2		
+a	869-0	a		
+parte	869-1	parte		
+ch'	869-2	ch'		
 <g/>
-è	869-3		
-il	869-4		
-suo	869-5		
-stile	869-6		
+è	869-3	è		
+il	869-4	il		
+suo	869-5	suo		
+stile	869-6	sti:le		
 </transcription_unit>
 <transcription_unit begin="1874600" end="1876020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1874600&end=1876020" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+870+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	870-0		
-una	870-1		
-persona	870-2		
-silenziosa	870-3		
+è	870-0	è		
+una	870-1	una		
+persona	870-2	persona		
+silenziosa	870-3	silenzio:sa		
 </transcription_unit>
 <transcription_unit begin="1876068" end="1876440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1876068&end=1876440" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+871+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	871-0		
+eh	871-0	°e:h°		
 </transcription_unit>
 <transcription_unit begin="1876749" end="1879254" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1876749&end=1879254" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+872+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	872-0		
-ma	872-1		
-gli	872-2		
-hanno	872-3		
-svaligiato	872-4		
-casa	872-5		
-durante	872-6		
-i	872-7		
-funerali	872-8		
+sì	872-0	sì		
+ma	872-1	ma		
+gli	872-2	gli		
+hanno	872-3	hanno		
+svaligiato	872-4	svaligiato		
+casa	872-5	ca:sa		
+durante	872-6	[durante		
+i	872-7	i		
+funerali	872-8	funerali]		
 </transcription_unit>
 <transcription_unit begin="1878126" end="1879818" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1878126&end=1879818" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+873+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mado	873-0		
-x	873-1		
-loso	873-2		
+mado	873-0	[mado:::		
+x	873-1	x		
+loso	873-2	(lo]so:)		
 </transcription_unit>
 <transcription_unit begin="1880797" end="1882296" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1880797&end=1882296" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+874+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-purtroppo	874-0		
+purtroppo	874-0	purtroppo		
 <pause/>
-la	874-2		
-vita	874-3		
-è	874-4		
-così	874-5		
+la	874-2	la		
+vita	874-3	vita		
+è	874-4	è		
+così	874-5	così		
 </transcription_unit>
 <transcription_unit begin="1882831" end="1883792" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1882831&end=1883792" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+875+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-approfittano	875-0		
-no	875-1		
+approfittano	875-0	approfittano		
+no	875-1	no?		
 </transcription_unit>
 <transcription_unit begin="1884371" end="1886163" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1884371&end=1886163" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+876+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxx	876-0		
-secondo	876-1		
-me	876-2		
-li	876-3		
-prendono	876-4		
-eh	876-5		
+xxx	876-0	xxx		
+secondo	876-1	secondo		
+me	876-2	me		
+li	876-3	li		
+prendono	876-4	prendono		
+eh	876-5	eh		
 </transcription_unit>
 <transcription_unit begin="1887032" end="1887608" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1887032&end=1887608" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+877+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-perché	877-0		
+perché	877-0	perché?		
 </transcription_unit>
 <transcription_unit begin="1890555" end="1892080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1890555&end=1892080" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+878+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-come	878-0		
-si	878-1		
-può	878-2		
-dai	878-3		
-mamma	878-4		
+come	878-0	come		
+si	878-1	si		
+può	878-2	può		
+dai	878-3	da:i		
+mamma	878-4	mamma		
 </transcription_unit>
 <transcription_unit begin="1892102" end="1893630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1892102&end=1893630" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+879+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	879-0		
-poi	879-1		
-non	879-2		
-è	879-3		
-che	879-4		
-hanno	879-5		
-rubato	879-6		
-un	879-7		
-granché	879-8		
+che	879-0	che		
+poi	879-1	poi		
+non	879-2	non		
+è	879-3	è		
+che	879-4	che		
+hanno	879-5	hanno		
+rubato	879-6	rubato		
+un	879-7	un		
+granché	879-8	granché		
 </transcription_unit>
 <transcription_unit begin="1893630" end="1895633" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1893630&end=1895633" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+880+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	880-0		
-speriamo	880-1		
-non	880-2		
-abbiano	880-3		
-rubato	880-4		
-cose	880-5		
+ma	880-0	ma		
+speriamo	880-1	speriamo		
+non	880-2	non		
+abbiano	880-3	abbiano		
+rubato	880-4	rubato		
+cose	880-5	cose::		
 </transcription_unit>
 <transcription_unit begin="1895986" end="1898298" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1895986&end=1898298" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+881+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	881-0		
-ma	881-1		
-infatti	881-2		
-quelle	881-3		
-cose	881-4		
-ecco	881-5		
-appunto	881-6		
+eh	881-0	e::h		
+ma	881-1	[(ma		
+infatti	881-2	infatti		
+quelle	881-3	quelle		
+cose	881-4	cose)		
+ecco	881-5	ecco]		
+appunto	881-6	ap[punto]		
 </transcription_unit>
 <transcription_unit begin="1896300" end="1897665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1896300&end=1897665" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+882+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-affettive	882-0		
-dico	882-1		
-no	882-2		
+affettive	882-0	[affetti:ve		
+dico	882-1	dico		
+no	882-2	no]?		
 </transcription_unit>
 <transcription_unit begin="1897787" end="1898360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1897787&end=1898360" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+883+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	883-0		
+l'	883-0	[(l'		
 <g/>
-orologio	883-1		
+orologio	883-1	orologio)]		
 </transcription_unit>
 <transcription_unit begin="1899767" end="1900340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1899767&end=1900340" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+884+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	884-0		
-ho	884-1		
-letto	884-2		
+sì	884-0	sì		
+ho	884-1	ho		
+letto	884-2	le:tto		
 </transcription_unit>
 <transcription_unit begin="1900340" end="1902193" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1900340&end=1902193" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+885+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-un	885-0		
-orologio	885-1		
-cento	885-2		
-euro	885-3		
+un	885-0	un		
+orologio	885-1	orologio,		
+cento	885-2	cen[to		
+euro	885-3	e:uro],		
 </transcription_unit>
 <transcription_unit begin="1901411" end="1903430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1901411&end=1903430" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+886+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cose	886-0		
-storiche	886-1		
-cose	886-2		
+cose	886-0	[cose		
+storiche	886-1	sto:]:riche,		
+cose	886-2	cose:::		
 </transcription_unit>
 <transcription_unit begin="1903505" end="1904278" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1903505&end=1904278" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+887+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxx	887-0		
+xxx	887-0	xxx		
 </transcription_unit>
 <transcription_unit begin="1906310" end="1909357" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1906310&end=1909357" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+888+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	888-0		
-c'	888-1		
+io	888-0	io		
+c'	888-1	c'		
 <g/>
-ho	888-2		
-portato	888-3		
-il	888-4		
-xx	888-5		
-e	888-6		
-il	888-7		
-giornale	888-8		
-xxxx	888-9		
+ho	888-2	ho		
+portato	888-3	portato		
+il	888-4	il		
+xx	888-5	xx		
+e	888-6	e		
+il	888-7	il		
+giornale	888-8	(giornale)		
+xxxx	888-9	[xxxx]		
 </transcription_unit>
 <transcription_unit begin="1908450" end="1910249" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1908450&end=1910249" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+889+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-anche	889-0		
-descalcio	889-1		
-c'	889-2		
+anche	889-0	[(anche		
+descalcio	889-1	des)ca:lci]o		
+c'	889-2	c'		
 <g/>
-ha	889-3		
-il	889-4		
-covid	889-5		
+ha	889-3	ha		
+il	889-4	il		
+covid	889-5	covid		
 </transcription_unit>
 <transcription_unit begin="1910264" end="1911244" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1910264&end=1911244" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+890+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	890-0		
-il	890-1		
-basket	890-2		
+non	890-0	non		
+il	890-1	il		
+basket	890-2	basket		
 </transcription_unit>
 <transcription_unit begin="1911659" end="1912410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1911659&end=1912410" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+891+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	891-0		
-il	891-1		
-basket	891-2		
+x	891-0	x		
+il	891-1	il		
+basket	891-2	bas[(ket)]		
 </transcription_unit>
 <transcription_unit begin="1912139" end="1912811" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1912139&end=1912811" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+892+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-basket	892-0		
-xx	892-1		
+basket	892-0	[basket]		
+xx	892-1	xx		
 </transcription_unit>
 <transcription_unit begin="1913620" end="1914900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1913620&end=1914900" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+893+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	893-0		
-eh	893-1		
-il	893-2		
-calcio	893-3		
-tanti	893-4		
-però	893-5		
+ah	893-0	ah		
+eh	893-1	eh		
+il	893-2	il		
+calcio	893-3	calcio		
+tanti	893-4	ta:nti		
+però	893-5	però		
 </transcription_unit>
 <transcription_unit begin="1915119" end="1915613" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1915119&end=1915613" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+894+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cinque	894-0		
+cinque	894-0	cinque		
 </transcription_unit>
 <transcription_unit begin="1916490" end="1920337" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1916490&end=1920337" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+895+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ho	895-0		
-portato	895-1		
-anche	895-2		
-a	895-3		
-xxx	895-4		
-ancora	895-5		
-due	895-6		
-euro	895-7		
-xx	895-8		
-per	895-9		
-i	895-10		
-giornali	895-11		
+ho	895-0	ho		
+portato	895-1	portato		
+anche	895-2	anche		
+a	895-3	a		
+xxx	895-4	xxx		
+ancora	895-5	ancora		
+due	895-6	due		
+euro	895-7	euro		
+xx	895-8	xx		
+per	895-9	per		
+i	895-10	i		
+giornali	895-11	giorna:li::		
 </transcription_unit>
 <transcription_unit begin="1921078" end="1922825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1921078&end=1922825" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+896+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	896-0		
-xxxxxx	896-1		
+e	896-0	e:::		
+xxxxxx	896-1	xxxxxx		
 </transcription_unit>
 <transcription_unit begin="1923398" end="1925130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1923398&end=1925130" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+897+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-gli	897-0		
-speteguless	897-1		
-del	897-2		
+gli	897-0	<gli		
+speteguless	897-1	speteguless		
+del	897-2	de:l>		
 </transcription_unit>
 <transcription_unit begin="1925348" end="1926065" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1925348&end=1926065" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+898+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-trono	898-0		
+trono	898-0	<trono::>		
 </transcription_unit>
 <transcription_unit begin="1926481" end="1927424" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1926481&end=1927424" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+899+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dei	899-0		
-ragazzi	899-1		
+dei	899-0	[<dei		
+ragazzi	899-1	raga:zzi>]		
 </transcription_unit>
 <transcription_unit begin="1926507" end="1929041" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1926507&end=1929041" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+900+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ti	900-0		
-sembra	900-1		
-ti	900-2		
-sembra	900-3		
-una	900-4		
-notizia	900-5		
-da	900-6		
-darci	900-7		
-questa	900-8		
+ti	900-0	[ti		
+sembra	900-1	sembra		
+ti	900-2	ti		
+sembra	900-3	sembra]		
+una	900-4	una		
+notizia	900-5	notizia		
+da	900-6	da		
+darci	900-7	darci		
+questa	900-8	ques[ta]?		
 </transcription_unit>
 <transcription_unit begin="1928839" end="1929960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1928839&end=1929960" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+901+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dei	901-0		
-ragazzi	901-1		
+dei	901-0	[de]i		
+ragazzi	901-1	raga:zzi		
 </transcription_unit>
 <transcription_unit begin="1931581" end="1936162" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1931581&end=1936162" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+902+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	902-0		
+eh	902-0	eh		
 <pause/>
-quello	902-2		
-lì	902-3		
-tutto	902-4		
-ricciolino	902-5		
-sembra	902-6		
-tanto	902-7		
-se~	902-8		
+quello	902-2	quello		
+lì	902-3	lì		
+tutto	902-4	tutto		
+ricciolino	902-5	ricciolino		
+sembra	902-6	sembra		
+tanto	902-7	tanto		
+se~	902-8	se~		
 <pause/>
-fesso	902-10		
-è	902-11		
-fisioterapista	902-12		
+fesso	902-10	fesso		
+è	902-11	è:		
+fisioterapista	902-12	fisioterapi:sta		
 </transcription_unit>
 <transcription_unit begin="1936509" end="1936763" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1936509&end=1936763" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+903+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	903-0		
+ah	903-0	ah		
 </transcription_unit>
 <transcription_unit begin="1936991" end="1937637" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1936991&end=1937637" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+904+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xx	904-0		
+xx	904-0	x[x]		
 </transcription_unit>
 <transcription_unit begin="1937319" end="1937656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1937319&end=1937656" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+905+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	905-0		
+eh	905-0	[eh]		
 </transcription_unit>
 <transcription_unit begin="1939212" end="1941916" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1939212&end=1941916" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+906+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	906-0		
-invece	906-1		
-davide	906-2		
-quello	906-3		
-del	906-4		
-salento	906-5		
+e	906-0	e		
+invece	906-1	invece::		
+davide	906-2	davide		
+quello	906-3	quello		
+del	906-4	del		
+salento	906-5	salento::		
 </transcription_unit>
 <transcription_unit begin="1942069" end="1943725" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1942069&end=1943725" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+907+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	907-0		
-ris~	907-1		
-ristoratore	907-2		
-è	907-3		
+è	907-0	è		
+ris~	907-1	ris~		
+ristoratore	907-2	ristoratore		
+è	907-3	(è)		
 </transcription_unit>
 <transcription_unit begin="1945522" end="1946749" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1945522&end=1946749" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+908+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	908-0		
-vedo	908-1		
-xxxx	908-2		
+la	908-0	la		
+vedo	908-1	vedo		
+xxxx	908-2	xxxx		
 </transcription_unit>
 <transcription_unit begin="1947690" end="1948500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1947690&end=1948500" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+909+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-l'	909-0		
+l'	909-0	l'		
 <g/>
-hai	909-1		
-visto	909-2		
-xx	909-3		
+hai	909-1	hai		
+visto	909-2	visto		
+xx	909-3	xx?		
 </transcription_unit>
 <transcription_unit begin="1948510" end="1950100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1948510&end=1950100" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+910+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-nonna	910-0		
-non	910-1		
-l'	910-2		
+nonna	910-0	no:nna		
+non	910-1	non		
+l'	910-2	l'		
 <g/>
-ho	910-3		
-visto	910-4		
+ho	910-3	ho		
+visto	910-4	vi:sto		
 </transcription_unit>
 <transcription_unit begin="1950130" end="1951550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1950130&end=1951550" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+911+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sembra	911-0		
-antonio	911-1		
+sembra	911-0	sembra		
+antonio	911-1	antonio		
 </transcription_unit>
 <transcription_unit begin="1952810" end="1956450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1952810&end=1956450" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+912+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	912-0		
-io	912-1		
-l'	912-2		
+beh	912-0	BEH		
+io	912-1	IO		
+l'	912-2	L'		
 <g/>
-ho	912-3		
-detto	912-4		
+ho	912-3	HO		
+detto	912-4	DETTO		
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="1956590" end="1957948" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1956590&end=1957948" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+914+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	914-0		
-ben	914-1		
-ti	914-2		
-sta	914-3		
+e	914-0	E		
+ben	914-1	BEN		
+ti	914-2	TI		
+sta	914-3	STA::		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1960049" end="1960697" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1960049&end=1960697" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+916+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ecco	916-0		
+ecco	916-0	e:cco		
 </transcription_unit>
 <transcription_unit begin="1961838" end="1963110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1961838&end=1963110" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+917+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quanto	917-0		
-vinuccio	917-1		
-t'	917-2		
+quanto	917-0	quanto		
+vinuccio	917-1	(vinuccio)		
+t'	917-2	t'		
 <g/>
-ha	917-3		
-dato	917-4		
+ha	917-3	ha		
+dato	917-4	dato		
 </transcription_unit>
 <transcription_unit begin="1963229" end="1964164" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1963229&end=1964164" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+918+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	918-0		
-è	918-1		
-proprio	918-2		
-così	918-3		
+no	918-0	no		
+è	918-1	è		
+proprio	918-2	proprio		
+così	918-3	così		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1966020" end="1970828" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1966020&end=1970828" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+920+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-deve	920-0		
-informarsi	920-1		
-e	920-2		
-allora	920-3		
-c'	920-4		
+deve	920-0	deve		
+informarsi	920-1	informarsi		
+e	920-2	(e		
+allora	920-3	allora)		
+c'	920-4	c'		
 <g/>
-ho	920-5		
-portato	920-6		
-il	920-7		
-giornale	920-8		
-a	920-9		
-zia	920-10		
-mariella	920-11		
-mannaggia	920-12		
-che	920-13		
-non	920-14		
-c'	920-15		
+ho	920-5	ho		
+portato	920-6	portato		
+il	920-7	il		
+giornale	920-8	giorna:le		
+a	920-9	[a		
+zia	920-10	zia		
+mariella	920-11	mariella]		
+mannaggia	920-12	mannaggia		
+che	920-13	che		
+non	920-14	non		
+c'	920-15	c'		
 <g/>
-ha	920-16		
-tempo	920-17		
-di	920-18		
-leggere	920-19		
+ha	920-16	h(a)		
+tempo	920-17	tempo		
+di	920-18	di		
+leggere	920-19	le::ggere::		
 </transcription_unit>
 <transcription_unit begin="1967979" end="1968730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1967979&end=1968730" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+921+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	921-0		
-sì	921-1		
+eh	921-0	[e::h		
+sì	921-1	sì]		
 </transcription_unit>
 <transcription_unit begin="1970828" end="1973139" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1970828&end=1973139" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+922+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-veramente	922-0		
-io	922-1		
-non	922-2		
-so	922-3		
-come	922-4		
-fa	922-5		
-a	922-6		
-fa'	922-7		
-tutte	922-8		
-quelle	922-9		
-cose	922-10		
+veramente	922-0	verame:n(te)		
+io	922-1	io		
+non	922-2	non		
+so	922-3	so		
+come	922-4	come		
+fa	922-5	fa		
+a	922-6	a		
+fa'	922-7	fa'		
+tutte	922-8	tutte		
+quelle	922-9	quelle		
+cose	922-10	co:se		
 </transcription_unit>
 <transcription_unit begin="1973940" end="1978911" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1973940&end=1978911" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+923+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-si	923-0		
-sta	923-1		
-facendo	923-2		
-una	923-3		
-maglietta	923-4		
-per	923-5		
-casa	923-6		
+si	923-0	si		
+sta	923-1	sta		
+facendo	923-2	facendo		
+una	923-3	una		
+maglietta	923-4	maglietta		
+per	923-5	per		
+casa	923-6	ca:sa		
 <pause/>
-con	923-8		
-lane	923-9		
-che	923-10		
-le	923-11		
-erano	923-12		
-rimaste	923-13		
-un	923-14		
-golfino	923-15		
-così	923-16		
+con	923-8	con		
+lane	923-9	lane		
+che	923-10	che		
+le	923-11	le		
+erano	923-12	erano		
+rimaste	923-13	rimaste		
+un	923-14	un		
+golfino	923-15	golfi:no		
+così	923-16	così		
 </transcription_unit>
 <transcription_unit begin="1979170" end="1982632" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1979170&end=1982632" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+924+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-finisce	924-0		
-le	924-1		
-copertine	924-2		
-fa	924-3		
-li	924-4		
-scarpetti	924-5		
-mamma	924-6		
-mia	924-7		
-io	924-8		
-non	924-9		
-lo	924-10		
-so	924-11		
+finisce	924-0	finisce		
+le	924-1	le		
+copertine	924-2	coperti:ne.		
+fa	924-3	fa		
+li	924-4	li		
+scarpetti	924-5	scarpe:tti,		
+mamma	924-6	mamma		
+mia	924-7	mia		
+io	924-8	io		
+non	924-9	non		
+lo	924-10	lo		
+so	924-11	so		
 </transcription_unit>
 <transcription_unit begin="1984950" end="1987310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1984950&end=1987310" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+925+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-la	925-0		
-casa	925-1		
-che	925-2		
-le	925-3		
-sembra	925-4		
-il	925-5		
-negozio	925-6		
-di	925-7		
-lili	925-8		
+la	925-0	la		
+casa	925-1	casa		
+che	925-2	che		
+le	925-3	le		
+sembra	925-4	sembra		
+il	925-5	il		
+negozio	925-6	negozio		
+di	925-7	di		
+lili	925-8	(lili)		
 </transcription_unit>
 <transcription_unit begin="1990335" end="1992750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1990335&end=1992750" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+926+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-giusto	926-0		
-tu	926-1		
-non	926-2		
-sai	926-3		
-chi	926-4		
-è	926-5		
-lili	926-6		
-ma	926-7		
-tua	926-8		
-madre	926-9		
-sa	926-10		
+giusto	926-0	giu(sto)		
+tu	926-1	tu		
+non	926-2	non		
+sai	926-3	sai		
+chi	926-4	chi		
+è	926-5	è		
+lili	926-6	(lili)		
+ma	926-7	ma		
+tua	926-8	tua		
+madre	926-9	madre		
+sa	926-10	sa		
 </transcription_unit>
 <transcription_unit begin="1993111" end="1994280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1993111&end=1994280" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+927+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-siamo	927-0		
-andate	927-1		
-stamattina	927-2		
+siamo	927-0	siamo		
+andate	927-1	andate		
+stamattina	927-2	sta[mattina]		
 </transcription_unit>
 <transcription_unit begin="1993807" end="1994280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1993807&end=1994280" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+928+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ecco	928-0		
+ecco	928-0	[ecco]		
 </transcription_unit>
 <nvb descr="ride; canta_you_make_me_feel"/>
 <transcription_unit begin="1997226" end="1998238" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1997226&end=1998238" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+931+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	931-0		
+beh	931-0	beh		
 <pause/>
-sappiamo	931-2		
-noi	931-3		
+sappiamo	931-2	sappiamo		
+noi	931-3	noi		
 </transcription_unit>
 <transcription_unit begin="2001307" end="2003380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2001307&end=2003380" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+932+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-adesso	932-0		
-il	932-1		
-caffè	932-2		
+adesso	932-0	adesso		
+il	932-1	il		
+caffè	932-2	caffè:		
 <pause/>
-lo	932-4		
-farai	932-5		
+lo	932-4	lo		
+farai	932-5	farai,		
 </transcription_unit>
 <transcription_unit begin="2003654" end="2003968" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2003654&end=2003968" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+933+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-laura	933-0		
+laura	933-0	laura		
 </transcription_unit>
 <transcription_unit begin="2004116" end="2004998" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2004116&end=2004998" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+934+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tu	934-0		
+tu	934-0	tu		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="2005542" end="2008850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2005542&end=2008850" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+935+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	935-0		
-tu	935-1		
+oh	935-0	[O]:[:]:H		
+tu	935-1	TU		
 </transcription_unit>
 <transcription_unit begin="2005543" end="2005970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2005543&end=2005970" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+936+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-anzi	936-0		
+anzi	936-0	[anzi]		
 </transcription_unit>
 <transcription_unit begin="2006351" end="2006659" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2006351&end=2006659" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+937+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-tu	937-0		
+tu	937-0	[tu]		
 </transcription_unit>
 <transcription_unit begin="2008851" end="2009934" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2008851&end=2009934" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+938+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	938-0		
-non	938-1		
-vi	938-2		
-conviene	938-3		
+no	938-0	no:		
+non	938-1	non		
+vi	938-2	vi		
+conviene	938-3	conviene		
 </transcription_unit>
 <transcription_unit begin="2010037" end="2011109" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2010037&end=2011109" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+939+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dai	939-0		
+dai	939-0	da::[i:::]		
 </transcription_unit>
 <transcription_unit begin="2010638" end="2011853" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2010638&end=2011853" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+940+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-alla	940-0		
-nonna	940-1		
-invece	940-2		
-lo	940-3		
-fai	940-4		
+alla	940-0	[alla		
+nonna	940-1	nonna]		
+invece	940-2	invece		
+lo	940-3	lo		
+fai	940-4	fai		
 </transcription_unit>
 <transcription_unit begin="2011950" end="2013077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2011950&end=2013077" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+941+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	941-0		
-ccata	941-1		
-sì	941-2		
+x	941-0	x		
+ccata	941-1	ccata		
+sì	941-2	sì		
 </transcription_unit>
 <transcription_unit begin="2012778" end="2016550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2012778&end=2016550" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+942+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	942-0		
-so	942-1		
-come	942-2		
-facevamo	942-3		
-la	942-4		
-conta	942-5		
-quando	942-6		
-eravamo	942-7		
-tutti	942-8		
-messi	942-9		
-in	942-10		
-fila	942-11		
+non	942-0	non		
+so	942-1	so		
+come	942-2	come		
+facevamo	942-3	facevamo		
+la	942-4	la		
+conta	942-5	co:nta		
+quando	942-6	quando		
+eravamo	942-7	eravamo		
+tutti	942-8	tutti		
+messi	942-9	m[essi		
+in	942-10	in		
+fila	942-11	fi:la]		
 </transcription_unit>
 <transcription_unit begin="2015720" end="2016952" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2015720&end=2016952" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+943+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	943-0		
-è	943-1		
-vero	943-2		
-dai	943-3		
+ah	943-0	[a:h		
+è	943-1	è		
+vero	943-2	ve:ro]		
+dai	943-3	dai		
 </transcription_unit>
 <transcription_unit begin="2017051" end="2018120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2017051&end=2018120" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+944+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	944-0		
+eh	944-0	eh		
 <pause/>
-com'	944-2		
+com'	944-2	com'		
 <g/>
-era	944-3		
+era	944-3	[e:ra]?		
 </transcription_unit>
 <transcription_unit begin="2017616" end="2018466" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2017616&end=2018466" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+945+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-parti	945-0		
-da	945-1		
-te	945-2		
+parti	945-0	[parti		
+da	945-1	da]		
+te	945-2	te:		
 </transcription_unit>
 <transcription_unit begin="2018520" end="2020242" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2018520&end=2020242" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+946+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quando	946-0		
-andavamo	946-1		
-a	946-2		
-scuola	946-3		
-noi	946-4		
+quando	946-0	quando		
+andavamo	946-1	andavamo		
+a	946-2	a		
+scuola	946-3	scuola		
+noi	946-4	n[o:i:]		
 </transcription_unit>
 <transcription_unit begin="2019809" end="2021979" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2019809&end=2021979" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+947+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ma	947-0		
-escludi	947-1		
-me	947-2		
-e	947-3		
-la	947-4		
-nonna	947-5		
-dalla	947-6		
-conta	947-7		
+ma	947-0	[ma		
+escludi	947-1	es]cludi		
+me	947-2	me		
+e	947-3	e		
+la	947-4	la		
+nonna	947-5	nonna		
+dalla	947-6	dalla		
+conta	947-7	conta:		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="2021469" end="2022820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2021469&end=2022820" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+948+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-che	948-1		
-escludi	948-2		
+che	948-1	che		
+escludi	948-2	escludi		
 </transcription_unit>
 <transcription_unit begin="2023129" end="2024392" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2023129&end=2024392" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+949+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-una	949-0		
-cosa	949-1		
-non	949-2		
-la	949-3		
-puoi	949-4		
-fare	949-5		
+una	949-0	una		
+cosa	949-1	cosa		
+non	949-2	[non		
+la	949-3	la		
+puoi	949-4	puoi		
+fare	949-5	fare]		
 </transcription_unit>
 <transcription_unit begin="2023675" end="2025566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2023675&end=2025566" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+950+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ai	950-0		
-miei	950-1		
-tempi	950-2		
-quello	950-3		
-era	950-4		
-paolo	950-5		
+ai	950-0	[ai		
+miei	950-1	miei		
+tempi	950-2	tempi]		
+quello	950-3	[quello		
+era	950-4	e]ra		
+paolo	950-5	paolo		
 </transcription_unit>
 <transcription_unit begin="2024516" end="2024880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2024516&end=2024880" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+951+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	951-0		
+no	951-0	[no]		
 </transcription_unit>
 <transcription_unit begin="2026125" end="2028303" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2026125&end=2028303" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+952+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	952-0		
-c'	952-1		
+non	952-0	non		
+c'	952-1	c'		
 <g/>
-era	952-2		
-televisione	952-3		
-non	952-4		
-c'	952-5		
+era	952-2	era		
+televisione	952-3	televisione		
+non	952-4	non		
+c'	952-5	c'		
 <g/>
-era	952-6		
-niente	952-7		
+era	952-6	era		
+niente	952-7	niente		
 </transcription_unit>
 <transcription_unit begin="2029019" end="2029973" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2029019&end=2029973" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+953+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-neanche	953-0		
-i	953-1		
-giornali	953-2		
+neanche	953-0	neanche		
+i	953-1	i		
+giornali	953-2	giornali		
 </transcription_unit>
 <transcription_unit begin="2030041" end="2031460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2030041&end=2031460" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+954+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-devi	954-0		
-andare	954-1		
-a	954-2		
-farti	954-3		
-la	954-4		
-doccia	954-5		
+devi	954-0	devi		
+andare	954-1	andare		
+a	954-2	a		
+farti	954-3	farti		
+la	954-4	la		
+doccia	954-5	do::[ccia]		
 </transcription_unit>
 <transcription_unit begin="2031234" end="2031680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2031234&end=2031680" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+955+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	955-0		
+poi	955-0	[po:]i		
 </transcription_unit>
 <transcription_unit begin="2032015" end="2032680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2032015&end=2032680" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+956+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sorse	956-0		
+sorse	956-0	sor[se]		
 </transcription_unit>
 <transcription_unit begin="2032181" end="2035748" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2032181&end=2035748" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+957+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	957-0		
-no	957-1		
-xx	957-2		
-selezione	957-3		
-il	957-4		
-xx	957-5		
-delle	957-6		
-mie	957-7		
-sopracciglia	957-8		
-santa	957-9		
+oh	957-0	[oh		
+no	957-1	no]		
+xx	957-2	xx		
+selezione	957-3	selezione		
+il	957-4	[il		
+xx	957-5	xx		
+delle	957-6	delle		
+mie	957-7	m]ie		
+sopracciglia	957-8	sopracciglia		
+santa	957-9	(santa)		
 </transcription_unit>
 <transcription_unit begin="2033600" end="2034156" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2033600&end=2034156" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+958+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-di	958-0		
-più	958-1		
+di	958-0	[di		
+più	958-1	più]		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="2037230" end="2037980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2037230&end=2037980" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+960+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	960-0		
-perché	960-1		
-tu	960-2		
+è	960-0	è		
+perché	960-1	perché		
+tu	960-2	tu:		
 </transcription_unit>
 <transcription_unit begin="2038530" end="2041330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2038530&end=2041330" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+961+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-reiteri	961-0		
-capito	961-1		
+reiteri	961-0	rei:teri		
+capito	961-1	capito		
 <pause/>
-nel~	961-3		
-nell'	961-4		
+nel~	961-3	nel~		
+nell'	961-4	n[ell'		
 <g/>
-errore	961-5		
+errore	961-5	erro]:re		
 </transcription_unit>
 <transcription_unit begin="2040295" end="2040827" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2040295&end=2040827" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+962+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	962-0		
+x	962-0	[x::]		
 </transcription_unit>
 <transcription_unit begin="2043715" end="2045400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2043715&end=2045400" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+963+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	963-0		
-questo	963-1		
-me	963-2		
-lo	963-3		
-spiegate	963-4		
+e	963-0	e		
+questo	963-1	questo		
+me	963-2	me		
+lo	963-3	lo		
+spiegate	963-4	spiega(te)		
 </transcription_unit>
 <transcription_unit begin="2045722" end="2047930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2045722&end=2047930" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+964+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ah	964-0		
-quanto	964-1		
-mi	964-2		
-piace	964-3		
-questo	964-4		
-qua	964-5		
+ah	964-0	a:h		
+quanto	964-1	quanto		
+mi	964-2	mi		
+piace	964-3	piace		
+questo	964-4	questo		
+qua	964-5	qua:		
 </transcription_unit>
 <transcription_unit begin="2048158" end="2050170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2048158&end=2050170" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+965+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-quando	965-0		
-cammina	965-1		
-nel	965-2		
-tappeto	965-3		
-laggiù	965-4		
+quando	965-0	quando		
+cammina	965-1	cammina		
+nel	965-2	nel		
+tappeto	965-3	tappe:to		
+laggiù	965-4	laggi[ù]		
 </transcription_unit>
 <transcription_unit begin="2050060" end="2052188" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2050060&end=2052188" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+966+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	966-0		
-l'	966-1		
+non	966-0	[non]		
+l'	966-1	l'		
 <g/>
-ho	966-2		
-mai	966-3		
-visto	966-4		
-chi	966-5		
-è	966-6		
-i	966-7		
-sofficini	966-8		
+ho	966-2	ho		
+mai	966-3	mai		
+visto	966-4	vi:sto		
+chi	966-5	chi		
+è	966-6	è?		
+i	966-7	i		
+sofficini	966-8	sofficini::		
 </transcription_unit>
 <transcription_unit begin="2052274" end="2053369" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2052274&end=2053369" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+967+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	967-0		
-l'	967-1		
+non	967-0	non		
+l'	967-1	l'		
 <g/>
-hai	967-2		
-visto	967-3		
-mai	967-4		
+hai	967-2	hai		
+visto	967-3	visto		
+mai	967-4	mai:?		
 </transcription_unit>
 <transcription_unit begin="2056766" end="2057110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2056766&end=2057110" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+968+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-no	968-0		
+no	968-0	no		
 </transcription_unit>
 <transcription_unit begin="2057649" end="2058800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2057649&end=2058800" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+969+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-è	969-0		
-la	969-1		
-prima	969-2		
-volta	969-3		
-che	969-4		
-lo	969-5		
-vedo	969-6		
+è	969-0	è		
+la	969-1	la		
+prima	969-2	prima		
+volta	969-3	volta		
+che	969-4	che		
+lo	969-5	lo		
+vedo	969-6	ve[do]		
 </transcription_unit>
 <transcription_unit begin="2058620" end="2060938" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2058620&end=2060938" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+970+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eh	970-0		
-eh	970-1		
-eh	970-2		
-allora	970-3		
-sei	970-4		
-indietro	970-5		
-figlia	970-6		
+eh	970-0	[eh]		
+eh	970-1	eh		
+eh	970-2	eh		
+allora	970-3	allora:		
+sei	970-4	sei		
+indietro	970-5	indietro		
+figlia	970-6	figlia		
 </transcription_unit>
 <transcription_unit begin="2064170" end="2064533" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2064170&end=2064533" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+971+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	971-0		
+x	971-0	x		
 </transcription_unit>
 <transcription_unit begin="2064706" end="2065007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2064706&end=2065007" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+972+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-x	972-0		
+x	972-0	x		
 </transcription_unit>
 <transcription_unit begin="2065281" end="2065773" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2065281&end=2065773" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+973+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dove	973-0		
-l'	973-1		
+dove	973-0	dove		
+l'	973-1	l'		
 <g/>
-ha	973-2		
-visto	973-3		
+ha	973-2	ha		
+visto	973-3	visto?		
 </transcription_unit>
 <transcription_unit begin="2066312" end="2066822" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2066312&end=2066822" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+974+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eccolo	974-0		
+eccolo	974-0	eccolo		
 </transcription_unit>
 <transcription_unit begin="2066822" end="2068222" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2066822&end=2068222" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+975+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-eccolo	975-0		
+eccolo	975-0	e:ccolo		
 <pause/>
-alla	975-2		
-televisione	975-3		
+alla	975-2	alla		
+televisione	975-3	televisione		
 </transcription_unit>
 <transcription_unit begin="2068806" end="2072947" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2068806&end=2072947" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+976+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dappertutto	976-0		
-io	976-1		
-adesso	976-2		
-è	976-3		
-un	976-4		
-periodo	976-5		
-alla	976-6		
-sera	976-7		
-quando	976-8		
-mi	976-9		
-vedo	976-10		
-rosario	976-11		
-alle	976-12		
-sei	976-13		
+dappertutto	976-0	dappertutto		
+io	976-1	io		
+adesso	976-2	adesso		
+è	976-3	è		
+un	976-4	un		
+periodo	976-5	periodo		
+alla	976-6	alla		
+sera	976-7	sera		
+quando	976-8	quando		
+mi	976-9	mi		
+vedo	976-10	vedo		
+rosario	976-11	rosa:rio		
+alle	976-12	alle		
+sei	976-13	sei		
 </transcription_unit>
 <transcription_unit begin="2073331" end="2076150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2073331&end=2076150" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+977+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-poi	977-0		
-mi	977-1		
-vedo	977-2		
-il	977-3		
-tele~	977-4		
-cioè	977-5		
-sono	977-6		
-che	977-7		
-lavoro	977-8		
-eh	977-9		
+poi	977-0	poi		
+mi	977-1	mi		
+vedo	977-2	vedo:		
+il	977-3	il:		
+tele~	977-4	tele~		
+cioè	977-5	cioè		
+sono	977-6	sono		
+che	977-7	che		
+lavoro	977-8	lavoro		
+eh	977-9	eh		
 </transcription_unit>
 <transcription_unit begin="2076606" end="2077463" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2076606&end=2077463" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+978+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sono	978-0		
-seduta	978-1		
+sono	978-0	sono		
+seduta	978-1	seduta		
 </transcription_unit>
 <transcription_unit begin="2078379" end="2081498" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2078379&end=2081498" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+979+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	979-0		
-poi	979-1		
-mi	979-2		
-vedo	979-3		
-il	979-4		
-telegiornale	979-5		
-s~	979-6		
-sempre	979-7		
-su	979-8		
-duemila	979-9		
+e	979-0	e		
+poi	979-1	poi		
+mi	979-2	mi		
+vedo	979-3	vedo		
+il	979-4	il		
+telegiornale	979-5	telegiornale		
+s~	979-6	s~		
+sempre	979-7	sempre		
+su	979-8	su		
+duemila	979-9	duemila:,		
 </transcription_unit>
 <transcription_unit begin="2081684" end="2083364" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2081684&end=2083364" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+980+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-c'	980-0		
+c'	980-0	c'		
 <g/>
-è	980-1		
-pure	980-2		
-questa	980-3		
-pubblicità	980-4		
+è	980-1	è		
+pure	980-2	pure		
+questa	980-3	questa		
+pubblicità	980-4	pubblicità:,		
 </transcription_unit>
 <transcription_unit begin="2084579" end="2087288" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2084579&end=2087288" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+981+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-dopo	981-0		
-il	981-1		
-telegiornale	981-2		
-passo	981-3		
-mi	981-4		
-faccio	981-5		
-la	981-6		
-messa	981-7		
+dopo	981-0	dopo		
+il	981-1	il		
+telegiornale	981-2	telegiornale		
+passo	981-3	passo		
+mi	981-4	mi		
+faccio	981-5	faccio		
+la	981-6	la		
+messa	981-7	messa,		
 </transcription_unit>
 <nvb descr="tossisce"/>
 <transcription_unit begin="2089752" end="2091322" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2089752&end=2091322" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+983+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cambiano	983-0		
-sempre	983-1		
+cambiano	983-0	cambiano		
+sempre	983-1	sempre:::		
 </transcription_unit>
 <transcription_unit begin="2092292" end="2093112" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2092292&end=2093112" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+984+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-cattedrale	984-0		
+cattedrale	984-0	cattedrale		
 </transcription_unit>
 <nvb descr="canticchia_pubblicità"/>
 <transcription_unit begin="2096989" end="2098620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2096989&end=2098620" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+986+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-ieri	986-0		
-sera	986-1		
-no	986-2		
-xxx	986-3		
+ieri	986-0	ieri		
+sera	986-1	sera		
+no	986-2	no		
+xxx	986-3	x[xx]		
 </transcription_unit>
 <nvb descr="canticchia_pubblicità"/>
 <transcription_unit begin="2098035" end="2098555" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2098035&end=2098555" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+988+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-pi	988-0		
-ri	988-1		
-pi	988-2		
+pi	988-0	[>pi		
+ri	988-1	ri		
+pi	988-2	pi<]		
 </transcription_unit>
 <transcription_unit begin="2099865" end="2102045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2099865&end=2102045" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+989+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-avevo	989-0		
-altro	989-1		
-da	989-2		
-fare	989-3		
-ieri	989-4		
-sera	989-5		
+avevo	989-0	avevo		
+altro	989-1	altro		
+da	989-2	da		
+fare	989-3	fa:re		
+ieri	989-4	ieri		
+sera	989-5	sera		
 </transcription_unit>
 <transcription_unit begin="2105390" end="2105831" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2105390&end=2105831" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+990+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mbeh	990-0		
+mbeh	990-0	(m)beh		
 </transcription_unit>
 <transcription_unit begin="2106420" end="2107235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2106420&end=2107235" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+991+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-basta	991-0		
-dai	991-1		
+basta	991-0	ba:sta		
+dai	991-1	dai		
 </transcription_unit>
 <transcription_unit begin="2107475" end="2108530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2107475&end=2108530" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+992+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-caffè	992-0		
-io	992-1		
-non	992-2		
-c'	992-3		
+caffè	992-0	caffè		
+io	992-1	(io		
+non	992-2	non		
+c'	992-3	c'		
 <g/>
-ho	992-4		
-voglia	992-5		
+ho	992-4	ho		
+voglia	992-5	voglia)		
 </transcription_unit>
 <transcription_unit begin="2109069" end="2109886" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2109069&end=2109886" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+993+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-faccio	993-0		
-io	993-1		
+faccio	993-0	faccio		
+io	993-1	i[o]?		
 </transcription_unit>
 <transcription_unit begin="2109570" end="2111030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2109570&end=2111030" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+994+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-xxxxx	994-0		
-questo	994-1		
-no	994-2		
-no	994-3		
+xxxxx	994-0	[xx]xxx		
+questo	994-1	questo		
+no	994-2	(no:		
+no	994-3	no:)		
 </transcription_unit>
 <transcription_unit begin="2113065" end="2115029" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2113065&end=2115029" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+995+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-impara	995-0		
-almeno	995-1		
-a	995-2		
-fare	995-3		
-un	995-4		
-caffè	995-5		
+impara	995-0	impara		
+almeno	995-1	almeno		
+a	995-2	a		
+fare	995-3	fare		
+un	995-4	un		
+caffè	995-5	caffè::		
 </transcription_unit>
 <transcription_unit begin="2115282" end="2117220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2115282&end=2117220" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+996+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lo	996-0		
-so	996-1		
-fare	996-2		
-i	996-3		
-caffè	996-4		
-è	996-5		
-che	996-6		
-non	996-7		
-ho	996-8		
-voglia	996-9		
+lo	996-0	lo		
+so	996-1	so		
+fare	996-2	fa:re		
+i	996-3	i		
+caffè	996-4	caffè:		
+è	996-5	è		
+che	996-6	che		
+non	996-7	non		
+ho	996-8	ho		
+voglia	996-9	v[o:glia]		
 </transcription_unit>
 <transcription_unit begin="2116787" end="2119660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2116787&end=2119660" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+997+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lei	997-0		
-non	997-1		
-ha	997-2		
-voglia	997-3		
+lei	997-0	[lei		
+non	997-1	non		
+ha	997-2	ha]		
+voglia	997-3	voglia		
 <pause/>
-nonna	997-5		
+nonna	997-5	nonna		
 <pause/>
-è	997-7		
-molto	997-8		
-evidente	997-9		
+è	997-7	è		
+molto	997-8	molto:		
+evidente	997-9	(evi[dente)]		
 </transcription_unit>
 <transcription_unit begin="2119296" end="2120230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2119296&end=2120230" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+998+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-e	998-0		
-lo	998-1		
-beve	998-2		
-anche	998-3		
+e	998-0	[e		
+lo	998-1	lo		
+beve	998-2	be]ve		
+anche	998-3	anche		
 </transcription_unit>
 <transcription_unit begin="2120438" end="2123330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2120438&end=2123330" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+999+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-lo	999-0		
-sa	999-1		
-anche	999-2		
-bere	999-3		
-bene	999-4		
-eh	999-5		
-come	999-6		
-lo	999-7		
-beve	999-8		
-bene	999-9		
-lei	999-10		
+lo	999-0	lo		
+sa	999-1	sa		
+anche	999-2	anche		
+bere	999-3	bere		
+bene	999-4	be:ne		
+eh	999-5	eh		
+come	999-6	come		
+lo	999-7	lo		
+beve	999-8	beve		
+bene	999-9	bene		
+lei	999-10	lei:,		
 </transcription_unit>
 <transcription_unit begin="2124114" end="2126430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2124114&end=2126430" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1000+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-beh	1000-0		
-laura	1000-1		
-con~	1000-2		
+beh	1000-0	beh		
+laura	1000-1	laura		
+con~	1000-2	con~		
 <pause/>
-son	1000-4		
-contenta	1000-5		
-beve	1000-6		
-il	1000-7		
-caffè	1000-8		
+son	1000-4	son		
+contenta	1000-5	conte:nta		
+beve	1000-6	beve		
+il	1000-7	il		
+caffè	1000-8	c[affè:]		
 </transcription_unit>
 <transcription_unit begin="2126090" end="2126720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2126090&end=2126720" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1001+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-sì	1001-0		
-pure	1001-1		
-io	1001-2		
+sì	1001-0	[(sì		
+pure	1001-1	pur][e		
+io	1001-2	io)]		
 </transcription_unit>
 <transcription_unit begin="2126430" end="2128560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2126430&end=2128560" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1002+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-rispetto	1002-0		
-a	1002-1		
-antonio	1002-2		
-laura	1002-3		
+rispetto	1002-0	[rispe]tto		
+a	1002-1	a		
+antonio	1002-2	antonio:		
+laura	1002-3	laura:		
 </transcription_unit>
 <transcription_unit begin="2132503" end="2133680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2132503&end=2133680" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1003+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-mo	1003-0		
-su	1003-1		
-zia	1003-2		
-lara	1003-3		
+mo	1003-0	(mo		
+su	1003-1	su)		
+zia	1003-2	zia		
+lara	1003-3	lara:?		
 </transcription_unit>
 <transcription_unit begin="2135676" end="2139231" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2135676&end=2139231" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1004+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-chissà	1004-0		
-chi	1004-1		
-ha	1004-2		
-vinto	1004-3		
-i	1004-4		
-centomila	1004-5		
-euro	1004-6		
-ieri	1004-7		
-sera	1004-8		
+chissà	1004-0	<chissà		
+chi	1004-1	chi		
+ha	1004-2	ha		
+vinto	1004-3	vinto		
+i	1004-4	i		
+centomila	1004-5	cen[tomila]		
+euro	1004-6	euro		
+ieri	1004-7	ieri		
+sera	1004-8	sera:>		
 </transcription_unit>
 <transcription_unit begin="2137140" end="2137607" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2137140&end=2137607" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1005+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-oh	1005-0		
+oh	1005-0	[OH]		
 </transcription_unit>
 <transcription_unit begin="2140718" end="2142588" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2140718&end=2142588" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1006+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-io	1006-0		
-non	1006-1		
-ho	1006-2		
-visto	1006-3		
-perché	1006-4		
-non	1006-5		
-mi	1006-6		
-pia~	1006-7		
+io	1006-0	io		
+non	1006-1	non		
+ho	1006-2	ho		
+visto	1006-3	visto		
+perché	1006-4	[perché		
+non	1006-5	non		
+mi	1006-6	mi		
+pia~	1006-7	pia~]		
 </transcription_unit>
 <transcription_unit begin="2141519" end="2142600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2141519&end=2142600" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1007+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	1007-0		
-m'	1007-1		
+non	1007-0	[(non		
+m'	1007-1	m'		
 <g/>
-importa	1007-2		
-niente	1007-3		
+importa	1007-2	importa		
+niente	1007-3	niente]		
 </transcription_unit>
 <transcription_unit begin="2142718" end="2143890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2142718&end=2143890" participant_code="PKP048" participant_occupation="disoccupati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1008+%C2%B7+PKP048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-non	1008-0		
-vi	1008-1		
-piace	1008-2		
+non	1008-0	<non		
+vi	1008-1	vi		
+piace	1008-2	pia:ce:>?		
 </transcription_unit>
 <nvb descr="sbadiglia; fischietta"/>
 <transcription_unit begin="2169782" end="2171900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=2169782&end=2171900" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+1011+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-veh	1011-0		
-ma	1011-1		
-io	1011-2		
-mi	1011-3		
-sto	1011-4		
-alzando	1011-5		
-che	1011-6		
-devo	1011-7		
-andare	1011-8		
-in	1011-9		
-bagno	1011-10		
+veh	1011-0	VEH		
+ma	1011-1	MA		
+io	1011-2	IO		
+mi	1011-3	MI		
+sto	1011-4	STO		
+alzando	1011-5	alzando		
+che	1011-6	che		
+devo	1011-7	devo		
+andare	1011-8	andare		
+in	1011-9	in		
+bagno	1011-10	bagno		
 </transcription_unit>
 </conversation>

@@ -1,12 +1,12 @@
 <conversation code="KPN020" full_conversation="https://kiparla.github.io/KIParla-artifacts/KIPasti/html/KPN020.html" type="conversazione-libera" duration="00:30:17" duration_range="30-60 min" participants_number="3" participants="PKP032,PKP008,PKP030" year="2020" linguistic_annotation="no">
-<transcription_unit begin="690" end="2640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=690&end=2640" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+0+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="690" end="2640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=690&end=2640" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+0+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 allora	0-0		
 io	0-1		
 preparo	0-2		
 un	0-3		
 po'	0-4		
 </transcription_unit>
-<transcription_unit begin="4010" end="5420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=4010&end=5420" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+1+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="4010" end="5420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=4010&end=5420" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+1+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 prendi	1-0		
 un	1-1		
 po'	1-2		
@@ -14,7 +14,7 @@ di	1-3
 vino	1-4		
 qua	1-5		
 </transcription_unit>
-<transcription_unit begin="6270" end="10500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=6270&end=10500" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+2+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="6270" end="10500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=6270&end=10500" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+2+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	2-0		
 alla	2-1		
 fine	2-2		
@@ -26,7 +26,7 @@ no	2-7
 cosa	2-8		
 facciamo	2-9		
 </transcription_unit>
-<transcription_unit begin="8660" end="11360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=8660&end=11360" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+3+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="8660" end="11360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=8660&end=11360" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+3+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	3-0		
 il	3-1		
 problema	3-2		
@@ -34,7 +34,7 @@ problema	3-2
 il	3-4		
 covid	3-5		
 </transcription_unit>
-<transcription_unit begin="9630" end="14810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=9630&end=14810" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+4+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="9630" end="14810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=9630&end=14810" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+4+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	4-0		
 il	4-1		
 pranzo	4-2		
@@ -48,7 +48,7 @@ stanno	4-9
 salendo	4-10		
 ancora	4-11		
 </transcription_unit>
-<transcription_unit begin="13490" end="17010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=13490&end=17010" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+5+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="13490" end="17010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=13490&end=17010" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+5+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	5-0		
 vabbé	5-1		
 però	5-2		
@@ -66,10 +66,10 @@ ora	5-12
 per	5-14		
 fortuna	5-15		
 </transcription_unit>
-<transcription_unit begin="15940" end="16320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=15940&end=16320" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+6+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="15940" end="16320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=15940&end=16320" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+6+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	6-0		
 </transcription_unit>
-<transcription_unit begin="16370" end="18350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=16370&end=18350" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+7+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="16370" end="18350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=16370&end=18350" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+7+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	7-0		
 ma	7-1		
 vedrai	7-2		
@@ -81,7 +81,7 @@ che	7-7
 chiudono	7-8		
 tutto	7-9		
 </transcription_unit>
-<transcription_unit begin="18380" end="25260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=18380&end=25260" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+8+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="18380" end="25260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=18380&end=25260" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+8+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 comunque	8-0		
 <pause/>
 possiamo	8-2		
@@ -99,10 +99,10 @@ primo	8-12
 di	8-14		
 novembre	8-15		
 </transcription_unit>
-<transcription_unit begin="20280" end="20820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=20280&end=20820" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+9+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="20280" end="20820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=20280&end=20820" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+9+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 boh	9-0		
 </transcription_unit>
-<transcription_unit begin="25420" end="28120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=25420&end=28120" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+10+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="25420" end="28120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=25420&end=28120" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+10+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 noi	10-0		
 siamo	10-1		
 beh	10-2		
@@ -111,11 +111,11 @@ cioè	10-4
 ci~	10-5		
 ci~	10-6		
 </transcription_unit>
-<transcription_unit begin="26705" end="27365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=26705&end=27365" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+11+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="26705" end="27365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=26705&end=27365" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+11+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	11-0		
 giulia	11-1		
 </transcription_unit>
-<transcription_unit begin="28025" end="30875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=28025&end=30875" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+12+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="28025" end="30875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=28025&end=30875" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+12+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	12-0		
 il	12-1		
 primo	12-2		
@@ -130,12 +130,12 @@ cos'	12-9
 <g/>
 è	12-10		
 </transcription_unit>
-<transcription_unit begin="30165" end="31125" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=30165&end=31125" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+13+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="30165" end="31125" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=30165&end=31125" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+13+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tutti	13-0		
 i	13-1		
 santi	13-2		
 </transcription_unit>
-<transcription_unit begin="31125" end="32534" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=31125&end=32534" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+14+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="31125" end="32534" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=31125&end=32534" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+14+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 i	14-0		
 santi	14-1		
 no	14-2		
@@ -143,12 +143,12 @@ ze	14-3
 i	14-4		
 morti	14-5		
 </transcription_unit>
-<transcription_unit begin="32695" end="33355" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=32695&end=33355" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+15+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="32695" end="33355" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=32695&end=33355" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+15+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	15-0		
 i	15-1		
 ristoranti	15-2		
 </transcription_unit>
-<transcription_unit begin="33420" end="39120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=33420&end=39120" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+16+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="33420" end="39120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=33420&end=39120" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+16+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 certo	16-0		
 che	16-1		
 tutti	16-2		
@@ -169,14 +169,14 @@ vanno	16-15
 <pause/>
 cioè	16-17		
 </transcription_unit>
-<transcription_unit begin="33455" end="34565" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=33455&end=34565" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+17+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="33455" end="34565" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=33455&end=34565" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+17+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 io	17-0		
 ho	17-1		
 detto	17-2		
 a	17-3		
 giulia	17-4		
 </transcription_unit>
-<transcription_unit begin="37210" end="40490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=37210&end=40490" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+18+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="37210" end="40490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=37210&end=40490" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+18+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	18-0		
 <pause/>
 secondo	18-2		
@@ -185,16 +185,16 @@ non	18-4
 possono	18-5		
 farlo	18-6		
 </transcription_unit>
-<transcription_unit begin="40515" end="41805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=40515&end=41805" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+19+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="40515" end="41805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=40515&end=41805" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+19+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 infatti	19-0		
 neanche	19-1		
 secondo	19-2		
 me	19-3		
 </transcription_unit>
-<transcription_unit begin="41875" end="42155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=41875&end=42155" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+20+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="41875" end="42155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=41875&end=42155" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+20+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 con~	20-0		
 </transcription_unit>
-<transcription_unit begin="41895" end="44465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=41895&end=44465" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+21+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="41895" end="44465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=41895&end=44465" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+21+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 beh	21-0		
 ier~	21-1		
 ieri	21-2		
@@ -207,7 +207,7 @@ la	21-8
 pizza	21-9		
 a	21-10		
 </transcription_unit>
-<transcription_unit begin="44080" end="46140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=44080&end=46140" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+22+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="44080" end="46140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=44080&end=46140" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+22+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 conte	22-0		
 ha	22-1		
 detto	22-2		
@@ -216,12 +216,12 @@ fara	22-4
 il	22-5		
 possibile	22-6		
 </transcription_unit>
-<transcription_unit begin="45765" end="46855" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=45765&end=46855" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+23+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="45765" end="46855" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=45765&end=46855" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+23+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 coso	23-0		
 a	23-1		
 noale	23-2		
 </transcription_unit>
-<transcription_unit begin="46610" end="48230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=46610&end=48230" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+24+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="46610" end="48230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=46610&end=48230" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+24+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	24-0		
 no	24-1		
 ma	24-2		
@@ -232,7 +232,7 @@ chiudere	24-6
 in	24-7		
 realtà	24-8		
 </transcription_unit>
-<transcription_unit begin="48255" end="50300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=48255&end=50300" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+25+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="48255" end="50300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=48255&end=50300" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+25+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	25-0		
 lo	25-1		
 vedo	25-2		
@@ -241,7 +241,7 @@ non	25-4
 lo	25-5		
 vedo	25-6		
 </transcription_unit>
-<transcription_unit begin="50090" end="57980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=50090&end=57980" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+26+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="50090" end="57980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=50090&end=57980" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+26+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	26-0		
 no	26-1		
 ma	26-2		
@@ -267,11 +267,11 @@ eh	26-21
 infatti	26-22		
 cioè	26-23		
 </transcription_unit>
-<transcription_unit begin="51940" end="53690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=51940&end=53690" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+27+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="51940" end="53690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=51940&end=53690" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+27+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	27-0		
 xxx	27-1		
 </transcription_unit>
-<transcription_unit begin="54680" end="57440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=54680&end=57440" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+28+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="54680" end="57440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=54680&end=57440" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+28+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	28-0		
 moriamo	28-1		
 da	28-2		
@@ -281,7 +281,7 @@ da	28-5
 fame	28-6		
 eh	28-7		
 </transcription_unit>
-<transcription_unit begin="58825" end="60835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=58825&end=60835" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+29+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="58825" end="60835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=58825&end=60835" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+29+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 siamo	29-0		
 andati	29-1		
 a	29-2		
@@ -290,7 +290,7 @@ la	29-4
 pizza	29-5		
 a	29-6		
 </transcription_unit>
-<transcription_unit begin="59850" end="62750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=59850&end=62750" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+30+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="59850" end="62750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=59850&end=62750" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+30+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	30-0		
 da	30-1		
 di~	30-2		
@@ -301,18 +301,18 @@ da	30-6
 esaurimento	30-7		
 nervoso	30-8		
 </transcription_unit>
-<transcription_unit begin="63170" end="64000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=63170&end=64000" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+31+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="63170" end="64000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=63170&end=64000" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+31+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xxxx	31-0		
 </transcription_unit>
-<transcription_unit begin="64080" end="64540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=64080&end=64540" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+32+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="64080" end="64540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=64080&end=64540" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+32+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uh	32-0		
 </transcription_unit>
-<transcription_unit begin="66605" end="67695" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=66605&end=67695" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+33+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="66605" end="67695" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=66605&end=67695" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+33+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	33-0		
 la	33-1		
 xxx	33-2		
 </transcription_unit>
-<transcription_unit begin="66710" end="68770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=66710&end=68770" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+34+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="66710" end="68770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=66710&end=68770" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+34+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	34-0		
 non	34-1		
 siamo	34-2		
@@ -322,11 +322,11 @@ eh	34-4
 buon	34-6		
 appetito	34-7		
 </transcription_unit>
-<transcription_unit begin="66910" end="67990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=66910&end=67990" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+35+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="66910" end="67990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=66910&end=67990" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+35+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 buon	35-0		
 appetito	35-1		
 </transcription_unit>
-<transcription_unit begin="68805" end="73015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=68805&end=73015" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+36+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="68805" end="73015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=68805&end=73015" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+36+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mini	36-0		
 pipette	36-1		
 con	36-2		
@@ -335,16 +335,16 @@ salmone	36-3
 e	36-5		
 pomodori	36-6		
 </transcription_unit>
-<transcription_unit begin="68810" end="70630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=68810&end=70630" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+37+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="68810" end="70630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=68810&end=70630" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+37+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	37-0		
 ma	37-1		
 aspettatemi	37-2		
 </transcription_unit>
-<transcription_unit begin="71250" end="72990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=71250&end=72990" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+38+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="71250" end="72990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=71250&end=72990" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+38+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xx	38-0		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="74285" end="76845" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=74285&end=76845" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+39+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="74285" end="76845" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=74285&end=76845" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+39+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	39-0		
 un	39-1		
 goccio	39-2		
@@ -358,10 +358,10 @@ se	39-9
 si	39-10		
 sente	39-11		
 </transcription_unit>
-<transcription_unit begin="74445" end="75135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=74445&end=75135" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+40+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="74445" end="75135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=74445&end=75135" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+40+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 grazie	40-0		
 </transcription_unit>
-<transcription_unit begin="77020" end="80260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=77020&end=80260" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+41+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="77020" end="80260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=77020&end=80260" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+41+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 adesso	41-0		
 assa~	41-1		
 ieri	41-2		
@@ -374,13 +374,13 @@ sera	41-8
 <pause/>
 sì	41-10		
 </transcription_unit>
-<transcription_unit begin="79460" end="80680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=79460&end=80680" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+42+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="79460" end="80680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=79460&end=80680" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+42+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	42-0		
 sì	42-1		
 <pause/>
 dove	42-3		
 </transcription_unit>
-<transcription_unit begin="80775" end="87015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=80775&end=87015" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+43+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="80775" end="87015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=80775&end=87015" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+43+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	43-0		
 abbiamo	43-1		
 prenotato	43-2		
@@ -400,7 +400,7 @@ fuori	43-15
 col	43-16		
 bicchierino	43-17		
 </transcription_unit>
-<transcription_unit begin="85465" end="87215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=85465&end=87215" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+44+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="85465" end="87215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=85465&end=87215" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+44+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	44-0		
 già	44-1		
 in	44-2		
@@ -410,19 +410,19 @@ già	44-5
 in	44-6		
 vigore	44-7		
 </transcription_unit>
-<transcription_unit begin="87610" end="89350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=87610&end=89350" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+45+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="87610" end="89350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=87610&end=89350" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+45+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	45-0		
 è	45-1		
 quello	45-2		
 di	45-3		
 martedì	45-4		
 </transcription_unit>
-<transcription_unit begin="88985" end="89735" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=88985&end=89735" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+46+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="88985" end="89735" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=88985&end=89735" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+46+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	46-0		
 sì	46-1		
 sì	46-2		
 </transcription_unit>
-<transcription_unit begin="90140" end="95530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=90140&end=95530" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+47+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="90140" end="95530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=90140&end=95530" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+47+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 abbiamo	47-0		
 prenotato	47-1		
 un	47-2		
@@ -438,12 +438,12 @@ put	47-10
 e	47-11		
 xxxxxxxx	47-12		
 </transcription_unit>
-<transcription_unit begin="94940" end="95960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=94940&end=95960" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+48+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="94940" end="95960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=94940&end=95960" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+48+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 come	48-0		
 si	48-1		
 chiama	48-2		
 </transcription_unit>
-<transcription_unit begin="96040" end="100920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=96040&end=100920" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+49+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="96040" end="100920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=96040&end=100920" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+49+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	49-0		
 sai	49-1		
 che	49-2		
@@ -452,24 +452,24 @@ eh	49-4
 xxx	49-5		
 qualcosa	49-6		
 </transcription_unit>
-<transcription_unit begin="99560" end="100000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=99560&end=100000" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+50+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="99560" end="100000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=99560&end=100000" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+50+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	50-0		
 </transcription_unit>
-<transcription_unit begin="101585" end="103055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=101585&end=103055" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+51+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="101585" end="103055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=101585&end=103055" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+51+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	51-0		
 xxx	51-1		
 </transcription_unit>
-<transcription_unit begin="101595" end="103055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=101595&end=103055" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+52+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="101595" end="103055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=101595&end=103055" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+52+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 fanno	52-0		
 le	52-1		
 birre	52-2		
 </transcription_unit>
-<transcription_unit begin="103190" end="103810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=103190&end=103810" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+53+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="103190" end="103810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=103190&end=103810" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+53+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	53-0		
 no	53-1		
 no	53-2		
 </transcription_unit>
-<transcription_unit begin="103840" end="108870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=103840&end=108870" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+54+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="103840" end="108870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=103840&end=108870" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+54+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	54-0		
 è	54-1		
 stato	54-2		
@@ -487,10 +487,10 @@ ballavano	54-12
 una	54-14		
 sera	54-15		
 </transcription_unit>
-<transcription_unit begin="105065" end="105415" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=105065&end=105415" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+55+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="105065" end="105415" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=105065&end=105415" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+55+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	55-0		
 </transcription_unit>
-<transcription_unit begin="107165" end="112185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=107165&end=112185" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+56+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="107165" end="112185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=107165&end=112185" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+56+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	56-0		
 ecco	56-1		
 <pause/>
@@ -507,7 +507,7 @@ sull'	56-11
 angolo	56-12		
 del	56-13		
 </transcription_unit>
-<transcription_unit begin="109450" end="111090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=109450&end=111090" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+57+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="109450" end="111090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=109450&end=111090" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+57+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 c'	57-0		
 <g/>
 era	57-1		
@@ -515,7 +515,7 @@ un	57-2
 evento	57-3		
 online	57-4		
 </transcription_unit>
-<transcription_unit begin="112925" end="114745" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=112925&end=114745" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+58+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="112925" end="114745" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=112925&end=114745" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+58+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	58-0		
 quindi	58-1		
 verso	58-2		
@@ -523,16 +523,16 @@ verso	58-3
 le	58-4		
 stiore	58-5		
 </transcription_unit>
-<transcription_unit begin="115165" end="115375" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=115165&end=115375" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+59+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="115165" end="115375" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=115165&end=115375" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+59+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	59-0		
 </transcription_unit>
-<transcription_unit begin="115170" end="115790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=115170&end=115790" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+60+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="115170" end="115790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=115170&end=115790" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+60+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 verso	60-0		
 l'	60-1		
 <g/>
 inizio	60-2		
 </transcription_unit>
-<transcription_unit begin="116095" end="118295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=116095&end=118295" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+61+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="116095" end="118295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=116095&end=118295" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+61+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 invece	61-0		
 questo	61-1		
 <pause/>
@@ -544,23 +544,23 @@ altra	61-6
 parte	61-7		
 opposta	61-8		
 </transcription_unit>
-<transcription_unit begin="116105" end="116715" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=116105&end=116715" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+62+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="116105" end="116715" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=116105&end=116715" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+62+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	62-0		
 sì	62-1		
 sì	62-2		
 </transcription_unit>
-<transcription_unit begin="118320" end="120070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=118320&end=120070" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+63+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="118320" end="120070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=118320&end=120070" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+63+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	63-0		
 okay	63-1		
 ah	63-2		
 okay	63-3		
 </transcription_unit>
-<transcription_unit begin="119300" end="120820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=119300&end=120820" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+64+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="119300" end="120820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=119300&end=120820" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+64+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 verso	64-0		
 la	64-1		
 pontebbana	64-2		
 </transcription_unit>
-<transcription_unit begin="120820" end="126850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=120820&end=126850" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+65+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="120820" end="126850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=120820&end=126850" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+65+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	65-0		
 okay	65-1		
 no	65-2		
@@ -585,7 +585,7 @@ l'	65-20
 <g/>
 altro	65-21		
 </transcription_unit>
-<transcription_unit begin="122420" end="128150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=122420&end=128150" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+66+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="122420" end="128150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=122420&end=128150" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+66+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 na	66-0		
 no	66-1		
 no	66-2		
@@ -600,13 +600,13 @@ tutti	66-10
 locali	66-11		
 nuovi	66-12		
 </transcription_unit>
-<transcription_unit begin="125965" end="127295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=125965&end=127295" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+67+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="125965" end="127295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=125965&end=127295" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+67+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 allora	67-0		
 c'	67-1		
 <g/>
 è	67-2		
 </transcription_unit>
-<transcription_unit begin="128205" end="131225" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=128205&end=131225" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+68+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="128205" end="131225" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=128205&end=131225" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+68+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 adesso	68-0		
 hanno	68-1		
 messo	68-2		
@@ -616,7 +616,7 @@ un	68-5
 tavolo	68-6		
 lungo	68-7		
 </transcription_unit>
-<transcription_unit begin="131975" end="134385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=131975&end=134385" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+69+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="131975" end="134385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=131975&end=134385" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+69+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 solo	69-0		
 per	69-1		
 noi	69-2		
@@ -625,7 +625,7 @@ e	69-4
 siamo	69-5		
 stati	69-6		
 </transcription_unit>
-<transcription_unit begin="133195" end="137105" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=133195&end=137105" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+70+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="133195" end="137105" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=133195&end=137105" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+70+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	70-0		
 tu	70-1		
 sei	70-2		
@@ -639,7 +639,7 @@ o	70-9
 in	70-10		
 xxxxxxxx	70-11		
 </transcription_unit>
-<transcription_unit begin="137610" end="140820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=137610&end=140820" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+71+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="137610" end="140820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=137610&end=140820" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+71+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 verso	71-0		
 il	71-1		
 eh	71-2		
@@ -650,28 +650,28 @@ fuori	71-6
 <pause/>
 praticamente	71-8		
 </transcription_unit>
-<transcription_unit begin="139095" end="139865" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=139095&end=139865" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+72+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="139095" end="139865" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=139095&end=139865" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+72+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 in	72-0		
 dentro	72-1		
 </transcription_unit>
-<transcription_unit begin="140335" end="140835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=140335&end=140835" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+73+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="140335" end="140835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=140335&end=140835" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+73+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	73-0		
 </transcription_unit>
-<transcription_unit begin="144360" end="145280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=144360&end=145280" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+74+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="144360" end="145280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=144360&end=145280" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+74+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 allora	74-0		
 come	74-1		
 sono	74-2		
 questi	74-3		
 </transcription_unit>
-<transcription_unit begin="145540" end="146140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=145540&end=146140" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+75+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="145540" end="146140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=145540&end=146140" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+75+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 buoni	75-0		
 x	75-1		
 </transcription_unit>
-<transcription_unit begin="145640" end="146120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=145640&end=146120" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+76+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="145640" end="146120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=145640&end=146120" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+76+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xx	76-0		
 buoni	76-1		
 </transcription_unit>
-<transcription_unit begin="146685" end="149895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=146685&end=149895" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+77+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="146685" end="149895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=146685&end=149895" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+77+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 noi	77-0		
 ci	77-1		
 lamentiamo	77-2		
@@ -685,19 +685,19 @@ ma	77-9
 treviso	77-10		
 ragazzi	77-11		
 </transcription_unit>
-<transcription_unit begin="149935" end="150585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=149935&end=150585" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+78+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="149935" end="150585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=149935&end=150585" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+78+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	78-0		
 vero	78-1		
 </transcription_unit>
-<transcription_unit begin="150130" end="151040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=150130&end=151040" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+79+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="150130" end="151040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=150130&end=151040" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+79+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 peggio	79-0		
 treviso	79-1		
 </transcription_unit>
-<transcription_unit begin="151445" end="151775" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=151445&end=151775" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+80+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="151445" end="151775" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=151445&end=151775" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+80+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	80-0		
 dai	80-1		
 </transcription_unit>
-<transcription_unit begin="151510" end="153500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=151510&end=153500" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+81+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="151510" end="153500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=151510&end=153500" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+81+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	81-0		
 ma	81-1		
 lì	81-2		
@@ -709,7 +709,7 @@ da	81-6
 parcheggiare	81-7		
 no	81-8		
 </transcription_unit>
-<transcription_unit begin="153900" end="157090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=153900&end=157090" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+82+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="153900" end="157090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=153900&end=157090" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+82+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	82-0		
 però	82-1		
 non	82-2		
@@ -717,17 +717,17 @@ s~	82-3
 sì	82-4		
 cioè	82-5		
 </transcription_unit>
-<transcription_unit begin="154575" end="156385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=154575&end=156385" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+83+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="154575" end="156385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=154575&end=156385" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+83+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eri	83-0		
 messo	83-1		
 male	83-2		
 distante	83-3		
 </transcription_unit>
-<transcription_unit begin="156585" end="157115" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=156585&end=157115" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+84+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="156585" end="157115" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=156585&end=157115" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+84+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 si	84-0		
 può	84-1		
 </transcription_unit>
-<transcription_unit begin="157680" end="172120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=157680&end=172120" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+85+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="157680" end="172120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=157680&end=172120" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+85+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 alla	85-0		
 fine	85-1		
 ha	85-2		
@@ -785,15 +785,15 @@ a	85-49
 prendere	85-50		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="158405" end="159245" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=158405&end=159245" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+86+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="158405" end="159245" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=158405&end=159245" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+86+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 o	86-0		
 al	86-1		
 panorama	86-2		
 </transcription_unit>
-<transcription_unit begin="165075" end="165405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=165075&end=165405" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+87+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="165075" end="165405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=165075&end=165405" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+87+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	87-0		
 </transcription_unit>
-<transcription_unit begin="171905" end="175425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=171905&end=175425" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+88+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="171905" end="175425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=171905&end=175425" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+88+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	88-0		
 dove	88-1		
 xxxxxxxx	88-2		
@@ -807,7 +807,7 @@ all'	88-8
 <g/>
 inizio	88-9		
 </transcription_unit>
-<transcription_unit begin="172920" end="175730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=172920&end=175730" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+89+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="172920" end="175730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=172920&end=175730" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+89+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	89-0		
 <pause/>
 all'	89-2		
@@ -817,7 +817,7 @@ all'	89-4
 <g/>
 inizio	89-5		
 </transcription_unit>
-<transcription_unit begin="176560" end="178950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=176560&end=178950" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+90+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="176560" end="178950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=176560&end=178950" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+90+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	90-0		
 il	90-1		
 panorama	90-2		
@@ -828,14 +828,14 @@ potevi	90-6
 parcheggiare	90-7		
 là	90-8		
 </transcription_unit>
-<transcription_unit begin="179000" end="180760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=179000&end=180760" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+91+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="179000" end="180760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=179000&end=180760" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+91+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	91-0		
 <pause/>
 effettivamen~	91-2		
 però	91-3		
 sai	91-4		
 </transcription_unit>
-<transcription_unit begin="180390" end="182530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=180390&end=182530" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+92+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="180390" end="182530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=180390&end=182530" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+92+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tanti	92-0		
 parcheggiano	92-1		
 là	92-2		
@@ -844,7 +844,7 @@ all'	92-4
 <g/>
 xxx	92-5		
 </transcription_unit>
-<transcription_unit begin="182995" end="185535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=182995&end=185535" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+93+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="182995" end="185535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=182995&end=185535" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+93+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	93-0		
 l'	93-1		
 <g/>
@@ -856,11 +856,11 @@ abbia	93-6
 tantissimo	93-7		
 posto	93-8		
 </transcription_unit>
-<transcription_unit begin="188065" end="188715" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=188065&end=188715" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+94+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="188065" end="188715" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=188065&end=188715" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+94+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vabbè	94-0		
 comun~	94-1		
 </transcription_unit>
-<transcription_unit begin="188470" end="197090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=188470&end=197090" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+95+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="188470" end="197090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=188470&end=197090" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+95+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	95-0		
 l'	95-1		
 <g/>
@@ -893,31 +893,31 @@ sei	95-26
 a	95-27		
 treviso	95-28		
 </transcription_unit>
-<transcription_unit begin="191755" end="193015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=191755&end=193015" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+96+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="191755" end="193015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=191755&end=193015" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+96+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	96-0		
 <pause/>
 mhmh	96-2		
 </transcription_unit>
-<transcription_unit begin="195655" end="197085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=195655&end=197085" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+97+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="195655" end="197085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=195655&end=197085" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+97+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	97-0		
 infatti	97-1		
 <pause/>
 infatti	97-3		
 </transcription_unit>
-<transcription_unit begin="198630" end="200020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=198630&end=200020" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+98+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="198630" end="200020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=198630&end=200020" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+98+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vabbè	98-0		
 comunque	98-1		
 è	98-2		
 andata	98-3		
 </transcription_unit>
-<transcription_unit begin="200845" end="202165" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=200845&end=202165" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+99+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="200845" end="202165" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=200845&end=202165" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+99+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	99-0		
 dove	99-1		
 siete	99-2		
 dove	99-3		
 avete	99-4		
 </transcription_unit>
-<transcription_unit begin="201320" end="206206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=201320&end=206206" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+100+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="201320" end="206206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=201320&end=206206" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+100+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 c'	100-0		
 <g/>
 era	100-1		
@@ -945,16 +945,16 @@ non	100-21
 ho	100-22		
 visto	100-23		
 </transcription_unit>
-<transcription_unit begin="204600" end="205010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=204600&end=205010" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+101+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="204600" end="205010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=204600&end=205010" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+101+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	101-0		
 </transcription_unit>
-<transcription_unit begin="204600" end="205460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=204600&end=205460" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+102+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="204600" end="205460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=204600&end=205460" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+102+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 un	102-0		
 casino	102-1		
 di	102-2		
 gente	102-3		
 </transcription_unit>
-<transcription_unit begin="206206" end="212653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=206206&end=212653" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+103+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="206206" end="212653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=206206&end=212653" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+103+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	103-0		
 l'	103-1		
 <g/>
@@ -981,10 +981,10 @@ perché	103-21
 devono	103-22		
 chiudere	103-23		
 </transcription_unit>
-<transcription_unit begin="211210" end="212110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=211210&end=212110" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+104+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="211210" end="212110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=211210&end=212110" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+104+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	104-0		
 </transcription_unit>
-<transcription_unit begin="213093" end="218386" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=213093&end=218386" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+105+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="213093" end="218386" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=213093&end=218386" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+105+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	105-0		
 a	105-1		
 livello	105-2		
@@ -1010,13 +1010,13 @@ quindi	105-21
 non	105-22		
 so	105-23		
 </transcription_unit>
-<transcription_unit begin="213110" end="213670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=213110&end=213670" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+106+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="213110" end="213670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=213110&end=213670" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+106+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ligi	106-0		
 </transcription_unit>
-<transcription_unit begin="217430" end="217790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=217430&end=217790" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+107+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="217430" end="217790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=217430&end=217790" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+107+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 bah	107-0		
 </transcription_unit>
-<transcription_unit begin="217810" end="220450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=217810&end=220450" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+108+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="217810" end="220450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=217810&end=220450" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+108+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	108-0		
 mascherine	108-1		
 sì	108-2		
@@ -1024,14 +1024,14 @@ sì	108-2
 e	108-4		
 allora	108-5		
 </transcription_unit>
-<transcription_unit begin="218820" end="219190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=218820&end=219190" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+109+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="218820" end="219190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=218820&end=219190" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+109+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	109-0		
 </transcription_unit>
-<transcription_unit begin="220900" end="221920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=220900&end=221920" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+110+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="220900" end="221920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=220900&end=221920" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+110+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mascherine	110-0		
 sì	110-1		
 </transcription_unit>
-<transcription_unit begin="222080" end="227006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=222080&end=227006" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+111+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="222080" end="227006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=222080&end=227006" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+111+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 l'	111-0		
 <g/>
 importante	111-1		
@@ -1047,13 +1047,13 @@ assembramenti	111-9
 senza	111-11		
 mascherina	111-12		
 </transcription_unit>
-<transcription_unit begin="224635" end="224915" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=224635&end=224915" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+112+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="224635" end="224915" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=224635&end=224915" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+112+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	112-0		
 </transcription_unit>
-<transcription_unit begin="226340" end="226680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=226340&end=226680" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+113+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="226340" end="226680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=226340&end=226680" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+113+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 esatto	113-0		
 </transcription_unit>
-<transcription_unit begin="227006" end="231253" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=227006&end=231253" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+114+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="227006" end="231253" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=227006&end=231253" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+114+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	114-0		
 prima	114-1		
 c'	114-2		
@@ -1066,14 +1066,14 @@ prima	114-6
 e	114-8		
 dopo	114-9		
 </transcription_unit>
-<transcription_unit begin="230005" end="231625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=230005&end=231625" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+115+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="230005" end="231625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=230005&end=231625" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+115+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 beh	115-0		
 sì	115-1		
 <pause/>
 eh	115-3		
 sì	115-4		
 </transcription_unit>
-<transcription_unit begin="231800" end="234030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=231800&end=234030" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+116+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="231800" end="234030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=231800&end=234030" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+116+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 caspita	116-0		
 è	116-1		
 finita	116-2		
@@ -1081,13 +1081,13 @@ la	116-3
 bottiglia	116-4		
 ragazzi	116-5		
 </transcription_unit>
-<transcription_unit begin="233550" end="234640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=233550&end=234640" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+117+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="233550" end="234640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=233550&end=234640" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+117+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	117-0		
 ne	117-1		
 hai	117-2		
 più	117-3		
 </transcription_unit>
-<transcription_unit begin="236250" end="240200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=236250&end=240200" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+118+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="236250" end="240200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=236250&end=240200" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+118+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 io	118-0		
 arrivo	118-1		
 sempre	118-2		
@@ -1098,7 +1098,7 @@ tavola	118-6
 perché	118-7		
 preparo	118-8		
 </transcription_unit>
-<transcription_unit begin="236260" end="238940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=236260&end=238940" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+119+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="236260" end="238940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=236260&end=238940" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+119+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quello	119-0		
 che	119-1		
 mi	119-2		
@@ -1107,7 +1107,7 @@ ridere	119-4
 </transcription_unit>
 <pause/>
 <nvb descr="ride"/>
-<transcription_unit begin="240200" end="242270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=240200&end=242270" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+120+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="240200" end="242270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=240200&end=242270" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+120+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	120-0		
 non	120-1		
 ti	120-2		
@@ -1116,14 +1116,14 @@ per	120-4
 tempo	120-5		
 massi	120-6		
 </transcription_unit>
-<transcription_unit begin="242305" end="244195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=242305&end=244195" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+121+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="242305" end="244195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=242305&end=244195" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+121+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ecco	121-0		
 qua	121-1		
 preparà	121-2		
 do	121-3		
 teglie	121-4		
 </transcription_unit>
-<transcription_unit begin="242750" end="246390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=242750&end=246390" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+122+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="242750" end="246390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=242750&end=246390" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+122+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 devi	122-0		
 essere	122-1		
 più	122-2		
@@ -1134,11 +1134,11 @@ stavolta	122-6
 bravo	122-7		
 </transcription_unit>
 <nvb descr="°ride°"/>
-<transcription_unit begin="245820" end="247570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=245820&end=247570" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+123+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="245820" end="247570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=245820&end=247570" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+123+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 buono	123-1		
 comunque	123-2		
 </transcription_unit>
-<transcription_unit begin="246465" end="250535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=246465&end=250535" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+124+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="246465" end="250535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=246465&end=250535" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+124+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ciò	124-0		
 ma	124-1		
 mentre	124-2		
@@ -1154,10 +1154,10 @@ bottiglia	124-11
 xx	124-12		
 crederghe	124-13		
 </transcription_unit>
-<transcription_unit begin="247615" end="248185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=247615&end=248185" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+125+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="247615" end="248185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=247615&end=248185" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+125+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 grazie	125-0		
 </transcription_unit>
-<transcription_unit begin="250965" end="252465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=250965&end=252465" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+126+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="250965" end="252465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=250965&end=252465" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+126+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	126-0		
 in	126-1		
 sto	126-2		
@@ -1165,7 +1165,7 @@ locale	126-3
 si	126-4		
 mangiava	126-5		
 </transcription_unit>
-<transcription_unit begin="252855" end="255425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=252855&end=255425" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+127+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="252855" end="255425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=252855&end=255425" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+127+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	127-0		
 volendo	127-1		
 sì	127-2		
@@ -1177,7 +1177,7 @@ dopo	127-7
 cena	127-8		
 perché	127-9		
 </transcription_unit>
-<transcription_unit begin="255445" end="257945" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=255445&end=257945" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+128+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="255445" end="257945" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=255445&end=257945" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+128+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	128-0		
 anche	128-1		
 lo	128-2		
@@ -1188,7 +1188,7 @@ si	128-6
 può	128-7		
 xxx	128-8		
 </transcription_unit>
-<transcription_unit begin="257480" end="261540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=257480&end=261540" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+129+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="257480" end="261540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=257480&end=261540" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+129+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	129-0		
 no	129-1		
 ma	129-2		
@@ -1204,22 +1204,22 @@ po'	129-11
 irish	129-12		
 pub	129-13		
 </transcription_unit>
-<transcription_unit begin="259620" end="260010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=259620&end=260010" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+130+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="259620" end="260010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=259620&end=260010" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+130+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	130-0		
 </transcription_unit>
-<transcription_unit begin="261670" end="262079" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=261670&end=262079" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+131+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="261670" end="262079" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=261670&end=262079" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+131+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	131-0		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="262125" end="262495" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=262125&end=262495" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+133+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="262125" end="262495" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=262125&end=262495" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+133+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 stile	133-0		
 </transcription_unit>
-<transcription_unit begin="263160" end="263910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=263160&end=263910" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+134+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="263160" end="263910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=263160&end=263910" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+134+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 come	134-0		
 si	134-1		
 chiama	134-2		
 </transcription_unit>
-<transcription_unit begin="263985" end="267405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=263985&end=267405" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+135+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="263985" end="267405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=263985&end=267405" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+135+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xxx	135-0		
 qualcosa	135-1		
 'desso	135-2		
@@ -1230,7 +1230,7 @@ mi	135-6
 ricordo	135-7		
 perché	135-8		
 </transcription_unit>
-<transcription_unit begin="266810" end="268170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=266810&end=268170" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+136+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="266810" end="268170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=266810&end=268170" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+136+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 di	136-0		
 fronte	136-1		
 c'	136-2		
@@ -1238,7 +1238,7 @@ c'	136-2
 è	136-3		
 pittarello	136-4		
 </transcription_unit>
-<transcription_unit begin="268210" end="271980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=268210&end=271980" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+137+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="268210" end="271980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=268210&end=271980" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+137+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	137-0		
 non	137-1		
 mi	137-2		
@@ -1255,7 +1255,7 @@ siamo	137-11
 subito	137-12		
 entrati	137-13		
 </transcription_unit>
-<transcription_unit begin="272510" end="277270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=272510&end=277270" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+138+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="272510" end="277270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=272510&end=277270" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+138+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	138-0		
 è	138-1		
 su	138-2		
@@ -1271,14 +1271,14 @@ un	138-11
 locale	138-12		
 isolato	138-13		
 </transcription_unit>
-<transcription_unit begin="272790" end="273870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=272790&end=273870" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+139+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="272790" end="273870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=272790&end=273870" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+139+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eravamo	139-0		
 un	139-1		
 po'	139-2		
 in	139-3		
 ritardo	139-4		
 </transcription_unit>
-<transcription_unit begin="277320" end="278770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=277320&end=278770" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+140+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="277320" end="278770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=277320&end=278770" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+140+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	140-0		
 no	140-1		
 no	140-2		
@@ -1286,7 +1286,7 @@ no	140-2
 sulla	140-4		
 strada	140-5		
 </transcription_unit>
-<transcription_unit begin="278805" end="279625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=278805&end=279625" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+141+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="278805" end="279625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=278805&end=279625" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+141+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	141-0		
 allora	141-1		
 ho	141-2		
@@ -1295,14 +1295,14 @@ dov'	141-4
 <g/>
 è	141-5		
 </transcription_unit>
-<transcription_unit begin="279630" end="280170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=279630&end=280170" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+142+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="279630" end="280170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=279630&end=280170" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+142+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 hai	142-0		
 capito	142-1		
 </transcription_unit>
-<transcription_unit begin="280330" end="280680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=280330&end=280680" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+143+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="280330" end="280680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=280330&end=280680" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+143+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	143-0		
 </transcription_unit>
-<transcription_unit begin="283830" end="285800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=283830&end=285800" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+144+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="283830" end="285800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=283830&end=285800" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+144+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	144-0		
 se	144-1		
 tu	144-2		
@@ -1314,10 +1314,10 @@ proprio	144-7
 stile	144-8		
 pub	144-9		
 </transcription_unit>
-<transcription_unit begin="285820" end="286130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=285820&end=286130" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+145+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="285820" end="286130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=285820&end=286130" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+145+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	145-0		
 </transcription_unit>
-<transcription_unit begin="287020" end="291130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=287020&end=291130" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+146+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="287020" end="291130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=287020&end=291130" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+146+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quello	146-0		
 è	146-1		
 na	146-2		
@@ -1335,26 +1335,26 @@ tanto	146-13
 cambia	146-14		
 nome	146-15		
 </transcription_unit>
-<transcription_unit begin="287025" end="287295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=287025&end=287295" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+147+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="287025" end="287295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=287025&end=287295" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+147+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	147-0		
 </transcription_unit>
-<transcription_unit begin="288390" end="290500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=288390&end=290500" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+148+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="288390" end="290500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=288390&end=290500" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+148+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ecco	148-0		
 <pause/>
 ah	148-2		
 okay	148-3		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="291300" end="292300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=291300&end=292300" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+149+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="291300" end="292300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=291300&end=292300" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+149+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	149-0		
 è	149-1		
 sempre	149-2		
 quello	149-3		
 </transcription_unit>
-<transcription_unit begin="291350" end="291650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=291350&end=291650" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+150+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="291350" end="291650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=291350&end=291650" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+150+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 okay	150-0		
 </transcription_unit>
-<transcription_unit begin="293150" end="295650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=293150&end=295650" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+151+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="293150" end="295650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=293150&end=295650" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+151+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	151-0		
 dove	151-1		
 sarebbe	151-2		
@@ -1362,17 +1362,17 @@ prima	151-3
 della	151-4		
 rotonda	151-5		
 </transcription_unit>
-<transcription_unit begin="296970" end="298290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=296970&end=298290" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+152+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="296970" end="298290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=296970&end=298290" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+152+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tu	152-0		
 passi	152-1		
 la	152-2		
 rotonda	152-3		
 </transcription_unit>
-<transcription_unit begin="298870" end="299570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=298870&end=299570" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+153+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="298870" end="299570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=298870&end=299570" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+153+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quella	153-0		
 nuova	153-1		
 </transcription_unit>
-<transcription_unit begin="299215" end="300695" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=299215&end=300695" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+154+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="299215" end="300695" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=299215&end=300695" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+154+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eri	154-0		
 lontano	154-1		
 da	154-2		
@@ -1380,7 +1380,7 @@ parcheggiare	154-3
 al	154-4		
 panorama	154-5		
 </transcription_unit>
-<transcription_unit begin="301140" end="304170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=301140&end=304170" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+155+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="301140" end="304170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=301140&end=304170" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+155+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	155-0		
 <pause/>
 infatti	155-2		
@@ -1391,7 +1391,7 @@ c'	155-6
 <g/>
 ho	155-7		
 </transcription_unit>
-<transcription_unit begin="305365" end="308075" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=305365&end=308075" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+156+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="305365" end="308075" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=305365&end=308075" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+156+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	156-0		
 <pause/>
 non	156-2		
@@ -1400,7 +1400,7 @@ siamo	156-4
 mai	156-5		
 stati	156-6		
 </transcription_unit>
-<transcription_unit begin="306465" end="308115" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=306465&end=308115" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+157+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="306465" end="308115" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=306465&end=308115" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+157+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	157-0		
 io	157-1		
 ricordo	157-2		
@@ -1409,7 +1409,7 @@ numero	157-4
 dei	157-5		
 semafori	157-6		
 </transcription_unit>
-<transcription_unit begin="309640" end="313660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=309640&end=313660" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+158+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="309640" end="313660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=309640&end=313660" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+158+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xxxxxxx	158-0		
 ogni	158-1		
 <pause/>
@@ -1419,7 +1419,7 @@ tipo	158-4
 cinque	158-6		
 semafori	158-7		
 </transcription_unit>
-<transcription_unit begin="310600" end="313250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=310600&end=313250" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+159+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="310600" end="313250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=310600&end=313250" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+159+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dopo	159-0		
 due	159-1		
 semafori	159-2		
@@ -1427,10 +1427,10 @@ semafori	159-2
 vero	159-4		
 giovanni	159-5		
 </transcription_unit>
-<transcription_unit begin="313910" end="314170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=313910&end=314170" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+160+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="313910" end="314170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=313910&end=314170" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+160+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	160-0		
 </transcription_unit>
-<transcription_unit begin="315240" end="317340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=315240&end=317340" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+161+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="315240" end="317340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=315240&end=317340" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+161+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 li	161-0		
 c'	161-1		
 <g/>
@@ -1439,10 +1439,10 @@ c'	161-1
 una	161-4		
 libreria	161-5		
 </transcription_unit>
-<transcription_unit begin="317675" end="317955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=317675&end=317955" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+162+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="317675" end="317955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=317675&end=317955" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+162+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	162-0		
 </transcription_unit>
-<transcription_unit begin="317955" end="320605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=317955&end=320605" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+163+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="317955" end="320605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=317955&end=320605" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+163+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 si	163-0		
 chiama	163-1		
 xxxxxx	163-2		
@@ -1453,7 +1453,7 @@ dov'	163-6
 <g/>
 è	163-7		
 </transcription_unit>
-<transcription_unit begin="319875" end="321535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=319875&end=321535" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+164+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="319875" end="321535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=319875&end=321535" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+164+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	164-0		
 prima	164-1		
 de	164-2		
@@ -1462,33 +1462,33 @@ prima	164-4
 de	164-5		
 paolo	164-6		
 </transcription_unit>
-<transcription_unit begin="320770" end="321500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=320770&end=321500" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+165+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="320770" end="321500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=320770&end=321500" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+165+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 capito	165-0		
 dov'	165-1		
 <g/>
 è	165-2		
 allora	165-3		
 </transcription_unit>
-<transcription_unit begin="321820" end="322850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=321820&end=322850" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+166+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="321820" end="322850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=321820&end=322850" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+166+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 capito	166-0		
 prima	166-1		
 </transcription_unit>
-<transcription_unit begin="322885" end="323385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=322885&end=323385" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+167+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="322885" end="323385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=322885&end=323385" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+167+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 de	167-0		
 paolo	167-1		
 </transcription_unit>
-<transcription_unit begin="323720" end="324660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=323720&end=324660" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+168+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="323720" end="324660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=323720&end=324660" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+168+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 chi	168-0		
 ze	168-1		
 paolo	168-2		
 </transcription_unit>
-<transcription_unit begin="325265" end="326155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=325265&end=326155" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+169+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="325265" end="326155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=325265&end=326155" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+169+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	169-0		
 prima	169-1		
 di	169-2		
 paolo	169-3		
 </transcription_unit>
-<transcription_unit begin="326215" end="328585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=326215&end=328585" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+170+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="326215" end="328585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=326215&end=328585" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+170+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ze	170-0		
 queo	170-1		
 de	170-2		
@@ -1497,7 +1497,7 @@ che	170-4
 vendeva	170-5		
 ricambi	170-6		
 </transcription_unit>
-<transcription_unit begin="327095" end="329975" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=327095&end=329975" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+171+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="327095" end="329975" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=327095&end=329975" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+171+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	171-0		
 prima	171-1		
 <pause/>
@@ -1505,7 +1505,7 @@ molto	171-3
 prima	171-4		
 massi	171-5		
 </transcription_unit>
-<transcription_unit begin="331520" end="335270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=331520&end=335270" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+172+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="331520" end="335270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=331520&end=335270" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+172+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 paolo	172-0		
 è	172-1		
 quasi	172-2		
@@ -1515,7 +1515,7 @@ fine	172-5
 di	172-6		
 xxxxxxxx	172-7		
 </transcription_unit>
-<transcription_unit begin="335275" end="338847" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=335275&end=338847" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+173+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="335275" end="338847" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=335275&end=338847" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+173+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sul	173-0		
 put	173-1		
 cioè	173-2		
@@ -1527,7 +1527,7 @@ no	173-7
 nel	173-8		
 senso	173-9		
 </transcription_unit>
-<transcription_unit begin="339420" end="342498" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=339420&end=342498" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+174+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="339420" end="342498" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=339420&end=342498" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+174+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 effettivamente	174-0		
 anch'	174-1		
 <g/>
@@ -1542,7 +1542,7 @@ le	174-9
 strade	174-10		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="342546" end="346566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=342546&end=346566" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+176+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="342546" end="346566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=342546&end=346566" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+176+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vado	176-0		
 un	176-1		
 po'	176-2		
@@ -1557,7 +1557,7 @@ fatto	176-10
 due	176-11		
 volte	176-12		
 </transcription_unit>
-<transcription_unit begin="346565" end="348485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=346565&end=348485" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+177+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="346565" end="348485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=346565&end=348485" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+177+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 guarda	177-0		
 che	177-1		
 la	177-2		
@@ -1566,7 +1566,7 @@ città	177-4
 è	177-5		
 xxxx	177-6		
 </transcription_unit>
-<transcription_unit begin="349395" end="356625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=349395&end=356625" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+178+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="349395" end="356625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=349395&end=356625" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+178+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	178-0		
 e	178-1		
 allora	178-2		
@@ -1583,14 +1583,14 @@ non	178-12
 esageriamo	178-13		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="352460" end="355510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=352460&end=355510" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+180+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="352460" end="355510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=352460&end=355510" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+180+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	180-0		
 <pause/>
 chiamarla	180-2		
 città	180-3		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="357660" end="361290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=357660&end=361290" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+181+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="357660" end="361290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=357660&end=361290" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+181+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 la	181-0		
 sua	181-1		
 città	181-2		
@@ -1604,7 +1604,7 @@ grosso	181-9
 xxxx	181-10		
 dai	181-11		
 </transcription_unit>
-<transcription_unit begin="362890" end="365147" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=362890&end=365147" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+182+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="362890" end="365147" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=362890&end=365147" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+182+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	182-0		
 è	182-1		
 bella	182-2		
@@ -1612,18 +1612,18 @@ bella	182-2
 bella	182-4		
 insomma	182-5		
 </transcription_unit>
-<transcription_unit begin="365235" end="365825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=365235&end=365825" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+183+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="365235" end="365825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=365235&end=365825" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+183+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	183-0		
 </transcription_unit>
-<transcription_unit begin="365920" end="367200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=365920&end=367200" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+184+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="365920" end="367200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=365920&end=367200" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+184+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cittadina	184-0		
 </transcription_unit>
-<transcription_unit begin="367245" end="368355" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=367245&end=368355" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+185+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="367245" end="368355" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=367245&end=368355" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+185+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 beh	185-0		
 carina	185-1		
 dai	185-2		
 </transcription_unit>
-<transcription_unit begin="368720" end="371550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=368720&end=371550" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+186+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="368720" end="371550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=368720&end=371550" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+186+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cosa	186-0		
 che	186-1		
 non	186-2		
@@ -1633,11 +1633,11 @@ dire	186-5
 di	186-6		
 xxxxxxxx	186-7		
 </transcription_unit>
-<transcription_unit begin="372300" end="372870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=372300&end=372870" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+187+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="372300" end="372870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=372300&end=372870" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+187+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	187-0		
 vabbé	187-1		
 </transcription_unit>
-<transcription_unit begin="374200" end="376820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=374200&end=376820" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+188+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="374200" end="376820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=374200&end=376820" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+188+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mettiamo	188-0		
 il	188-1		
 telegiornale	188-2		
@@ -1647,7 +1647,7 @@ no	188-5
 è	188-6		
 qua	188-7		
 </transcription_unit>
-<transcription_unit begin="377840" end="380190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=377840&end=380190" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+189+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="377840" end="380190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=377840&end=380190" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+189+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	189-0		
 dentro	189-1		
 eravate	189-2		
@@ -1656,10 +1656,10 @@ in	189-4
 questo	189-5		
 pub	189-6		
 </transcription_unit>
-<transcription_unit begin="377890" end="378670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=377890&end=378670" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+190+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="377890" end="378670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=377890&end=378670" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+190+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mettiamo	190-0		
 </transcription_unit>
-<transcription_unit begin="380565" end="385255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=380565&end=385255" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+191+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="380565" end="385255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=380565&end=385255" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+191+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eravamo	191-0		
 fuori	191-1		
 <pause/>
@@ -1676,7 +1676,7 @@ eravamo	191-12
 in	191-13		
 dieci	191-14		
 </transcription_unit>
-<transcription_unit begin="384690" end="386310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=384690&end=386310" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+192+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="384690" end="386310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=384690&end=386310" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+192+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 per	192-0		
 la	192-1		
 distanza	192-2		
@@ -1684,7 +1684,7 @@ per	192-3
 la	192-4		
 distanza	192-5		
 </transcription_unit>
-<transcription_unit begin="385775" end="389595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=385775&end=389595" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+193+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="385775" end="389595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=385775&end=389595" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+193+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quindi	193-0		
 ci	193-1		
 ha	193-2		
@@ -1702,21 +1702,21 @@ fine	193-13
 per	193-14		
 cui	193-15		
 </transcription_unit>
-<transcription_unit begin="389290" end="389920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=389290&end=389920" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+194+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="389290" end="389920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=389290&end=389920" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+194+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quanti	194-0		
 eravate	194-1		
 </transcription_unit>
-<transcription_unit begin="390150" end="390670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=390150&end=390670" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+195+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="390150" end="390670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=390150&end=390670" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+195+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 in	195-0		
 dieci	195-1		
 </transcription_unit>
-<transcription_unit begin="392405" end="393725" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=392405&end=393725" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+196+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="392405" end="393725" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=392405&end=393725" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+196+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	196-0		
 voi	196-1		
 dieci	196-2		
 attaccati	196-3		
 </transcription_unit>
-<transcription_unit begin="394095" end="397713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=394095&end=397713" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+197+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="394095" end="397713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=394095&end=397713" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+197+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	197-0		
 sì	197-1		
 beh	197-2		
@@ -1726,7 +1726,7 @@ che	197-5
 siamo	197-6		
 tu~	197-7		
 </transcription_unit>
-<transcription_unit begin="397713" end="402653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=397713&end=402653" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+198+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="397713" end="402653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=397713&end=402653" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+198+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	198-0		
 c'	198-1		
 <g/>
@@ -1742,7 +1742,7 @@ ecco	198-10
 mettiamola	198-11		
 così	198-12		
 </transcription_unit>
-<transcription_unit begin="403640" end="409940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=403640&end=409940" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+199+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="403640" end="409940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=403640&end=409940" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+199+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 c'	199-0		
 <g/>
 era	199-1		
@@ -1763,21 +1763,21 @@ di	199-15
 venti	199-16		
 persone	199-17		
 </transcription_unit>
-<transcription_unit begin="408065" end="408875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=408065&end=408875" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+200+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="408065" end="408875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=408065&end=408875" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+200+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 buono	200-0		
 sto	200-1		
 vino	200-2		
 </transcription_unit>
-<transcription_unit begin="409090" end="409640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=409090&end=409640" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+201+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="409090" end="409640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=409090&end=409640" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+201+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	201-0		
 </transcription_unit>
-<transcription_unit begin="410640" end="411500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=410640&end=411500" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+202+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="410640" end="411500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=410640&end=411500" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+202+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	202-0		
 sempre	202-1		
 quello	202-2		
 eh	202-3		
 </transcription_unit>
-<transcription_unit begin="411215" end="412835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=411215&end=412835" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+203+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="411215" end="412835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=411215&end=412835" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+203+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 very	203-0		
 good	203-1		
 e	203-2		
@@ -1787,7 +1787,7 @@ sento	203-5
 più	203-6		
 buono	203-7		
 </transcription_unit>
-<transcription_unit begin="412890" end="417280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=412890&end=417280" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+204+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="412890" end="417280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=412890&end=417280" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+204+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	204-0		
 sì	204-1		
 o	204-2		
@@ -1807,12 +1807,12 @@ questa	204-13
 in	204-15		
 offerta	204-16		
 </transcription_unit>
-<transcription_unit begin="415145" end="416215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=415145&end=416215" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+205+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="415145" end="416215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=415145&end=416215" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+205+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 che	205-0		
 era	205-1		
 </transcription_unit>
 <nvb descr="tossisce"/>
-<transcription_unit begin="417950" end="420150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=417950&end=420150" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+206+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="417950" end="420150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=417950&end=420150" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+206+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 da	206-0		
 dove	206-1		
 arriva	206-2		
@@ -1824,14 +1824,14 @@ salento	206-7
 </transcription_unit>
 <pause/>
 <nvb descr="ride"/>
-<transcription_unit begin="420200" end="422710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=420200&end=422710" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+207+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="420200" end="422710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=420200&end=422710" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+207+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 doveva	207-2		
 organizzare	207-3		
 un	207-4		
 pranzo	207-5		
 con	207-6		
 </transcription_unit>
-<transcription_unit begin="422730" end="430940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=422730&end=430940" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+208+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="422730" end="430940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=422730&end=430940" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+208+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	208-0		
 e	208-1		
 venti	208-2		
@@ -1854,7 +1854,7 @@ distanza	208-16
 la	208-18		
 distanza	208-19		
 </transcription_unit>
-<transcription_unit begin="425615" end="427855" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=425615&end=427855" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+209+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="425615" end="427855" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=425615&end=427855" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+209+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	209-0		
 ma	209-1		
 in	209-2		
@@ -1863,7 +1863,7 @@ realtà	209-3
 hanno	209-5		
 disdetto	209-6		
 </transcription_unit>
-<transcription_unit begin="428850" end="435580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=428850&end=435580" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+210+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="428850" end="435580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=428850&end=435580" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+210+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	210-0		
 la	210-1		
 disponibili~	210-2		
@@ -1881,7 +1881,7 @@ andare	210-12
 fuori	210-13		
 però	210-14		
 </transcription_unit>
-<transcription_unit begin="435690" end="439300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=435690&end=439300" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+211+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="435690" end="439300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=435690&end=439300" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+211+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	211-0		
 una	211-1		
 tavolata	211-2		
@@ -1891,7 +1891,7 @@ evidentemente	211-5
 <pause/>
 mhmh	211-7		
 </transcription_unit>
-<transcription_unit begin="437320" end="439860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=437320&end=439860" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+212+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="437320" end="439860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=437320&end=439860" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+212+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ti	212-0		
 occupa	212-1		
 forse	212-2		
@@ -1899,7 +1899,7 @@ mezzo	212-3
 locale	212-4		
 eh	212-5		
 </transcription_unit>
-<transcription_unit begin="440535" end="442015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=440535&end=442015" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+213+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="440535" end="442015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=440535&end=442015" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+213+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 come	213-0		
 mai	213-1		
 siete	213-2		
@@ -1908,14 +1908,14 @@ lenti	213-4
 a	213-5		
 mangiare	213-6		
 </transcription_unit>
-<transcription_unit begin="442780" end="444520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=442780&end=444520" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+214+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="442780" end="444520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=442780&end=444520" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+214+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	214-0		
 ce	214-1		
 la	214-2		
 contiamo	214-3		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="444580" end="446140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=444580&end=446140" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+215+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="444580" end="446140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=444580&end=446140" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+215+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	215-0		
 tu	215-1		
 come	215-2		
@@ -1924,7 +1924,7 @@ sei	215-4
 così	215-5		
 veloce	215-6		
 </transcription_unit>
-<transcription_unit begin="448010" end="451930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=448010&end=451930" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+216+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="448010" end="451930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=448010&end=451930" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+216+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sono	216-0		
 abituato	216-1		
 in	216-2		
@@ -1938,18 +1938,18 @@ in	216-9
 cinque	216-10		
 minuti	216-11		
 </transcription_unit>
-<transcription_unit begin="449540" end="450590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=449540&end=450590" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+217+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="449540" end="450590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=449540&end=450590" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+217+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vai	217-0		
 piano	217-1		
 massi	217-2		
 </transcription_unit>
-<transcription_unit begin="449995" end="450275" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=449995&end=450275" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+218+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="449995" end="450275" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=449995&end=450275" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+218+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	218-0		
 </transcription_unit>
-<transcription_unit begin="451950" end="452840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=451950&end=452840" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+219+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="451950" end="452840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=451950&end=452840" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+219+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 veloce	219-0		
 </transcription_unit>
-<transcription_unit begin="453555" end="455485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=453555&end=455485" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+220+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="453555" end="455485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=453555&end=455485" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+220+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 la	220-0		
 regola	220-1		
 sarebbe	220-2		
@@ -1958,17 +1958,17 @@ di	220-4
 mangiare	220-5		
 piano	220-6		
 </transcription_unit>
-<transcription_unit begin="453555" end="453905" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=453555&end=453905" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+221+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="453555" end="453905" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=453555&end=453905" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+221+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	221-0		
 </transcription_unit>
-<transcription_unit begin="456380" end="456640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=456380&end=456640" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+222+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="456380" end="456640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=456380&end=456640" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+222+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	222-0		
 </transcription_unit>
-<transcription_unit begin="456665" end="457405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=456665&end=457405" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+223+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="456665" end="457405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=456665&end=457405" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+223+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	223-0		
 buona	223-1		
 </transcription_unit>
-<transcription_unit begin="457630" end="460560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=457630&end=460560" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+224+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="457630" end="460560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=457630&end=460560" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+224+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 buonissima	224-0		
 sì	224-1		
 <pause/>
@@ -1982,29 +1982,29 @@ st'	224-9
 <g/>
 altri	224-10		
 </transcription_unit>
-<transcription_unit begin="461360" end="461830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=461360&end=461830" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+225+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="461360" end="461830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=461360&end=461830" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+225+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	225-0		
 </transcription_unit>
-<transcription_unit begin="464370" end="466110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=464370&end=466110" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+226+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="464370" end="466110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=464370&end=466110" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+226+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	226-0		
 siamo	226-1		
 là	226-2		
 però	226-3		
 </transcription_unit>
-<transcription_unit begin="466380" end="466950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=466380&end=466950" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+227+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="466380" end="466950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=466380&end=466950" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+227+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	227-0		
 ti	227-1		
 no	227-2		
 te	227-3		
 piase	227-4		
 </transcription_unit>
-<transcription_unit begin="466985" end="468805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=466985&end=468805" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+228+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="466985" end="468805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=466985&end=468805" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+228+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 forse	228-0		
 possiamo	228-1		
 <pause/>
 uhm	228-3		
 </transcription_unit>
-<transcription_unit begin="468950" end="470780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=468950&end=470780" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+229+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="468950" end="470780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=468950&end=470780" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+229+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 scusa	229-0		
 non	229-1		
 li	229-2		
@@ -2012,23 +2012,23 @@ puoi	229-3
 mescolare	229-4		
 no	229-5		
 </transcription_unit>
-<transcription_unit begin="471630" end="473530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=471630&end=473530" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+230+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="471630" end="473530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=471630&end=473530" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+230+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 punti	230-0		
 di	230-1		
 cottura	230-2		
 <pause/>
 eh	230-4		
 </transcription_unit>
-<transcription_unit begin="473830" end="475400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=473830&end=475400" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+231+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="473830" end="475400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=473830&end=475400" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+231+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 due	231-0		
 minuti	231-1		
 di	231-2		
 differenza	231-3		
 </transcription_unit>
-<transcription_unit begin="475435" end="475585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=475435&end=475585" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+232+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="475435" end="475585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=475435&end=475585" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+232+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	232-0		
 </transcription_unit>
-<transcription_unit begin="476670" end="478570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=476670&end=478570" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+233+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="476670" end="478570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=476670&end=478570" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+233+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 li	233-0		
 metti	233-1		
 prima	233-2		
@@ -2038,7 +2038,7 @@ l'	233-5
 <g/>
 altro	233-6		
 </transcription_unit>
-<transcription_unit begin="480075" end="481965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=480075&end=481965" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+234+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="480075" end="481965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=480075&end=481965" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+234+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 noi	234-0		
 siamo	234-1		
 stati	234-2		
@@ -2049,10 +2049,10 @@ pizza	234-6
 ieri	234-7		
 sera	234-8		
 </transcription_unit>
-<transcription_unit begin="481975" end="482225" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=481975&end=482225" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+235+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="481975" end="482225" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=481975&end=482225" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+235+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	235-0		
 </transcription_unit>
-<transcription_unit begin="483010" end="488570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=483010&end=488570" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+236+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="483010" end="488570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=483010&end=488570" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+236+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	236-0		
 rispetto	236-1		
 all'	236-2		
@@ -2077,10 +2077,10 @@ trovare	236-19
 meno	236-20		
 gente	236-21		
 </transcription_unit>
-<transcription_unit begin="488290" end="488560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=488290&end=488560" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+237+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="488290" end="488560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=488290&end=488560" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+237+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	237-0		
 </transcription_unit>
-<transcription_unit begin="489160" end="494460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=489160&end=494460" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+238+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="489160" end="494460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=489160&end=494460" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+238+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 x	238-0		
 perché	238-1		
 no	238-2		
@@ -2100,7 +2100,7 @@ nove	238-15
 di	238-16		
 sera	238-17		
 </transcription_unit>
-<transcription_unit begin="489175" end="492325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=489175&end=492325" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+239+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="489175" end="492325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=489175&end=492325" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+239+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	239-0		
 <pause/>
 a	239-2		
@@ -2112,7 +2112,7 @@ chiede	239-7
 <pause/>
 turno	239-9		
 </transcription_unit>
-<transcription_unit begin="493265" end="495755" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=493265&end=495755" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+240+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="493265" end="495755" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=493265&end=495755" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+240+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 esatto	240-0		
 noi	240-1		
 ci	240-2		
@@ -2121,7 +2121,7 @@ sentiamo	240-4
 più	240-5		
 tranquilli	240-6		
 </transcription_unit>
-<transcription_unit begin="493670" end="497050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=493670&end=497050" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+241+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="493670" end="497050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=493670&end=497050" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+241+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ci	241-0		
 son	241-1		
 due	241-2		
@@ -2135,7 +2135,7 @@ e	241-9
 mezza	241-10		
 nove	241-11		
 </transcription_unit>
-<transcription_unit begin="498060" end="502930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=498060&end=502930" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+242+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="498060" end="502930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=498060&end=502930" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+242+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ed	242-0		
 era	242-1		
 abbastanza	242-2		
@@ -2148,7 +2148,7 @@ insomma	242-8
 si	242-9		
 stava	242-10		
 </transcription_unit>
-<transcription_unit begin="502065" end="503865" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=502065&end=503865" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+243+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="502065" end="503865" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=502065&end=503865" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+243+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	243-0		
 l'	243-1		
 <g/>
@@ -2156,7 +2156,7 @@ importante	243-2
 è	243-3		
 quello	243-4		
 </transcription_unit>
-<transcription_unit begin="503900" end="509786" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=503900&end=509786" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+244+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="503900" end="509786" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=503900&end=509786" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+244+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dopo	244-0		
 uno	244-1		
 <pause/>
@@ -2182,15 +2182,15 @@ tra	244-20
 di	244-21		
 loro	244-22		
 </transcription_unit>
-<transcription_unit begin="509786" end="511626" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=509786&end=511626" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+245+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="509786" end="511626" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=509786&end=511626" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+245+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 festeggiavano	245-0		
 una	245-1		
 coppia	245-2		
 </transcription_unit>
-<transcription_unit begin="510920" end="511340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=510920&end=511340" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+246+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="510920" end="511340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=510920&end=511340" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+246+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	246-0		
 </transcription_unit>
-<transcription_unit begin="511653" end="516284" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=511653&end=516284" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+247+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="511653" end="516284" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=511653&end=516284" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+247+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	247-0		
 tuo	247-1		
 papà	247-2		
@@ -2206,7 +2206,7 @@ casa	247-10
 via	247-12		
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="516350" end="520870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=516350&end=520870" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+249+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="516350" end="520870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=516350&end=520870" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+249+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	249-0		
 perché	249-1		
 sto	249-2		
@@ -2218,13 +2218,13 @@ un	249-7
 locale	249-8		
 chiuso	249-9		
 </transcription_unit>
-<transcription_unit begin="518750" end="520950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=518750&end=520950" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+250+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="518750" end="520950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=518750&end=520950" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+250+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 espelle	250-0		
 liquidi	250-1		
 <pause/>
 no	250-3		
 </transcription_unit>
-<transcription_unit begin="519299" end="521370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=519299&end=521370" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+251+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="519299" end="521370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=519299&end=521370" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+251+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	251-0		
 <pause/>
 aveva	251-2		
@@ -2234,7 +2234,7 @@ o	251-5
 no	251-6		
 ah	251-7		
 </transcription_unit>
-<transcription_unit begin="521419" end="528070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=521419&end=528070" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+252+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="521419" end="528070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=521419&end=528070" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+252+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	252-0		
 ti	252-1		
 ga	252-2		
@@ -2253,14 +2253,14 @@ erano	252-14
 più	252-15		
 tavoli	252-16		
 </transcription_unit>
-<transcription_unit begin="528825" end="530515" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=528825&end=530515" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+253+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="528825" end="530515" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=528825&end=530515" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+253+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 erano	253-0		
 due	253-1		
 tavoli	253-2		
 di	253-3		
 amici	253-4		
 </transcription_unit>
-<transcription_unit begin="530570" end="532810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=530570&end=532810" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+254+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="530570" end="532810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=530570&end=532810" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+254+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	254-0		
 ti	254-1		
 ga	254-2		
@@ -2270,10 +2270,10 @@ so	254-5
 scampà	254-6		
 via	254-7		
 </transcription_unit>
-<transcription_unit begin="533415" end="534005" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=533415&end=534005" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+255+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="533415" end="534005" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=533415&end=534005" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+255+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	255-0		
 </transcription_unit>
-<transcription_unit begin="534455" end="538979" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=534455&end=538979" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+256+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="534455" end="538979" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=534455&end=538979" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+256+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	256-0		
 io	256-1		
 non	256-2		
@@ -2290,7 +2290,7 @@ berè	256-12
 il	256-13		
 caffè	256-14		
 </transcription_unit>
-<transcription_unit begin="538979" end="541993" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=538979&end=541993" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+257+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="538979" end="541993" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=538979&end=541993" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+257+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 la	257-0		
 togli	257-1		
 bevi	257-2		
@@ -2299,7 +2299,7 @@ caffè	257-4
 <pause/>
 esatto	257-6		
 </transcription_unit>
-<transcription_unit begin="539325" end="542395" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=539325&end=542395" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+258+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="539325" end="542395" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=539325&end=542395" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+258+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 in	258-0		
 teoria	258-1		
 dovresti	258-2		
@@ -2313,7 +2313,7 @@ mangi	258-9
 o	258-10		
 bevi	258-11		
 </transcription_unit>
-<transcription_unit begin="542019" end="545046" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=542019&end=545046" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+259+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="542019" end="545046" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=542019&end=545046" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+259+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 invece	259-0		
 là	259-1		
 erano	259-2		
@@ -2325,10 +2325,10 @@ seduti	259-7
 tutti	259-8		
 senza	259-9		
 </transcription_unit>
-<transcription_unit begin="544065" end="544295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=544065&end=544295" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+260+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="544065" end="544295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=544065&end=544295" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+260+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	260-0		
 </transcription_unit>
-<transcription_unit begin="545090" end="551690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=545090&end=551690" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+261+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="545090" end="551690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=545090&end=551690" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+261+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	261-0		
 anch'	261-1		
 <g/>
@@ -2360,14 +2360,14 @@ abbiamo	261-24
 tenuta	261-25		
 su	261-26		
 </transcription_unit>
-<transcription_unit begin="548670" end="551340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=548670&end=551340" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+262+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="548670" end="551340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=548670&end=551340" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+262+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dovrebbere	262-0		
 essere	262-1		
 così	262-2		
 <pause/>
 sì	262-4		
 </transcription_unit>
-<transcription_unit begin="551930" end="552960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=551930&end=552960" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+263+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="551930" end="552960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=551930&end=552960" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+263+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 anch'	263-0		
 <g/>
 io	263-1		
@@ -2375,7 +2375,7 @@ ho	263-2
 capito	263-3		
 così	263-4		
 </transcription_unit>
-<transcription_unit begin="552975" end="556206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=552975&end=556206" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+264+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="552975" end="556206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=552975&end=556206" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+264+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	264-0		
 meno	264-1		
 che	264-2		
@@ -2387,7 +2387,7 @@ un	264-7
 <pause/>
 privé	264-9		
 </transcription_unit>
-<transcription_unit begin="556206" end="559573" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=556206&end=559573" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+265+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="556206" end="559573" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=556206&end=559573" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+265+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 credo	265-0		
 nel	265-1		
 senso	265-2		
@@ -2400,10 +2400,10 @@ tipo	265-8
 noi	265-9		
 ieri	265-10		
 </transcription_unit>
-<transcription_unit begin="556724" end="557064" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=556724&end=557064" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+266+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="556724" end="557064" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=556724&end=557064" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+266+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	266-0		
 </transcription_unit>
-<transcription_unit begin="560019" end="562939" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=560019&end=562939" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+267+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="560019" end="562939" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=560019&end=562939" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+267+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 effettivamente	267-0		
 potevamo	267-1		
 anche	267-2		
@@ -2411,14 +2411,14 @@ to~	267-3
 però	267-4		
 comunque	267-5		
 </transcription_unit>
-<transcription_unit begin="560550" end="563010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=560550&end=563010" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+268+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="560550" end="563010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=560550&end=563010" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+268+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 certo	268-0		
 vabbé	268-1		
 eravate	268-2		
 anche	268-3		
 fuori	268-4		
 </transcription_unit>
-<transcription_unit begin="564075" end="567415" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=564075&end=567415" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+269+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="564075" end="567415" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=564075&end=567415" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+269+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dipende	269-0		
 anche	269-1		
 un	269-2		
@@ -2436,7 +2436,7 @@ il	269-12
 locale	269-13		
 però	269-14		
 </transcription_unit>
-<transcription_unit begin="568125" end="573267" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=568125&end=573267" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+270+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="568125" end="573267" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=568125&end=573267" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+270+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 beh	270-0		
 stamattina	270-1		
 siamo	270-2		
@@ -2452,10 +2452,10 @@ nuovo	270-11
 <pause/>
 carino	270-13		
 </transcription_unit>
-<transcription_unit begin="571810" end="572140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=571810&end=572140" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+271+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="571810" end="572140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=571810&end=572140" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+271+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	271-0		
 </transcription_unit>
-<transcription_unit begin="573860" end="579610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=573860&end=579610" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+272+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="573860" end="579610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=573860&end=579610" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+272+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 aspetta	272-0		
 na~	272-1		
 scusa	272-2		
@@ -2478,12 +2478,12 @@ siamo	272-18
 visti	272-19		
 ieri	272-20		
 </transcription_unit>
-<transcription_unit begin="573880" end="574946" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=573880&end=574946" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+273+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="573880" end="574946" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=573880&end=574946" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+273+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 buon	273-0		
 caffè	273-1		
 poi	273-2		
 </transcription_unit>
-<transcription_unit begin="580160" end="582666" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=580160&end=582666" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+274+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="580160" end="582666" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=580160&end=582666" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+274+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 all~	274-0		
 loro	274-1		
 vengono	274-2		
@@ -2492,7 +2492,7 @@ no	274-4
 no	274-5		
 no	274-6		
 </transcription_unit>
-<transcription_unit begin="580175" end="582000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=580175&end=582000" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+275+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="580175" end="582000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=580175&end=582000" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+275+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	275-0		
 non	275-1		
 no	275-2		
@@ -2500,7 +2500,7 @@ ti	275-3
 magni	275-4		
 qua	275-5		
 </transcription_unit>
-<transcription_unit begin="582666" end="587546" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=582666&end=587546" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+276+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="582666" end="587546" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=582666&end=587546" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+276+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 questo	276-0		
 pomeriggio	276-1		
 a	276-2		
@@ -2519,21 +2519,21 @@ vengono	276-14
 loro	276-15		
 qua	276-16		
 </transcription_unit>
-<transcription_unit begin="584700" end="585600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=584700&end=585600" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+277+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="584700" end="585600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=584700&end=585600" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+277+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	277-0		
 va	277-1		
 ben	277-2		
 </transcription_unit>
-<transcription_unit begin="586970" end="588210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=586970&end=588210" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+278+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="586970" end="588210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=586970&end=588210" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+278+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 contenta	278-0		
 a	278-1		
 marina	278-2		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="590315" end="591575" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=590315&end=591575" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+280+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="590315" end="591575" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=590315&end=591575" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+280+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 giovanni	280-0		
 </transcription_unit>
-<transcription_unit begin="590610" end="592800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=590610&end=592800" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+281+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="590610" end="592800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=590610&end=592800" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+281+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	281-0		
 vai	281-1		
 a	281-2		
@@ -2547,10 +2547,10 @@ vai	281-9
 in	281-10		
 macchina	281-11		
 </transcription_unit>
-<transcription_unit begin="592990" end="593560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=592990&end=593560" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+282+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="592990" end="593560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=592990&end=593560" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+282+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vediamo	282-0		
 </transcription_unit>
-<transcription_unit begin="594600" end="598390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=594600&end=598390" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+283+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="594600" end="598390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=594600&end=598390" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+283+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ti	283-0		
 te	283-1		
 ra~	283-2		
@@ -2568,15 +2568,15 @@ e	283-13
 me	283-14		
 robe	283-15		
 </transcription_unit>
-<transcription_unit begin="594610" end="595650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=594610&end=595650" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+284+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="594610" end="595650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=594610&end=595650" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+284+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 giovanni	284-0		
 come	284-1		
 va	284-2		
 </transcription_unit>
-<transcription_unit begin="596000" end="596420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=596000&end=596420" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+285+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="596000" end="596420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=596000&end=596420" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+285+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	285-0		
 </transcription_unit>
-<transcription_unit begin="598430" end="601180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=598430&end=601180" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+286+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="598430" end="601180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=598430&end=601180" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+286+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	286-0		
 sì	286-1		
 sì	286-2		
@@ -2586,19 +2586,19 @@ la	286-5
 macchina	286-6		
 xxx	286-7		
 </transcription_unit>
-<transcription_unit begin="599220" end="600930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=599220&end=600930" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+287+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="599220" end="600930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=599220&end=600930" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+287+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 te	287-0		
 sembra	287-1		
 te	287-2		
 se	287-3		
 </transcription_unit>
-<transcription_unit begin="601400" end="602550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=601400&end=602550" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+288+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="601400" end="602550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=601400&end=602550" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+288+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	288-0		
 ze	288-1		
 più	288-2		
 pecenìn	288-3		
 </transcription_unit>
-<transcription_unit begin="603435" end="609475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=603435&end=609475" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+289+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="603435" end="609475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=603435&end=609475" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+289+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ti	289-0		
 te	289-1		
 ricordi	289-2		
@@ -2614,13 +2614,13 @@ qua	289-11
 magna	289-12		
 ripo~	289-13		
 </transcription_unit>
-<transcription_unit begin="605210" end="605650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=605210&end=605650" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+290+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="605210" end="605650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=605210&end=605650" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+290+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	290-0		
 </transcription_unit>
-<transcription_unit begin="605380" end="605990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=605380&end=605990" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+291+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="605380" end="605990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=605380&end=605990" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+291+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 madona	291-0		
 </transcription_unit>
-<transcription_unit begin="606660" end="611680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=606660&end=611680" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+292+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="606660" end="611680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=606660&end=611680" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+292+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quando	292-0		
 che	292-1		
 te	292-2		
@@ -2641,7 +2641,7 @@ era	292-15
 schiena	292-16		
 sì	292-17		
 </transcription_unit>
-<transcription_unit begin="610640" end="613700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=610640&end=613700" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+293+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="610640" end="613700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=610640&end=613700" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+293+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 che	293-0		
 so	293-1		
 mama	293-2		
@@ -2657,7 +2657,7 @@ va	293-11
 ben	293-12		
 vanti	293-13		
 </transcription_unit>
-<transcription_unit begin="614550" end="619000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=614550&end=619000" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+294+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="614550" end="619000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=614550&end=619000" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+294+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 venivo	294-0		
 qua	294-1		
 coa	294-2		
@@ -2674,17 +2674,17 @@ venivamo	294-12
 eh	294-13		
 sì	294-14		
 </transcription_unit>
-<transcription_unit begin="615105" end="616165" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=615105&end=616165" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+295+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="615105" end="616165" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=615105&end=616165" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+295+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	295-0		
 adesso	295-1		
 è	295-2		
 </transcription_unit>
-<transcription_unit begin="619970" end="620940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=619970&end=620940" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+296+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="619970" end="620940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=619970&end=620940" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+296+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 con	296-0		
 la	296-1		
 clio	296-2		
 </transcription_unit>
-<transcription_unit begin="621270" end="622390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=621270&end=622390" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+297+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="621270" end="622390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=621270&end=622390" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+297+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	297-0		
 prenderte	297-1		
 e	297-2		
@@ -2692,14 +2692,14 @@ a	297-3
 portarte	297-4		
 casa	297-5		
 </transcription_unit>
-<transcription_unit begin="621575" end="622955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=621575&end=622955" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+298+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="621575" end="622955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=621575&end=622955" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+298+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	298-0		
 anca	298-1		
 col	298-2		
 golf	298-3		
 'ndavimo	298-4		
 </transcription_unit>
-<transcription_unit begin="622950" end="624440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=622950&end=624440" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+299+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="622950" end="624440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=622950&end=624440" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+299+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	299-0		
 andavamo	299-1		
 anche	299-2		
@@ -2707,7 +2707,7 @@ a	299-3
 portare	299-4		
 la	299-5		
 </transcription_unit>
-<transcription_unit begin="623460" end="630250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=623460&end=630250" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+300+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="623460" end="630250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=623460&end=630250" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+300+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	300-0		
 ma	300-1		
 quando	300-2		
@@ -2740,18 +2740,18 @@ casa	300-28
 da	300-29		
 mi	300-30		
 </transcription_unit>
-<transcription_unit begin="625130" end="625880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=625130&end=625880" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+301+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="625130" end="625880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=625130&end=625880" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+301+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	301-0		
 sì	301-1		
 </transcription_unit>
-<transcription_unit begin="625620" end="625880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=625620&end=625880" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+302+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="625620" end="625880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=625620&end=625880" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+302+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 se	302-0		
 </transcription_unit>
-<transcription_unit begin="629215" end="629895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=629215&end=629895" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+303+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="629215" end="629895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=629215&end=629895" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+303+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	303-0		
 prendermi	303-1		
 </transcription_unit>
-<transcription_unit begin="630270" end="636710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=630270&end=636710" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+304+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="630270" end="636710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=630270&end=636710" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+304+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	304-0		
 andavamo	304-1		
 a	304-2		
@@ -2773,13 +2773,13 @@ ai	304-16
 locali	304-17		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="632600" end="634620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=632600&end=634620" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+305+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="632600" end="634620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=632600&end=634620" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+305+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	305-0		
 sì	305-1		
 mamma	305-2		
 mia	305-3		
 </transcription_unit>
-<transcription_unit begin="636760" end="640090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=636760&end=640090" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+306+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="636760" end="640090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=636760&end=640090" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+306+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 alla	306-0		
 sera	306-1		
 il	306-2		
@@ -2793,16 +2793,16 @@ il	306-8
 sabato	306-9		
 sera	306-10		
 </transcription_unit>
-<transcription_unit begin="637565" end="638395" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=637565&end=638395" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+307+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="637565" end="638395" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=637565&end=638395" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+307+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 alla	307-0		
 sera	307-1		
 </transcription_unit>
-<transcription_unit begin="639330" end="640090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=639330&end=640090" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+308+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="639330" end="640090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=639330&end=640090" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+308+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sabato	308-0		
 sera	308-1		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="641770" end="643380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=641770&end=643380" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+310+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="641770" end="643380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=641770&end=643380" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+310+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 che	310-0		
 giri	310-1		
 che	310-2		
@@ -2811,7 +2811,7 @@ ga	310-4
 fatto	310-5		
 eh	310-6		
 </transcription_unit>
-<transcription_unit begin="643105" end="646695" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=643105&end=646695" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+311+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="643105" end="646695" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=643105&end=646695" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+311+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mi	311-0		
 sì	311-1		
 veramente	311-2		
@@ -2822,12 +2822,12 @@ go	311-6
 usada	311-7		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="646750" end="647990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=646750&end=647990" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+313+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="646750" end="647990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=646750&end=647990" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+313+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ea	313-0		
 panda	313-1		
 no	313-2		
 </transcription_unit>
-<transcription_unit begin="648090" end="652090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=648090&end=652090" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+314+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="648090" end="652090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=648090&end=652090" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+314+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ea	314-0		
 panda	314-1		
 anca	314-2		
@@ -2841,13 +2841,13 @@ fatto	314-9
 tanti	314-10		
 giri	314-11		
 </transcription_unit>
-<transcription_unit begin="652450" end="653860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=652450&end=653860" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+315+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="652450" end="653860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=652450&end=653860" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+315+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tu	315-0		
 avanti	315-1		
 e	315-2		
 indietro	315-3		
 </transcription_unit>
-<transcription_unit begin="653230" end="658510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=653230&end=658510" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+316+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="653230" end="658510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=653230&end=658510" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+316+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	316-0		
 quella	316-1		
 volta	316-2		
@@ -2868,7 +2868,7 @@ fatto	316-15
 tantissima	316-16		
 neve	316-17		
 </transcription_unit>
-<transcription_unit begin="658905" end="660235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=658905&end=660235" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+317+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="658905" end="660235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=658905&end=660235" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+317+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tipo	317-0		
 cos'	317-1		
 <g/>
@@ -2876,20 +2876,20 @@ era	317-2
 a	317-3		
 capodanno	317-4		
 </transcription_unit>
-<transcription_unit begin="660800" end="662290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=660800&end=662290" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+318+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="660800" end="662290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=660800&end=662290" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+318+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	318-0		
 era	318-1		
 in	318-2		
 mezzo	318-3		
 </transcription_unit>
-<transcription_unit begin="660885" end="661935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=660885&end=661935" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+319+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="660885" end="661935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=660885&end=661935" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+319+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	319-0		
 no	319-1		
 no	319-2		
 no	319-3		
 no	319-4		
 </transcription_unit>
-<transcription_unit begin="662740" end="664930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=662740&end=664930" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+320+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="662740" end="664930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=662740&end=664930" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+320+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 un	320-0		
 di~	320-1		
 un	320-2		
@@ -2897,7 +2897,7 @@ dicembre	320-3
 sì	320-4		
 sì	320-5		
 </transcription_unit>
-<transcription_unit begin="662810" end="668680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=662810&end=668680" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+321+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="662810" end="668680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=662810&end=668680" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+321+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 il	321-0		
 giorno	321-1		
 <pause/>
@@ -2918,11 +2918,11 @@ e	321-15
 barcelona	321-16		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="668120" end="669950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=668120&end=669950" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+322+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="668120" end="669950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=668120&end=669950" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+322+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 che	322-1		
 riferimento	322-2		
 </transcription_unit>
-<transcription_unit begin="669540" end="673820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=669540&end=673820" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+323+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="669540" end="673820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=669540&end=673820" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+323+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	323-0		
 <pause/>
 eh	323-2		
@@ -2937,7 +2937,7 @@ una	323-10
 roba	323-11		
 storica	323-12		
 </transcription_unit>
-<transcription_unit begin="672000" end="680133" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=672000&end=680133" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+324+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="672000" end="680133" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=672000&end=680133" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+324+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 c'	324-0		
 <g/>
 erano	324-1		
@@ -2973,12 +2973,12 @@ po'	324-28
 alla	324-29		
 leggera	324-30		
 </transcription_unit>
-<transcription_unit begin="679550" end="680510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=679550&end=680510" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+325+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="679550" end="680510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=679550&end=680510" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+325+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	325-0		
 sì	325-1		
 sì	325-2		
 </transcription_unit>
-<transcription_unit begin="680133" end="684887" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=680133&end=684887" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+326+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="680133" end="684887" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=680133&end=684887" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+326+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	326-0		
 ha	326-1		
 nevicato	326-2		
@@ -2995,7 +2995,7 @@ strato	326-12
 di	326-13		
 ghiaccio	326-14		
 </transcription_unit>
-<transcription_unit begin="681900" end="684440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=681900&end=684440" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+327+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="681900" end="684440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=681900&end=684440" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+327+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	327-0		
 sì	327-1		
 sì	327-2		
@@ -3004,7 +3004,7 @@ sì	327-4
 mi	327-5		
 ricordo	327-6		
 </transcription_unit>
-<transcription_unit begin="684920" end="688040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=684920&end=688040" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+328+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="684920" end="688040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=684920&end=688040" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+328+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mi	328-0		
 ricordo	328-1		
 che	328-2		
@@ -3017,7 +3017,7 @@ dieci	328-8
 quella	328-9		
 vol~	328-10		
 </transcription_unit>
-<transcription_unit begin="685420" end="691547" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=685420&end=691547" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+329+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="685420" end="691547" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=685420&end=691547" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+329+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	329-0		
 io	329-1		
 <pause/>
@@ -3038,17 +3038,17 @@ ma	329-16
 come	329-17		
 mai	329-18		
 </transcription_unit>
-<transcription_unit begin="686590" end="687100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=686590&end=687100" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+330+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="686590" end="687100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=686590&end=687100" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+330+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	330-0		
 io	330-1		
 </transcription_unit>
-<transcription_unit begin="690030" end="691400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=690030&end=691400" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+331+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="690030" end="691400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=690030&end=691400" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+331+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 che	331-0		
 i	331-1		
 se	331-2		
 vergogna	331-3		
 </transcription_unit>
-<transcription_unit begin="692033" end="696659" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=692033&end=696659" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+332+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="692033" end="696659" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=692033&end=696659" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+332+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ghe	332-0		
 ze	332-1		
 i	332-2		
@@ -3071,7 +3071,7 @@ a	332-18
 neve	332-19		
 ancora	332-20		
 </transcription_unit>
-<transcription_unit begin="692560" end="693970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=692560&end=693970" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+333+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="692560" end="693970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=692560&end=693970" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+333+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ea	333-0		
 laura	333-1		
 a	333-2		
@@ -3080,7 +3080,7 @@ ea	333-4
 go	333-5		
 x	333-6		
 </transcription_unit>
-<transcription_unit begin="696840" end="699350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=696840&end=699350" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+334+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="696840" end="699350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=696840&end=699350" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+334+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	334-0		
 ma	334-1		
 inizialmente	334-2		
@@ -3089,7 +3089,7 @@ hanno	334-4
 sbagliato	334-5		
 tutto	334-6		
 </transcription_unit>
-<transcription_unit begin="698900" end="700752" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=698900&end=700752" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+335+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="698900" end="700752" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=698900&end=700752" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+335+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 si	335-0		
 deve	335-1		
 identificare	335-2		
@@ -3098,18 +3098,18 @@ me	335-4
 ga	335-5		
 scritto	335-6		
 </transcription_unit>
-<transcription_unit begin="700752" end="703442" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=700752&end=703442" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+336+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="700752" end="703442" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=700752&end=703442" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+336+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 giusto	336-0		
 chi~	336-1		
 chiunque	336-2		
 si	336-3		
 lamenti	336-4		
 </transcription_unit>
-<transcription_unit begin="701842" end="702502" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=701842&end=702502" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+337+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="701842" end="702502" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=701842&end=702502" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+337+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	337-0		
 vabbè	337-1		
 </transcription_unit>
-<transcription_unit begin="703997" end="709087" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=703997&end=709087" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+338+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="703997" end="709087" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=703997&end=709087" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+338+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quella	338-0		
 volta	338-1		
 la	338-2		
@@ -3127,7 +3127,7 @@ fino	338-12
 a	338-13		
 là	338-14		
 </transcription_unit>
-<transcription_unit begin="709627" end="713527" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=709627&end=713527" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+339+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="709627" end="713527" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=709627&end=713527" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+339+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	339-0		
 non	339-1		
 si	339-2		
@@ -3139,10 +3139,10 @@ casa	339-6
 sti	339-8		
 ragazzi	339-9		
 </transcription_unit>
-<transcription_unit begin="710262" end="710982" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=710262&end=710982" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+340+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="710262" end="710982" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=710262&end=710982" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+340+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	340-0		
 </transcription_unit>
-<transcription_unit begin="711005" end="713315" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=711005&end=713315" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+341+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="711005" end="713315" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=711005&end=713315" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+341+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 oh	341-0		
 tocca	341-1		
 a	341-2		
@@ -3153,13 +3153,13 @@ far	341-6
 da	341-7		
 mangiare	341-8		
 </transcription_unit>
-<transcription_unit begin="713950" end="715600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=713950&end=715600" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+342+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="713950" end="715600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=713950&end=715600" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+342+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	342-0		
 m~	342-1		
 ea	342-2		
 paola	342-3		
 </transcription_unit>
-<transcription_unit begin="714442" end="716892" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=714442&end=716892" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+343+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="714442" end="716892" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=714442&end=716892" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+343+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	343-0		
 era	343-1		
 un	343-2		
@@ -3168,7 +3168,7 @@ cos'	343-4
 <g/>
 era	343-5		
 </transcription_unit>
-<transcription_unit begin="716200" end="719520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=716200&end=719520" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+344+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="716200" end="719520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=716200&end=719520" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+344+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	344-0		
 no	344-1		
 era	344-2		
@@ -3179,13 +3179,13 @@ un	344-6
 rientro	344-7		
 era	344-8		
 </transcription_unit>
-<transcription_unit begin="717410" end="719580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=717410&end=719580" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+345+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="717410" end="719580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=717410&end=719580" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+345+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 un	345-0		
 pomeriggio	345-1		
 <pause/>
 mhmh	345-3		
 </transcription_unit>
-<transcription_unit begin="719520" end="724727" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=719520&end=724727" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+346+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="719520" end="724727" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=719520&end=724727" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+346+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 io	346-0		
 ho	346-1		
 dovuto	346-2		
@@ -3212,11 +3212,11 @@ ricordo	346-21
 perché	346-23		
 non	346-24		
 </transcription_unit>
-<transcription_unit begin="724230" end="724830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=724230&end=724830" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+347+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="724230" end="724830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=724230&end=724830" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+347+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	347-0		
 sì	347-1		
 </transcription_unit>
-<transcription_unit begin="726466" end="731779" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=726466&end=731779" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+348+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="726466" end="731779" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=726466&end=731779" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+348+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ancora	348-0		
 me	348-1		
 vien	348-2		
@@ -3232,11 +3232,11 @@ cavalcavia	348-11
 col	348-12		
 giasso	348-13		
 </transcription_unit>
-<transcription_unit begin="731825" end="732845" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=731825&end=732845" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+349+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="731825" end="732845" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=731825&end=732845" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+349+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	349-0		
 ragazzi	349-1		
 </transcription_unit>
-<transcription_unit begin="732130" end="735030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=732130&end=735030" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+350+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="732130" end="735030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=732130&end=735030" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+350+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 che	350-0		
 poi	350-1		
 tutti	350-2		
@@ -3249,20 +3249,20 @@ no	350-8
 no	350-9		
 ragazzi	350-10		
 </transcription_unit>
-<transcription_unit begin="734000" end="735350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=734000&end=735350" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+351+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="734000" end="735350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=734000&end=735350" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+351+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	351-0		
 <pause/>
 bruttissimo	351-2		
 </transcription_unit>
-<transcription_unit begin="735070" end="736100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=735070&end=736100" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+352+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="735070" end="736100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=735070&end=736100" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+352+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sono	352-0		
 tre	352-1		
 bistecche	352-2		
 </transcription_unit>
-<transcription_unit begin="736870" end="737320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=736870&end=737320" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+353+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="736870" end="737320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=736870&end=737320" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+353+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	353-0		
 </transcription_unit>
-<transcription_unit begin="740830" end="744650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=740830&end=744650" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+354+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="740830" end="744650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=740830&end=744650" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+354+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 bon	354-0		
 sto	354-1		
 vin	354-2		
@@ -3275,27 +3275,27 @@ eh	354-8
 gesbocio	354-9		
 mi	354-10		
 </transcription_unit>
-<transcription_unit begin="741670" end="742490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=741670&end=742490" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+355+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="741670" end="742490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=741670&end=742490" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+355+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vai	355-0		
 vai	355-1		
 vai	355-2		
 </transcription_unit>
-<transcription_unit begin="743625" end="744635" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=743625&end=744635" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+356+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="743625" end="744635" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=743625&end=744635" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+356+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vai	356-0		
 cocinero	356-1		
 </transcription_unit>
-<transcription_unit begin="745475" end="746365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=745475&end=746365" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+357+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="745475" end="746365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=745475&end=746365" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+357+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quince	357-0		
 minuto	357-1		
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="750105" end="751885" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=750105&end=751885" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+360+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="750105" end="751885" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=750105&end=751885" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+360+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quanto	360-0		
 manca	360-1		
 <nvb descr="ride"/>
 piccenìn	360-3		
 </transcription_unit>
-<transcription_unit begin="752510" end="754280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=752510&end=754280" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+361+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="752510" end="754280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=752510&end=754280" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+361+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	361-0		
 no	361-1		
 dev'	361-2		
@@ -3304,7 +3304,7 @@ essere	361-3
 una	361-4		
 roba	361-5		
 </transcription_unit>
-<transcription_unit begin="754320" end="757800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=754320&end=757800" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+362+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="754320" end="757800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=754320&end=757800" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+362+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 comunque	362-0		
 siamo	362-1		
 ancora	362-2		
@@ -3316,16 +3316,16 @@ fare	362-7
 questo	362-8		
 pranzo	362-9		
 </transcription_unit>
-<transcription_unit begin="755150" end="755760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=755150&end=755760" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+363+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="755150" end="755760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=755150&end=755760" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+363+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 allor~	363-0		
 </transcription_unit>
-<transcription_unit begin="757975" end="758235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=757975&end=758235" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+364+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="757975" end="758235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=757975&end=758235" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+364+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	364-0		
 </transcription_unit>
-<transcription_unit begin="760190" end="760640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=760190&end=760640" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+365+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="760190" end="760640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=760190&end=760640" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+365+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	365-0		
 </transcription_unit>
-<transcription_unit begin="760200" end="765130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=760200&end=765130" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+366+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="760200" end="765130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=760200&end=765130" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+366+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	366-0		
 ea	366-1		
 ze	366-2		
@@ -3338,7 +3338,7 @@ eora	366-8
 ea	366-9		
 serca	366-10		
 </transcription_unit>
-<transcription_unit begin="765650" end="768440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=765650&end=768440" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+367+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="765650" end="768440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=765650&end=768440" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+367+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 meh	367-0		
 beh	367-1		
 allora	367-2		
@@ -3349,10 +3349,10 @@ sono	367-6
 agriturismi	367-7		
 tranquilli	367-8		
 </transcription_unit>
-<transcription_unit begin="766420" end="767150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=766420&end=767150" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+368+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="766420" end="767150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=766420&end=767150" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+368+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 posti	368-0		
 </transcription_unit>
-<transcription_unit begin="769040" end="772910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=769040&end=772910" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+369+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="769040" end="772910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=769040&end=772910" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+369+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 posti	369-0		
 che	369-1		
 costa	369-2		
@@ -3366,7 +3366,7 @@ andiamo	369-9
 da	369-10		
 xxx	369-11		
 </transcription_unit>
-<transcription_unit begin="769080" end="778807" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=769080&end=778807" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+370+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="769080" end="778807" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=769080&end=778807" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+370+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	370-0		
 insomma	370-1		
 non	370-2		
@@ -3395,7 +3395,7 @@ ci	370-24
 son	370-25		
 quelli	370-26		
 </transcription_unit>
-<transcription_unit begin="778807" end="782600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=778807&end=782600" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+371+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="778807" end="782600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=778807&end=782600" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+371+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 beh	371-0		
 chiedo	371-1		
 al	371-2		
@@ -3413,17 +3413,17 @@ volete	371-13
 mangiare	371-14		
 carne	371-15		
 </transcription_unit>
-<transcription_unit begin="783350" end="784140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=783350&end=784140" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+372+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="783350" end="784140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=783350&end=784140" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+372+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	372-0		
 </transcription_unit>
-<transcription_unit begin="783760" end="785690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=783760&end=785690" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+373+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="783760" end="785690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=783760&end=785690" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+373+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 qualsiasi	373-0		
 roba	373-1		
 stiamo	373-2		
 in	373-3		
 compagnia	373-4		
 </transcription_unit>
-<transcription_unit begin="785710" end="788120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=785710&end=788120" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+374+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="785710" end="788120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=785710&end=788120" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+374+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	374-0		
 bisogna	374-1		
 trovarlo	374-2		
@@ -3431,25 +3431,25 @@ a	374-3
 metà	374-4		
 strada	374-5		
 </transcription_unit>
-<transcription_unit begin="786160" end="787100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=786160&end=787100" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+375+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="786160" end="787100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=786160&end=787100" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+375+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	375-0		
 la	375-1		
 carne	375-2		
 è	375-3		
 me~	375-4		
 </transcription_unit>
-<transcription_unit begin="787830" end="788080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=787830&end=788080" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+376+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="787830" end="788080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=787830&end=788080" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+376+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	376-0		
 </transcription_unit>
-<transcription_unit begin="788300" end="788780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=788300&end=788780" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+377+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="788300" end="788780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=788300&end=788780" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+377+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 hai	377-0		
 capito	377-1		
 </transcription_unit>
-<transcription_unit begin="789125" end="789425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=789125&end=789425" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+378+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="789125" end="789425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=789125&end=789425" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+378+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	378-0		
 sì	378-1		
 </transcription_unit>
-<transcription_unit begin="789435" end="795965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=789435&end=795965" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+379+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="789435" end="795965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=789435&end=795965" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+379+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	379-0		
 sul	379-1		
 montello	379-2		
@@ -3475,7 +3475,7 @@ ora	379-21
 de	379-22		
 strada	379-23		
 </transcription_unit>
-<transcription_unit begin="793970" end="800140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=793970&end=800140" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+380+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="793970" end="800140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=793970&end=800140" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+380+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 guarda	380-0		
 abbiamo	380-1		
 <pause/>
@@ -3488,7 +3488,7 @@ fatto	380-8
 gli	380-9		
 esami	380-10		
 </transcription_unit>
-<transcription_unit begin="801340" end="805820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=801340&end=805820" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+381+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="801340" end="805820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=801340&end=805820" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+381+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 anche	381-0		
 se	381-1		
 insomma	381-2		
@@ -3509,15 +3509,15 @@ grosso	381-16
 problema	381-17		
 no	381-18		
 </transcription_unit>
-<transcription_unit begin="801875" end="802185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=801875&end=802185" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+382+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="801875" end="802185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=801875&end=802185" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+382+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	382-0		
 </transcription_unit>
-<transcription_unit begin="803935" end="805075" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=803935&end=805075" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+383+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="803935" end="805075" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=803935&end=805075" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+383+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	383-0		
 avresti	383-1		
 problemi	383-2		
 </transcription_unit>
-<transcription_unit begin="807080" end="815670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=807080&end=815670" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+384+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="807080" end="815670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=807080&end=815670" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+384+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 okay	384-0		
 allora	384-1		
 quindi	384-2		
@@ -3541,7 +3541,7 @@ non	384-18
 un	384-20		
 problema	384-21		
 </transcription_unit>
-<transcription_unit begin="807410" end="809510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=807410&end=809510" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+385+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="807410" end="809510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=807410&end=809510" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+385+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 anche	385-0		
 perché	385-1		
 comunque	385-2		
@@ -3551,7 +3551,7 @@ non	385-5
 è	385-6		
 x	385-7		
 </transcription_unit>
-<transcription_unit begin="814920" end="816847" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=814920&end=816847" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+386+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="814920" end="816847" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=814920&end=816847" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+386+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ascolta	386-0		
 ma	386-1		
 se	386-2		
@@ -3560,7 +3560,7 @@ da	386-4
 xxx	386-5		
 qua	386-6		
 </transcription_unit>
-<transcription_unit begin="817387" end="825053" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=817387&end=825053" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+387+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="817387" end="825053" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=817387&end=825053" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+387+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	387-0		
 vien	387-1		
 i	387-2		
@@ -3579,12 +3579,12 @@ pago	387-14
 basta	387-15		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="819630" end="820450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=819630&end=820450" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+388+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="819630" end="820450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=819630&end=820450" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+388+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	388-0		
 va	388-1		
 bene	388-2		
 </transcription_unit>
-<transcription_unit begin="820030" end="823090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=820030&end=823090" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+389+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="820030" end="823090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=820030&end=823090" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+389+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mangiano	389-0		
 quello	389-1		
 che	389-2		
@@ -3597,16 +3597,16 @@ stato	389-8
 da	389-9		
 xxx	389-10		
 </transcription_unit>
-<transcription_unit begin="823795" end="825065" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=823795&end=825065" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+390+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="823795" end="825065" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=823795&end=825065" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+390+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	390-0		
 ta	390-1		
 portà	390-2		
 </transcription_unit>
-<transcription_unit begin="825100" end="825680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=825100&end=825680" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+391+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="825100" end="825680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=825100&end=825680" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+391+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 una	391-0		
 volta	391-1		
 </transcription_unit>
-<transcription_unit begin="825995" end="827365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=825995&end=827365" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+392+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="825995" end="827365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=825995&end=827365" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+392+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vabbé	392-0		
 il	392-1		
 mangiare	392-2		
@@ -3615,10 +3615,10 @@ mangia	392-4
 bene	392-5		
 dai	392-6		
 </transcription_unit>
-<transcription_unit begin="827385" end="827705" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=827385&end=827705" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+393+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="827385" end="827705" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=827385&end=827705" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+393+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	393-0		
 </transcription_unit>
-<transcription_unit begin="829620" end="831980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=829620&end=831980" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+394+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="829620" end="831980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=829620&end=831980" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+394+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	394-0		
 se	394-1		
 no	394-2		
@@ -3626,7 +3626,7 @@ no	394-2
 al	394-4		
 xxxx	394-5		
 </transcription_unit>
-<transcription_unit begin="832020" end="833890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=832020&end=833890" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+395+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="832020" end="833890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=832020&end=833890" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+395+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 al	395-0		
 xxxx	395-1		
 sul	395-2		
@@ -3635,14 +3635,14 @@ sì	395-4
 mi	395-5		
 ricor~	395-6		
 </transcription_unit>
-<transcription_unit begin="833965" end="835145" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=833965&end=835145" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+396+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="833965" end="835145" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=833965&end=835145" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+396+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quella	396-0		
 volta	396-1		
 te	396-2		
 lo	396-3		
 ricordi	396-4		
 </transcription_unit>
-<transcription_unit begin="835150" end="839240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=835150&end=839240" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+397+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="835150" end="839240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=835150&end=839240" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+397+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	397-0		
 sarebbe	397-1		
 bello	397-2		
@@ -3656,12 +3656,12 @@ più	397-9
 di	397-10		
 diverso	397-11		
 </transcription_unit>
-<transcription_unit begin="836730" end="837630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=836730&end=837630" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+398+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="836730" end="837630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=836730&end=837630" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+398+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	398-0		
 perché	398-1		
 se	398-2		
 </transcription_unit>
-<transcription_unit begin="837655" end="842045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=837655&end=842045" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+399+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="837655" end="842045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=837655&end=842045" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+399+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 allora	399-0		
 bisogna	399-1		
 farlo	399-2		
@@ -3675,10 +3675,10 @@ ma	399-9
 devi	399-10		
 prenotare	399-11		
 </transcription_unit>
-<transcription_unit begin="840630" end="841440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=840630&end=841440" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+400+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="840630" end="841440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=840630&end=841440" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+400+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mezzogiorno	400-0		
 </transcription_unit>
-<transcription_unit begin="841470" end="845300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=841470&end=845300" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+401+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="841470" end="845300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=841470&end=845300" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+401+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 in	401-0		
 ogni	401-1		
 caso	401-2		
@@ -3692,21 +3692,21 @@ mezzogiorno	401-9
 <pause/>
 domenica	401-11		
 </transcription_unit>
-<transcription_unit begin="843830" end="845300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=843830&end=845300" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+402+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="843830" end="845300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=843830&end=845300" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+402+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	402-0		
 okay	402-1		
 ma	402-2		
 devi	402-3		
 prenotare	402-4		
 </transcription_unit>
-<transcription_unit begin="845600" end="847830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=845600&end=847830" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+403+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="845600" end="847830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=845600&end=847830" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+403+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 qua	403-0		
 quanti	403-1		
 sono	403-2		
 terapie	403-3		
 intensive	403-4		
 </transcription_unit>
-<transcription_unit begin="846360" end="849350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=846360&end=849350" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+404+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="846360" end="849350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=846360&end=849350" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+404+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 là	404-0		
 devi	404-1		
 prenotare	404-2		
@@ -3717,7 +3717,7 @@ el	404-6
 veneto	404-7		
 oggi	404-8		
 </transcription_unit>
-<transcription_unit begin="849380" end="851280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=849380&end=851280" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+405+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="849380" end="851280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=849380&end=851280" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+405+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uno	405-0		
 in	405-1		
 più	405-2		
@@ -3725,26 +3725,26 @@ in	405-3
 terapia	405-4		
 intensiva	405-5		
 </transcription_unit>
-<transcription_unit begin="851750" end="854530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=851750&end=854530" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+406+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="851750" end="854530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=851750&end=854530" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+406+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quattrocento	406-0		
 e	406-1		
 <pause/>
 e	406-3		
 rotti	406-4		
 </transcription_unit>
-<transcription_unit begin="852419" end="853793" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=852419&end=853793" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+407+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="852419" end="853793" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=852419&end=853793" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+407+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	407-0		
 cinquanta	407-1		
 in	407-2		
 </transcription_unit>
-<transcription_unit begin="856455" end="858335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=856455&end=858335" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+408+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="856455" end="858335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=856455&end=858335" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+408+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 siamo	408-0		
 arrivati	408-1		
 a	408-2		
 trentaseimila	408-3		
 quasi	408-4		
 </transcription_unit>
-<transcription_unit begin="857920" end="862530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=857920&end=862530" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+409+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="857920" end="862530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=857920&end=862530" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+409+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	409-0		
 ce	409-1		
 ne	409-2		
@@ -3764,10 +3764,10 @@ tuo	409-15
 papà	409-16		
 prima	409-17		
 </transcription_unit>
-<transcription_unit begin="862680" end="863160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=862680&end=863160" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+410+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="862680" end="863160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=862680&end=863160" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+410+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	410-0		
 </transcription_unit>
-<transcription_unit begin="863680" end="866570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=863680&end=866570" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+411+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="863680" end="866570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=863680&end=866570" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+411+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	411-0		
 io	411-1		
 lo	411-2		
@@ -3777,17 +3777,17 @@ stata	411-4
 secoli	411-6		
 fa	411-7		
 </transcription_unit>
-<transcription_unit begin="866635" end="867095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=866635&end=867095" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+412+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="866635" end="867095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=866635&end=867095" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+412+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 certo	412-0		
 </transcription_unit>
-<transcription_unit begin="869850" end="872170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=869850&end=872170" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+413+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="869850" end="872170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=869850&end=872170" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+413+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	413-0		
 peccano	413-1		
 un	413-2		
 po'	413-3		
 sul	413-4		
 </transcription_unit>
-<transcription_unit begin="875210" end="877600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=875210&end=877600" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+414+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="875210" end="877600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=875210&end=877600" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+414+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sull'	414-0		
 <g/>
 estetica	414-1		
@@ -3795,7 +3795,7 @@ del	414-2
 tavolo	414-3		
 insomma	414-4		
 </transcription_unit>
-<transcription_unit begin="877120" end="880300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=877120&end=880300" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+415+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="877120" end="880300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=877120&end=880300" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+415+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	415-0		
 <pause/>
 vabbé	415-2		
@@ -3806,7 +3806,7 @@ le	415-6
 xx	415-7		
 niente	415-8		
 </transcription_unit>
-<transcription_unit begin="878280" end="881320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=878280&end=881320" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+416+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="878280" end="881320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=878280&end=881320" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+416+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	416-0		
 a	416-1		
 to	416-2		
@@ -3820,13 +3820,13 @@ a	416-9
 toa	416-10		
 cerata	416-11		
 </transcription_unit>
-<transcription_unit begin="878830" end="879540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=878830&end=879540" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+417+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="878830" end="879540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=878830&end=879540" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+417+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quanti	417-0		
 sono	417-1		
 gli	417-2		
 aumenti	417-3		
 </transcription_unit>
-<transcription_unit begin="881160" end="886690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=881160&end=886690" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+418+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="881160" end="886690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=881160&end=886690" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+418+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 aeora	418-0		
 <pause/>
 xxx	418-2		
@@ -3839,13 +3839,13 @@ serio	418-8
 da	418-9		
 fighetti	418-10		
 </transcription_unit>
-<transcription_unit begin="882320" end="883410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=882320&end=883410" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+419+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="882320" end="883410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=882320&end=883410" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+419+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	419-0		
 a	419-1		
 to	419-2		
 papà	419-3		
 </transcription_unit>
-<transcription_unit begin="883560" end="885820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=883560&end=885820" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+420+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="883560" end="885820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=883560&end=885820" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+420+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xxx	420-0		
 è	420-1		
 un	420-2		
@@ -3853,7 +3853,7 @@ posto	420-3
 <pause/>
 serio	420-5		
 </transcription_unit>
-<transcription_unit begin="885440" end="888730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=885440&end=888730" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+421+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="885440" end="888730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=885440&end=888730" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+421+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	421-0		
 te	421-1		
 non	421-2		
@@ -3867,7 +3867,7 @@ la	421-9
 carta	421-10		
 sopra	421-11		
 </transcription_unit>
-<transcription_unit begin="888400" end="893710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=888400&end=893710" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+422+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="888400" end="893710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=888400&end=893710" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+422+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 miseria	422-0		
 nera	422-1		
 almanco	422-2		
@@ -3889,7 +3889,7 @@ magno	422-15
 cioè	422-17		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="892040" end="899860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=892040&end=899860" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+424+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="892040" end="899860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=892040&end=899860" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+424+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	424-0		
 quella	424-1		
 e	424-2		
@@ -3911,13 +3911,13 @@ andati	424-17
 una	424-18		
 volta	424-19		
 </transcription_unit>
-<transcription_unit begin="900015" end="901805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=900015&end=901805" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+425+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="900015" end="901805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=900015&end=901805" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+425+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dove	425-0		
 parli	425-1		
 di	425-2		
 cosa	425-3		
 </transcription_unit>
-<transcription_unit begin="901875" end="908285" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=901875&end=908285" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+426+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="901875" end="908285" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=901875&end=908285" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+426+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quando	426-0		
 che	426-1		
 festeggiava	426-2		
@@ -3933,7 +3933,7 @@ andati	426-10
 eh	426-12		
 aiuto	426-13		
 </transcription_unit>
-<transcription_unit begin="903865" end="905535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=903865&end=905535" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+427+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="903865" end="905535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=903865&end=905535" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+427+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	427-0		
 nonna	427-1		
 a	427-2		
@@ -3941,28 +3941,28 @@ nonna	427-3
 mia	427-4		
 xx	427-5		
 </transcription_unit>
-<transcription_unit begin="907130" end="908340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=907130&end=908340" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+428+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="907130" end="908340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=907130&end=908340" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+428+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 con	428-0		
 la	428-1		
 nonna	428-2		
 in	428-3		
 cariola	428-4		
 </transcription_unit>
-<transcription_unit begin="908815" end="909215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=908815&end=909215" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+429+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="908815" end="909215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=908815&end=909215" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+429+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 se	429-0		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="910290" end="911990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=910290&end=911990" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+431+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="910290" end="911990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=910290&end=911990" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+431+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 una	431-0		
 volta	431-1		
 verso	431-2		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="913485" end="914065" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=913485&end=914065" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+433+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="913485" end="914065" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=913485&end=914065" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+433+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ti	433-0		
 ricordi	433-1		
 </transcription_unit>
-<transcription_unit begin="913515" end="915705" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=913515&end=915705" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+434+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="913515" end="915705" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=913515&end=915705" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+434+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 un	434-0		
 agriturismo	434-1		
 che	434-2		
@@ -3973,7 +3973,7 @@ una	434-5
 donna	434-6		
 molto	434-7		
 </transcription_unit>
-<transcription_unit begin="916840" end="918900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=916840&end=918900" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+435+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="916840" end="918900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=916840&end=918900" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+435+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	435-0		
 so	435-1		
 se	435-2		
@@ -3984,11 +3984,11 @@ o	435-6
 un	435-7		
 agriturismo	435-8		
 </transcription_unit>
-<transcription_unit begin="916915" end="917875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=916915&end=917875" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+436+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="916915" end="917875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=916915&end=917875" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+436+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 in	436-0		
 carne	436-1		
 </transcription_unit>
-<transcription_unit begin="918000" end="921420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=918000&end=921420" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+437+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="918000" end="921420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=918000&end=921420" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+437+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	437-0		
 che	437-1		
 siamo	437-2		
@@ -4004,7 +4004,7 @@ vecchia	437-10
 di	437-11		
 matteo	437-12		
 </transcription_unit>
-<transcription_unit begin="921980" end="927510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=921980&end=927510" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+438+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="921980" end="927510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=921980&end=927510" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+438+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 che	438-0		
 c'	438-1		
 <g/>
@@ -4030,7 +4030,7 @@ era	438-18
 ancora	438-19		
 carlo	438-20		
 </transcription_unit>
-<transcription_unit begin="924880" end="927160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=924880&end=927160" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+439+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="924880" end="927160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=924880&end=927160" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+439+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ea	439-0		
 morosa	439-1		
 xxxx	439-2		
@@ -4041,7 +4041,7 @@ ha	439-5
 mai	439-6		
 vista	439-7		
 </transcription_unit>
-<transcription_unit begin="927510" end="929335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=927510&end=929335" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+440+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="927510" end="929335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=927510&end=929335" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+440+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 chi	440-0		
 <pause/>
 lu	440-2		
@@ -4052,7 +4052,7 @@ visto	440-6
 a	440-7		
 bar~	440-8		
 </transcription_unit>
-<transcription_unit begin="927975" end="929035" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=927975&end=929035" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+441+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="927975" end="929035" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=927975&end=929035" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+441+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	441-0		
 so	441-1		
 se	441-2		
@@ -4062,7 +4062,7 @@ hai	441-4
 mai	441-5		
 vista	441-6		
 </transcription_unit>
-<transcription_unit begin="928610" end="930940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=928610&end=930940" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+442+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="928610" end="930940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=928610&end=930940" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+442+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 la	442-0		
 morosa	442-1		
 vecchia	442-2		
@@ -4070,7 +4070,7 @@ di	442-3
 matteo	442-4		
 sì	442-5		
 </transcription_unit>
-<transcription_unit begin="929910" end="934360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=929910&end=934360" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+443+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="929910" end="934360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=929910&end=934360" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+443+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xxxxxx	443-0		
 <pause/>
 ma	443-2		
@@ -4082,7 +4082,7 @@ là	443-7
 sì	443-8		
 madonna	443-9		
 </transcription_unit>
-<transcription_unit begin="930160" end="932180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=930160&end=932180" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+444+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="930160" end="932180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=930160&end=932180" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+444+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	444-0		
 non	444-1		
 è	444-2		
@@ -4093,7 +4093,7 @@ pranzo	444-6
 con	444-7		
 noi	444-8		
 </transcription_unit>
-<transcription_unit begin="931810" end="934090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=931810&end=934090" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+445+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="931810" end="934090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=931810&end=934090" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+445+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	445-0		
 ma	445-1		
 anche	445-2		
@@ -4104,7 +4104,7 @@ c'	445-5
 era	445-6		
 la	445-7		
 </transcription_unit>
-<transcription_unit begin="934080" end="938000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=934080&end=938000" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+446+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="934080" end="938000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=934080&end=938000" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+446+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ascolta	446-0		
 ra~	446-1		
 ragazzi	446-2		
@@ -4118,7 +4118,7 @@ fumo	446-9
 e	446-10		
 rumore	446-11		
 </transcription_unit>
-<transcription_unit begin="934495" end="937160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=934495&end=937160" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+447+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="934495" end="937160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=934495&end=937160" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+447+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 c'	447-0		
 <g/>
 era	447-1		
@@ -4132,7 +4132,7 @@ fosse	447-8
 ancora	447-9		
 carlo	447-10		
 </transcription_unit>
-<transcription_unit begin="937346" end="942566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=937346&end=942566" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+448+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="937346" end="942566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=937346&end=942566" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+448+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	448-0		
 non	448-1		
 mi	448-2		
@@ -4148,7 +4148,7 @@ di	448-11
 agriturismo	448-12		
 però	448-13		
 </transcription_unit>
-<transcription_unit begin="938160" end="945140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=938160&end=945140" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+449+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="938160" end="945140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=938160&end=945140" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+449+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	449-0		
 allora	449-1		
 sì	449-2		
@@ -4172,26 +4172,26 @@ capito	449-19
 qual	449-20		
 è	449-21		
 </transcription_unit>
-<transcription_unit begin="943100" end="944490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=943100&end=944490" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+450+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="943100" end="944490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=943100&end=944490" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+450+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	450-0		
 <pause/>
 è	450-2		
 quello	450-3		
 de	450-4		
 </transcription_unit>
-<transcription_unit begin="945930" end="948080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=945930&end=948080" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+451+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="945930" end="948080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=945930&end=948080" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+451+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xxxx	451-0		
 <pause/>
 xxx	451-2		
 </transcription_unit>
-<transcription_unit begin="945945" end="946825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=945945&end=946825" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+452+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="945945" end="946825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=945945&end=946825" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+452+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	452-0		
 quello	452-1		
 </transcription_unit>
-<transcription_unit begin="949270" end="949810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=949270&end=949810" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+453+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="949270" end="949810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=949270&end=949810" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+453+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	453-0		
 </transcription_unit>
-<transcription_unit begin="951570" end="953310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=951570&end=953310" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+454+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="951570" end="953310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=951570&end=953310" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+454+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	454-0		
 so	454-1		
 perché	454-2		
@@ -4203,14 +4203,14 @@ po'	454-7
 vago	454-8		
 direi	454-9		
 </transcription_unit>
-<transcription_unit begin="953335" end="954485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=953335&end=954485" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+455+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="953335" end="954485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=953335&end=954485" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+455+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	455-0		
 mi	455-1		
 ricordo	455-2		
 il	455-3		
 nome	455-4		
 </transcription_unit>
-<transcription_unit begin="954960" end="960427" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=954960&end=960427" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+456+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="954960" end="960427" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=954960&end=960427" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+456+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 si	456-0		
 ma	456-1		
 mi	456-2		
@@ -4227,10 +4227,10 @@ erano	456-11
 aspetta	456-12		
 i	456-13		
 </transcription_unit>
-<transcription_unit begin="959660" end="960030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=959660&end=960030" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+457+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="959660" end="960030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=959660&end=960030" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+457+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tutti	457-0		
 </transcription_unit>
-<transcription_unit begin="960427" end="964367" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=960427&end=964367" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+458+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="960427" end="964367" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=960427&end=964367" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+458+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tutti	458-0		
 di	458-1		
 tuo	458-2		
@@ -4242,15 +4242,15 @@ gli	458-7
 italiani	458-8		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="965310" end="965880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=965310&end=965880" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+460+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="965310" end="965880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=965310&end=965880" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+460+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tutti	460-0		
 </transcription_unit>
-<transcription_unit begin="966085" end="967165" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=966085&end=967165" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+461+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="966085" end="967165" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=966085&end=967165" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+461+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tutta	461-0		
 la	461-1		
 banda	461-2		
 </transcription_unit>
-<transcription_unit begin="967800" end="970160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=967800&end=970160" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+462+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="967800" end="970160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=967800&end=970160" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+462+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tutti	462-0		
 tutti	462-1		
 <pause/>
@@ -4263,7 +4263,7 @@ ancora	462-7
 quello	462-8		
 là	462-9		
 </transcription_unit>
-<transcription_unit begin="972430" end="979410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=972430&end=979410" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+463+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="972430" end="979410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=972430&end=979410" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+463+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 noi	463-0		
 avevamo	463-1		
 mangiato	463-2		
@@ -4288,16 +4288,16 @@ c'	463-19
 era	463-20		
 tanto	463-21		
 </transcription_unit>
-<transcription_unit begin="974675" end="975465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=974675&end=975465" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+464+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="974675" end="975465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=974675&end=975465" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+464+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	464-0		
 sì	464-1		
 </transcription_unit>
-<transcription_unit begin="977320" end="978120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=977320&end=978120" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+465+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="977320" end="978120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=977320&end=978120" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+465+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vabbé	465-0		
 ma	465-1		
 anche	465-2		
 </transcription_unit>
-<transcription_unit begin="980140" end="983930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=980140&end=983930" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+466+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="980140" end="983930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=980140&end=983930" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+466+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	466-0		
 anche	466-1		
 quello	466-2		
@@ -4307,7 +4307,7 @@ a	466-5
 <pause/>
 oderzo	466-7		
 </transcription_unit>
-<transcription_unit begin="984045" end="987295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=984045&end=987295" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+467+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="984045" end="987295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=984045&end=987295" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+467+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quello	467-0		
 che	467-1		
 <pause/>
@@ -4323,12 +4323,12 @@ recente	467-11
 là	467-12		
 però	467-13		
 </transcription_unit>
-<transcription_unit begin="987485" end="988415" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=987485&end=988415" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+468+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="987485" end="988415" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=987485&end=988415" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+468+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	468-0		
 mi	468-1		
 ricordo	468-2		
 </transcription_unit>
-<transcription_unit begin="988500" end="989940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=988500&end=989940" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+469+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="988500" end="989940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=988500&end=989940" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+469+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 abbiamo	469-0		
 fatto	469-1		
 natale	469-2		
@@ -4336,7 +4336,7 @@ là	469-3
 due	469-4		
 volte	469-5		
 </transcription_unit>
-<transcription_unit begin="989965" end="994505" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=989965&end=994505" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+470+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="989965" end="994505" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=989965&end=994505" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+470+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 era	470-0		
 il	470-1		
 xxx	470-2		
@@ -4354,7 +4354,7 @@ te	470-13
 una	470-14		
 volta	470-15		
 </transcription_unit>
-<transcription_unit begin="994520" end="996850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=994520&end=996850" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+471+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="994520" end="996850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=994520&end=996850" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+471+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mi	471-0		
 e	471-1		
 ti	471-2		
@@ -4366,20 +4366,20 @@ morena	471-7
 fatalità	471-8		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1000070" end="1001310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1000070&end=1001310" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+473+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1000070" end="1001310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1000070&end=1001310" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+473+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	473-0		
 anche	473-1		
 quello	473-2		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1003855" end="1005155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1003855&end=1005155" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+475+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1003855" end="1005155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1003855&end=1005155" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+475+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	475-0		
 cossa	475-1		
 i	475-2		
 fassevi	475-3		
 eà	475-4		
 </transcription_unit>
-<transcription_unit begin="1004110" end="1009220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1004110&end=1009220" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+476+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1004110" end="1009220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1004110&end=1009220" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+476+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	476-0		
 siamo	476-1		
 andati	476-2		
@@ -4400,7 +4400,7 @@ cui	476-16
 stava	476-17		
 bene	476-18		
 </transcription_unit>
-<transcription_unit begin="1009220" end="1013550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1009220&end=1013550" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+477+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1009220" end="1013550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1009220&end=1013550" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+477+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	477-0		
 sì	477-1		
 sì	477-2		
@@ -4417,7 +4417,7 @@ anche	477-12
 no	477-13		
 è	477-14		
 </transcription_unit>
-<transcription_unit begin="1011040" end="1012580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1011040&end=1012580" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+478+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1011040" end="1012580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1011040&end=1012580" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+478+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 stava	478-0		
 ben	478-1		
 stava	478-2		
@@ -4425,7 +4425,7 @@ un	478-3
 po'	478-4		
 meglio	478-5		
 </transcription_unit>
-<transcription_unit begin="1014860" end="1016960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1014860&end=1016960" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+479+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1014860" end="1016960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1014860&end=1016960" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+479+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 giulia	479-0		
 è	479-1		
 andata	479-2		
@@ -4435,10 +4435,10 @@ posto	479-5
 sul	479-6		
 montello	479-7		
 </transcription_unit>
-<transcription_unit begin="1016970" end="1017250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1016970&end=1017250" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+480+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1016970" end="1017250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1016970&end=1017250" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+480+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	480-0		
 </transcription_unit>
-<transcription_unit begin="1017655" end="1019085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1017655&end=1019085" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+481+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1017655" end="1019085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1017655&end=1019085" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+481+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	481-0		
 ha	481-1		
 detto	481-2		
@@ -4449,7 +4449,7 @@ trovata	481-6
 molto	481-7		
 bene	481-8		
 </transcription_unit>
-<transcription_unit begin="1020305" end="1021785" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1020305&end=1021785" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+482+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1020305" end="1021785" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1020305&end=1021785" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+482+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 infatti	482-0		
 ce	482-1		
 l'	482-2		
@@ -4457,7 +4457,7 @@ l'	482-2
 aveva	482-3		
 consigliato	482-4		
 </transcription_unit>
-<transcription_unit begin="1022080" end="1024260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1022080&end=1024260" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+483+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1022080" end="1024260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1022080&end=1024260" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+483+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	483-0		
 ma	483-1		
 guarda	483-2		
@@ -4468,12 +4468,12 @@ tanto	483-6
 guido	483-7		
 io	483-8		
 </transcription_unit>
-<transcription_unit begin="1023530" end="1024270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1023530&end=1024270" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+484+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1023530" end="1024270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1023530&end=1024270" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+484+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 io	484-0		
 ho	484-1		
 detto	484-2		
 </transcription_unit>
-<transcription_unit begin="1023990" end="1028848" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1023990&end=1028848" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+485+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1023990" end="1028848" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1023990&end=1028848" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+485+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sentite	485-0		
 fate	485-1		
 come	485-2		
@@ -4488,7 +4488,7 @@ sono	485-10
 in	485-11		
 ferie	485-12		
 </transcription_unit>
-<transcription_unit begin="1025055" end="1029935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1025055&end=1029935" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+486+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1025055" end="1029935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1025055&end=1029935" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+486+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 di~	486-0		
 di	486-1		
 testa	486-2		
@@ -4507,7 +4507,7 @@ lontano	486-14
 da	486-15		
 mestre	486-16		
 </transcription_unit>
-<transcription_unit begin="1029964" end="1040585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1029964&end=1040585" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+487+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1029964" end="1040585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1029964&end=1040585" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+487+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 guarda	487-0		
 <pause/>
 insomma	487-2		
@@ -4540,7 +4540,7 @@ se	487-27
 si	487-28		
 può	487-29		
 </transcription_unit>
-<transcription_unit begin="1031608" end="1034569" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1031608&end=1034569" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+488+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1031608" end="1034569" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1031608&end=1034569" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+488+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	488-0		
 fate	488-1		
 però	488-2		
@@ -4549,12 +4549,12 @@ l'	488-3
 ultimo	488-4		
 weekend	488-5		
 </transcription_unit>
-<transcription_unit begin="1036430" end="1037980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1036430&end=1037980" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+489+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1036430" end="1037980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1036430&end=1037980" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+489+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	489-0		
 avresti	489-1		
 problemi	489-2		
 </transcription_unit>
-<transcription_unit begin="1039260" end="1045459" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1039260&end=1045459" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+490+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1039260" end="1045459" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1039260&end=1045459" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+490+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 va	490-0		
 bene	490-1		
 allora	490-2		
@@ -4574,11 +4574,11 @@ xxx	490-15
 in	490-16		
 primis	490-17		
 </transcription_unit>
-<transcription_unit begin="1042160" end="1043569" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1042160&end=1043569" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+491+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1042160" end="1043569" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1042160&end=1043569" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+491+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	491-0		
 madonna	491-1		
 </transcription_unit>
-<transcription_unit begin="1045459" end="1050546" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1045459&end=1050546" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+492+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1045459" end="1050546" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1045459&end=1050546" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+492+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 adesso	492-0		
 vediamo	492-1		
 xxx	492-2		
@@ -4598,14 +4598,14 @@ de	492-15
 quel	492-16		
 posto	492-17		
 </transcription_unit>
-<transcription_unit begin="1049230" end="1051230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1049230&end=1051230" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+493+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1049230" end="1051230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1049230&end=1051230" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+493+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	493-0		
 vabbé	493-1		
 certo	493-2		
 <pause/>
 certo	493-4		
 </transcription_unit>
-<transcription_unit begin="1050300" end="1052750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1050300&end=1052750" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+494+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1050300" end="1052750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1050300&end=1052750" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+494+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 bisogna	494-0		
 che	494-1		
 ti	494-2		
@@ -4614,11 +4614,11 @@ da	494-4
 xxx	494-5		
 perché	494-6		
 </transcription_unit>
-<transcription_unit begin="1052810" end="1053300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1052810&end=1053300" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+495+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1052810" end="1053300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1052810&end=1053300" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+495+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 va	495-0		
 ben	495-1		
 </transcription_unit>
-<transcription_unit begin="1053330" end="1057940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1053330&end=1057940" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+496+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1053330" end="1057940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1053330&end=1057940" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+496+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sul	496-0		
 montello	496-1		
 è	496-2		
@@ -4636,20 +4636,20 @@ volta	496-13
 là	496-14		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1054860" end="1056290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1054860&end=1056290" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+497+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1054860" end="1056290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1054860&end=1056290" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+497+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	497-0		
 allora	497-1		
 andiamo	497-2		
 al	497-3		
 montello	497-4		
 </transcription_unit>
-<transcription_unit begin="1056545" end="1058665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1056545&end=1058665" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+498+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1056545" end="1058665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1056545&end=1058665" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+498+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 beccando	498-0		
 una	498-1		
 giornata	498-2		
 decente	498-3		
 </transcription_unit>
-<transcription_unit begin="1057060" end="1059370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1057060&end=1059370" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+499+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1057060" end="1059370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1057060&end=1059370" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+499+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dobbiamo	499-0		
 approfittare	499-1		
 prima	499-2		
@@ -4658,7 +4658,7 @@ chiudano	499-4
 tutto	499-5		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1060490" end="1065600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1060490&end=1065600" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+501+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1060490" end="1065600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1060490&end=1065600" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+501+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	501-0		
 se	501-1		
 i	501-2		
@@ -4675,7 +4675,7 @@ francia	501-12
 vedrai	501-13		
 che	501-14		
 </transcription_unit>
-<transcription_unit begin="1066220" end="1073150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1066220&end=1073150" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+502+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1066220" end="1073150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1066220&end=1073150" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+502+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	502-0		
 dico	502-1		
 caspita	502-2		
@@ -4698,10 +4698,10 @@ a	502-18
 botte	502-19		
 di	502-20		
 </transcription_unit>
-<transcription_unit begin="1066620" end="1067140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1066620&end=1067140" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+503+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1066620" end="1067140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1066620&end=1067140" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+503+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 torna	503-0		
 </transcription_unit>
-<transcription_unit begin="1072920" end="1075030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1072920&end=1075030" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+504+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1072920" end="1075030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1072920&end=1075030" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+504+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	504-0		
 se	504-1		
 ze	504-2		
@@ -4716,11 +4716,11 @@ a	504-10
 un	504-11		
 million	504-12		
 </transcription_unit>
-<transcription_unit begin="1075020" end="1075410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1075020&end=1075410" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+505+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1075020" end="1075410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1075020&end=1075410" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+505+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	505-0		
 ma	505-1		
 </transcription_unit>
-<transcription_unit begin="1076410" end="1078280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1076410&end=1078280" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+506+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1076410" end="1078280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1076410&end=1078280" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+506+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	506-0		
 dobbiamo	506-1		
 telefonare	506-2		
@@ -4728,17 +4728,17 @@ a	506-3
 carla	506-4		
 oggi	506-5		
 </transcription_unit>
-<transcription_unit begin="1076440" end="1077240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1076440&end=1077240" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+507+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1076440" end="1077240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1076440&end=1077240" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+507+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	507-0		
 diecimila	507-1		
 </transcription_unit>
-<transcription_unit begin="1078605" end="1080055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1078605&end=1080055" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+508+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1078605" end="1080055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1078605&end=1080055" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+508+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	508-0		
 dopo	508-1		
 la	508-2		
 chiamiamo	508-3		
 </transcription_unit>
-<transcription_unit begin="1081790" end="1086190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1081790&end=1086190" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+509+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1081790" end="1086190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1081790&end=1086190" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+509+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	509-0		
 non	509-1		
 lo	509-2		
@@ -4754,12 +4754,12 @@ fanno	509-11
 venire	509-12		
 eh	509-13		
 </transcription_unit>
-<transcription_unit begin="1086940" end="1088690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1086940&end=1088690" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+510+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1086940" end="1088690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1086940&end=1088690" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+510+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	510-0		
 diciamo	510-1		
 che	510-2		
 </transcription_unit>
-<transcription_unit begin="1090340" end="1094554" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1090340&end=1094554" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+511+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1090340" end="1094554" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1090340&end=1094554" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+511+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 secondo	511-0		
 me	511-1		
 il	511-2		
@@ -4772,13 +4772,13 @@ mezzi	511-8
 di	511-9		
 trasporto	511-10		
 </transcription_unit>
-<transcription_unit begin="1094550" end="1095710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1094550&end=1095710" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+512+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1094550" end="1095710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1094550&end=1095710" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+512+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 i	512-0		
 principali	512-1		
 in	512-2		
 assoluto	512-3		
 </transcription_unit>
-<transcription_unit begin="1095280" end="1104213" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1095280&end=1104213" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+513+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1095280" end="1104213" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1095280&end=1104213" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+513+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 l'	513-0		
 <g/>
 unica	513-1		
@@ -4813,7 +4813,7 @@ che	513-28
 andava	513-29		
 fatta	513-30		
 </transcription_unit>
-<transcription_unit begin="1104225" end="1111155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1104225&end=1111155" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+514+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1104225" end="1111155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1104225&end=1111155" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+514+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 il	514-0		
 veneto	514-1		
 l'	514-2		
@@ -4842,7 +4842,7 @@ per	514-23
 potersi	514-24		
 organizzare	514-25		
 </transcription_unit>
-<transcription_unit begin="1107140" end="1110250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1107140&end=1110250" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+515+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1107140" end="1110250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1107140&end=1110250" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+515+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 esatto	515-0		
 però	515-1		
 <pause/>
@@ -4851,17 +4851,17 @@ in	515-4
 generale	515-5		
 chiaramente	515-6		
 </transcription_unit>
-<transcription_unit begin="1111625" end="1111895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1111625&end=1111895" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+516+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1111625" end="1111895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1111625&end=1111895" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+516+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	516-0		
 </transcription_unit>
-<transcription_unit begin="1112110" end="1113300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1112110&end=1113300" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+517+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1112110" end="1113300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1112110&end=1113300" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+517+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 lombardia	517-0		
 non	517-1		
 ha	517-2		
 fatto	517-3		
 niente	517-4		
 </transcription_unit>
-<transcription_unit begin="1113625" end="1116875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1113625&end=1116875" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+518+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1113625" end="1116875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1113625&end=1116875" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+518+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	518-0		
 <pause/>
 la	518-2		
@@ -4873,11 +4873,11 @@ chiude	518-7
 le	518-8		
 scuole	518-9		
 </transcription_unit>
-<transcription_unit begin="1114335" end="1115025" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1114335&end=1115025" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+519+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1114335" end="1115025" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1114335&end=1115025" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+519+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 la	519-0		
 lombardia	519-1		
 </transcription_unit>
-<transcription_unit begin="1116980" end="1118670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1116980&end=1118670" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+520+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1116980" end="1118670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1116980&end=1118670" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+520+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	520-0		
 l'	520-1		
 <g/>
@@ -4890,21 +4890,21 @@ prima	520-7
 a	520-8		
 chiudere	520-9		
 </transcription_unit>
-<transcription_unit begin="1117620" end="1117950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1117620&end=1117950" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+521+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1117620" end="1117950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1117620&end=1117950" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+521+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	521-0		
 </transcription_unit>
-<transcription_unit begin="1118740" end="1120790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1118740&end=1120790" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+522+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1118740" end="1120790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1118740&end=1120790" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+522+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	522-0		
 ragazzi	522-1		
 vabbè	522-2		
 </transcription_unit>
-<transcription_unit begin="1120840" end="1121890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1120840&end=1121890" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+523+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1120840" end="1121890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1120840&end=1121890" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+523+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 la	523-0		
 dice	523-1		
 tutta	523-2		
 </transcription_unit>
 <nvb descr="tossisce"/>
-<transcription_unit begin="1123010" end="1128120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1123010&end=1128120" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+525+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1123010" end="1128120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1123010&end=1128120" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+525+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 forse	525-0		
 dovrebbero	525-1		
 fare	525-2		
@@ -4921,7 +4921,7 @@ non	525-12
 è	525-13		
 semplice	525-14		
 </transcription_unit>
-<transcription_unit begin="1128350" end="1135110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1128350&end=1135110" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+526+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1128350" end="1135110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1128350&end=1135110" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+526+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 fare	526-0		
 non	526-1		
 è	526-2		
@@ -4945,14 +4945,14 @@ non	526-18
 è	526-19		
 male	526-20		
 </transcription_unit>
-<transcription_unit begin="1128350" end="1129820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1128350&end=1129820" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+527+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1128350" end="1129820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1128350&end=1129820" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+527+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	527-0		
 lo	527-1		
 devi	527-2		
 fare	527-3		
 però	527-4		
 </transcription_unit>
-<transcription_unit begin="1133815" end="1140445" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1133815&end=1140445" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+528+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1133815" end="1140445" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1133815&end=1140445" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+528+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	528-0		
 sì	528-1		
 <pause/>
@@ -4983,21 +4983,21 @@ una	528-26
 settimana	528-27		
 no	528-28		
 </transcription_unit>
-<transcription_unit begin="1135735" end="1136015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1135735&end=1136015" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+529+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1135735" end="1136015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1135735&end=1136015" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+529+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	529-0		
 </transcription_unit>
-<transcription_unit begin="1137130" end="1137830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1137130&end=1137830" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+530+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1137130" end="1137830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1137130&end=1137830" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+530+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	530-0		
 è	530-1		
 male	530-2		
 </transcription_unit>
-<transcription_unit begin="1138725" end="1139425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1138725&end=1139425" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+531+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1138725" end="1139425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1138725&end=1139425" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+531+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vado	531-0		
 </transcription_unit>
-<transcription_unit begin="1140780" end="1141250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1140780&end=1141250" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+532+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1140780" end="1141250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1140780&end=1141250" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+532+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 calda	532-0		
 </transcription_unit>
-<transcription_unit begin="1142100" end="1147020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1142100&end=1147020" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+533+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1142100" end="1147020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1142100&end=1147020" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+533+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 o	533-0		
 si	533-1		
 fa	533-2		
@@ -5014,17 +5014,17 @@ ti	533-12
 ciapi	533-13		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1142120" end="1143030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1142120&end=1143030" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+534+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1142120" end="1143030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1142120&end=1143030" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+534+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xx	534-0		
 xx	534-1		
 </transcription_unit>
-<transcription_unit begin="1144120" end="1145530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1144120&end=1145530" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+535+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1144120" end="1145530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1144120&end=1145530" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+535+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 fa'	535-0		
 fumo	535-1		
 massi	535-2		
 vai	535-3		
 </transcription_unit>
-<transcription_unit begin="1147020" end="1154680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1147020&end=1154680" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+536+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1147020" end="1154680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1147020&end=1154680" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+536+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	536-0		
 in	536-1		
 ar~	536-2		
@@ -5054,20 +5054,20 @@ rimasta	536-25
 a	536-26		
 casa	536-27		
 </transcription_unit>
-<transcription_unit begin="1147300" end="1148190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1147300&end=1148190" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+537+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1147300" end="1148190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1147300&end=1148190" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+537+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 in	537-0		
 argentina	537-1		
 </transcription_unit>
-<transcription_unit begin="1149420" end="1151700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1149420&end=1151700" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+538+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1149420" end="1151700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1149420&end=1151700" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+538+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xx	538-0		
 perché	538-1		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1149430" end="1150350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1149430&end=1150350" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+539+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1149430" end="1150350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1149430&end=1150350" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+539+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 oh	539-0		
 ieri	539-1		
 </transcription_unit>
-<transcription_unit begin="1152700" end="1155690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1152700&end=1155690" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+540+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1152700" end="1155690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1152700&end=1155690" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+540+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ieri	540-0		
 abbiamo	540-1		
 visto	540-2		
@@ -5076,11 +5076,11 @@ diretta	540-4
 del	540-5		
 peronismo	540-6		
 </transcription_unit>
-<transcription_unit begin="1155890" end="1156410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1155890&end=1156410" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+541+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1155890" end="1156410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1155890&end=1156410" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+541+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	541-0		
 sì	541-1		
 </transcription_unit>
-<transcription_unit begin="1156550" end="1158910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1156550&end=1158910" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+542+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1156550" end="1158910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1156550&end=1158910" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+542+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 settantacinque	542-0		
 anni	542-1		
 dalla	542-2		
@@ -5089,7 +5089,7 @@ del	542-4
 peronismo	542-5		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1158985" end="1161075" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1158985&end=1161075" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+544+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1158985" end="1161075" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1158985&end=1161075" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+544+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mi	544-0		
 ha	544-1		
 fatto	544-2		
@@ -5100,7 +5100,7 @@ di	544-6
 buenos	544-7		
 aires	544-8		
 </transcription_unit>
-<transcription_unit begin="1161320" end="1163400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1161320&end=1163400" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+545+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1161320" end="1163400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1161320&end=1163400" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+545+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ea	545-0		
 gianna	545-1		
 se	545-2		
@@ -5110,7 +5110,7 @@ do	545-5
 ore	545-6		
 de	545-7		
 </transcription_unit>
-<transcription_unit begin="1163495" end="1164805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1163495&end=1164805" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+546+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1163495" end="1164805" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1163495&end=1164805" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+546+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	546-0		
 no	546-1		
 vabbé	546-2		
@@ -5119,7 +5119,7 @@ ma	546-3
 bello	546-5		
 dai	546-6		
 </transcription_unit>
-<transcription_unit begin="1164830" end="1170720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1164830&end=1170720" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+547+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1164830" end="1170720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1164830&end=1170720" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+547+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	547-0		
 a	547-1		
 me	547-2		
@@ -5139,14 +5139,14 @@ imparar	547-15
 ti	547-16		
 aiuta	547-17		
 </transcription_unit>
-<transcription_unit begin="1172615" end="1172885" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1172615&end=1172885" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+548+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1172615" end="1172885" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1172615&end=1172885" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+548+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	548-0		
 </transcription_unit>
-<transcription_unit begin="1172620" end="1173690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1172620&end=1173690" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+549+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1172620" end="1173690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1172620&end=1173690" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+549+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 fin	549-0		
 troppo	549-1		
 </transcription_unit>
-<transcription_unit begin="1174295" end="1177852" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1174295&end=1177852" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+550+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1174295" end="1177852" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1174295&end=1177852" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+550+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ara	550-0		
 sta	550-1		
 bistecca	550-2		
@@ -5161,7 +5161,7 @@ ara	550-10
 questa	550-11		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1178360" end="1183840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1178360&end=1183840" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+552+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1178360" end="1183840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1178360&end=1183840" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+552+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 misiones	552-0		
 <pause/>
 buenos	552-2		
@@ -5170,11 +5170,11 @@ aires	552-3
 patagonia	552-5		
 vara	552-6		
 </transcription_unit>
-<transcription_unit begin="1180060" end="1180700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1180060&end=1180700" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+553+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1180060" end="1180700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1180060&end=1180700" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+553+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	553-0		
 </transcription_unit>
 <nvb descr="°ride°"/>
-<transcription_unit begin="1183840" end="1186107" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1183840&end=1186107" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+555+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1183840" end="1186107" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1183840&end=1186107" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+555+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vara	555-0		
 parfin	555-1		
 <pause/>
@@ -5189,7 +5189,7 @@ qua	555-10
 el	555-11		
 triangoino	555-12		
 </transcription_unit>
-<transcription_unit begin="1185205" end="1187425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1185205&end=1187425" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+556+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1185205" end="1187425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1185205&end=1187425" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+556+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	556-0		
 vero	556-1		
 ze	556-2		
@@ -5201,7 +5201,7 @@ vero	556-7
 è	556-8		
 vero	556-9		
 </transcription_unit>
-<transcription_unit begin="1187955" end="1191345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1187955&end=1191345" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+557+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1187955" end="1191345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1187955&end=1191345" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+557+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quella	557-0		
 me	557-1		
 la	557-2		
@@ -5209,10 +5209,10 @@ mangio	557-3
 io	557-4		
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="1192725" end="1193315" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1192725&end=1193315" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+559+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1192725" end="1193315" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1192725&end=1193315" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+559+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 questa	559-0		
 </transcription_unit>
-<transcription_unit begin="1194215" end="1200680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1194215&end=1200680" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+560+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1194215" end="1200680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1194215&end=1200680" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+560+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	560-0		
 va	560-1		
 ben	560-2		
@@ -5232,14 +5232,14 @@ da	560-15
 mia	560-16		
 mamma	560-17		
 </transcription_unit>
-<transcription_unit begin="1199530" end="1201260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1199530&end=1201260" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+561+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1199530" end="1201260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1199530&end=1201260" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+561+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 han	561-0		
 detto	561-1		
 sì	561-2		
 han	561-3		
 detto	561-4		
 </transcription_unit>
-<transcription_unit begin="1200880" end="1203673" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1200880&end=1203673" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+562+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1200880" end="1203673" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1200880&end=1203673" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+562+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 c'	562-0		
 <g/>
 è	562-1		
@@ -5253,10 +5253,10 @@ u~	562-8
 un	562-9		
 ragazzo	562-10		
 </transcription_unit>
-<transcription_unit begin="1202815" end="1203445" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1202815&end=1203445" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+563+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1202815" end="1203445" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1202815&end=1203445" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+563+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dove	563-0		
 </transcription_unit>
-<transcription_unit begin="1203865" end="1205425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1203865&end=1205425" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+564+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1203865" end="1205425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1203865&end=1205425" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+564+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	564-0		
 sta	564-1		
 scuola	564-2		
@@ -5265,12 +5265,12 @@ insegna	564-4
 mia	564-5		
 mamma	564-6		
 </transcription_unit>
-<transcription_unit begin="1205460" end="1206440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1205460&end=1206440" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+565+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1205460" end="1206440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1205460&end=1206440" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+565+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 nella	565-0		
 st~	565-1		
 classe	565-2		
 </transcription_unit>
-<transcription_unit begin="1206860" end="1212330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1206860&end=1212330" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+566+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1206860" end="1212330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1206860&end=1212330" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+566+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 in	566-0		
 una	566-1		
 delle	566-2		
@@ -5295,13 +5295,13 @@ lei	566-20
 fa	566-21		
 dappertutto	566-22		
 </transcription_unit>
-<transcription_unit begin="1209295" end="1209675" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1209295&end=1209675" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+567+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1209295" end="1209675" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1209295&end=1209675" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+567+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	567-0		
 </transcription_unit>
-<transcription_unit begin="1210710" end="1211220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1210710&end=1211220" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+568+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1210710" end="1211220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1210710&end=1211220" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+568+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	568-0		
 </transcription_unit>
-<transcription_unit begin="1213040" end="1217785" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1213040&end=1217785" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+569+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1213040" end="1217785" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1213040&end=1217785" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+569+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	569-0		
 allora	569-1		
 questo	569-2		
@@ -5321,7 +5321,7 @@ andato	569-15
 in	569-16		
 bagno	569-17		
 </transcription_unit>
-<transcription_unit begin="1218745" end="1220900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1218745&end=1220900" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+570+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1218745" end="1220900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1218745&end=1220900" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+570+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 si	570-0		
 è	570-1		
 sentito	570-2		
@@ -5333,10 +5333,10 @@ mandato	570-6
 a	570-7		
 casa	570-8		
 </transcription_unit>
-<transcription_unit begin="1219930" end="1220260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1219930&end=1220260" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+571+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1219930" end="1220260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1219930&end=1220260" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+571+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	571-0		
 </transcription_unit>
-<transcription_unit begin="1221290" end="1226520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1221290&end=1226520" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+572+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1221290" end="1226520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1221290&end=1226520" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+572+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 allora	572-0		
 cosa	572-1		
 hanno	572-2		
@@ -5355,7 +5355,7 @@ una	572-14
 ragazza	572-15		
 positiva	572-16		
 </transcription_unit>
-<transcription_unit begin="1225775" end="1228345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1225775&end=1228345" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+573+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1225775" end="1228345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1225775&end=1228345" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+573+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	573-0		
 ma	573-1		
 portato	573-2		
@@ -5364,7 +5364,7 @@ casa	573-4
 come	573-5		
 così	573-6		
 </transcription_unit>
-<transcription_unit begin="1227840" end="1230905" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1227840&end=1230905" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+574+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1227840" end="1230905" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1227840&end=1230905" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+574+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	574-0		
 è	574-1		
 la	574-2		
@@ -5379,14 +5379,14 @@ male	574-10
 è	574-11		
 uscito	574-12		
 </transcription_unit>
-<transcription_unit begin="1229890" end="1230900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1229890&end=1230900" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+575+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1229890" end="1230900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1229890&end=1230900" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+575+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	575-0		
 è	575-1		
 andato	575-2		
 a	575-3		
 casa	575-4		
 </transcription_unit>
-<transcription_unit begin="1231345" end="1236830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1231345&end=1236830" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+576+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1231345" end="1236830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1231345&end=1236830" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+576+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	576-0		
 è	576-1		
 no~	576-2		
@@ -5406,7 +5406,7 @@ insomma	576-15
 stomaco	576-16		
 sottosopra	576-17		
 </transcription_unit>
-<transcription_unit begin="1237545" end="1242790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1237545&end=1242790" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+577+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1237545" end="1242790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1237545&end=1242790" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+577+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 allora	577-0		
 l'	577-1		
 <g/>
@@ -5424,7 +5424,7 @@ una	577-12
 scuola	577-13		
 piccola	577-14		
 </transcription_unit>
-<transcription_unit begin="1242790" end="1252690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1242790&end=1252690" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+578+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1242790" end="1252690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1242790&end=1252690" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+578+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	578-0		
 ci	578-1		
 sono	578-2		
@@ -5463,15 +5463,15 @@ escluse	578-33
 tre	578-34		
 persone	578-35		
 </transcription_unit>
-<transcription_unit begin="1248530" end="1249080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1248530&end=1249080" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+579+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1248530" end="1249080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1248530&end=1249080" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+579+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	579-0		
 </transcription_unit>
 <nvb descr="sospira"/>
-<transcription_unit begin="1250580" end="1251490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1250580&end=1251490" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+581+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1250580" end="1251490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1250580&end=1251490" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+581+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	581-0		
 chiaro	581-1		
 </transcription_unit>
-<transcription_unit begin="1253290" end="1265370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1253290&end=1265370" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+582+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1253290" end="1265370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1253290&end=1265370" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+582+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tra	582-0		
 cui	582-1		
 mia	582-2		
@@ -5501,7 +5501,7 @@ può	582-24
 ehm	582-25		
 snellire	582-26		
 </transcription_unit>
-<transcription_unit begin="1260130" end="1265240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1260130&end=1265240" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+583+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1260130" end="1265240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1260130&end=1265240" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+583+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	583-0		
 giusto	583-1		
 <pause/>
@@ -5515,7 +5515,7 @@ giusto	583-9
 è	583-10		
 giusto	583-11		
 </transcription_unit>
-<transcription_unit begin="1265370" end="1268930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1265370&end=1268930" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+584+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1265370" end="1268930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1265370&end=1268930" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+584+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	584-0		
 ovviamente	584-1		
 se	584-2		
@@ -5534,7 +5534,7 @@ anche	584-14
 a	584-15		
 lei	584-16		
 </transcription_unit>
-<transcription_unit begin="1269710" end="1273960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1269710&end=1273960" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+585+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1269710" end="1273960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1269710&end=1273960" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+585+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 però	585-0		
 <pause/>
 alla	585-2		
@@ -5549,7 +5549,7 @@ e	585-10
 il	585-11		
 gel	585-12		
 </transcription_unit>
-<transcription_unit begin="1274340" end="1281350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1274340&end=1281350" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+586+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1274340" end="1281350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1274340&end=1281350" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+586+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tutti	586-0		
 i	586-1		
 tamponi	586-2		
@@ -5571,7 +5571,7 @@ alla	586-17
 fine	586-18		
 cioè	586-19		
 </transcription_unit>
-<transcription_unit begin="1275920" end="1278940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1275920&end=1278940" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+587+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1275920" end="1278940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1275920&end=1278940" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+587+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	587-0		
 io	587-1		
 son	587-2		
@@ -5584,7 +5584,7 @@ scuola	587-8
 ma	587-9		
 certo	587-10		
 </transcription_unit>
-<transcription_unit begin="1279530" end="1285730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1279530&end=1285730" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+588+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1279530" end="1285730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1279530&end=1285730" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+588+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 certo	588-0		
 sì	588-1		
 sì	588-2		
@@ -5614,7 +5614,7 @@ la	588-24
 il	588-26		
 problema	588-27		
 </transcription_unit>
-<transcription_unit begin="1284200" end="1289140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1284200&end=1289140" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+589+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1284200" end="1289140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1284200&end=1289140" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+589+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	589-0		
 hai	589-1		
 capito	589-2		
@@ -5634,13 +5634,13 @@ vaporetto	589-14
 e	589-15		
 cioè	589-16		
 </transcription_unit>
-<transcription_unit begin="1287280" end="1288340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1287280&end=1288340" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+590+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1287280" end="1288340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1287280&end=1288340" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+590+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quello	590-0		
 è	590-1		
 il	590-2		
 problema	590-3		
 </transcription_unit>
-<transcription_unit begin="1289725" end="1291125" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1289725&end=1291125" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+591+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1289725" end="1291125" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1289725&end=1291125" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+591+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	591-0		
 il	591-1		
 grosso	591-2		
@@ -5648,12 +5648,12 @@ grosso	591-2
 questo	591-4		
 sì	591-5		
 </transcription_unit>
-<transcription_unit begin="1291650" end="1293130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1291650&end=1293130" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+592+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1291650" end="1293130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1291650&end=1293130" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+592+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 preferite	592-0		
 un	592-1		
 po'	592-2		
 </transcription_unit>
-<transcription_unit begin="1294020" end="1301320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1294020&end=1301320" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+593+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1294020" end="1301320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1294020&end=1301320" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+593+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	593-0		
 o	593-1		
 abiti	593-2		
@@ -5672,13 +5672,13 @@ minuti	593-13
 eh	593-15		
 però	593-16		
 </transcription_unit>
-<transcription_unit begin="1300600" end="1302430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1300600&end=1302430" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+594+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1300600" end="1302430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1300600&end=1302430" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+594+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quello	594-0		
 è	594-1		
 uno	594-2		
 de~	594-3		
 </transcription_unit>
-<transcription_unit begin="1303710" end="1305470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1303710&end=1305470" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+595+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1303710" end="1305470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1303710&end=1305470" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+595+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 io	595-0		
 ho	595-1		
 cominciato	595-2		
@@ -5686,13 +5686,13 @@ anche	595-3
 palestra	595-4		
 e	595-5		
 </transcription_unit>
-<transcription_unit begin="1306405" end="1307625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1306405&end=1307625" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+596+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1306405" end="1307625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1306405&end=1307625" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+596+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 bisogna	596-0		
 vedere	596-1		
 se	596-2		
 è	596-3		
 </transcription_unit>
-<transcription_unit begin="1307675" end="1309595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1307675&end=1309595" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+597+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1307675" end="1309595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1307675&end=1309595" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+597+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	597-0		
 sta	597-1		
 più	597-2		
@@ -5700,7 +5700,7 @@ andar	597-3
 in	597-4		
 paestra	597-5		
 </transcription_unit>
-<transcription_unit begin="1308690" end="1311350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1308690&end=1311350" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+598+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1308690" end="1311350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1308690&end=1311350" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+598+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vara	598-0		
 me	598-1		
 o	598-2		
@@ -5713,25 +5713,25 @@ ze	598-8
 'na	598-9		
 xxx	598-10		
 </transcription_unit>
-<transcription_unit begin="1310625" end="1312095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1310625&end=1312095" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+599+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1310625" end="1312095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1310625&end=1312095" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+599+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	599-0		
 tu	599-1		
 cosa	599-2		
 fai	599-3		
 pilates	599-4		
 </transcription_unit>
-<transcription_unit begin="1312800" end="1314470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1312800&end=1314470" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+600+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1312800" end="1314470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1312800&end=1314470" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+600+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	600-0		
 devi	600-1		
 andare	600-2		
 più	600-3		
 basta	600-4		
 </transcription_unit>
-<transcription_unit begin="1313475" end="1314345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1313475&end=1314345" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+601+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1313475" end="1314345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1313475&end=1314345" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+601+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 siete	601-0		
 distanzia~	601-1		
 </transcription_unit>
-<transcription_unit begin="1314370" end="1318990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1314370&end=1318990" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+602+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1314370" end="1318990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1314370&end=1318990" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+602+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	602-0		
 siamo	602-1		
 distanti	602-2		
@@ -5748,16 +5748,16 @@ ho	602-10
 anche	602-11		
 detto	602-12		
 </transcription_unit>
-<transcription_unit begin="1317480" end="1319000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1317480&end=1319000" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+603+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1317480" end="1319000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1317480&end=1319000" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+603+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dame	603-0		
 el	603-1		
 piatto	603-2		
 giovanni	603-3		
 </transcription_unit>
-<transcription_unit begin="1319040" end="1319430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1319040&end=1319430" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+604+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1319040" end="1319430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1319040&end=1319430" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+604+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	604-0		
 </transcription_unit>
-<transcription_unit begin="1319630" end="1324340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1319630&end=1324340" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+605+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1319630" end="1324340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1319630&end=1324340" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+605+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	605-0		
 che	605-1		
 tra	605-2		
@@ -5777,12 +5777,12 @@ altro	605-14
 non	605-15		
 sanificano	605-16		
 </transcription_unit>
-<transcription_unit begin="1323535" end="1325755" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1323535&end=1325755" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+606+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1323535" end="1325755" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1323535&end=1325755" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+606+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	606-0		
 <pause/>
 ah	606-2		
 </transcription_unit>
-<transcription_unit begin="1323655" end="1326425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1323655&end=1326425" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+607+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1323655" end="1326425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1323655&end=1326425" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+607+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ascolta	607-0		
 non	607-1		
 so	607-2		
@@ -5792,7 +5792,7 @@ cotta	607-4
 questa	607-6		
 cosa	607-7		
 </transcription_unit>
-<transcription_unit begin="1325810" end="1332570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1325810&end=1332570" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+608+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1325810" end="1332570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1325810&end=1332570" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+608+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 aprono	608-0		
 <pause/>
 perché	608-2		
@@ -5814,7 +5814,7 @@ altissima	608-16
 quindi	608-18		
 aprono	608-19		
 </transcription_unit>
-<transcription_unit begin="1331080" end="1333130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1331080&end=1333130" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+609+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1331080" end="1333130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1331080&end=1333130" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+609+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	609-0		
 okay	609-1		
 <pause/>
@@ -5822,10 +5822,10 @@ beh	609-3
 dai	609-4		
 meglio	609-5		
 </transcription_unit>
-<transcription_unit begin="1333970" end="1334550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1333970&end=1334550" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+610+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1333970" end="1334550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1333970&end=1334550" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+610+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 okay	610-0		
 </transcription_unit>
-<transcription_unit begin="1334655" end="1337725" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1334655&end=1337725" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+611+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1334655" end="1337725" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1334655&end=1337725" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+611+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 te	611-0		
 dago	611-1		
 a	611-2		
@@ -5844,11 +5844,11 @@ più	611-13
 granda	611-14		
 xx	611-15		
 </transcription_unit>
-<transcription_unit begin="1335635" end="1336025" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1335635&end=1336025" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+612+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1335635" end="1336025" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1335635&end=1336025" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+612+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 boh	612-0		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1339325" end="1345333" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1339325&end=1345333" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+614+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1339325" end="1345333" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1339325&end=1345333" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+614+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 beh	614-0		
 allora	614-1		
 vabbè	614-2		
@@ -5871,14 +5871,14 @@ nella	614-18
 tua	614-19		
 postazio~	614-20		
 </transcription_unit>
-<transcription_unit begin="1343750" end="1345710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1343750&end=1345710" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+615+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1343750" end="1345710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1343750&end=1345710" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+615+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dici	615-0		
 non	615-1		
 è	615-2		
 tanto	615-3		
 faticoso	615-4		
 </transcription_unit>
-<transcription_unit begin="1345333" end="1351806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1345333&end=1351806" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+616+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1345333" end="1351806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1345333&end=1351806" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+616+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	616-0		
 stai	616-1		
 nella	616-2		
@@ -5901,14 +5901,14 @@ per	616-18
 cui	616-19		
 però	616-20		
 </transcription_unit>
-<transcription_unit begin="1349760" end="1351740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1349760&end=1351740" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+617+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1349760" end="1351740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1349760&end=1351740" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+617+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	617-0		
 no	617-1		
 no	617-2		
 no	617-3		
 no	617-4		
 </transcription_unit>
-<transcription_unit begin="1352485" end="1353765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1352485&end=1353765" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+618+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1352485" end="1353765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1352485&end=1353765" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+618+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 fa'	618-0		
 fa'	618-1		
 un	618-2		
@@ -5916,10 +5916,10 @@ certo	618-3
 ché	618-4		
 eh	618-5		
 </transcription_unit>
-<transcription_unit begin="1353810" end="1354160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1353810&end=1354160" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+619+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1353810" end="1354160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1353810&end=1354160" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+619+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	619-0		
 </transcription_unit>
-<transcription_unit begin="1354215" end="1357965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1354215&end=1357965" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+620+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1354215" end="1357965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1354215&end=1357965" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+620+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 faccio	620-0		
 io	620-1		
 <pause/>
@@ -5931,37 +5931,37 @@ in	620-7
 mezzo	620-8		
 così	620-9		
 </transcription_unit>
-<transcription_unit begin="1358590" end="1361230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1358590&end=1361230" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+621+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1358590" end="1361230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1358590&end=1361230" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+621+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 aspira	621-0		
 <nvb descr="bacia"/>
 ecco	621-2		
 anche	621-3		
 questo	621-4		
 </transcription_unit>
-<transcription_unit begin="1362245" end="1363085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1362245&end=1363085" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+622+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1362245" end="1363085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1362245&end=1363085" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+622+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ara	622-0		
 un	622-1		
 cimice	622-2		
 </transcription_unit>
-<transcription_unit begin="1364620" end="1366240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1364620&end=1366240" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+623+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1364620" end="1366240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1364620&end=1366240" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+623+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 odiosi	623-0		
 mamma	623-1		
 mia	623-2		
 </transcription_unit>
-<transcription_unit begin="1366285" end="1367465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1366285&end=1367465" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+624+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1366285" end="1367465" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1366285&end=1367465" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+624+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 allora	624-0		
 chauchas	624-1		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1369970" end="1370610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1369970&end=1370610" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+626+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1369970" end="1370610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1369970&end=1370610" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+626+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 massi	626-0		
 vuoi	626-1		
 </transcription_unit>
-<transcription_unit begin="1370630" end="1371660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1370630&end=1371660" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+627+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1370630" end="1371660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1370630&end=1371660" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+627+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	627-0		
 madonna	627-1		
 </transcription_unit>
-<transcription_unit begin="1372400" end="1375040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1372400&end=1375040" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+628+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1372400" end="1375040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1372400&end=1375040" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+628+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 anche	628-0		
 se	628-1		
 non	628-2		
@@ -5972,17 +5972,17 @@ proprio	628-6
 son	628-7		
 tiepidi	628-8		
 </transcription_unit>
-<transcription_unit begin="1375060" end="1375760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1375060&end=1375760" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+629+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1375060" end="1375760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1375060&end=1375760" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+629+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 va	629-0		
 ben	629-1		
 </transcription_unit>
-<transcription_unit begin="1375775" end="1376365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1375775&end=1376365" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+630+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1375775" end="1376365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1375775&end=1376365" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+630+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 va	630-0		
 ben	630-1		
 o	630-2		
 stesso	630-3		
 </transcription_unit>
-<transcription_unit begin="1377335" end="1379685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1377335&end=1379685" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+631+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1377335" end="1379685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1377335&end=1379685" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+631+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 senti	631-0		
 non	631-1		
 so	631-2		
@@ -5993,11 +5993,11 @@ sta	631-6
 carne	631-7		
 eh	631-8		
 </transcription_unit>
-<transcription_unit begin="1379285" end="1379955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1379285&end=1379955" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+632+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1379285" end="1379955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1379285&end=1379955" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+632+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 amor	632-0		
 xx	632-1		
 </transcription_unit>
-<transcription_unit begin="1380450" end="1384110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1380450&end=1384110" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+633+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1380450" end="1384110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1380450&end=1384110" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+633+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 controllo	633-0		
 <pause/>
 no	633-2		
@@ -6014,7 +6014,7 @@ sta	633-12
 volta	633-13		
 eh	633-14		
 </transcription_unit>
-<transcription_unit begin="1384115" end="1387255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1384115&end=1387255" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+634+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1384115" end="1387255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1384115&end=1387255" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+634+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	634-0		
 quali	634-1		
 de	634-2		
@@ -6029,11 +6029,11 @@ tuoi	634-10
 amici	634-11		
 giovanni	634-12		
 </transcription_unit>
-<transcription_unit begin="1385385" end="1385985" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1385385&end=1385985" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+635+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1385385" end="1385985" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1385385&end=1385985" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+635+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	635-0		
 dai	635-1		
 </transcription_unit>
-<transcription_unit begin="1387465" end="1395760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1387465&end=1395760" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+636+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1387465" end="1395760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1387465&end=1395760" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+636+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	636-0		
 dovevamo	636-1		
 trovarci	636-2		
@@ -6059,10 +6059,10 @@ non	636-21
 poteva	636-22		
 allora	636-23		
 </transcription_unit>
-<transcription_unit begin="1391480" end="1391990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1391480&end=1391990" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+637+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1391480" end="1391990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1391480&end=1391990" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+637+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 se	637-0		
 </transcription_unit>
-<transcription_unit begin="1395760" end="1400220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1395760&end=1400220" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+638+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1395760" end="1400220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1395760&end=1400220" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+638+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 hanno	638-0		
 chiesto	638-1		
 di	638-2		
@@ -6082,7 +6082,7 @@ da	638-15
 mio	638-16		
 papà	638-17		
 </transcription_unit>
-<transcription_unit begin="1398040" end="1400240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1398040&end=1400240" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+639+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1398040" end="1400240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1398040&end=1400240" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+639+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dai	639-0		
 sti	639-1		
 cimici	639-2		
@@ -6090,7 +6090,7 @@ cimici	639-2
 do	639-4		
 ore	639-5		
 </transcription_unit>
-<transcription_unit begin="1400680" end="1408660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1400680&end=1408660" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+640+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1400680" end="1408660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1400680&end=1408660" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+640+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 se	640-0		
 volete	640-1		
 qua	640-2		
@@ -6121,7 +6121,7 @@ sì	640-25
 vengo	640-26		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1404140" end="1405980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1404140&end=1405980" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+642+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1404140" end="1405980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1404140&end=1405980" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+642+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 madonna	642-0		
 c'	642-1		
 <g/>
@@ -6131,10 +6131,10 @@ an~	642-4
 quella	642-5		
 nuova	642-6		
 </transcription_unit>
-<transcription_unit begin="1406060" end="1406620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1406060&end=1406620" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+643+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1406060" end="1406620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1406060&end=1406620" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+643+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	643-0		
 </transcription_unit>
-<transcription_unit begin="1408865" end="1410545" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1408865&end=1410545" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+644+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1408865" end="1410545" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1408865&end=1410545" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+644+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	644-0		
 non	644-1		
 c'	644-2		
@@ -6148,7 +6148,7 @@ c'	644-8
 <g/>
 entra	644-9		
 </transcription_unit>
-<transcription_unit begin="1410095" end="1412525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1410095&end=1412525" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+645+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1410095" end="1412525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1410095&end=1412525" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+645+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	645-0		
 no	645-1		
 no	645-2		
@@ -6161,7 +6161,7 @@ con	645-8
 con	645-9		
 lei	645-10		
 </transcription_unit>
-<transcription_unit begin="1412875" end="1417780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1412875&end=1417780" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+646+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1412875" end="1417780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1412875&end=1417780" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+646+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 tra	646-0		
 l'	646-1		
 <g/>
@@ -6181,7 +6181,7 @@ lei	646-14
 a	646-15		
 studiare	646-16		
 </transcription_unit>
-<transcription_unit begin="1417780" end="1423340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1417780&end=1423340" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+647+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1417780" end="1423340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1417780&end=1423340" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+647+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quasi	647-0		
 tutti	647-1		
 i	647-2		
@@ -6204,17 +6204,17 @@ poi	647-18
 mangiavamo	647-19		
 assieme	647-20		
 </transcription_unit>
-<transcription_unit begin="1419435" end="1420485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1419435&end=1420485" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+648+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1419435" end="1420485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1419435&end=1420485" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+648+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	648-0		
 è	648-1		
 <pause/>
 più	648-3		
 tranquillo	648-4		
 </transcription_unit>
-<transcription_unit begin="1423315" end="1423675" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1423315&end=1423675" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+649+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1423315" end="1423675" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1423315&end=1423675" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+649+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	649-0		
 </transcription_unit>
-<transcription_unit begin="1424130" end="1428560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1424130&end=1428560" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+650+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1424130" end="1428560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1424130&end=1428560" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+650+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	650-0		
 poi	650-1		
 siamo	650-2		
@@ -6225,7 +6225,7 @@ io	650-6
 facevo	650-7		
 ripetizioni	650-8		
 </transcription_unit>
-<transcription_unit begin="1428920" end="1434040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1428920&end=1434040" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+651+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1428920" end="1434040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1428920&end=1434040" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+651+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	651-0		
 se	651-1		
 vai	651-2		
@@ -6247,14 +6247,14 @@ sta	651-16
 giornata	651-17		
 qua	651-18		
 </transcription_unit>
-<transcription_unit begin="1431170" end="1434490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1431170&end=1434490" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+652+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1431170" end="1434490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1431170&end=1434490" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+652+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	652-0		
 ma	652-1		
 infatti	652-2		
 ma	652-3		
 infatti	652-4		
 </transcription_unit>
-<transcription_unit begin="1435290" end="1439870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1435290&end=1439870" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+653+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1435290" end="1439870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1435290&end=1439870" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+653+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 comunque	653-0		
 alla	653-1		
 fine	653-2		
@@ -6270,29 +6270,29 @@ può	653-11
 fare	653-12		
 dai	653-13		
 </transcription_unit>
-<transcription_unit begin="1444245" end="1446255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1444245&end=1446255" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+654+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1444245" end="1446255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1444245&end=1446255" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+654+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 metto	654-0		
 io	654-1		
 mi	654-2		
 arrangio	654-3		
 </transcription_unit>
-<transcription_unit begin="1446430" end="1446970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1446430&end=1446970" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+655+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1446430" end="1446970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1446430&end=1446970" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+655+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	655-0		
 sì	655-1		
 </transcription_unit>
-<transcription_unit begin="1447505" end="1448775" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1447505&end=1448775" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+656+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1447505" end="1448775" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1447505&end=1448775" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+656+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 metto	656-0		
 a	656-1		
 te	656-2		
 cicci	656-3		
 </transcription_unit>
-<transcription_unit begin="1449005" end="1449365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1449005&end=1449365" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+657+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1449005" end="1449365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1449005&end=1449365" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+657+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dai	657-0		
 </transcription_unit>
-<transcription_unit begin="1450155" end="1450595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1450155&end=1450595" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+658+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1450155" end="1450595" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1450155&end=1450595" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+658+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dove	658-0		
 </transcription_unit>
-<transcription_unit begin="1451380" end="1457330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1451380&end=1457330" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+659+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1451380" end="1457330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1451380&end=1457330" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+659+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sull'	659-0		
 <g/>
 angolino	659-1		
@@ -6315,7 +6315,7 @@ tutto	659-17
 sennò	659-18		
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="1456640" end="1463630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1456640&end=1463630" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+662+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1456640" end="1463630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1456640&end=1463630" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+662+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 figurite	662-0		
 se	662-1		
 lo	662-2		
@@ -6339,7 +6339,7 @@ da	662-19
 pizzeria	662-20		
 sora	662-21		
 </transcription_unit>
-<transcription_unit begin="1460410" end="1462380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1460410&end=1462380" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+663+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1460410" end="1462380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1460410&end=1462380" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+663+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 coa	663-0		
 te	663-1		
 coa	663-2		
@@ -6347,10 +6347,10 @@ te~	663-3
 ea	663-4		
 tecia	663-5		
 </transcription_unit>
-<transcription_unit begin="1464010" end="1464950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1464010&end=1464950" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+664+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1464010" end="1464950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1464010&end=1464950" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+664+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 grazie	664-0		
 </transcription_unit>
-<transcription_unit begin="1464020" end="1466940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1464020&end=1466940" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+665+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1464020" end="1466940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1464020&end=1466940" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+665+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	665-0		
 no	665-1		
 so	665-2		
@@ -6363,19 +6363,19 @@ perché	665-8
 li	665-9		
 rovina	665-10		
 </transcription_unit>
-<transcription_unit begin="1466490" end="1467840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1466490&end=1467840" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+666+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1466490" end="1467840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1466490&end=1467840" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+666+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	666-0		
 i	666-1		
 ze	666-2		
 miserabi	666-3		
 no	666-4		
 </transcription_unit>
-<transcription_unit begin="1468300" end="1469510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1468300&end=1469510" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+667+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1468300" end="1469510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1468300&end=1469510" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+667+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 miserai	667-0		
 <pause/>
 vabbè	667-2		
 </transcription_unit>
-<transcription_unit begin="1469660" end="1471140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1469660&end=1471140" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+668+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1469660" end="1471140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1469660&end=1471140" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+668+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	668-0		
 sì	668-1		
 ma	668-2		
@@ -6385,12 +6385,12 @@ metto	668-5
 io	668-6		
 tranquilla	668-7		
 </transcription_unit>
-<transcription_unit begin="1471150" end="1472760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1471150&end=1472760" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+669+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1471150" end="1472760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1471150&end=1472760" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+669+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dai	669-0		
 bravissimo	669-1		
 giovanni	669-2		
 </transcription_unit>
-<transcription_unit begin="1473845" end="1480335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1473845&end=1480335" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+670+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1473845" end="1480335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1473845&end=1480335" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+670+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	670-0		
 tra	670-1		
 l'	670-2		
@@ -6409,15 +6409,15 @@ settimana	670-13
 per	670-14		
 cui	670-15		
 </transcription_unit>
-<transcription_unit begin="1478970" end="1479350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1478970&end=1479350" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+671+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1478970" end="1479350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1478970&end=1479350" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+671+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	671-0		
 </transcription_unit>
-<transcription_unit begin="1479385" end="1480535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1479385&end=1480535" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+672+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1479385" end="1480535" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1479385&end=1480535" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+672+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	672-0		
 è	672-1		
 morta	672-2		
 </transcription_unit>
-<transcription_unit begin="1480590" end="1486930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1480590&end=1486930" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+673+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1480590" end="1486930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1480590&end=1486930" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+673+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	673-0		
 si	673-1		
 e	673-2		
@@ -6439,7 +6439,7 @@ mamma	673-17
 della	673-18		
 xx	673-19		
 </transcription_unit>
-<transcription_unit begin="1481260" end="1483270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1481260&end=1483270" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+674+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1481260" end="1483270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1481260&end=1483270" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+674+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	674-0		
 tu	674-1		
 la	674-2		
@@ -6449,16 +6449,16 @@ tu	674-5
 la	674-6		
 conoscev~	674-7		
 </transcription_unit>
-<transcription_unit begin="1481715" end="1483685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1481715&end=1483685" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+675+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1481715" end="1483685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1481715&end=1483685" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+675+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	675-0		
 aveva	675-1		
 aveva	675-2		
 cento	675-3		
 </transcription_unit>
-<transcription_unit begin="1486460" end="1487230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1486460&end=1487230" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+676+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1486460" end="1487230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1486460&end=1487230" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+676+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	676-0		
 </transcription_unit>
-<transcription_unit begin="1486930" end="1496130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1486930&end=1496130" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+677+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1486930" end="1496130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1486930&end=1496130" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+677+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 la	677-0		
 mamma	677-1		
 di	677-2		
@@ -6493,19 +6493,19 @@ due	677-30
 anni	677-31		
 fa	677-32		
 </transcription_unit>
-<transcription_unit begin="1491120" end="1492000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1491120&end=1492000" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+678+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1491120" end="1492000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1491120&end=1492000" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+678+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	678-0		
 è	678-1		
 morta	678-2		
 </transcription_unit>
-<transcription_unit begin="1496780" end="1497900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1496780&end=1497900" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+679+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1496780" end="1497900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1496780&end=1497900" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+679+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	679-0		
 </transcription_unit>
-<transcription_unit begin="1498130" end="1499127" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1498130&end=1499127" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+680+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1498130" end="1499127" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1498130&end=1499127" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+680+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 centotré	680-0		
 anni	680-1		
 </transcription_unit>
-<transcription_unit begin="1499127" end="1504185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1499127&end=1504185" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+681+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1499127" end="1504185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1499127&end=1504185" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+681+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cento	681-0		
 no	681-1		
 centoquattro	681-2		
@@ -6525,11 +6525,11 @@ invitati	681-15
 anche	681-16		
 noi	681-17		
 </transcription_unit>
-<transcription_unit begin="1504250" end="1505070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1504250&end=1505070" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+682+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1504250" end="1505070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1504250&end=1505070" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+682+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mamma	682-0		
 mia	682-1		
 </transcription_unit>
-<transcription_unit begin="1505070" end="1509520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1505070&end=1509520" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+683+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1505070" end="1509520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1505070&end=1509520" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+683+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	683-0		
 proprio	683-1		
 una	683-2		
@@ -6542,7 +6542,7 @@ senza	683-8
 marito	683-9		
 </transcription_unit>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="1509545" end="1511245" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1509545&end=1511245" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+685+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1509545" end="1511245" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1509545&end=1511245" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+685+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	685-0		
 ti	685-1		
 ga	685-2		
@@ -6552,7 +6552,7 @@ qual	685-4
 il	685-6		
 segreto	685-7		
 </transcription_unit>
-<transcription_unit begin="1510230" end="1512010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1510230&end=1512010" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+686+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1510230" end="1512010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1510230&end=1512010" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+686+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 per	686-0		
 quello	686-1		
 per	686-2		
@@ -6563,7 +6563,7 @@ così	686-6
 tanto	686-7		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1511020" end="1518110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1511020&end=1518110" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+687+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1511020" end="1518110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1511020&end=1518110" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+687+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 il	687-1		
 segreto	687-2		
 de	687-3		
@@ -6586,12 +6586,12 @@ un	687-17
 mese	687-18		
 fa	687-19		
 </transcription_unit>
-<transcription_unit begin="1517730" end="1518710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1517730&end=1518710" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+688+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1517730" end="1518710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1517730&end=1518710" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+688+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 buona	688-0		
 grande	688-1		
 massi	688-2		
 </transcription_unit>
-<transcription_unit begin="1518110" end="1523250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1518110&end=1523250" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+689+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1518110" end="1523250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1518110&end=1523250" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+689+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sembrava	689-0		
 le	689-1		
 avevano	689-2		
@@ -6604,14 +6604,14 @@ eh	689-8
 <pause/>
 buona	689-10		
 </transcription_unit>
-<transcription_unit begin="1520715" end="1521605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1520715&end=1521605" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+690+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1520715" end="1521605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1520715&end=1521605" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+690+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 bravo	690-0		
 massi	690-1		
 </transcription_unit>
-<transcription_unit begin="1522335" end="1522835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1522335&end=1522835" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+691+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1522335" end="1522835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1522335&end=1522835" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+691+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 buona	691-0		
 </transcription_unit>
-<transcription_unit begin="1523445" end="1525265" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1523445&end=1525265" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+692+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1523445" end="1525265" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1523445&end=1525265" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+692+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vedi	692-0		
 che	692-1		
 ogni	692-2		
@@ -6621,18 +6621,18 @@ bon	692-5
 far	692-6		
 qualcossa	692-7		
 </transcription_unit>
-<transcription_unit begin="1525300" end="1525990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1525300&end=1525990" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+693+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1525300" end="1525990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1525300&end=1525990" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+693+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	693-0		
 bistecche	693-1		
 </transcription_unit>
 <nvb descr="ride; °ride°"/>
-<transcription_unit begin="1529770" end="1530770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1529770&end=1530770" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+696+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1529770" end="1530770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1529770&end=1530770" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+696+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cento	696-0		
 e	696-1		
 rotti	696-2		
 anni	696-3		
 </transcription_unit>
-<transcription_unit begin="1530800" end="1537210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1530800&end=1537210" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+697+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1530800" end="1537210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1530800&end=1537210" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+697+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ehm	697-0		
 <pause/>
 gli	697-2		
@@ -6655,10 +6655,10 @@ probabilità	697-18
 che	697-19		
 sopravviva	697-20		
 </transcription_unit>
-<transcription_unit begin="1535780" end="1536090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1535780&end=1536090" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+698+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1535780" end="1536090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1535780&end=1536090" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+698+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	698-0		
 </transcription_unit>
-<transcription_unit begin="1537600" end="1547090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1537600&end=1547090" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+699+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1537600" end="1547090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1537600&end=1547090" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+699+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 invece	699-0		
 lei	699-1		
 <pause/>
@@ -6687,10 +6687,10 @@ ospedale	699-23
 al	699-24		
 lido	699-25		
 </transcription_unit>
-<transcription_unit begin="1547130" end="1547620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1547130&end=1547620" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+700+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1547130" end="1547620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1547130&end=1547620" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+700+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mhmh	700-0		
 </transcription_unit>
-<transcription_unit begin="1548510" end="1551760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1548510&end=1551760" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+701+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1548510" end="1551760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1548510&end=1551760" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+701+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 dove	701-0		
 avrebbe	701-1		
 dovuto	701-2		
@@ -6702,7 +6702,7 @@ riabilitazione	701-7
 <pause/>
 sì	701-9		
 </transcription_unit>
-<transcription_unit begin="1550470" end="1551710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1550470&end=1551710" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+702+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1550470" end="1551710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1550470&end=1551710" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+702+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 c'	702-0		
 <g/>
 è	702-1		
@@ -6713,7 +6713,7 @@ l'	702-5
 <g/>
 ospedale	702-6		
 </transcription_unit>
-<transcription_unit begin="1552535" end="1556585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1552535&end=1556585" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+703+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1552535" end="1556585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1552535&end=1556585" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+703+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	703-0		
 è	703-1		
 quello	703-2		
@@ -6729,7 +6729,7 @@ a~	703-10
 agli	703-11		
 xxxx	703-12		
 </transcription_unit>
-<transcription_unit begin="1552750" end="1557080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1552750&end=1557080" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+704+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1552750" end="1557080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1552750&end=1557080" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+704+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	704-0		
 è	704-1		
 l'	704-2		
@@ -6743,7 +6743,7 @@ agli	704-8
 xxxx	704-9		
 sì	704-10		
 </transcription_unit>
-<transcription_unit begin="1557700" end="1564880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1557700&end=1564880" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+705+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1557700" end="1564880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1557700&end=1564880" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+705+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	705-0		
 niente	705-1		
 una	705-2		
@@ -6773,7 +6773,7 @@ sua	705-25
 zia	705-26		
 che	705-27		
 </transcription_unit>
-<transcription_unit begin="1565410" end="1572290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1565410&end=1572290" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+706+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1565410" end="1572290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1565410&end=1572290" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+706+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 erano	706-0		
 là	706-1		
 andarla	706-2		
@@ -6792,37 +6792,37 @@ signora	706-13
 è	706-15		
 deceduta	706-16		
 </transcription_unit>
-<transcription_unit begin="1570695" end="1571605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1570695&end=1571605" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+707+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1570695" end="1571605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1570695&end=1571605" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+707+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 oh	707-0		
 madonna	707-1		
 </transcription_unit>
-<transcription_unit begin="1572570" end="1573370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1572570&end=1573370" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+708+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1572570" end="1573370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1572570&end=1573370" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+708+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	708-0		
 madonna	708-1		
 </transcription_unit>
-<transcription_unit begin="1573370" end="1573620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1573370&end=1573620" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+709+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1573370" end="1573620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1573370&end=1573620" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+709+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	709-0		
 </transcription_unit>
-<transcription_unit begin="1574010" end="1575200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1574010&end=1575200" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+710+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1574010" end="1575200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1574010&end=1575200" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+710+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 non	710-0		
 non	710-1		
 avevano	710-2		
 </transcription_unit>
-<transcription_unit begin="1574795" end="1577055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1574795&end=1577055" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+711+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1574795" end="1577055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1574795&end=1577055" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+711+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 chi	711-0		
 è	711-1		
 quello	711-2		
 è	711-3		
 mio	711-4		
 </transcription_unit>
-<transcription_unit begin="1578200" end="1579710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1578200&end=1579710" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+712+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1578200" end="1579710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1578200&end=1579710" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+712+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 la	712-0		
 minima	712-1		
 idea	712-2		
 allora	712-3		
 loro	712-4		
 </transcription_unit>
-<transcription_unit begin="1579760" end="1586710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1579760&end=1586710" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+713+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1579760" end="1586710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1579760&end=1586710" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+713+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	713-0		
 sapevano	713-1		
 che	713-2		
@@ -6845,7 +6845,7 @@ signora	713-18
 sta	713-19		
 male	713-20		
 </transcription_unit>
-<transcription_unit begin="1586720" end="1588890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1586720&end=1588890" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+714+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1586720" end="1588890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1586720&end=1588890" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+714+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 l'	714-0		
 <g/>
 hanno	714-1		
@@ -6856,17 +6856,17 @@ forse	714-5
 <pause/>
 boh	714-7		
 </transcription_unit>
-<transcription_unit begin="1588040" end="1588330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1588040&end=1588330" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+715+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1588040" end="1588330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1588040&end=1588330" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+715+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	715-0		
 </transcription_unit>
-<transcription_unit begin="1591420" end="1592940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1591420&end=1592940" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+716+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1591420" end="1592940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1591420&end=1592940" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+716+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	716-0		
 avevano	716-1		
 fatto	716-2		
 il	716-3		
 funerale	716-4		
 </transcription_unit>
-<transcription_unit begin="1593540" end="1596150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1593540&end=1596150" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+717+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1593540" end="1596150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1593540&end=1596150" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+717+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	717-0		
 l'	717-1		
 <g/>
@@ -6878,10 +6878,10 @@ sta	717-5
 quella	717-7		
 de	717-8		
 </transcription_unit>
-<transcription_unit begin="1596170" end="1596790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1596170&end=1596790" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+718+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1596170" end="1596790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1596170&end=1596790" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+718+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 nonna	718-0		
 </transcription_unit>
-<transcription_unit begin="1597180" end="1600250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1597180&end=1600250" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+719+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1597180" end="1600250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1597180&end=1600250" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+719+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quea	719-0		
 de	719-1		
 <pause/>
@@ -6891,18 +6891,18 @@ anche	719-5
 lei	719-6		
 no	719-7		
 </transcription_unit>
-<transcription_unit begin="1598730" end="1599160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1598730&end=1599160" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+720+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1598730" end="1599160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1598730&end=1599160" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+720+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ben	720-0		
 </transcription_unit>
-<transcription_unit begin="1600310" end="1601780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1600310&end=1601780" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+721+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1600310" end="1601780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1600310&end=1601780" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+721+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 chiama	721-0		
 col	721-1		
 cellulare	721-2		
 </transcription_unit>
-<transcription_unit begin="1602090" end="1602780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1602090&end=1602780" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+722+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1602090" end="1602780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1602090&end=1602780" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+722+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 xx	722-0		
 </transcription_unit>
-<transcription_unit begin="1602800" end="1605270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1602800&end=1605270" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+723+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1602800" end="1605270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1602800&end=1605270" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+723+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ha	723-0		
 imparato	723-1		
 ogni	723-2		
@@ -6912,7 +6912,7 @@ a	723-5
 una	723-6		
 persona	723-7		
 </transcription_unit>
-<transcription_unit begin="1608130" end="1611660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1608130&end=1611660" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+724+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1608130" end="1611660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1608130&end=1611660" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+724+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	724-0		
 lei	724-1		
 non	724-2		
@@ -6928,12 +6928,12 @@ cura	724-11
 un	724-12		
 cos~	724-13		
 </transcription_unit>
-<transcription_unit begin="1613190" end="1613910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1613190&end=1613910" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+725+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1613190" end="1613910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1613190&end=1613910" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+725+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	725-0		
 è	725-1		
 buona	725-2		
 </transcription_unit>
-<transcription_unit begin="1613200" end="1622050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1613200&end=1622050" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+726+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1613200" end="1622050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1613200&end=1622050" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+726+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 stavolta	726-0		
 xxx	726-1		
 mi	726-2		
@@ -6963,7 +6963,7 @@ bisbetiche	726-25
 da	726-26		
 morir	726-27		
 </transcription_unit>
-<transcription_unit begin="1620200" end="1622670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1620200&end=1622670" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+727+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1620200" end="1622670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1620200&end=1622670" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+727+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	727-0		
 chi	727-1		
 <pause/>
@@ -6972,11 +6972,11 @@ zea	727-4
 'sta	727-5		
 qua	727-6		
 </transcription_unit>
-<transcription_unit begin="1621055" end="1622025" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1621055&end=1622025" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+728+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1621055" end="1622025" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1621055&end=1622025" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+728+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	728-0		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1622685" end="1624485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1622685&end=1624485" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+729+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1622685" end="1624485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1622685&end=1624485" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+729+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ea	729-0		
 nonna	729-1		
 che	729-2		
@@ -6987,14 +6987,14 @@ casa	729-6
 de	729-7		
 riposo	729-8		
 </transcription_unit>
-<transcription_unit begin="1624550" end="1625190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1624550&end=1625190" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+730+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1624550" end="1625190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1624550&end=1625190" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+730+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	730-0		
 venezia	730-1		
 </transcription_unit>
-<transcription_unit begin="1625580" end="1625990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1625580&end=1625990" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+731+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1625580" end="1625990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1625580&end=1625990" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+731+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	731-0		
 </transcription_unit>
-<transcription_unit begin="1627230" end="1630150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1627230&end=1630150" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+732+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1627230" end="1630150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1627230&end=1630150" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+732+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ea	732-0		
 fa'	732-1		
 me	732-2		
@@ -7006,11 +7006,11 @@ coegio	732-7
 </transcription_unit>
 <pause/>
 <nvb descr="ride"/>
-<transcription_unit begin="1630470" end="1631120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1630470&end=1631120" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+733+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1630470" end="1631120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1630470&end=1631120" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+733+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 in	733-0		
 coegio	733-1		
 </transcription_unit>
-<transcription_unit begin="1630510" end="1636320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1630510&end=1636320" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+734+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1630510" end="1636320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1630510&end=1636320" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+734+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 i	734-0		
 ze	734-1		
 tuti	734-2		
@@ -7029,7 +7029,7 @@ benissimo	734-14
 </transcription_unit>
 <pause/>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="1637015" end="1639345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1637015&end=1639345" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+736+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1637015" end="1639345" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1637015&end=1639345" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+736+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 anche	736-0		
 mia	736-1		
 mamma	736-2		
@@ -7039,7 +7039,7 @@ gli	736-5
 altri	736-6		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1640795" end="1643185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1640795&end=1643185" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+738+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1640795" end="1643185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1640795&end=1643185" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+738+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quello	738-0		
 queo	738-1		
 ze	738-2		
@@ -7047,7 +7047,7 @@ vecio	738-3
 </transcription_unit>
 <pause/>
 <nvb descr="ride; ride"/>
-<transcription_unit begin="1646760" end="1648630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1646760&end=1648630" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+740+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1646760" end="1648630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1646760&end=1648630" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+740+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mia	740-0		
 mamma	740-1		
 non	740-2		
@@ -7058,7 +7058,7 @@ andare	740-6
 <pause/>
 mai	740-8		
 </transcription_unit>
-<transcription_unit begin="1648660" end="1650290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1648660&end=1650290" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+741+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1648660" end="1650290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1648660&end=1650290" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+741+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	741-0		
 non	741-1		
 è	741-2		
@@ -7067,25 +7067,25 @@ cosa	741-4
 be~	741-5		
 cioè	741-6		
 </transcription_unit>
-<transcription_unit begin="1650400" end="1652100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1650400&end=1652100" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+742+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1650400" end="1652100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1650400&end=1652100" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+742+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mia	742-0		
 suocera	742-1		
 invece	742-2		
 sì	742-3		
 eh	742-4		
 </transcription_unit>
-<transcription_unit begin="1652130" end="1652840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1652130&end=1652840" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+743+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1652130" end="1652840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1652130&end=1652840" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+743+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	743-0		
 sì	743-1		
 </transcription_unit>
-<transcription_unit begin="1652875" end="1653575" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1652875&end=1653575" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+744+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1652875" end="1653575" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1652875&end=1653575" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+744+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 coccoeada	744-0		
 </transcription_unit>
-<transcription_unit begin="1654550" end="1655240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1654550&end=1655240" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+745+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1654550" end="1655240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1654550&end=1655240" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+745+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	745-0		
 vedi	745-1		
 </transcription_unit>
-<transcription_unit begin="1655610" end="1658420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1655610&end=1658420" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+746+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1655610" end="1658420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1655610&end=1658420" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+746+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 infatti	746-0		
 io	746-1		
 ho	746-2		
@@ -7102,22 +7102,22 @@ ro~	746-12
 rotti	746-13		
 anni	746-14		
 </transcription_unit>
-<transcription_unit begin="1658770" end="1659360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1658770&end=1659360" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+747+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1658770" end="1659360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1658770&end=1659360" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+747+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 a	747-0		
 lucia	747-1		
 </transcription_unit>
-<transcription_unit begin="1660650" end="1664440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1660650&end=1664440" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+748+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1660650" end="1664440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1660650&end=1664440" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+748+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 anche	748-0		
 perché	748-1		
 economicamente	748-2		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1660880" end="1661420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1660880&end=1661420" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+749+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1660880" end="1661420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1660880&end=1661420" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+749+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 quanti	749-0		
 anni	749-1		
 ha	749-2		
 </transcription_unit>
-<transcription_unit begin="1663160" end="1665280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1663160&end=1665280" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+750+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1663160" end="1665280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1663160&end=1665280" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+750+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 te	750-0		
 dissa~	750-1		
 te	750-2		
@@ -7125,14 +7125,14 @@ dis~	750-3
 dissangua	750-4		
 </transcription_unit>
 <nvb descr="°ride°"/>
-<transcription_unit begin="1669830" end="1670430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1669830&end=1670430" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+752+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1669830" end="1670430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1669830&end=1670430" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+752+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	752-0		
 sì	752-1		
 </transcription_unit>
-<transcription_unit begin="1671065" end="1671405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1671065&end=1671405" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+753+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1671065" end="1671405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1671065&end=1671405" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+753+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	753-0		
 </transcription_unit>
-<transcription_unit begin="1678390" end="1680100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1678390&end=1680100" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+754+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1678390" end="1680100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1678390&end=1680100" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+754+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 oggi	754-0		
 c'	754-1		
 <g/>
@@ -7142,7 +7142,7 @@ nuovo	754-4
 dpcm	754-5		
 eh	754-6		
 </transcription_unit>
-<transcription_unit begin="1680090" end="1686010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1680090&end=1686010" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+755+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1680090" end="1686010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1680090&end=1686010" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+755+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	755-0		
 ma	755-1		
 an~	755-2		
@@ -7160,7 +7160,7 @@ capito	755-13
 ma	755-14		
 per	755-15		
 </transcription_unit>
-<transcription_unit begin="1682750" end="1686380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1682750&end=1686380" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+756+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1682750" end="1686380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1682750&end=1686380" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+756+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	756-0		
 ma	756-1		
 se	756-2		
@@ -7174,7 +7174,7 @@ man	756-9
 man	756-10		
 giovanni	756-11		
 </transcription_unit>
-<transcription_unit begin="1686010" end="1689850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1686010&end=1689850" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+757+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1686010" end="1689850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1686010&end=1689850" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+757+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 è	757-0		
 vero	757-1		
 però	757-2		
@@ -7190,7 +7190,7 @@ dieci	757-11
 giorni	757-12		
 non	757-13		
 </transcription_unit>
-<transcription_unit begin="1690040" end="1696330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1690040&end=1696330" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+758+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1690040" end="1696330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1690040&end=1696330" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+758+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	758-0		
 ma	758-1		
 siccome	758-2		
@@ -7212,22 +7212,22 @@ me	758-17
 a	758-18		
 farlo	758-19		
 </transcription_unit>
-<transcription_unit begin="1691045" end="1692435" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1691045&end=1692435" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+759+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1691045" end="1692435" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1691045&end=1692435" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+759+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	759-0		
 anche	759-1		
 il	759-2		
 pros~	759-3		
 settimana	759-4		
 </transcription_unit>
-<transcription_unit begin="1692370" end="1692940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1692370&end=1692940" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+760+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1692370" end="1692940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1692370&end=1692940" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+760+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	760-0		
 ma	760-1		
 </transcription_unit>
-<transcription_unit begin="1694885" end="1695735" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1694885&end=1695735" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+761+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1694885" end="1695735" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1694885&end=1695735" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+761+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ovvio	761-0		
 ma	761-1		
 </transcription_unit>
-<transcription_unit begin="1700355" end="1703685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1700355&end=1703685" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+762+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1700355" end="1703685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1700355&end=1703685" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+762+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 meno	762-0		
 male	762-1		
 che	762-2		
@@ -7242,7 +7242,7 @@ settimana	762-10
 scorsa	762-11		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1703835" end="1705335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1703835&end=1705335" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+763+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1703835" end="1705335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1703835&end=1705335" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+763+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	763-0		
 ma	763-1		
 ha	763-2		
@@ -7250,7 +7250,7 @@ detto	763-3
 di	763-4		
 no	763-5		
 </transcription_unit>
-<transcription_unit begin="1706215" end="1707900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1706215&end=1707900" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+764+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1706215" end="1707900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1706215&end=1707900" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+764+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 io	764-0		
 ho	764-1		
 la	764-2		
@@ -7263,10 +7263,10 @@ li	764-8
 taglia	764-9		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1709640" end="1710020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1709640&end=1710020" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+766+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1709640" end="1710020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1709640&end=1710020" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+766+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mh	766-0		
 </transcription_unit>
-<transcription_unit begin="1715150" end="1718340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1715150&end=1718340" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+767+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1715150" end="1718340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1715150&end=1718340" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+767+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 el	767-0		
 coprifuoco	767-1		
 non	767-2		
@@ -7280,13 +7280,13 @@ i	767-9
 me	767-10		
 dubbi	767-11		
 </transcription_unit>
-<transcription_unit begin="1716915" end="1718635" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1716915&end=1718635" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+768+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1716915" end="1718635" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1716915&end=1718635" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+768+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ara	768-0		
 ea	768-1		
 coso	768-2		
 ea	768-3		
 </transcription_unit>
-<transcription_unit begin="1718810" end="1720800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1718810&end=1720800" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+769+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1718810" end="1720800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1718810&end=1720800" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+769+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 per	769-0		
 evitare	769-1		
 la	769-2		
@@ -7294,13 +7294,13 @@ movida	769-3
 ma	769-4		
 mhmh	769-5		
 </transcription_unit>
-<transcription_unit begin="1720020" end="1721510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1720020&end=1721510" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+770+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1720020" end="1721510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1720020&end=1721510" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+770+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 vabbè	770-0		
 come	770-1		
 si	770-2		
 chiama	770-3		
 </transcription_unit>
-<transcription_unit begin="1721520" end="1724760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1721520&end=1724760" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+771+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1721520" end="1724760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1721520&end=1724760" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+771+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	771-0		
 secondo	771-1		
 te	771-2		
@@ -7312,7 +7312,7 @@ una	771-7
 casa	771-8		
 o	771-9		
 </transcription_unit>
-<transcription_unit begin="1725390" end="1730653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1725390&end=1730653" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+772+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1725390" end="1730653" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1725390&end=1730653" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+772+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	772-0		
 adesso	772-1		
 parliamoci	772-2		
@@ -7332,7 +7332,7 @@ per~	772-15
 quanta	772-16		
 gente	772-17		
 </transcription_unit>
-<transcription_unit begin="1731140" end="1733187" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1731140&end=1733187" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+773+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1731140" end="1733187" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1731140&end=1733187" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+773+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 cioè	773-0		
 come	773-1		
 fai	773-2		
@@ -7341,7 +7341,7 @@ controllare	773-4
 le	773-5		
 case	773-6		
 </transcription_unit>
-<transcription_unit begin="1732770" end="1734910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1732770&end=1734910" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+774+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1732770" end="1734910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1732770&end=1734910" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+774+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	774-0		
 va	774-1		
 <pause/>
@@ -7349,7 +7349,7 @@ infatti	774-3
 ha	774-4		
 detto	774-5		
 </transcription_unit>
-<transcription_unit begin="1733385" end="1735775" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1733385&end=1735775" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+775+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1733385" end="1735775" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1733385&end=1735775" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+775+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	775-0		
 stanno	775-1		
 facendo	775-2		
@@ -7358,10 +7358,10 @@ sul	775-4
 buon	775-5		
 senso	775-6		
 </transcription_unit>
-<transcription_unit begin="1735785" end="1736045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1735785&end=1736045" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+776+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1735785" end="1736045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1735785&end=1736045" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+776+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	776-0		
 </transcription_unit>
-<transcription_unit begin="1736990" end="1742560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1736990&end=1742560" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+777+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1736990" end="1742560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1736990&end=1742560" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+777+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	777-0		
 secondo	777-1		
 me	777-2		
@@ -7381,7 +7381,7 @@ va	777-15
 anche	777-16		
 bene	777-17		
 </transcription_unit>
-<transcription_unit begin="1742950" end="1749380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1742950&end=1749380" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+778+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1742950" end="1749380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1742950&end=1749380" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+778+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 perché	778-0		
 sai	778-1		
 che	778-2		
@@ -7399,14 +7399,14 @@ della	778-13
 tua	778-14		
 cerchia	778-15		
 </transcription_unit>
-<transcription_unit begin="1749750" end="1751537" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1749750&end=1751537" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+779+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1749750" end="1751537" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1749750&end=1751537" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+779+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 il	779-0		
 problema	779-1		
 è	779-2		
 quando	779-3		
 tu	779-4		
 </transcription_unit>
-<transcription_unit begin="1752573" end="1755293" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1752573&end=1755293" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+780+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1752573" end="1755293" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1752573&end=1755293" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+780+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 secondo	780-0		
 me	780-1		
 frequenti	780-2		
@@ -7415,7 +7415,7 @@ molto	780-4
 di~	780-5		
 cioè	780-6		
 </transcription_unit>
-<transcription_unit begin="1755835" end="1757585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1755835&end=1757585" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+781+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1755835" end="1757585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1755835&end=1757585" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+781+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 e	781-0		
 tu	781-1		
 a	781-2		
@@ -7423,7 +7423,7 @@ bologna	781-3
 ci	781-4		
 vai	781-5		
 </transcription_unit>
-<transcription_unit begin="1757700" end="1759910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1757700&end=1759910" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+782+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1757700" end="1759910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1757700&end=1759910" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+782+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	782-0		
 <pause/>
 in	782-2		
@@ -7431,32 +7431,32 @@ questo	782-3
 momento	782-4		
 no	782-5		
 </transcription_unit>
-<transcription_unit begin="1758535" end="1759940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1758535&end=1759940" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+783+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1758535" end="1759940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1758535&end=1759940" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+783+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	783-0		
 <pause/>
 no	783-2		
 </transcription_unit>
-<transcription_unit begin="1759940" end="1760970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1759940&end=1760970" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+784+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1759940" end="1760970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1759940&end=1760970" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+784+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 alessia	784-0		
 a	784-1		
 padova	784-2		
 </transcription_unit>
-<transcription_unit begin="1761060" end="1762260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1761060&end=1762260" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+785+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1761060" end="1762260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1761060&end=1762260" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+785+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	785-0		
 neanche	785-1		
 lei	785-2		
 </transcription_unit>
-<transcription_unit begin="1761545" end="1762215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1761545&end=1762215" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+786+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1761545" end="1762215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1761545&end=1762215" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+786+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 neanca	786-0		
 ea	786-1		
 </transcription_unit>
-<transcription_unit begin="1765815" end="1766765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1765815&end=1766765" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+787+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1765815" end="1766765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1765815&end=1766765" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+787+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 hai	787-0		
 comprato	787-1		
 i	787-2		
 libri	787-3		
 </transcription_unit>
-<transcription_unit begin="1768455" end="1770475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1768455&end=1770475" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+788+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1768455" end="1770475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1768455&end=1770475" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+788+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	788-0		
 li	788-1		
 ho	788-2		
@@ -7465,7 +7465,7 @@ andato	788-4
 a	788-5		
 prenderli	788-6		
 </transcription_unit>
-<transcription_unit begin="1768875" end="1772135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1768875&end=1772135" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+789+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1768875" end="1772135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1768875&end=1772135" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+789+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 no	789-0		
 eh	789-1		
 oi	789-2		
@@ -7480,7 +7480,7 @@ mancano	789-10
 ancora	789-11		
 però	789-12		
 </transcription_unit>
-<transcription_unit begin="1771750" end="1774680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1771750&end=1774680" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+790+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1771750" end="1774680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1771750&end=1774680" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+790+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sì	790-0		
 ma	790-1		
 sono	790-2		
@@ -7494,10 +7494,10 @@ faccio	790-9
 il	790-10		
 primo	790-11		
 </transcription_unit>
-<transcription_unit begin="1774690" end="1775110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1774690&end=1775110" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+791+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1774690" end="1775110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1774690&end=1775110" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+791+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	791-0		
 </transcription_unit>
-<transcription_unit begin="1775240" end="1778620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1775240&end=1778620" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+792+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1775240" end="1778620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1775240&end=1778620" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+792+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 poi	792-0		
 non	792-1		
 li	792-2		
@@ -7512,31 +7512,31 @@ poi	792-10
 faccio	792-11		
 confusione	792-12		
 </transcription_unit>
-<transcription_unit begin="1782355" end="1782795" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1782355&end=1782795" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+793+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1782355" end="1782795" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1782355&end=1782795" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+793+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 così	793-0		
 </transcription_unit>
-<transcription_unit begin="1783745" end="1784365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1783745&end=1784365" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+794+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1783745" end="1784365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1783745&end=1784365" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+794+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ma	794-0		
 l'	794-1		
 <g/>
 esame	794-2		
 </transcription_unit>
-<transcription_unit begin="1785655" end="1786525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1785655&end=1786525" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+795+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1785655" end="1786525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1785655&end=1786525" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+795+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 ah	795-0		
 il	795-1		
 ventinove	795-2		
 </transcription_unit>
-<transcription_unit begin="1787330" end="1787760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1787330&end=1787760" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+796+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1787330" end="1787760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1787330&end=1787760" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+796+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 uhm	796-0		
 </transcription_unit>
-<transcription_unit begin="1788575" end="1789615" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1788575&end=1789615" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+797+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1788575" end="1789615" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1788575&end=1789615" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+797+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 il	797-0		
 ventinove	797-1		
 di	797-2		
 questo	797-3		
 mese	797-4		
 </transcription_unit>
-<transcription_unit begin="1790440" end="1792820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1790440&end=1792820" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+798+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1790440" end="1792820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1790440&end=1792820" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+798+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 sto	798-0		
 studiando	798-1		
 come	798-2		
@@ -7546,12 +7546,12 @@ dopodomani	798-5
 ma	798-6		
 </transcription_unit>
 <nvb descr="sospira"/>
-<transcription_unit begin="1793510" end="1794820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1793510&end=1794820" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+800+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1793510" end="1794820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1793510&end=1794820" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+800+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 bravo	800-0		
 meglio	800-1		
 no	800-2		
 </transcription_unit>
-<transcription_unit begin="1794865" end="1797195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1794865&end=1797195" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+801+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1794865" end="1797195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1794865&end=1797195" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+801+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	801-0		
 beh	801-1		
 ma	801-2		
@@ -7562,7 +7562,7 @@ tosto	801-6
 eh	801-7		
 x	801-8		
 </transcription_unit>
-<transcription_unit begin="1801160" end="1803770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1801160&end=1803770" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+802+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1801160" end="1803770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1801160&end=1803770" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+802+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 eh	802-0		
 beh	802-1		
 te	802-2		
@@ -7572,21 +7572,21 @@ dalle	802-5
 scatole	802-6		
 no	802-7		
 </transcription_unit>
-<transcription_unit begin="1801265" end="1801785" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1801265&end=1801785" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+803+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1801265" end="1801785" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1801265&end=1801785" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+803+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 bene	803-0		
 </transcription_unit>
-<transcription_unit begin="1803860" end="1804530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1803860&end=1804530" participant_code="PKP030" participant_occupation="stud" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+804+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1803860" end="1804530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1803860&end=1804530" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+804+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 mamma	804-0		
 mia	804-1		
 </transcription_unit>
-<transcription_unit begin="1812720" end="1814560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1812720&end=1814560" participant_code="PKP032" participant_occupation="uff" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+805+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1812720" end="1814560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1812720&end=1814560" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+805+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 qua	805-0		
 bloccano	805-1		
 il	805-2		
 paese	805-3		
 vedrai	805-4		
 </transcription_unit>
-<transcription_unit begin="1816050" end="1817380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1816050&end=1817380" participant_code="PKP008" participant_occupation="pens" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+806+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
+<transcription_unit begin="1816050" end="1817380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1816050&end=1817380" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+806+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">
 io	806-0		
 mi	806-1		
 auguro	806-2		

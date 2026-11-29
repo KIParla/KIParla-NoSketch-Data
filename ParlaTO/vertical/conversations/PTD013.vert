@@ -18,7 +18,7 @@ tipo	1-6
 <pause/>
 comune	1-8				
 </transcription_unit>
-<transcription_unit begin="10676" end="14545" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=10676&end=14545" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+2+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="10676" end="14545" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=10676&end=14545" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+2+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 allora	2-0				
 io	2-1				
 vivo	2-2				
@@ -41,7 +41,7 @@ trovi	3-5
 a	3-6				
 villafranca	3-7				
 </transcription_unit>
-<transcription_unit begin="19258" end="22700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=19258&end=22700" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+4+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="19258" end="22700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=19258&end=22700" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+4+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 io	4-0				
 mi	4-1				
 trovo	4-2				
@@ -65,7 +65,7 @@ se	5-7
 sì	5-8				
 come	5-9				
 </transcription_unit>
-<transcription_unit begin="27468" end="32353" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=27468&end=32353" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+6+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="27468" end="32353" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=27468&end=32353" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+6+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mah	6-0				
 <nvb descr="sospira"/>
 non	6-2				
@@ -78,7 +78,7 @@ po'	6-8
 è	6-9				
 cambiato	6-10				
 </transcription_unit>
-<transcription_unit begin="32915" end="38550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=32915&end=38550" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+7+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="32915" end="38550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=32915&end=38550" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+7+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 perché	7-0				
 nulla	7-1				
 rimane	7-2				
@@ -97,7 +97,7 @@ abito	7-12
 qui	7-13				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="38892" end="43538" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=38892&end=43538" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+8+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="38892" end="43538" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=38892&end=43538" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+8+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 probabilmente	8-0				
 è	8-1				
 cambiato	8-2				
@@ -111,7 +111,7 @@ persone	8-9
 è	8-10				
 cambiato	8-11				
 </transcription_unit>
-<transcription_unit begin="43914" end="47718" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=43914&end=47718" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+9+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="43914" end="47718" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=43914&end=47718" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+9+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 che	9-0				
 vi	9-1				
 abitano	9-2				
@@ -123,7 +123,7 @@ per	9-7
 il	9-8				
 lavoro	9-9				
 </transcription_unit>
-<transcription_unit begin="48614" end="53800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=48614&end=53800" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+10+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="48614" end="53800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=48614&end=53800" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+10+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 è	10-0				
 cambiato	10-1				
 perché	10-2				
@@ -156,7 +156,7 @@ paese	12-9
 e	12-10				
 come	12-11				
 </transcription_unit>
-<transcription_unit begin="59041" end="65817" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=59041&end=65817" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+13+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="59041" end="65817" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=59041&end=65817" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+13+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	13-0				
 <pause/>
 nel	13-2				
@@ -169,7 +169,7 @@ arrivate	13-7
 nuove	13-9				
 persone	13-10				
 </transcription_unit>
-<transcription_unit begin="66019" end="75366" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=66019&end=75366" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+14+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="66019" end="75366" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=66019&end=75366" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+14+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 cioè	14-0				
 di	14-1				
 di	14-2				
@@ -198,7 +198,7 @@ c'	14-21
 erano	14-22				
 prima	14-23				
 </transcription_unit>
-<transcription_unit begin="75763" end="80252" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=75763&end=80252" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+15+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="75763" end="80252" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=75763&end=80252" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+15+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	15-0				
 quelle	15-1				
 che	15-2				
@@ -222,10 +222,10 @@ ritrovo	16-7
 più	16-8				
 frequentati	16-9				
 </transcription_unit>
-<transcription_unit begin="85381" end="86381" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=85381&end=86381" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+17+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="85381" end="86381" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=85381&end=86381" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+17+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mah	17-0				
 </transcription_unit>
-<transcription_unit begin="87742" end="96610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=87742&end=96610" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+18+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="87742" end="96610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=87742&end=96610" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+18+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 dunque	18-0				
 <pause/>
 d'	18-2				
@@ -258,7 +258,7 @@ alcune	18-27
 iniziative	18-28				
 </transcription_unit>
 <nvb descr="sospira"/>
-<transcription_unit begin="98902" end="106319" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=98902&end=106319" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+20+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="98902" end="106319" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=98902&end=106319" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+20+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 durante	20-0				
 l'	20-1				
 <g/>
@@ -281,7 +281,7 @@ essere	20-17
 magari	20-18				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="106509" end="115384" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=106509&end=115384" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+21+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="106509" end="115384" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=106509&end=115384" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+21+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 quelli	21-0				
 sportivi	21-1				
 dove	21-2				
@@ -308,7 +308,7 @@ i	21-22
 soliti	21-23				
 bar	21-24				
 </transcription_unit>
-<transcription_unit begin="115987" end="125975" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=115987&end=125975" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+22+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="115987" end="125975" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=115987&end=125975" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+22+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ma	22-0				
 altrimenti	22-1				
 <pause/>
@@ -337,7 +337,7 @@ il	23-2
 tuo	23-3				
 paese	23-4				
 </transcription_unit>
-<transcription_unit begin="129544" end="132823" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=129544&end=132823" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+24+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="129544" end="132823" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=129544&end=132823" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+24+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mah	24-0				
 <pause/>
 a	24-2				
@@ -348,7 +348,7 @@ paese	24-6
 piace	24-7				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="133144" end="149684" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=133144&end=149684" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+25+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="133144" end="149684" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=133144&end=149684" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+25+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 non	25-0				
 posso	25-1				
 dire	25-2				
@@ -408,7 +408,7 @@ sei	26-8
 più	26-9				
 legata	26-10				
 </transcription_unit>
-<transcription_unit begin="153817" end="171942" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=153817&end=171942" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+27+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="153817" end="171942" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=153817&end=171942" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+27+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	27-0				
 sì	27-1				
 quelli	27-2				
@@ -450,7 +450,7 @@ sponde	27-37
 </transcription_unit>
 <pause/>
 <nvb descr="inspira"/>
-<transcription_unit begin="171970" end="174606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=171970&end=174606" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+28+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="171970" end="174606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=171970&end=174606" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+28+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 oppure	28-0				
 ci	28-1				
 sono	28-2				
@@ -458,7 +458,7 @@ anche	28-3
 luoghi	28-4				
 mh	28-5				
 </transcription_unit>
-<transcription_unit begin="174996" end="183000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=174996&end=183000" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+29+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="174996" end="183000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=174996&end=183000" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+29+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 anche	29-0				
 storici	29-1				
 come	29-2				
@@ -504,7 +504,7 @@ com'	31-17
 è	31-18				
 cambiato	31-19				
 </transcription_unit>
-<transcription_unit begin="199875" end="202036" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=199875&end=202036" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+32+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="199875" end="202036" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=199875&end=202036" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+32+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 no	32-0				
 mi	32-1				
 piace	32-2				
@@ -516,7 +516,7 @@ paese	32-7
 di	32-8				
 oggi	32-9				
 </transcription_unit>
-<transcription_unit begin="204085" end="207095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=204085&end=207095" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+33+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="204085" end="207095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=204085&end=207095" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+33+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 com'	33-0				
 <g/>
 è	33-1				
@@ -548,11 +548,11 @@ hanno	34-18
 reso	34-19				
 migliore	34-20				
 </transcription_unit>
-<transcription_unit begin="211793" end="212938" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=211793&end=212938" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+35+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="211793" end="212938" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=211793&end=212938" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+35+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 no	35-0				
 ma	35-1				
 </transcription_unit>
-<transcription_unit begin="213558" end="223351" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=213558&end=223351" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+36+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="213558" end="223351" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=213558&end=223351" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+36+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 allora	36-0				
 dunque	36-1				
 il	36-2				
@@ -583,7 +583,7 @@ le	36-25
 persone	36-26				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="223512" end="232448" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=223512&end=232448" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+37+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="223512" end="232448" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=223512&end=232448" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+37+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 quindi	37-1				
 conoscendo	37-2				
 le	37-3				
@@ -616,7 +616,7 @@ un	37-25
 luogo	37-26				
 ecco	37-27				
 </transcription_unit>
-<transcription_unit begin="232814" end="238274" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=232814&end=238274" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+38+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="232814" end="238274" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=232814&end=238274" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+38+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 c'	38-0				
 <g/>
 è	38-1				
@@ -634,7 +634,7 @@ far	38-12
 parte	38-13				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="238559" end="248397" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=238559&end=248397" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+39+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="238559" end="248397" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=238559&end=248397" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+39+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 di	39-0				
 una	39-1				
 di	39-2				
@@ -690,7 +690,7 @@ giovani	41-18
 in	41-19				
 generale	41-20				
 </transcription_unit>
-<transcription_unit begin="257408" end="265400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=257408&end=265400" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+42+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="257408" end="265400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=257408&end=265400" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+42+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mah	42-0				
 <nvb descr="sospira"/>
 è	42-2				
@@ -706,7 +706,7 @@ così	42-11
 del	42-12				
 mh	42-13				
 </transcription_unit>
-<transcription_unit begin="265830" end="277385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=265830&end=277385" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+43+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="265830" end="277385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=265830&end=277385" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+43+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 del~	43-0				
 <nvb descr="inspira"/>
 personale	43-2				
@@ -733,7 +733,7 @@ della	43-22
 natura	43-23				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="277607" end="288927" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=277607&end=288927" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+44+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="277607" end="288927" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=277607&end=288927" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+44+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 però	44-0				
 sicuramente	44-1				
 se	44-2				
@@ -761,7 +761,7 @@ lo	44-23
 è	44-24				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="289072" end="297750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=289072&end=297750" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+45+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="289072" end="297750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=289072&end=297750" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+45+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 perché	45-0				
 lì	45-1				
 bisogna	45-2				
@@ -794,7 +794,7 @@ la	46-5
 tua	46-6				
 famiglia	46-7				
 </transcription_unit>
-<transcription_unit begin="303316" end="311660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=303316&end=311660" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+47+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="303316" end="311660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=303316&end=311660" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+47+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	47-0				
 io	47-1				
 vivo	47-2				
@@ -828,7 +828,7 @@ conosciuto	49-4
 tuo	49-5				
 marito	49-6				
 </transcription_unit>
-<transcription_unit begin="314179" end="317166" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=314179&end=317166" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+50+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="314179" end="317166" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=314179&end=317166" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+50+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 oh	50-0				
 sì	50-1				
 sì	50-2				
@@ -838,7 +838,7 @@ ricordo	50-5
 sicuramente	50-6				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="317242" end="320681" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=317242&end=320681" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+51+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="317242" end="320681" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=317242&end=320681" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+51+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 allora	51-0				
 eravamo	51-1				
 giovani	51-2				
@@ -852,14 +852,14 @@ molto	51-9
 in	51-10				
 discoteca	51-11				
 </transcription_unit>
-<transcription_unit begin="321014" end="323364" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=321014&end=323364" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+52+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="321014" end="323364" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=321014&end=323364" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+52+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 la	52-0				
 discoteca	52-1				
 però	52-2				
 eh	52-3				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="323506" end="332963" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=323506&end=332963" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+53+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="323506" end="332963" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=323506&end=332963" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+53+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 aveva~	53-0				
 era	53-1				
 un	53-2				
@@ -888,7 +888,7 @@ a	53-24
 mezzanotte	53-25				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="333031" end="340577" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=333031&end=340577" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+54+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="333031" end="340577" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=333031&end=340577" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+54+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 io	54-0				
 ero	54-1				
 giovane	54-2				
@@ -912,7 +912,7 @@ a	54-19
 ballare	54-20				
 </transcription_unit>
 <nvb descr="schiocca_la_lingua"/>
-<transcription_unit begin="340640" end="347956" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=340640&end=347956" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+55+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="340640" end="347956" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=340640&end=347956" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+55+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	55-1				
 mi	55-2				
 hanno~	55-3				
@@ -938,7 +938,7 @@ a	55-22
 ballare	55-23				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="347988" end="351715" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=347988&end=351715" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+56+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="347988" end="351715" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=347988&end=351715" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+56+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	56-0				
 si	56-1				
 usava	56-2				
@@ -951,7 +951,7 @@ non	56-8
 li	56-9				
 conoscevi	56-10				
 </transcription_unit>
-<transcription_unit begin="352668" end="356123" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=352668&end=356123" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+57+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="352668" end="356123" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=352668&end=356123" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+57+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ti	57-0				
 chiedessero	57-1				
 di	57-2				
@@ -959,7 +959,7 @@ di	57-3
 ballare	57-4				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="356163" end="369650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=356163&end=369650" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+58+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="356163" end="369650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=356163&end=369650" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+58+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	58-0				
 questo	58-1				
 ragazzo	58-2				
@@ -997,7 +997,7 @@ a	58-33
 frequentarci	58-34				
 eh	58-35				
 </transcription_unit>
-<transcription_unit begin="370237" end="371348" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=370237&end=371348" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+59+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="370237" end="371348" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=370237&end=371348" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+59+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ed	59-0				
 è	59-1				
 andata	59-2				
@@ -1021,7 +1021,7 @@ la	61-9
 loro	61-10				
 nascita	61-11				
 </transcription_unit>
-<transcription_unit begin="376255" end="382593" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=376255&end=382593" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+62+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="376255" end="382593" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=376255&end=382593" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+62+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	62-0				
 <pause/>
 io	62-2				
@@ -1037,7 +1037,7 @@ vita	62-10
 cambiata	62-12				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="383113" end="390652" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=383113&end=390652" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+63+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="383113" end="390652" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=383113&end=390652" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+63+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 però	63-0				
 io	63-1				
 è	63-2				
@@ -1050,7 +1050,7 @@ perché	63-8
 bisognava	63-9				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="390827" end="395214" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=390827&end=395214" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+64+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="390827" end="395214" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=390827&end=395214" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+64+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 occuparsi	64-0				
 molto	64-1				
 di	64-2				
@@ -1073,7 +1073,7 @@ era	64-15
 il	64-16				
 lavoro	64-17				
 </transcription_unit>
-<transcription_unit begin="395290" end="401985" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=395290&end=401985" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+65+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="395290" end="401985" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=395290&end=401985" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+65+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	65-0				
 mio	65-1				
 marit~	65-2				
@@ -1093,7 +1093,7 @@ suo	65-15
 lavoro	65-16				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="402044" end="406012" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=402044&end=406012" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+66+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="402044" end="406012" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=402044&end=406012" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+66+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	66-0				
 essendo	66-1				
 un	66-2				
@@ -1103,7 +1103,7 @@ insomma	66-5
 se~	66-6				
 mh	66-7				
 </transcription_unit>
-<transcription_unit begin="406058" end="414413" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=406058&end=414413" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+67+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="406058" end="414413" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=406058&end=414413" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+67+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 doveva	67-0				
 per	67-1				
 forza	67-2				
@@ -1124,7 +1124,7 @@ cui	67-15
 </transcription_unit>
 <pause/>
 <nvb descr="inspira"/>
-<transcription_unit begin="414470" end="417730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=414470&end=417730" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+68+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="414470" end="417730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=414470&end=417730" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+68+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mi	68-0				
 son	68-1				
 dovuta	68-2				
@@ -1136,7 +1136,7 @@ ero	68-7
 molto	68-8				
 impegnata	68-9				
 </transcription_unit>
-<transcription_unit begin="417830" end="421851" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=417830&end=421851" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+69+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="417830" end="421851" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=417830&end=421851" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+69+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ero	69-0				
 molto	69-1				
 impegna~	69-2				
@@ -1149,7 +1149,7 @@ ero	69-8
 molto	69-9				
 giovane	69-10				
 </transcription_unit>
-<transcription_unit begin="421930" end="432498" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=421930&end=432498" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+70+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="421930" end="432498" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=421930&end=432498" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+70+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 però	70-0				
 quegli	70-1				
 esseri	70-2				
@@ -1174,7 +1174,7 @@ quindi	70-19
 insomma	70-20				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="432568" end="436794" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=432568&end=436794" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+71+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="432568" end="436794" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=432568&end=436794" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+71+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 non	71-0				
 è	71-1				
 stata	71-2				
@@ -1190,7 +1190,7 @@ bimbi	71-11
 in	71-12				
 salute	71-13				
 </transcription_unit>
-<transcription_unit begin="437020" end="445553" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=437020&end=445553" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+72+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="437020" end="445553" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=437020&end=445553" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+72+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	72-0				
 la	72-1				
 bambina	72-2				
@@ -1217,7 +1217,7 @@ insomma	72-22
 che	72-23				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="445700" end="449258" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=445700&end=449258" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+73+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="445700" end="449258" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=445700&end=449258" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+73+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 che	73-0				
 sono	73-1				
 forti	73-2				
@@ -1227,7 +1227,7 @@ e	73-5
 quindi	73-6				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="449534" end="456023" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=449534&end=456023" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+74+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="449534" end="456023" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=449534&end=456023" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+74+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 è	74-0				
 stato	74-1				
 con	74-2				
@@ -1263,7 +1263,7 @@ tuo	75-13
 paese	75-14				
 attuale	75-15				
 </transcription_unit>
-<transcription_unit begin="462380" end="465640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=462380&end=465640" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+76+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="462380" end="465640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=462380&end=465640" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+76+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ah	76-0				
 ho	76-1				
 deciso	76-2				
@@ -1273,7 +1273,7 @@ deciso	76-5
 di	76-6				
 sposarci	76-7				
 </transcription_unit>
-<transcription_unit begin="465960" end="471290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=465960&end=471290" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+77+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="465960" end="471290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=465960&end=471290" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+77+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 perché	77-0				
 perché	77-1				
 mio	77-2				
@@ -1289,7 +1289,7 @@ questo	77-11
 posto	77-12				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="471683" end="476721" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=471683&end=476721" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+78+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="471683" end="476721" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=471683&end=476721" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+78+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	78-0				
 io	78-1				
 ero	78-2				
@@ -1320,14 +1320,14 @@ il	79-12
 nuovo	79-13				
 paese	79-14				
 </transcription_unit>
-<transcription_unit begin="483916" end="486551" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=483916&end=486551" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+80+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="483916" end="486551" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=483916&end=486551" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+80+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mah	80-0				
 quando	80-1				
 mi	80-2				
 sono	80-3				
 trasferita	80-4				
 </transcription_unit>
-<transcription_unit begin="487048" end="495897" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=487048&end=495897" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+81+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="487048" end="495897" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=487048&end=495897" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+81+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 l'	81-0				
 <g/>
 impatto	81-1				
@@ -1349,7 +1349,7 @@ sono	81-16
 in	81-17				
 frazione	81-18				
 </transcription_unit>
-<transcription_unit begin="496485" end="501709" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=496485&end=501709" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+82+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="496485" end="501709" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=496485&end=501709" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+82+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 perché	82-0				
 noi	82-1				
 abitiamo	82-2				
@@ -1366,7 +1366,7 @@ un	82-12
 grande	82-13				
 impatto	82-14				
 </transcription_unit>
-<transcription_unit begin="502009" end="506538" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=502009&end=506538" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+83+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="502009" end="506538" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=502009&end=506538" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+83+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 perché	83-0				
 come	83-1				
 succede	83-2				
@@ -1376,7 +1376,7 @@ posti	83-5
 comunque	83-6				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="506808" end="510520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=506808&end=510520" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+84+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="506808" end="510520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=506808&end=510520" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+84+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 la	84-0				
 gente	84-1				
 è	84-2				
@@ -1385,7 +1385,7 @@ diffidente	84-4
 mh	84-5				
 insomma	84-6				
 </transcription_unit>
-<transcription_unit begin="511254" end="516304" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=511254&end=516304" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+85+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="511254" end="516304" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=511254&end=516304" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+85+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 non	85-0				
 è	85-1				
 che	85-2				
@@ -1398,7 +1398,7 @@ apertura	85-8
 tanta	85-9				
 cordialità	85-10				
 </transcription_unit>
-<transcription_unit begin="516789" end="519645" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=516789&end=519645" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+86+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="516789" end="519645" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=516789&end=519645" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+86+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 era	86-0				
 piuttosto	86-1				
 un	86-2				
@@ -1406,7 +1406,7 @@ atteggiamento	86-3
 di	86-4				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="520466" end="525001" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=520466&end=525001" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+87+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="520466" end="525001" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=520466&end=525001" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+87+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 come	87-1				
 dire	87-2				
 di	87-3				
@@ -1419,7 +1419,7 @@ ecco	87-9
 eh	87-10				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="525410" end="529724" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=525410&end=529724" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+88+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="525410" end="529724" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=525410&end=529724" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+88+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 quindi	88-0				
 mh	88-1				
 quello	88-2				
@@ -1431,7 +1431,7 @@ grande	88-7
 impatto	88-8				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="529980" end="534269" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=529980&end=534269" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+89+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="529980" end="534269" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=529980&end=534269" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+89+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 la	89-0				
 la	89-1				
 cosa	89-2				
@@ -1445,7 +1445,7 @@ lavorare	89-9
 invece	89-10				
 nel~	89-11				
 </transcription_unit>
-<transcription_unit begin="534300" end="538349" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=534300&end=538349" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+90+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="534300" end="538349" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=534300&end=538349" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+90+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 nella	90-0				
 scuola	90-1				
 del	90-2				
@@ -1457,7 +1457,7 @@ tantissima	90-7
 gente	90-8				
 da	90-9				
 </transcription_unit>
-<transcription_unit begin="538359" end="546178" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=538359&end=546178" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+91+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="538359" end="546178" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=538359&end=546178" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+91+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 dai	91-0				
 colleghi	91-1				
 che	91-2				
@@ -1482,7 +1482,7 @@ ragazzi	91-20
 uomini	91-21				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="546305" end="549849" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=546305&end=549849" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+92+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="546305" end="549849" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=546305&end=549849" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+92+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	92-0				
 quindi	92-1				
 lì	92-2				
@@ -1494,7 +1494,7 @@ rapporto	92-7
 con	92-8				
 mh	92-9				
 </transcription_unit>
-<transcription_unit begin="550586" end="554671" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=550586&end=554671" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+93+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="550586" end="554671" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=550586&end=554671" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+93+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 con	93-0				
 con	93-1				
 la	93-2				
@@ -1506,7 +1506,7 @@ di	93-7
 villafranca	93-8				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="555507" end="559195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=555507&end=559195" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+94+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="555507" end="559195" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=555507&end=559195" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+94+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 questo	94-0				
 è	94-1				
 stato	94-2				
@@ -1520,14 +1520,14 @@ frazione	94-9
 non	94-10				
 ho	94-11				
 </transcription_unit>
-<transcription_unit begin="559967" end="562566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=559967&end=562566" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+95+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="559967" end="562566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=559967&end=562566" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+95+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 una	95-0				
 buona	95-1				
 rete	95-2				
 di	95-3				
 mh	95-4				
 </transcription_unit>
-<transcription_unit begin="563464" end="568790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=563464&end=568790" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+96+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="563464" end="568790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=563464&end=568790" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+96+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 di	96-0				
 conoscenze	96-1				
 perché	96-2				
@@ -1563,7 +1563,7 @@ trasferita	99-10
 qui	99-11				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="580346" end="586478" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=580346&end=586478" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+100+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="580346" end="586478" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=580346&end=586478" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+100+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	100-1				
 i	100-2				
 ricordi	100-3				
@@ -1581,7 +1581,7 @@ sono	100-14
 che	100-15				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="586805" end="592480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=586805&end=592480" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+101+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="586805" end="592480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=586805&end=592480" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+101+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 finché	101-0				
 cioè	101-1				
 il	101-2				
@@ -1599,7 +1599,7 @@ non	101-13
 passava	101-14				
 mai	101-15				
 </transcription_unit>
-<transcription_unit begin="593307" end="599464" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=593307&end=599464" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+102+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="593307" end="599464" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=593307&end=599464" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+102+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 perché	102-0				
 non	102-1				
 <pause/>
@@ -1618,7 +1618,7 @@ cosa	102-14
 fare	102-15				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="599526" end="608270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=599526&end=608270" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+103+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="599526" end="608270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=599526&end=608270" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+103+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 dopo	103-0				
 quando	103-1				
 lavoravo	103-2				
@@ -1646,7 +1646,7 @@ a	103-23
 me	103-24				
 piace	103-25				
 </transcription_unit>
-<transcription_unit begin="608672" end="613845" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=608672&end=613845" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+104+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="608672" end="613845" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=608672&end=613845" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+104+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 piace	104-0				
 stare	104-1				
 a	104-2				
@@ -1681,7 +1681,7 @@ dove	105-9
 vivevi	105-10				
 prima	105-11				
 </transcription_unit>
-<transcription_unit begin="619307" end="623108" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=619307&end=623108" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+106+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="619307" end="623108" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=619307&end=623108" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+106+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	106-0				
 tanti	106-1				
 <pause/>
@@ -1691,7 +1691,7 @@ sì	106-5
 sì	106-6				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="623148" end="626791" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=623148&end=626791" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+107+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="623148" end="626791" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=623148&end=626791" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+107+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 io	107-0				
 eh	107-1				
 anche	107-2				
@@ -1701,7 +1701,7 @@ una	107-5
 frazione	107-6				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="626841" end="630924" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=626841&end=630924" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+108+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="626841" end="630924" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=626841&end=630924" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+108+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	108-0				
 lì	108-1				
 ehm	108-2				
@@ -1712,7 +1712,7 @@ ero	108-6
 molto	108-7				
 libera	108-8				
 </transcription_unit>
-<transcription_unit begin="631371" end="636170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=631371&end=636170" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+109+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="631371" end="636170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=631371&end=636170" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+109+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 molto	109-0				
 libera	109-1				
 <pause/>
@@ -1725,7 +1725,7 @@ mi	109-8
 controllava	109-9				
 però	109-10				
 </transcription_unit>
-<transcription_unit begin="636915" end="642897" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=636915&end=642897" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+110+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="636915" end="642897" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=636915&end=642897" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+110+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 potevo	110-0				
 uscire	110-1				
 di	110-2				
@@ -1744,7 +1744,7 @@ giocare	110-14
 e	110-15				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="642955" end="646502" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=642955&end=646502" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+111+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="642955" end="646502" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=642955&end=646502" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+111+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 noi	111-0				
 avevamo	111-1				
 dietro	111-2				
@@ -1756,7 +1756,7 @@ poi	111-7
 un	111-8				
 mh	111-9				
 </transcription_unit>
-<transcription_unit begin="646598" end="652359" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=646598&end=652359" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+112+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="646598" end="652359" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=646598&end=652359" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+112+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 un	112-0				
 rio	112-1				
 no	112-2				
@@ -1771,7 +1771,7 @@ passato	112-10
 tante	112-11				
 di	112-12				
 </transcription_unit>
-<transcription_unit begin="652437" end="655824" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=652437&end=655824" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+113+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="652437" end="655824" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=652437&end=655824" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+113+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 tanti	113-0				
 di	113-1				
 quei	113-2				
@@ -1781,7 +1781,7 @@ giocare	113-5
 al	113-6				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="655876" end="663096" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=655876&end=663096" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+114+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="655876" end="663096" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=655876&end=663096" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+114+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eravamo	114-0				
 avveturose	114-1				
 facevamo	114-2				
@@ -1798,7 +1798,7 @@ bello	114-11
 era	114-12				
 proprio	114-13				
 </transcription_unit>
-<transcription_unit begin="663125" end="669260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=663125&end=669260" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+115+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="663125" end="669260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=663125&end=669260" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+115+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 un	115-0				
 bellissimo	115-1				
 io	115-2				
@@ -1817,14 +1817,14 @@ anche	115-14
 delle	115-15				
 persone	115-16				
 </transcription_unit>
-<transcription_unit begin="669498" end="671765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=669498&end=671765" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+116+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="669498" end="671765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=669498&end=671765" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+116+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 dell'	116-0				
 <g/>
 affetto	116-1				
 delle	116-2				
 persone	116-3				
 </transcription_unit>
-<transcription_unit begin="672533" end="679513" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=672533&end=679513" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+117+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="672533" end="679513" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=672533&end=679513" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+117+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 poi	117-0				
 magari	117-1				
 qualcuna	117-2				
@@ -1847,7 +1847,7 @@ ci	117-18
 sono	117-19				
 ancora	117-20				
 </transcription_unit>
-<transcription_unit begin="679978" end="685000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=679978&end=685000" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+118+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="679978" end="685000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=679978&end=685000" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+118+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ma	118-0				
 per	118-1				
 me	118-2				
@@ -1889,14 +1889,14 @@ più	119-20
 ap~	119-21				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="692993" end="695538" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=692993&end=695538" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+120+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="692993" end="695538" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=692993&end=695538" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+120+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	120-1				
 io	120-2				
 ne	120-3				
 facevo	120-4				
 parte	120-5				
 </transcription_unit>
-<transcription_unit begin="695878" end="698800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=695878&end=698800" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+121+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="695878" end="698800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=695878&end=698800" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+121+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 io	121-0				
 ne	121-1				
 ero	121-2				
@@ -1905,7 +1905,7 @@ comunque	121-4
 <pause/>
 ecco	121-6				
 </transcription_unit>
-<transcription_unit begin="698954" end="705846" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=698954&end=705846" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+122+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="698954" end="705846" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=698954&end=705846" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+122+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 cosa	122-0				
 che	122-1				
 non	122-2				
@@ -1920,7 +1920,7 @@ mi	122-10
 sono	122-11				
 trasferita	122-12				
 </transcription_unit>
-<transcription_unit begin="706124" end="708648" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=706124&end=708648" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+123+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="706124" end="708648" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=706124&end=708648" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+123+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mh	123-0				
 <pause/>
 questo	123-2				
@@ -1939,7 +1939,7 @@ che	126-0
 lavoro	126-1				
 fai	126-2				
 </transcription_unit>
-<transcription_unit begin="714514" end="716180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=714514&end=716180" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+127+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="714514" end="716180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=714514&end=716180" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+127+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 io	127-0				
 faccio	127-1				
 la	127-2				
@@ -1950,7 +1950,7 @@ elementare	127-4
 ti	128-0				
 piace	128-1				
 </transcription_unit>
-<transcription_unit begin="717357" end="719325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=717357&end=719325" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+129+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="717357" end="719325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=717357&end=719325" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+129+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 moltissimo	129-0				
 <pause/>
 mi	129-2				
@@ -1963,7 +1963,7 @@ vai	130-1
 a	130-2				
 lavoro	130-3				
 </transcription_unit>
-<transcription_unit begin="722046" end="729588" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=722046&end=729588" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+131+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="722046" end="729588" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=722046&end=729588" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+131+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	131-0				
 vado	131-1				
 in	131-2				
@@ -1989,7 +1989,7 @@ in	131-21
 dieci	131-22				
 minuti	131-23				
 </transcription_unit>
-<transcription_unit begin="729995" end="734844" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=729995&end=734844" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+132+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="729995" end="734844" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=729995&end=734844" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+132+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 di	132-0				
 strada	132-1				
 tranquilla	132-2				
@@ -2002,7 +2002,7 @@ eh	132-7
 e	132-9				
 basta	132-10				
 </transcription_unit>
-<transcription_unit begin="735306" end="738846" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=735306&end=738846" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+133+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="735306" end="738846" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=735306&end=738846" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+133+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 posso	133-0				
 anche	133-1				
 andare	133-2				
@@ -2029,7 +2029,7 @@ se	135-0
 ne	135-1				
 hai	135-2				
 </transcription_unit>
-<transcription_unit begin="742939" end="747154" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=742939&end=747154" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+136+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="742939" end="747154" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=742939&end=747154" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+136+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 allora	136-0				
 <pause/>
 io	136-2				
@@ -2044,7 +2044,7 @@ vent'	136-10
 <g/>
 anni	136-11				
 </transcription_unit>
-<transcription_unit begin="749245" end="754006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=749245&end=754006" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+137+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="749245" end="754006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=749245&end=754006" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+137+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 come	137-0				
 tut~	137-1				
 come	137-2				
@@ -2055,14 +2055,14 @@ mh	137-6
 comunità	137-7				
 ehm	137-8				
 </transcription_unit>
-<transcription_unit begin="754701" end="756147" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=754701&end=756147" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+138+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="754701" end="756147" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=754701&end=756147" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+138+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 cioè	138-0				
 ognuno	138-1				
 è	138-2				
 sé	138-3				
 stesso	138-4				
 </transcription_unit>
-<transcription_unit begin="756603" end="760151" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=756603&end=760151" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+139+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="756603" end="760151" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=756603&end=760151" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+139+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 quindi	139-0				
 <pause/>
 nel	139-2				
@@ -2071,7 +2071,7 @@ degli	139-4
 anni	139-5				
 eh	139-6				
 </transcription_unit>
-<transcription_unit begin="760547" end="764912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=760547&end=764912" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+140+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="760547" end="764912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=760547&end=764912" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+140+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ci	140-0				
 son	140-1				
 dei	140-2				
@@ -2087,20 +2087,20 @@ si	140-11
 scontra	140-12				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="764995" end="767638" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=764995&end=767638" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+141+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="764995" end="767638" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=764995&end=767638" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+141+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	141-0				
 si	141-1				
 discute	141-2				
 eccetera	141-3				
 </transcription_unit>
-<transcription_unit begin="767926" end="770639" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=767926&end=770639" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+142+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="767926" end="770639" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=767926&end=770639" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+142+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 quindi	142-0				
 ci	142-1				
 sono	142-2				
 momenti	142-3				
 di	142-4				
 </transcription_unit>
-<transcription_unit begin="771114" end="774381" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=771114&end=774381" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+143+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="771114" end="774381" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=771114&end=774381" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+143+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 in	143-0				
 cui	143-1				
 si	143-2				
@@ -2114,7 +2114,7 @@ com'	143-8
 è	143-9				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="774447" end="777638" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=774447&end=777638" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+144+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="774447" end="777638" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=774447&end=777638" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+144+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	144-0				
 noi	144-1				
 noi	144-2				
@@ -2123,7 +2123,7 @@ colleghi	144-4
 almeno	144-5				
 noi	144-6				
 </transcription_unit>
-<transcription_unit begin="778073" end="784605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=778073&end=784605" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+145+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="778073" end="784605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=778073&end=784605" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+145+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 che	145-0				
 siamo	145-1				
 lì	145-2				
@@ -2146,14 +2146,14 @@ difetti	145-18
 degli	145-19				
 altri	145-20				
 </transcription_unit>
-<transcription_unit begin="785314" end="787828" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=785314&end=787828" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+146+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="785314" end="787828" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=785314&end=787828" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+146+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 con	146-0				
 questo	146-1				
 poi	146-2				
 però	146-3				
 ehm	146-4				
 </transcription_unit>
-<transcription_unit begin="788145" end="791820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=788145&end=791820" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+147+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="788145" end="791820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=788145&end=791820" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+147+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 riusciamo	147-0				
 ad	147-1				
 avere	147-2				
@@ -2164,13 +2164,13 @@ rispetto	147-6
 reciproco	147-7				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="792177" end="795500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=792177&end=795500" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+148+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="792177" end="795500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=792177&end=795500" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+148+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	148-1				
 che	148-2				
 però	148-3				
 non	148-4				
 </transcription_unit>
-<transcription_unit begin="795707" end="801139" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=795707&end=801139" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+149+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="795707" end="801139" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=795707&end=801139" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+149+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 non	149-0				
 elimina	149-1				
 come	149-2				
@@ -2182,7 +2182,7 @@ delle	149-7
 posizioni	149-8				
 altrui	149-9				
 </transcription_unit>
-<transcription_unit begin="801188" end="807335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=801188&end=807335" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+150+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="801188" end="807335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=801188&end=807335" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+150+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 cioè	150-0				
 io	150-1				
 ho	150-2				
@@ -2203,7 +2203,7 @@ tra	150-16
 di	150-17				
 noi	150-18				
 </transcription_unit>
-<transcription_unit begin="807932" end="813277" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=807932&end=813277" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+151+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="807932" end="813277" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=807932&end=813277" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+151+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sono	151-0				
 consapevole	151-1				
 che	151-2				
@@ -2215,7 +2215,7 @@ abbiamo	151-7
 opinioni	151-8				
 diverse	151-9				
 </transcription_unit>
-<transcription_unit begin="813753" end="816990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=813753&end=816990" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+152+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="813753" end="816990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=813753&end=816990" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+152+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 conosco	152-0				
 i	152-1				
 loro	152-2				
@@ -2225,7 +2225,7 @@ i	152-5
 miei	152-6				
 limiti	152-7				
 </transcription_unit>
-<transcription_unit begin="817202" end="822725" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=817202&end=822725" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+153+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="817202" end="822725" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=817202&end=822725" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+153+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	153-0				
 ehm	153-1				
 so	153-2				
@@ -2246,7 +2246,7 @@ aspettarmi	153-16
 da	153-17				
 loro	153-18				
 </transcription_unit>
-<transcription_unit begin="823639" end="829019" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=823639&end=829019" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+154+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="823639" end="829019" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=823639&end=829019" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+154+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 però	154-0				
 per	154-1				
 per	154-2				
@@ -2261,7 +2261,7 @@ un	154-10
 rapporto	154-11				
 di	154-12				
 </transcription_unit>
-<transcription_unit begin="829315" end="835022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=829315&end=835022" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+155+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="829315" end="835022" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=829315&end=835022" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+155+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 collaborativo	155-0				
 un	155-1				
 rapporto	155-2				
@@ -2274,7 +2274,7 @@ in	155-8
 ogni	155-9				
 caso	155-10				
 </transcription_unit>
-<transcription_unit begin="835276" end="840170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=835276&end=840170" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+156+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="835276" end="840170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=835276&end=840170" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+156+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sempre	156-0				
 discutere	156-1				
 a	156-2				
@@ -2290,7 +2290,7 @@ rispettarsi	156-11
 a	156-12				
 vicenda	156-13				
 </transcription_unit>
-<transcription_unit begin="840787" end="846109" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=840787&end=846109" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+157+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="840787" end="846109" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=840787&end=846109" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+157+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 quindi	157-0				
 io	157-1				
 direi	157-2				
@@ -2309,7 +2309,7 @@ forse	157-14
 non	157-15				
 tanto	157-16				
 </transcription_unit>
-<transcription_unit begin="846759" end="849306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=846759&end=849306" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+158+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="846759" end="849306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=846759&end=849306" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+158+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ho	158-0				
 avuto	158-1				
 rapporti	158-2				
@@ -2317,7 +2317,7 @@ di	158-3
 vera	158-4				
 amicizia	158-5				
 </transcription_unit>
-<transcription_unit begin="849963" end="854835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=849963&end=854835" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+159+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="849963" end="854835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=849963&end=854835" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+159+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 però	159-0				
 è	159-1				
 difficile	159-2				
@@ -2335,7 +2335,7 @@ veramente	159-13
 anche	159-14				
 amico	159-15				
 </transcription_unit>
-<transcription_unit begin="855746" end="859522" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=855746&end=859522" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+160+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="855746" end="859522" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=855746&end=859522" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+160+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 perché	160-0				
 ci	160-1				
 vuole	160-2				
@@ -2362,7 +2362,7 @@ legato	161-9
 al	161-10				
 lavoro	161-11				
 </transcription_unit>
-<transcription_unit begin="865002" end="869887" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=865002&end=869887" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+162+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="865002" end="869887" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=865002&end=869887" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+162+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	162-0				
 tanti	162-1				
 tanti	162-2				
@@ -2379,7 +2379,7 @@ uno	163-1
 <pause/>
 bello	163-3				
 </transcription_unit>
-<transcription_unit begin="869988" end="878200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=869988&end=878200" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+164+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="869988" end="878200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=869988&end=878200" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+164+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	164-0				
 possono	164-1				
 essere	164-2				
@@ -2404,13 +2404,13 @@ non	164-20
 so	164-21				
 </transcription_unit>
 <nvb descr="inspira_ed_espira"/>
-<transcription_unit begin="878306" end="882647" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=878306&end=882647" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+165+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="878306" end="882647" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=878306&end=882647" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+165+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 possono	165-1				
 e~	165-2				
 puossono	165-3				
 essere	165-4				
 </transcription_unit>
-<transcription_unit begin="882920" end="888359" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=882920&end=888359" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+166+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="882920" end="888359" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=882920&end=888359" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+166+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 non	166-0				
 so	166-1				
 quando	166-2				
@@ -2425,7 +2425,7 @@ un	166-10
 bel	166-11				
 ricordo	166-12				
 </transcription_unit>
-<transcription_unit begin="888649" end="892584" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=888649&end=892584" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+167+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="888649" end="892584" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=888649&end=892584" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+167+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	167-0				
 un	167-1				
 bel	167-2				
@@ -2443,7 +2443,7 @@ venuto	167-12
 in	167-13				
 mente	167-14				
 </transcription_unit>
-<transcription_unit begin="892801" end="895300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=892801&end=895300" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+168+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="892801" end="895300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=892801&end=895300" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+168+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 è	168-0				
 quando	168-1				
 ho	168-2				
@@ -2451,7 +2451,7 @@ avuto	168-3
 il	168-4				
 trasferimento	168-5				
 </transcription_unit>
-<transcription_unit begin="895476" end="900918" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=895476&end=900918" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+169+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="895476" end="900918" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=895476&end=900918" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+169+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 nel	169-0				
 mio	169-1				
 paese	169-2				
@@ -2468,7 +2468,7 @@ dove	169-12
 veramente	169-13				
 mh	169-14				
 </transcription_unit>
-<transcription_unit begin="901848" end="905674" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=901848&end=905674" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+170+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="901848" end="905674" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=901848&end=905674" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+170+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 la	170-0				
 situazione	170-1				
 non	170-2				
@@ -2484,7 +2484,7 @@ accordo	170-10
 tra	170-11				
 colleghi	170-12				
 </transcription_unit>
-<transcription_unit begin="906193" end="909130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=906193&end=909130" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+171+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="906193" end="909130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=906193&end=909130" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+171+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	171-0				
 quin~	171-1				
 c'	171-2				
@@ -2495,7 +2495,7 @@ proprio	171-5
 de~	171-6				
 mh	171-7				
 </transcription_unit>
-<transcription_unit begin="909221" end="914564" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=909221&end=914564" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+172+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="909221" end="914564" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=909221&end=914564" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+172+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 differenze	172-0				
 di	172-1				
 di	172-2				
@@ -2513,7 +2513,7 @@ le	172-13
 famiglie	172-14				
 </transcription_unit>
 <nvb descr="schiocca_la_lingua"/>
-<transcription_unit begin="914998" end="919085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=914998&end=919085" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+173+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="914998" end="919085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=914998&end=919085" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+173+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 per	173-1				
 cui	173-2				
 erano	173-3				
@@ -2523,7 +2523,7 @@ tesi	173-6
 molto	173-7				
 conflittuali	173-8				
 </transcription_unit>
-<transcription_unit begin="919579" end="926870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=919579&end=926870" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+174+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="919579" end="926870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=919579&end=926870" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+174+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	174-0				
 eh	174-1				
 quando	174-2				
@@ -2550,7 +2550,7 @@ so	174-22
 avrà	174-23				
 avuto	174-24				
 </transcription_unit>
-<transcription_unit begin="926994" end="929602" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=926994&end=929602" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+175+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="926994" end="929602" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=926994&end=929602" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+175+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 otto	175-0				
 anni	175-1				
 dieci	175-2				
@@ -2559,7 +2559,7 @@ lo	175-4
 so	175-5				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="929686" end="936159" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=929686&end=936159" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+176+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="929686" end="936159" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=929686&end=936159" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+176+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	176-0				
 quando	176-1				
 l'	176-2				
@@ -2582,7 +2582,7 @@ mamma	176-17
 calmati	176-18				
 </transcription_unit>
 <nvb descr="ride; ride; ride"/>
-<transcription_unit begin="936296" end="944915" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=936296&end=944915" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+178+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="936296" end="944915" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=936296&end=944915" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+178+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 calmati	178-1				
 no	178-2				
 no	178-3				
@@ -2612,13 +2612,13 @@ proprio	178-25
 libero	178-26				
 ecco	178-27				
 </transcription_unit>
-<transcription_unit begin="945052" end="947094" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=945052&end=947094" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+179+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="945052" end="947094" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=945052&end=947094" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+179+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 lì	179-0				
 mi	179-1				
 sono	179-2				
 proprio	179-3				
 </transcription_unit>
-<transcription_unit begin="947378" end="952382" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=947378&end=952382" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+180+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="947378" end="952382" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=947378&end=952382" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+180+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 rallegrata	180-0				
 parecchio	180-1				
 ma	180-2				
@@ -2647,11 +2647,11 @@ tempo	183-4
 libero	183-5				
 </transcription_unit>
 <nvb descr="sospira"/>
-<transcription_unit begin="961438" end="963300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=961438&end=963300" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+184+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="961438" end="963300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=961438&end=963300" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+184+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mh	184-1				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="964136" end="967625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=964136&end=967625" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+185+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="964136" end="967625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=964136&end=967625" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+185+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 dunque	185-0				
 io	185-1				
 sono	185-2				
@@ -2660,7 +2660,7 @@ po'	185-4
 pigra	185-5				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="968002" end="973256" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=968002&end=973256" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+186+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="968002" end="973256" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=968002&end=973256" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+186+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	186-0				
 quindi	186-1				
 io	186-2				
@@ -2674,7 +2674,7 @@ casa	186-9
 sto	186-10				
 tranquilla	186-11				
 </transcription_unit>
-<transcription_unit begin="973689" end="976920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=973689&end=976920" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+187+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="973689" end="976920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=973689&end=976920" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+187+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	187-0				
 posso	187-1				
 alla	187-2				
@@ -2686,7 +2686,7 @@ libero	187-7
 perché	187-8				
 io	187-9				
 </transcription_unit>
-<transcription_unit begin="976957" end="984710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=976957&end=984710" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+188+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="976957" end="984710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=976957&end=984710" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+188+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 faccio	188-0				
 le	188-1				
 cose	188-2				
@@ -2713,7 +2713,7 @@ le	188-22
 cose	188-23				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="984927" end="987972" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=984927&end=987972" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+189+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="984927" end="987972" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=984927&end=987972" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+189+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	189-1				
 poi	189-2				
 ci	189-3				
@@ -2723,7 +2723,7 @@ tanti	189-6
 altri	189-7				
 impegni	189-8				
 </transcription_unit>
-<transcription_unit begin="988027" end="994325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=988027&end=994325" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+190+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="988027" end="994325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=988027&end=994325" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+190+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 comunque	190-0				
 nel	190-1				
 mio	190-2				
@@ -2742,7 +2742,7 @@ mi	190-14
 piace	190-15				
 leggere	190-16				
 </transcription_unit>
-<transcription_unit begin="994691" end="997759" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=994691&end=997759" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+191+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="994691" end="997759" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=994691&end=997759" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+191+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 se	191-0				
 ho	191-1				
 fro~	191-2				
@@ -2755,7 +2755,7 @@ leggere	191-8
 mi	191-9				
 piace	191-10				
 </transcription_unit>
-<transcription_unit begin="998446" end="1007112" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=998446&end=1007112" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+192+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="998446" end="1007112" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=998446&end=1007112" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+192+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 perché	192-0				
 <pause/>
 è	192-2				
@@ -2788,7 +2788,7 @@ del	192-28
 lavoro	192-29				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1007569" end="1015154" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1007569&end=1015154" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+194+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1007569" end="1015154" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1007569&end=1015154" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+194+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	194-0				
 poi	194-1				
 mi	194-2				
@@ -2829,7 +2829,7 @@ solito	196-3
 le	196-4				
 vacanze	196-5				
 </transcription_unit>
-<transcription_unit begin="1019284" end="1023270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1019284&end=1023270" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+197+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1019284" end="1023270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1019284&end=1023270" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+197+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 allora	197-0				
 le	197-1				
 vacanze	197-2				
@@ -2841,7 +2841,7 @@ io	197-7
 le	197-8				
 trascorro	197-9				
 </transcription_unit>
-<transcription_unit begin="1023337" end="1026890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1023337&end=1026890" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+198+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1023337" end="1026890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1023337&end=1026890" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+198+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 facendo	198-0				
 molte	198-1				
 fa~	198-2				
@@ -2849,7 +2849,7 @@ svolgendo	198-3
 molte	198-4				
 faccende	198-5				
 </transcription_unit>
-<transcription_unit begin="1027098" end="1030000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1027098&end=1030000" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+199+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1027098" end="1030000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1027098&end=1030000" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+199+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 a	199-0				
 casa	199-1				
 <pause/>
@@ -2862,7 +2862,7 @@ l'	199-8
 <g/>
 anno	199-9				
 </transcription_unit>
-<transcription_unit begin="1030723" end="1037354" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1030723&end=1037354" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+200+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1030723" end="1037354" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1030723&end=1037354" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+200+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 poi	200-0				
 noi	200-1				
 abbiamo	200-2				
@@ -2881,7 +2881,7 @@ lavori	200-13
 legati	200-14				
 a	200-15				
 </transcription_unit>
-<transcription_unit begin="1037655" end="1044435" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1037655&end=1044435" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+201+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1037655" end="1044435" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1037655&end=1044435" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+201+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 alla	201-0				
 conservazione	201-1				
 della	201-2				
@@ -2905,7 +2905,7 @@ in	201-19
 giro	201-20				
 e	201-21				
 </transcription_unit>
-<transcription_unit begin="1045006" end="1049000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1045006&end=1049000" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+202+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1045006" end="1049000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1045006&end=1049000" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+202+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	202-0				
 mi	202-1				
 dedico	202-2				
@@ -2936,14 +2936,14 @@ crisi	203-12
 economica	203-13				
 </transcription_unit>
 <nvb descr="inspira_e_sospira"/>
-<transcription_unit begin="1056294" end="1060381" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1056294&end=1060381" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+204+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1056294" end="1060381" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1056294&end=1060381" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+204+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 no	204-1				
 <pause/>
 veramente	204-3				
 io	204-4				
 no	204-5				
 </transcription_unit>
-<transcription_unit begin="1060797" end="1063947" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1060797&end=1063947" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+205+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1060797" end="1063947" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1060797&end=1063947" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+205+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 io	205-0				
 no	205-1				
 perché	205-2				
@@ -2952,7 +2952,7 @@ io	205-4
 ero	205-5				
 ragazza	205-6				
 </transcription_unit>
-<transcription_unit begin="1065387" end="1068000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1065387&end=1068000" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+206+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1065387" end="1068000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1065387&end=1068000" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+206+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	206-0				
 <pause/>
 c'	206-2				
@@ -2960,7 +2960,7 @@ c'	206-2
 era	206-3				
 lavoro	206-4				
 </transcription_unit>
-<transcription_unit begin="1069958" end="1072377" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1069958&end=1072377" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+207+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1069958" end="1072377" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1069958&end=1072377" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+207+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 insomma	207-0				
 se	207-1				
 uno	207-2				
@@ -2968,7 +2968,7 @@ cercava	207-3
 un	207-4				
 lavoro	207-5				
 </transcription_unit>
-<transcription_unit begin="1073594" end="1080000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1073594&end=1080000" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+208+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1073594" end="1080000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1073594&end=1080000" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+208+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 non	208-0				
 potevi	208-1				
 certo	208-2				
@@ -2991,7 +2991,7 @@ c'	208-18
 <g/>
 era	208-19				
 </transcription_unit>
-<transcription_unit begin="1082529" end="1088088" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1082529&end=1088088" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+209+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1082529" end="1088088" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1082529&end=1088088" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+209+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 poi	209-0				
 magari	209-1				
 non	209-2				
@@ -3006,7 +3006,7 @@ lavoro	209-10
 stancante	209-11				
 faticoso	209-12				
 </transcription_unit>
-<transcription_unit begin="1088278" end="1091698" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1088278&end=1091698" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+210+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1088278" end="1091698" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1088278&end=1091698" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+210+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 non	210-0				
 erano	210-1				
 insomma	210-2				
@@ -3018,7 +3018,7 @@ c'	210-7
 <g/>
 era	210-8				
 </transcription_unit>
-<transcription_unit begin="1092334" end="1095501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1092334&end=1095501" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+211+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1092334" end="1095501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1092334&end=1095501" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+211+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	211-0				
 comunque	211-1				
 io	211-2				
@@ -3026,7 +3026,7 @@ mi	211-3
 ricordo	211-4				
 che	211-5				
 </transcription_unit>
-<transcription_unit begin="1095980" end="1101300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1095980&end=1101300" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+212+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1095980" end="1101300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1095980&end=1101300" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+212+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 con	212-0				
 lo	212-1				
 stipendio	212-2				
@@ -3043,7 +3043,7 @@ anni	212-11
 io	212-12				
 insomma	212-13				
 </transcription_unit>
-<transcription_unit begin="1101741" end="1106850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1101741&end=1106850" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+213+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1101741" end="1106850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1101741&end=1106850" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+213+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 pensavo	213-0				
 veramente	213-1				
 sapevo	213-2				
@@ -3058,7 +3058,7 @@ buon	213-10
 risc~	213-11				
 </transcription_unit>
 <nvb descr="inspira"/>
-<transcription_unit begin="1107072" end="1115591" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1107072&end=1115591" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+214+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1107072" end="1115591" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1107072&end=1115591" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+214+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 eh	214-0				
 io	214-1				
 avevo	214-2				
@@ -3090,7 +3090,7 @@ più	214-26
 che	214-27				
 decorosa	214-28				
 </transcription_unit>
-<transcription_unit begin="1116343" end="1118605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1116343&end=1118605" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+215+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1116343" end="1118605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1116343&end=1118605" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+215+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	215-0				
 quindi	215-1				
 lì	215-2				
@@ -3102,7 +3102,7 @@ c'	215-7
 <g/>
 era	215-8				
 </transcription_unit>
-<transcription_unit begin="1119016" end="1121665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1119016&end=1121665" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+216+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1119016" end="1121665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1119016&end=1121665" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+216+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 dopo	216-0				
 di	216-1				
 che	216-2				
@@ -3112,7 +3112,7 @@ non	216-5
 sono	216-6				
 mh~	216-7				
 </transcription_unit>
-<transcription_unit begin="1121807" end="1128199" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1121807&end=1128199" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+217+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1121807" end="1128199" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1121807&end=1128199" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+217+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sono	217-0				
 sempre	217-1				
 andate	217-2				
@@ -3145,7 +3145,7 @@ sulla	218-8
 sua	218-9				
 vita	218-10				
 </transcription_unit>
-<transcription_unit begin="1134828" end="1136646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1134828&end=1136646" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+219+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1134828" end="1136646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1134828&end=1136646" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+219+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mah	219-0				
 francamente	219-1				
 sulla	219-2				
@@ -3153,7 +3153,7 @@ mia	219-3
 vita	219-4				
 no	219-5				
 </transcription_unit>
-<transcription_unit begin="1137387" end="1144556" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1137387&end=1144556" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+220+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1137387" end="1144556" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1137387&end=1144556" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+220+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sulla	220-0				
 mia	220-1				
 vita	220-2				
@@ -3180,7 +3180,7 @@ e	220-21
 quindi	220-22				
 no	220-23				
 </transcription_unit>
-<transcription_unit begin="1145332" end="1147246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1145332&end=1147246" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+221+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1145332" end="1147246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1145332&end=1147246" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+221+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 non	221-0				
 l'	221-1				
 <g/>
@@ -3188,7 +3188,7 @@ ha	221-2
 avuta	221-3				
 neanche	221-4				
 </transcription_unit>
-<transcription_unit begin="1147607" end="1152300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1147607&end=1152300" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+222+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1147607" end="1152300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1147607&end=1152300" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+222+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sulla	222-0				
 mia	222-1				
 vita	222-2				
@@ -3206,7 +3206,7 @@ famigliari	222-12
 magari	222-13				
 ecco	222-14				
 </transcription_unit>
-<transcription_unit begin="1152505" end="1156601" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1152505&end=1156601" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+223+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1152505" end="1156601" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1152505&end=1156601" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+223+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 e	223-0				
 hanno	223-1				
 visto	223-2				
@@ -3221,7 +3221,7 @@ io	223-10
 ritengo	223-11				
 che	223-12				
 </transcription_unit>
-<transcription_unit begin="1157202" end="1160800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1157202&end=1160800" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+224+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1157202" end="1160800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1157202&end=1160800" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+224+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 la	224-0				
 nostra	224-1				
 famiglia	224-2				
@@ -3231,7 +3231,7 @@ avuto	224-5
 grosse	224-6				
 riper~	224-7				
 </transcription_unit>
-<transcription_unit begin="1161216" end="1166137" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1161216&end=1166137" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+225+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1161216" end="1166137" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1161216&end=1166137" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+225+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 ripercussioni	225-0				
 dall~	225-1				
 dalla	225-2				
@@ -3243,7 +3243,7 @@ economica	225-5
 parli	226-0				
 piemontese	226-1				
 </transcription_unit>
-<transcription_unit begin="1169501" end="1170475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1169501&end=1170475" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+227+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1169501" end="1170475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1169501&end=1170475" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+227+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 sì	227-0				
 sì	227-1				
 sì	227-2				
@@ -3261,7 +3261,7 @@ o	228-8
 in	228-9				
 italiano	228-10				
 </transcription_unit>
-<transcription_unit begin="1175324" end="1179665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1175324&end=1179665" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+229+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1175324" end="1179665" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1175324&end=1179665" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+229+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 no	229-0				
 io	229-1				
 preferisco	229-2				
@@ -3272,7 +3272,7 @@ ma	229-6
 quando	229-7				
 </transcription_unit>
 <nvb descr="schiocca_la_lingua"/>
-<transcription_unit begin="1179841" end="1184481" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1179841&end=1184481" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+230+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1179841" end="1184481" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1179841&end=1184481" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+230+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 magari	230-0				
 a	230-1				
 volte	230-2				
@@ -3285,7 +3285,7 @@ delle	230-8
 emozioni	230-9				
 che	230-10				
 </transcription_unit>
-<transcription_unit begin="1184818" end="1192172" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1184818&end=1192172" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+231+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1184818" end="1192172" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1184818&end=1192172" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+231+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 degli	231-0				
 stati	231-1				
 d'	231-2				
@@ -3304,7 +3304,7 @@ mi	231-13
 viene	231-14				
 prima	231-15				
 </transcription_unit>
-<transcription_unit begin="1192556" end="1194660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1192556&end=1194660" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+232+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1192556" end="1194660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1192556&end=1194660" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+232+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 alle	232-0				
 labbra	232-1				
 che	232-2				
@@ -3325,10 +3325,10 @@ di	233-7
 meno	233-8				
 </transcription_unit>
 <nvb descr="sospira"/>
-<transcription_unit begin="1199137" end="1200631" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1199137&end=1200631" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+234+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1199137" end="1200631" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1199137&end=1200631" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+234+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mah	234-1				
 </transcription_unit>
-<transcription_unit begin="1200698" end="1203357" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1200698&end=1203357" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+235+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1200698" end="1203357" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1200698&end=1203357" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+235+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mi	235-0				
 dispiace	235-1				
 ma	235-2				
@@ -3336,7 +3336,7 @@ i	235-3
 giovani	235-4				
 devono	235-5				
 </transcription_unit>
-<transcription_unit begin="1203709" end="1211213" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1203709&end=1211213" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+236+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1203709" end="1211213" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1203709&end=1211213" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+236+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 devono	236-0				
 guardare	236-1				
 al	236-2				
@@ -3360,7 +3360,7 @@ niente	236-19
 a	236-20				
 nessuno	236-21				
 </transcription_unit>
-<transcription_unit begin="1212171" end="1217755" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1212171&end=1217755" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+237+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1212171" end="1217755" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1212171&end=1217755" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+237+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 possono	237-0				
 imparare	237-1				
 le	237-2				
@@ -3372,7 +3372,7 @@ il	237-7
 dialetto	237-8				
 però	237-9				
 </transcription_unit>
-<transcription_unit begin="1218096" end="1220979" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1218096&end=1220979" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+238+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1218096" end="1220979" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1218096&end=1220979" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+238+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 proprio	238-0				
 dire	238-1				
 che	238-2				
@@ -3386,7 +3386,7 @@ okay	239-0
 intervista	239-1				
 finita	239-2				
 </transcription_unit>
-<transcription_unit begin="1224321" end="1225455" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1224321&end=1225455" participant_code="TOI111" participant_occupation="intell" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="dip-lic" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+240+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
+<transcription_unit begin="1224321" end="1225455" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=1224321&end=1225455" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+240+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 yes	240-0				
 </transcription_unit>
 </conversation>

@@ -1,860 +1,860 @@
-code	occupation	gender	conversations	birth-region	age-range	study-level
-BO002	stud	F	BOA3001	toscana	21-25	
-BO003	stud	F	BOA3001	emilia-romagna	21-25	
-BO005	stud	F	BOA1025	estero	21-25	
-BO007	stud	F	BOA3002	toscana	21-25	
-BO008	stud	M	BOA3002	puglia	21-25	
-BO009	stud	F	BOA3002	emilia-romagna	21-25	
-BO010	stud	F	BOA3002	emilia-romagna	21-25	
-BO013	intell	M	BOD1001	emilia-romagna	51-55	
-BO014	stud	F	BOD2001	emilia-romagna	21-25	
-BO016	stud	F	BOA3003	emilia-romagna	21-25	
-BO017	stud	F	BOA3003	emilia-romagna	21-25	
-BO018	stud	F	BOA3003	toscana	21-25	
-BO019	stud	F	BOA3003	lombardia	21-25	
-BO020	stud	F	BOA1001	campania	21-25	
-BO021	stud	F	BOA3004;BOA3006;BOD2005;BOA3007	campania	21-25	
-BO026	intell	F	BOA1001;BOA1002;BOA1003;BOA1004;BOA1005;BOA1006;BOA1007;BOA1008;BOA1009;BOA1010;BOA1011;BOA1012;BOA1013;BOA1014;BOA1015	basilicata	56-60	
-BO027	stud	F	BOA1004	marche	26-30	
-BO028	stud	F	BOA1002	molise	21-25	
-BO029	stud	F	BOA1002	sicilia	21-25	
-BO030	stud	F	BOA1002	sicilia	21-25	
-BO031	stud	F	BOA1002	sicilia	21-25	
-BO032	stud	F	BOA1002;BOA1003	emilia-romagna	21-25	
-BO033	stud	F	BOA1005	lazio	21-25	
-BO034	stud	F	BOA1006	veneto	21-25	
-BO035	stud	F	BOA1007	emilia-romagna	21-25	
-BO036	stud	M	BOA1008	calabria	26-30	
-BO037	stud	F	BOA1009	trentino-alto-adige	21-25	
-BO038	stud	F	BOA1010	campania	21-25	
-BO039	stud	F	BOA1010	marche	21-25	
-BO040	stud	F	BOA1011	basilicata	21-25	
-BO041	stud	F	BOA1011	puglia	26-30	
-BO042	stud	F	BOA1012	veneto	21-25	
-BO043	stud	F	BOA1013	abruzzo	21-25	
-BO044	stud	F	BOA1014	sicilia	26-30	
-BO045	stud	F	BOA1015	sardegna	26-30	
-BO046	stud	F	BOA3004	trentino-alto-adige	21-25	
-BO047	stud	M	BOA3004	puglia	21-25	
-BO048	stud	F	BOA3004;BOA3006;BOA3007	piemonte	21-25	
-BO049	stud	F	BOD2006;BOD2007;BOD2008;BOD2010;BOD2011	emilia-romagna	21-25	
-BO051	stud	M	BOD2006	emilia-romagna	26-30	
-BO052	stud	M	BOD2007	emilia-romagna	21-25	
-BO053	stud	M	BOD2008	emilia-romagna	21-25	
-BO054	stud	F	BOD2009	emilia-romagna	21-25	
-BO056	stud	M	BOD2009	emilia-romagna	21-25	
-BO057	stud	F	BOD2003	calabria	21-25	
-BO070	stud	F	BOD2003	N/A	N/A	
-BO071	stud	M	BOA3006;BOA3007	lombardia	21-25	
-BO072	stud	M	BOD2005;BOA3006;BOA3007	calabria	21-25	
-BO073	stud	F	BOD2005	basilicata	21-25	
-BO074	stud	M	BOD2010	emilia-romagna	21-25	
-BO075	stud	M	BOD2011	emilia-romagna	21-25	
-BO082	intell	M	BOA1016;BOA1017;BOA1018	emilia-romagna	41-45	
-BO083	stud	F	BOA1016	emilia-romagna	21-25	
-BO084	stud	F	BOA1017	veneto	21-25	
-BO085	stud	F	BOA1018	lombardia	21-25	
-BO086	stud	F	BOA3015	estero	21-25	
-BO087	intell	M	BOC1001;BOC1002;BOC1003;BOC1004	emilia-romagna	41-45	
-BO088	stud	F	BOC1001	emilia-romagna	21-25	
-BO089	stud	F	BOC1002	marche	21-25	
-BO090	stud	M	BOC1003	sicilia	21-25	
-BO091	stud	M	BOC1004	emilia-romagna	21-25	
-BO092	intell	M	BOC1006;BOD1003	emilia-romagna	61-65	
-BO093	intell	F	BOD1004	emilia-romagna	41-45	
-BO094	intell	F	BOD1005	toscana	66-70	
-BO095	stud	F	BOA3010;BOA3011;BOA3012;BOA3013	sicilia	21-25	
-BO096	stud	F	BOA3010	sicilia	21-25	
-BO097	stud	F	BOA3011;BOA3012;BOA3013	lombardia	21-25	
-BO098	stud	M	BOD2013	emilia-romagna	21-25	
-BO099	intell	F	BOD1006	emilia-romagna	66-70	
-BO100	intell	M	BOD1007	piemonte	31-35	
-BO102	intell	M	BOD1009	estero	31-35	
-BO103	intell	M	BOD1010	lazio	51-55	
-BO104	intell	F	BOC1005;BOC1007	emilia-romagna	36-40	
-BO105	stud	F	BOC1005	emilia-romagna	21-25	
-BO112	intell	F	BOD1011	emilia-romagna	51-55	
-BO113	stud	M	BOD2014	emilia-romagna	21-25	
-BO114	stud	F	BOD2015	veneto	21-25	
-BO115	stud	M	BOA3015;BOD2013;BOD2014;BOD2015	emilia-romagna	21-25	
-BO117	intell	F	BOC1008;BOC1009;BOA1025	lombardia	36-40	
-BO118	stud	F	BOD2018	marche	21-25	
-BO119	stud	F	BOD2016;BOD2017;BOD2019	umbria	21-25	
-BO120	stud	M	BOD2016	puglia	26-30	
-BO121	stud	M	BOD2017	abruzzo	21-25	
-BO122	stud	M	BOD2019	umbria	21-25	
-BO139	stud	M	BOA3016;BOA3017;BOA3018	emilia-romagna	21-25	
-BO140	stud	F	BOD2018	marche	26-30	
-BO141	stud	F	BOC1008	emilia-romagna	21-25	
-BO142	stud	F	BOC1009	toscana	21-25	
-BO143	stud	F	BOC1006	N/A	N/A	
-BO144	stud	F	BOC1007	emilia-romagna	21-25	
-BO145	stud	F	BOA3017;BOA3018	emilia-romagna	21-25	
-BO146	stud	M	BOA3017	marche	21-25	
-BO147	stud	M	BOA3017	marche	21-25	
-BO148	stud	F	BOA3016	lombardia	21-25	
-BO149	stud	M	BOA3019	emilia-romagna	21-25	
-BO150	stud	M	BOA3019	emilia-romagna	21-25	
-BO151	stud	M	BOA3019	emilia-romagna	21-25	
-BO152	stud	F	BOA3019;BOA3020	emilia-romagna	21-25	
-BO153	stud	F	BOA3020	emilia-romagna	21-25	
-BO154	stud	M	BOA3020	veneto	21-25	
-BO155	stud	F	BOA3021	emilia-romagna	21-25	
-BO156	stud	M	BOA3021	emilia-romagna	21-25	
-BO157	stud	M	BOA3021	emilia-romagna	21-25	
-BO158	stud	M	BOA3021	emilia-romagna	21-25	
-T0032	stud	M	TOA3005	piemonte	21-25	
-TO002	intell	M	TOC1001	toscana	46-50	
-TO003	stud	M	TOC1001	piemonte	21-25	
-TO004	intell	M	TOD1002	N/A	N/A	
-TO006	intell	M	TOC1002;TOC1003	piemonte	56-60	
-TO007	stud	M	TOC1002	piemonte	21-25	
-TO008	stud	M	TOC1003	piemonte	31-35	
-TO017	intell	M	TOD1005;TOD1005bis	piemonte	31-35	
-TO018	intell	M	TOC1004	piemonte	61-65	
-TO019	stud	F	TOC1004	sicilia	21-25	
-TO020	intell	F	TOC1004	piemonte	41-45	
-TO021	stud	F	TOC1005	piemonte	21-25	
-TO022	stud	F	TOC1006	campania	21-25	
-TO023	stud	M	TOC1007	piemonte	21-25	
-TO024	intell	F	TOC1005;TOC1006;TOC1007	piemonte	56-60	
-TO026	intell	M	TOA1001;TOA1002	piemonte	41-45	
-TO027	stud	M	TOA1001	piemonte	21-25	
-TO028	stud	F	TOA1002	piemonte	21-25	
-TO029	stud	F	TOA3001;TOA3002;TOA3003	piemonte	21-25	
-TO030	stud	F	TOA3005;TOA3006	liguria	21-25	
-TO031	stud	M	TOA3004	piemonte	21-25	
-TO033	stud	F	TOA3001	piemonte	21-25	
-TO034	stud	F	TOA3001	puglia	26-30	
-TO035	stud	M	TOA3002	piemonte	21-25	
-TO036	stud	F	TOA3003	lombardia	21-25	
-TO037	stud	F	TOA3003	piemonte	21-25	
-TO038	stud	M	TOA3004	piemonte	21-25	
-TO039	stud	M	TOA3004	piemonte	21-25	
-TO040	stud	F	TOA3004	piemonte	21-25	
-TO041	stud	F	TOD2005	piemonte	21-25	
-TO042	stud	M	TOD2006	piemonte	21-25	
-TO043	stud	F	TOD2007	piemonte	21-25	
-TO044	stud	F	TOD2008	piemonte	21-25	
-TO045	stud	F	TOD2009	piemonte	21-25	
-TO046	stud	M	TOD2010	piemonte	21-25	
-TO047	stud	F	TOD2011	piemonte	21-25	
-TO048	stud	F	TOA3007;TOA3008;TOA3009	sicilia	21-25	
-TO050	stud	M	TOA3007;TOA3008	campania	21-25	
-TO051	stud	F	TOA3008	calabria	26-30	
-TO052	stud	M	TOA3008;TOA3009	sicilia	26-30	
-TO053	stud	F	TOA3009	sicilia	21-25	
-TO054	stud	F	TOA3006	N/A	N/A	
-TO055	stud	F	TOD2005;TOD2007;TOD2008;TOD2009;TOD2010;TOD2011	piemonte	21-25	
-TO056	stud	F	TOD2012	piemonte	31-35	
-TO057	stud	F	TOD2013	calabria	26-30	
-TO058	stud	F	TOD2013	lombardia	21-25	
-TO059	stud	F	TOD2014	umbria	21-25	
-TO060	stud	F	TOD2014	marche	21-25	
-TO061	stud	F	TOA1003	valle-d-aosta	21-25	
-TO062	intell	F	TOD1008	valle-d-aosta	51-55	
-TO065	intell	M	TOA1003	piemonte	51-55	
-TO068	intell	F	TOD1014	sicilia	36-40	
-TO069	intell	M	TOD1015	calabria	46-50	
-TO070	intell	F	TOD1016	piemonte	46-50	
-TO071	stud	M	TOD2012;TOD2013;TOD2014;TOD2015;TOD2016;TOA1003	abruzzo	31-35	
-TO072	stud	F	TOA1004	piemonte	21-25	
-TO073	stud	F	TOD2015;TOA1004;TOD2015	piemonte	21-25	
-TO074	intell	M	TOA1004;TOA1006	piemonte	41-45	
-TO075	intell	M	TOA1005	friuli-venezia-giulia	41-45	
-TO076	stud	F	TOA1005	liguria	21-25	
-TO077	intell	M	TOD1017	piemonte	61-65	
-TO078	stud	F	TOA1006	piemonte	21-25	
-TO079	stud	M	TOA1006	piemonte	21-25	
-TO080	stud	F	TOD2016	lombardia	21-25	
-TO081	stud	F	TOD2002	piemonte	21-25	
-TO082	stud	F	TOD2001	piemonte	21-25	
-TO083	stud	F	TOD2003	piemonte	21-25	
-TO084	stud	F	TOD2004	piemonte	21-25	
-TO085	stud	F	TOA3010;TOA3011;TOA3012;TOA3013;TOA3014	lombardia	21-25	
-TO086	stud	F	TOA3010;TOA3011	piemonte	21-25	
-TO087	stud	F	TOA3011	piemonte	21-25	
-TO088	stud	F	TOA3011	piemonte	21-25	
-TO089	stud	F	TOA3012	piemonte	21-25	
-TO090	stud	F	TOA3012	piemonte	21-25	
-TO091	stud	F	TOA3014;TOA3012	umbria	21-25	
-TO092	stud	F	TOA3013	lombardia	21-25	
-TO093	stud	M	TOA3013	puglia	21-25	
-TO094	stud	F	TOA3013	lombardia	21-25	
-TO095	stud	F	TOA3014	umbria	21-25	
-TO999	intell	M	TOD2001;TOD2002;TOD2003;TOD2004;TOD2006;BOD2001;BOA1025;BOD1001	piemonte	26-30	
-TO049	N/A	N/A	TOA3007	N/A	N/A	
-??	N/A	N/A	BOA1002;BOA1004;BOA1016;BOA3001;BOA3002;BOA3004;BOA3006;BOA3010;BOA3016;BOA3019;BOC1002;BOC1003;BOC1004;BOC1005;BOC1007;BOC1009;BOD1001;BOD1003;BOD1004;BOD1005;BOD1006;BOD1010;BOD1011;BOD2005;BOD2006;BOD2014;TOA1001;TOA1002;TOA1003;TOA1004;TOA1005;TOA3001;TOA3004;TOA3012;TOA3014;TOC1001;TOC1002;TOC1003;TOC1004;TOC1007;TOD1002;TOD1005;TOD1005bis;TOD1008;TOD1014;TOD1015;TOD1016;TOD2002;TOD2010;TOD2013;TOD2014;TOD2015	N/A	N/A	
-PKP001	stud	F	KPS006;KPS005	basilicata	21-25	laurea-in-corso
-PKP003	stud	M	KPS005;KPS006	basilicata	16-20	laurea-in-corso
-PKP004	intell	F	KPS005;KPS006	puglia	51-55	dip-tec-prof
-PKP005	uff	M	KPS005;KPS006	basilicata	56-60	dip-lic
-PKP006	intell	F	KPS006	basilicata	81-85	laurea
-PKP007	intell	F	KPN001	piemonte	26-30	phd
-PKP008	pens	F	KPN020	veneto	56-60	med
-PKP009	intell	F	KPN019	veneto	56-60	laurea
-PKP010	uff	F	KPS003	abruzzo	51-55	laurea
-PKP011	stud	M	KPN002	estero	21-25	laurea-in-corso
-PKP012	N/A	F	KPN002	veneto	21-25	N/A
-PKP013	stud	F	KPN003;KPN004;KPN005;KPN007	emilia-romagna	21-25	laurea-in-corso
-PKP014	disocc	F	KPN003;KPN005;KPN006	emilia-romagna	21-25	laurea
-PKP015	tec	F	KPN003;KPN005	emilia-romagna	21-25	laurea
-PKP016	uff	F	KPN004;KPN007	emilia-romagna	51-55	dip-tec-prof
-PKP017	uff	M	KPN004;KPN007	emilia-romagna	51-55	phd
-PKP018	tec	F	KPN005	emilia-romagna	51-55	dip-tec-prof
-PKP019	pens	M	KPN006	emilia-romagna	81-85	elem
-PKP020	stud	M	KPN006	emilia-romagna	16-20	laurea-in-corso
-PKP021	tec	M	KPN006	emilia-romagna	51-55	dip-tec-prof
-PKP022	pens	F	KPN007	emilia-romagna	76-80	dip-tec-prof
-PKP023	stud	M	KPN009	sicilia	16-20	laurea-in-corso
-PKP024	stud	F	KPC003;KPN010	toscana	21-25	laurea-in-corso
-PKP025	stud	F	KPC001	marche	21-25	laurea-in-corso
-PKP026	uff	F	KPC001	marche	51-55	dip-tec-prof
-PKP027	uff	M	KPC004	lazio	26-30	laurea
-PKP028	stud	F	KPC004	lazio	26-30	laurea-in-corso
-PKP029	stud	F	KPN010	toscana	21-25	laurea-in-corso
-PKP030	stud	M	KPN019;KPN020	veneto	21-25	laurea-in-corso
-PKP031	stud	M	KPN002	veneto	21-25	laurea-in-corso
-PKP032	uff	M	KPN020	estero	56-60	dip-tec-prof
-PKP033	intell	F	KPN031;KPS004	emilia-romagna	26-30	laurea
-PKP034	pens	F	KPS004	puglia	81-85	dip-tec-prof
-PKP035	pens	M	KPS004	puglia	over85	dip-tec-prof
-PKP036	intell	F	KPN031	lazio	26-30	laurea
-PKP037	intell	M	KPN031	lazio	26-30	laurea
-PKP038	intell	F	KPN002	veneto	21-25	laurea
-PKP039	intell	M	KPS008;KPS009;KPS010;KPS011	puglia	56-60	laurea
-PKP040	uff	F	KPS008;KPS009;KPS010;KPS011	estero	51-55	laurea
-PKP041	intell	F	KPS008;KPS009;KPS010;KPS011	puglia	21-25	dip-lic
-PKP042	intell	M	KPS009	puglia	16-20	dip-lic
-PKP043	intell	M	KPN012;KPS013	puglia	21-25	dip-lic
-PKP044	intell	F	KPN012	puglia	21-25	dip-lic
-PKP045	intell	M	KPN012	puglia	21-25	laurea
-PKP046	intell	F	KPN012	puglia	16-20	dip-lic
-PKP047	intell	M	KPS010	puglia	21-25	phd
-PKP048	disocc	F	KPS011	veneto	81-85	elem
-PKP049	disocc	F	KPS012	puglia	51-55	dip-tec-prof
-PKP050	intell	F	KPS012	puglia	21-25	dip-lic
-PKP051	stud	F	KPS012	puglia	16-20	med
-PKP052	intell	F	KPS013	puglia	51-55	laurea
-PKP053	stud	F	KPS013	puglia	16-20	med
-PKP054	stud	F	KPN009	friuli-venezia-giulia	21-25	laurea-in-corso
-PKP055	comm	M	KPN009	toscana	21-25	dip-tec-prof
-PKP056	intell	F	KPC002	toscana	51-55	laurea
-PKP057	stud	F	KPN013;KPN014;KPN015;KPN016;KPN017	emilia-romagna	21-25	laurea-in-corso
-PKP058	stud	F	KPN013	emilia-romagna	21-25	laurea-in-corso
-PKP059	stud	F	KPN013	emilia-romagna	21-25	laurea-in-corso
-PKP060	stud	M	KPN014	emilia-romagna	26-30	laurea-in-corso
-PKP061	non-qualif	F	KPN015;KPN016;KPN017	emilia-romagna	56-60	dip-tec-prof
-PKP062	tec	M	KPN015	emilia-romagna	56-60	laurea
-PKP063	stud	M	KPC005;KPC006;KPC007;KPC008	marche	21-25	laurea-in-corso
-PKP064	artig	M	KPC005	marche	56-60	med
-PKP065	uff	F	KPC005	calabria	56-60	dip-tec-prof
-PKP066	pens	F	KPC006	marche	76-80	elem
-PKP067	stud	F	KPC007	marche	16-20	laurea-in-corso
-PKP068	stud	F	KPC007	marche	21-25	laurea-in-corso
-PKP069	intell	F	KPC008	piemonte	46-50	phd
-PKP070	stud	M	KPN022;KPN021;KPN023;KPN024	veneto	21-25	laurea-in-corso
-PKP071	stud	F	KPN023	veneto	21-25	laurea-in-corso
-PKP072	N/A	F	KPN021	veneto	21-25	N/A
-PKP073	stud	M	KPN021	veneto	16-20	laurea-in-corso
-PKP074	disocc	F	KPN021	veneto	51-55	med
-PKP075	stud	F	KPN022	veneto	16-20	med
-PKP076	artig	F	KPN022	veneto	56-60	med
-PKP077	artig	M	KPN022	veneto	56-60	med
-PKP078	stud	F	KPN023	veneto	21-25	laurea-in-corso
-PKP079	stud	F	KPN023	veneto	21-25	laurea-in-corso
-PKP080	stud	F	KPN024	veneto	21-25	laurea-in-corso
-PKP081	pens	M	KPS015	campania	81-85	dip-tec-prof
-PKP082	pens	F	KPS015	campania	76-80	laurea
-PKP083	stud	F	KPS015;KPS016;KPS017	sardegna	21-25	laurea-in-corso
-PKP084	tec	M	KPS016	sardegna	51-55	phd
-PKP085	stud	M	KPS016;KPS017	sardegna	16-20	laurea-in-corso
-PKP086	pens	M	KPS017	sardegna	81-85	med
-PKP087	pens	F	KPS017	sardegna	81-85	med
-PKP088	stud	F	KPC009	umbria	21-25	laurea-in-corso
-PKP089	artig	F	KPC009	umbria	21-25	dip-tec-prof
-PKP090	stud	F	KPC009	umbria	21-25	laurea-in-corso
-PKP091	stud	F	KPN010	veneto	16-20	laurea-in-corso
-PKP092	stud	F	KPN010	toscana	21-25	laurea-in-corso
-PKP093	stud	M	KPC003;KPN009;KPC002	toscana	21-25	laurea-in-corso
-PKP094	intell	M	KPC002	toscana	51-55	phd
-PKP095	intell	M	KPS014	puglia	61-65	laurea
-PKP096	intell	F	KPS014	puglia	61-65	laurea
-PKP097	intell	M	KPS014	puglia	26-30	laurea
-PKP100	stud	F	KPS001	calabria	21-25	laurea-in-corso
-PKP101	intell	F	KPS001	lazio	56-60	phd
-PKP102	tec	M	KPS001	campania	61-65	dip-tec-prof
-PKP103	stud	F	KPS001;KPS002	calabria	21-25	laurea-in-corso
-PKP104	stud	F	KPS002	calabria	21-25	laurea-in-corso
-PKP105	intell	F	KPS002	calabria	51-55	phd
-PKP106	uff	F	KPN018	sicilia	51-55	dip-tec-prof
-PKP107	stud	F	KPN025;KPN026	emilia-romagna	21-25	laurea-in-corso
-PKP108	intell	F	KPN025	marche	81-85	laurea
-PKP109	intell	F	KPN025	marche	51-55	laurea
-PKP110	stud	F	KPN025	emilia-romagna	16-20	med
-PKP111	tec	M	KPN026	campania	26-30	laurea
-PKP112	stud	F	KPN028	emilia-romagna	21-25	laurea-in-corso
-PKP113	stud	F	KPN026	emilia-romagna	21-25	laurea-in-corso
-PKP114	tec	F	KPN026	emilia-romagna	21-25	laurea
-PKP115	stud	F	KPN027	emilia-romagna	16-20	med
-PKP116	pens	F	KPN027	sicilia	76-80	elem
-PKP118	intell	F	KPN028	marche	51-55	laurea
-PKP119	comm	M	KPN028	sicilia	51-55	med
-PKP120	stud	F	KPN011	emilia-romagna	26-30	laurea-in-corso
-PKP121	stud	M	KPN011	emilia-romagna	31-35	laurea-in-corso
-PKP122	intell	M	KPN011	estero	71-75	phd
-PKP123	disocc	F	KPN011	estero	61-65	dip-tec-prof
-PKP124	stud	F	KPN002	veneto	21-25	laurea-in-corso
-PKP125	stud	M	KPS021;KPS022;KPS023;KPS024;KPS025	campania	26-30	laurea-in-corso
-PKP126	disocc	M	KPS021	campania	26-30	laurea
-PKP127	stud	F	KPS021	campania	26-30	laurea-in-corso
-PKP128	comm	F	KPS022	campania	26-30	dip-tec-prof
-PKP129	comm	F	KPS022	campania	26-30	dip-tec-prof
-PKP130	intell	F	KPS023	campania	31-35	laurea
-PKP131	disocc	F	KPS024	campania	21-25	dip-tec-prof
-PKP132	pens	F	KPS025	campania	61-65	dip-tec-prof
-PKP133	pens	M	KPS025	campania	71-75	elem
-PKP134	intell	F	KPS007	abruzzo	26-30	laurea
-PKP135	intell	F	KPS007;KPS003;KPN001	abruzzo	21-25	dip-lic
-PKP136	stud	M	KPN030;KPN029;KPS018	basilicata	21-25	laurea-in-corso
-PKP137	intell	F	KPS018	basilicata	56-60	laurea
-PKP138	intell	M	KPS018	basilicata	61-65	laurea
-PKP139	stud	F	KPN029	basilicata	21-25	laurea-in-corso
-PKP140	intell	F	KPN029	basilicata	26-30	laurea
-PKP141	stud	F	KPN030	basilicata	21-25	laurea-in-corso
-PKP142	stud	F	KPN030	basilicata	21-25	laurea-in-corso
-PKP143	stud	F	KPN019	veneto	16-20	med
-PKP144	intell	M	KPN019	veneto	61-65	laurea
-PKP145	stud	F	KPN018	veneto	21-25	laurea-in-corso
-PKP146	tec	M	KPN018	veneto	56-60	dip-tec-prof
-PKP147	stud	F	KPC011	umbria	21-25	laurea-in-corso
-PKP148	pens	M	KPC011	toscana	81-85	elem
-PKP149	pens	F	KPC011	toscana	76-80	elem
-environment	N/A	N/A	KPS007	N/A	N/A	_
-BOI001	uff	M	PBC001	emilia-romagna	61-65	dip-tec-prof
-BOI002	comm	F	PBB001	estero	51-55	dip-lic
-BOI003	uff	F	PBB002	emilia-romagna	56-60	dip-tec-prof
-BOI004	intell	F	PBB003	emilia-romagna	46-50	dip-lic
-BOI005	uff	M	PBB003	emilia-romagna	51-55	dip-tec-prof
-BOI006	uff	F	PBA001	emilia-romagna	26-30	laurea
-BOI007	tec	F	PBC002	emilia-romagna	71-75	med
-BOI008	tec	M	PBC002	emilia-romagna	76-80	dip-lic
-BOI009	pens	F	PBC003	emilia-romagna	71-75	elem
-BOI010	pens	M	PBC003	emilia-romagna	71-75	med
-BOI011	pens	F	PBC004	emilia-romagna	66-70	laurea
-BOI012	oper	M	PBB004	emilia-romagna	56-60	dip-tec-prof
-BOI013	tec	F	PBB004	calabria	56-60	dip-tec-prof
-BOI014	pens	F	PBC005	emilia-romagna	76-80	dip-lic
-BOI015	tec	F	PBB005	emilia-romagna	56-60	dip-tec-prof
-BOI016	tec	M	PBB005	emilia-romagna	56-60	dip-tec-prof
-BOI017	artig	F	PBC006	emilia-romagna	66-70	dip-lic
-BOI018	tec	M	PBC006	emilia-romagna	71-75	laurea
-BOI019	pens	F	PBC007	emilia-romagna	over85	dip-lic
-BOI020	intell	M	PBB006	emilia-romagna	51-55	laurea
-BOI021	pens	F	PBC008	emilia-romagna	71-75	dip-lic
-BOI022	pens	M	PBC009	emilia-romagna	71-75	laurea
-BOI023	pens	F	PBC009	emilia-romagna	71-75	laurea
-BOI024	tec	F	PBB007	emilia-romagna	36-40	dip-tec-prof
-BOI025	comm	M	PBB007	emilia-romagna	31-35	dip-tec-prof
-BOI026	intell	F	PBB008	emilia-romagna	46-50	laurea
-BOI027	intell	M	PBB009	calabria	31-35	laurea
-BOI028	intell	F	PBB009	molise	71-75	laurea
-BOI029	intell	F	PBC010	emilia-romagna	61-65	laurea
-BOI030	comm	F	PBB010	estero	31-35	med
-BOI031	comm	F	PBB011	basilicata	31-35	dip-tec-prof
-BOI032	pens	F	PBC011	emilia-romagna	76-80	dip-tec-prof
-BOI033	pens	F	PBC012	emilia-romagna	61-65	med
-BOI034	pens	M	PBC012	emilia-romagna	over85	elem
-BOI035	pens	F	PBC013	emilia-romagna	76-80	dip-tec-prof
-BOI036	pens	M	PBC014	emilia-romagna	76-80	elem
-BOI037	pens	M	PBC015	emilia-romagna	61-65	laurea
-BOI038	intell	M	PBC016	piemonte	61-65	laurea
-BOI039	comm	M	PBB012	emilia-romagna	51-55	laurea
-BOI040	oper	F	PBB013	emilia-romagna	46-50	dip-tec-prof
-BOI041	oper	F	PBB014	estero	46-50	dip-lic
-BOI042	pens	M	PBC017	emilia-romagna	71-75	med
-BOI043	pens	M	PBC018	emilia-romagna	71-75	med
-BOI044	pens	M	PBC019	emilia-romagna	66-70	dip-tec-prof
-BOI045	oper	M	PBB015	emilia-romagna	31-35	dip-tec-prof
-BOI046	oper	M	PBB015	campania	41-45	dip-tec-prof
-BOI047	pens	M	PBC020	emilia-romagna	71-75	dip-lic
-BOI048	pens	M	PBC020	emilia-romagna	71-75	dip-lic
-BOI049	disocc	M	PBB016	emilia-romagna	51-55	dip-tec-prof
-BOI050	uff	F	PBB017	sardegna	46-50	dip-lic
-BOI051	pens	F	PBC021	emilia-romagna	76-80	med
-BOI052	intell	F	PBB018	emilia-romagna	51-55	laurea
-BOI053	stud	F	PBA002	emilia-romagna	21-25	laurea-in-corso
-BOI054	artig	M	PBA002	emilia-romagna	26-30	dip-tec-prof
-BOI055	pens	F	PBC022	emilia-romagna	76-80	elem
-BOI056	intell	F	PBA003	lazio	26-30	laurea
-BOI057	intell	F	PBB019	emilia-romagna	51-55	laurea
-BOI058	pens	F	PBC023	emilia-romagna	66-70	med
-BOI059	intell	F	PBB020	emilia-romagna	36-40	laurea
-BOI060	oper	M	PBA004	emilia-romagna	21-25	dip-tec-prof
-BOI061	comm	F	PBA004	emilia-romagna	21-25	dip-tec-prof
-BOI062	stud	F	PBA004	calabria	21-25	laurea-in-corso
-BOI063	uff	M	PBA005	emilia-romagna	21-25	dip-tec-prof
-BOI064	disocc	F	PBA006	emilia-romagna	21-25	dip-lic
-BOI065	intell	F	PBA007	emilia-romagna	16-20	dip-lic
-BOI066	comm	F	PBA007	emilia-romagna	21-25	dip-lic
-BOI067	disocc	F	PBA008	emilia-romagna	21-25	dip-tec-prof
-BOI068	oper	F	PBA009	emilia-romagna	16-20	dip-tec-prof
-BOI069	artig	M	PBA010	emilia-romagna	21-25	med
-BOI070	comm	M	PBA011	emilia-romagna	21-25	dip-tec-prof
-BOI071	comm	M	PBA011	emilia-romagna	16-20	med
-BOI072	disocc	F	PBA012	emilia-romagna	21-25	dip-lic
-BOI073	stud	M	PBA012	lazio	21-25	laurea-in-corso
-BOI074	uff	M	PBA013	emilia-romagna	21-25	dip-tec-prof
-BOI075	stud	F	PBA013	calabria	21-25	laurea-in-corso
-BOI076	oper	M	PBA014	emilia-romagna	21-25	dip-tec-prof
-BOI077	stud	F	PBA015	emilia-romagna	16-20	laurea-in-corso
-BOI078	stud	M	PBA016	emilia-romagna	16-20	laurea-in-corso
-BOI079	stud	M	PBA016	emilia-romagna	16-20	laurea-in-corso
-BOI080	comm	M	PBA017	friuli-venezia-giulia	21-25	dip-lic
-BOI081	oper	M	PBA017	veneto	21-25	med
-BOI082	oper	M	PBA018	campania	21-25	dip-lic
-BOI083	disocc	M	PBA019	lazio	21-25	dip-tec-prof
-BOI084	uff	M	PBA019	lazio	21-25	dip-tec-prof
-BOI085	uff	M	PBB021	emilia-romagna	36-40	med
-BOI086	artig	F	PBB022	emilia-romagna	56-60	dip-tec-prof
-BOI087	uff	M	PBB023	emilia-romagna	51-55	dip-tec-prof
-BOI088	uff	F	PBB023	emilia-romagna	51-55	med
-BOI089	comm	M	PBA020	estero	21-25	dip-tec-prof
-BOI090	stud	F	PBA021	emilia-romagna	21-25	laurea-in-corso
-BOI091	uff	F	PBB024	emilia-romagna	46-50	dip-tec-prof
-BOI092	artig	F	PBB025	emilia-romagna	51-55	med
-BOI093	tec	F	PBB026	emilia-romagna	51-55	dip-tec-prof
-BOI094	tec	M	PBB026	emilia-romagna	56-60	dip-tec-prof
-BOI096	stud	F	PBA025	emilia-romagna	16-20	med
-BOI097	uff	M	PBB027	emilia-romagna	31-35	laurea
-BOI098	artig	M	PBB027	emilia-romagna	31-35	dip-tec-prof
-BOI099	artig	M	PBB028	emilia-romagna	31-35	dip-tec-prof
-BOI100	artig	M	PBB028	emilia-romagna	31-35	dip-tec-prof
-BOI101	tec	M	PBB029	emilia-romagna	31-35	dip-lic
-BOI102	intell	F	PBB030	emilia-romagna	31-35	laurea
-BOI103	pens	F	PBC024	emilia-romagna	over85	med
-BOI104	pens	F	PBC024	emilia-romagna	66-70	laurea
-BOI105	tec	M	PBA026	emilia-romagna	16-20	dip-tec-prof
-BOI106	tec	M	PBA027	emilia-romagna	26-30	dip-tec-prof
-BOI107	tec	F	PBA027	emilia-romagna	26-30	laurea
-BOI108	comm	F	PBB031	emilia-romagna	56-60	laurea
-BOI109	comm	M	PBB031	emilia-romagna	56-60	dip-lic
-BOI110	stud	F	PBA028	emilia-romagna	21-25	laurea-in-corso
-BOI111	uff	M	PBA028	emilia-romagna	21-25	laurea
-BOI112	pens	F	PBC025	emilia-romagna	61-65	laurea
-BOI113	stud	F	PBA029	toscana	16-20	laurea-in-corso
-BOI114	tec	M	PBA029	emilia-romagna	26-30	dip-tec-prof
-BOI115	stud	F	PBA030	emilia-romagna	16-20	laurea-in-corso
-BOI116	stud	M	PBA030	emilia-romagna	21-25	laurea-in-corso
-BOI117	uff	F	PBB032	calabria	46-50	laurea
-BOI118	intell	M	PBB032	calabria	51-55	laurea
-BOI119	intell	M	PBB033	emilia-romagna	71-75	laurea
-BOR002	stud	F	PBC005;PBC009;PBC008;PBB003;PBB006	emilia-romagna	21-25	laurea-in-corso
-BOR003	stud	F	PBC002;PBA001	emilia-romagna	21-25	laurea-in-corso
-BOR004	stud	F	PBC006;PBB008;PBC004	emilia-romagna	21-25	laurea-in-corso
-BOR005	stud	M	PBB013;PBB014;PBB007;PBC012;PBC008;PBC007;PBB004	marche	21-25	laurea-in-corso
-BOR006	stud	M	PBB016;PBB008;PBB012;PBC020	emilia-romagna	21-25	laurea-in-corso
-BOR007	stud	F	PBB010;PBB011;PBB009	lombardia	21-25	laurea-in-corso
-BOR008	stud	F	PBC011	sardegna	16-20	laurea-in-corso
-BOR009	stud	F	PBB015;PBB019;PBC017;PBC013	piemonte	21-25	laurea-in-corso
-BOR011	stud	M	PBB017	sardegna	21-25	laurea-in-corso
-BOR012	stud	F	PBC021	emilia-romagna	21-25	laurea
-BOR013	stud	F	PBB018	emilia-romagna	21-25	laurea
-BOR014	stud	F	PBC022	emilia-romagna	21-25	laurea
-BOR015	stud	F	PBA003	umbria	21-25	laurea
-BOR016	stud	F	PBC023	emilia-romagna	21-25	laurea
-BOR017	tec	M	PBB020	sicilia	21-25	dip-tec-prof
-BOR018	stud	F	PBA013;PBA012;PBA004	calabria	21-25	laurea-in-corso
-BOR021	stud	F	PBA011	sicilia	21-25	laurea-in-corso
-BOR022	stud	F	PBA018;PBA016;PBA019;PBA017	marche	21-25	laurea-in-corso
-BOR023	stud	F	PBB021;PBA019	marche	21-25	laurea-in-corso
-BOR024	stud	F	PBB022	emilia-romagna	21-25	laurea-in-corso
-BOR027	stud	F	PBB023	emilia-romagna	21-25	laurea-in-corso
-BOR029	stud	M	PBA020	emilia-romagna	21-25	laurea-in-corso
-BOR032	stud	F	PBB026	emilia-romagna	16-20	laurea-in-corso
-BOR037	stud	F	PBB033	emilia-romagna	21-25	laurea-in-corso
-BOR001	stud	F	PBB001;PBB002;PBB005;PBC001;PBC010;PBB012;PBC003	emilia-romagna	21-25	laurea-in-corso
-BOR010	stud	F	PBC019;PBA002;PBC018;PBC014;PBC015;PBC016	emilia-romagna	21-25	laurea-in-corso
-BOR019	stud	F	PBA009;PBA010;PBA005;PBA014;PBA015	emilia-romagna	21-25	laurea-in-corso
-BOR020	stud	F	PBA006;PBA007;PBA008;PBA016	trentino-alto-adige	21-25	laurea
-BOR025	stud	F	PBB022;PBB030;PBC025	emilia-romagna	21-25	laurea-in-corso
-BOR026	stud	M	PBB021;PBB023	sardegna	21-25	laurea-in-corso
-BOR028	stud	F	PBA029;PBA020	toscana	21-25	laurea-in-corso
-BOR030	stud	F	PBA021;PBB024;PBB025	emilia-romagna	21-25	laurea-in-corso
-BOR031	stud	M	PBA028;PBA030;PBB026;PBB032;PBB031	emilia-romagna	21-25	laurea-in-corso
-BOR035	stud	F	PBC025;PBB030	sicilia	21-25	laurea-in-corso
-BOR036	intell	F	PBB027;PBB028;PBB029;PBC024;PBA027	emilia-romagna	31-35	phd
-BOR034	stud	M	PBA025;PBA026	N/A	N/A	laurea-in-corso
-TOI001	oper	M	PTA013;PTA001	piemonte	26-30	dip-tec-prof
-TOI002	oper	M	PTA002;PTA003	piemonte	26-30	dip-tec-prof
-TOI003	oper	M	PTA002;PTA003	piemonte	26-30	dip-tec-prof
-TOI005	oper	M	PTA005	piemonte	26-30	med
-TOI006	comm	M	PTA006	piemonte	26-30	dip-tec-prof
-TOI007	comm	M	PTA007	piemonte	21-25	dip-tec-prof
-TOI008	comm	M	PTD020	piemonte	31-35	dip-lic
-TOI009	comm	M	PTD022	piemonte	31-35	dip-tec-prof
-TOI010	comm	M	PTD019	piemonte	36-40	dip-lic
-TOI011	comm	M	PTD019	lombardia	31-35	dip-tec-prof
-TOI012	oper	M	PTD021	piemonte	31-35	dip-tec-prof
-TOI013	oper	M	PTD021	puglia	21-25	dip-tec-prof
-TOI014	disocc	M	PTA012	piemonte	16-20	dip-tec-prof
-TOI015	oper	M	PTA013	piemonte	26-30	dip-tec-prof
-TOI017	pens	M	PTB002;PTB003	puglia	over85	elem
-TOI018	pens	F	PTB002;PTB003	puglia	81-85	elem
-TOI019	pens	F	PTB004;PTB005	basilicata	over85	elem
-TOI020	pens	F	PTD001	basilicata	56-60	dip-tec-prof
-TOI021	pens	F	PTB007	sicilia	66-70	elem
-TOI022	pens	M	PTB001	puglia	61-65	elem
-TOI023	pens	M	PTB001	veneto	76-80	elem
-TOI024	pens	F	PTB008	piemonte	76-80	med
-TOI031	artig	M	PTA018	piemonte	26-30	dip-lic
-TOI032	oper	M	PTA015	friuli-venezia-giulia	21-25	dip-tec-prof
-TOI033	oper	M	PTA016	piemonte	21-25	dip-tec-prof
-TOI034	oper	F	PTA017	piemonte	21-25	dip-tec-prof
-TOI035	pens	F	PTB009	piemonte	over85	dip-lic
-TOI041	intell	F	PTD007	piemonte	46-50	laurea
-TOI042	pens	M	PTD004	piemonte	66-70	laurea
-TOI043	intell	F	PTD004	piemonte	56-60	laurea
-TOI044	intell	F	PTD004	piemonte	56-60	laurea
-TOI048	intell	F	PTD003	sardegna	36-40	laurea
-TOI049	pens	M	PTB014	veneto	over85	elem
-TOI050	pens	F	PTB014	puglia	over85	elem
-TOI051	pens	F	PTB015	piemonte	81-85	med
-TOI052	stud	F	PTB015	piemonte	16-20	dip-lic
-TOI054	comm	F	PTD005	piemonte	56-60	dip-tec-prof
-TOI055	comm	M	PTD006	piemonte	36-40	dip-tec-prof
-TOI056	pens	F	PTB018	piemonte	over85	dip-tec-prof
-TOI058	oper	M	PTD008	piemonte	41-45	dip-tec-prof
-TOI059	uff	F	PTD008	piemonte	36-40	dip-tec-prof
-TOI060	intell	M	PTD009	piemonte	41-45	laurea
-TOI064	intell	M	PTD010	piemonte	41-45	phd
-TOI065	intell	F	PTD010	piemonte	36-40	laurea
-TOI066	intell	F	PTD011	piemonte	36-40	laurea
-TOI067	pens	F	PTB021	friuli-venezia-giulia	76-80	dip-tec-prof
-TOI068	intell	M	PTD012	lazio	46-50	laurea
-TOI069	pens	F	PTB020	sicilia	66-70	elem
-TOI070	pens	M	PTB020	piemonte	71-75	dip-tec-prof
-TOI071	pens	F	PTB019	puglia	66-70	dip-lic
-TOI072	intell	F	PTD015	piemonte	36-40	dip-lic
-TOI073	intell	F	PTD015	piemonte	36-40	laurea
-TOI074	stud	F	PTD015	trentino-alto-adige	16-20	laurea-in-corso
-TOI075	pens	M	PTB022	piemonte	over85	dip-tec-prof
-TOI076	disocc	F	PTD016	piemonte	26-30	dip-tec-prof
-TOI077	impr	M	PTD016	piemonte	36-40	dip-tec-prof
-TOI078	impr	M	PTD017	piemonte	36-40	dip-lic
-TOI080	pens	M	PTB019	puglia	76-80	dip-tec-prof
-TOI109	pens	F	PTB024	veneto	76-80	elem
-TOI110	non-qualif	F	PTB024	piemonte	56-60	dip-tec-prof
-TOI111	intell	F	PTD013	piemonte	56-60	dip-lic
-TOI112	oper	M	PTD014	piemonte	56-60	elem
-TOI113	intell	M	PTB023	piemonte	61-65	laurea
-TOI116	pens	F	PTB025	piemonte	66-70	dip-lic
-TOI117	pens	M	PTB025	piemonte	71-75	laurea
-TOI118	pens	M	PTB026	piemonte	71-75	med
-TOI119	pens	F	PTB026	veneto	71-75	med
-TOR001	intell	F	PTA003;PTA005;PTA006;PTA007;PTB025;PTB009;PTB018;PTB022;PTD019;PTD020;PTD022;PTD003;PTA013;PTA012;PTD009;PTD007;PTD021;PTB014;PTA002;PTD010;PTD015;PTD012;PTD008;PTD004;PTA001;PTD017	lombardia	26-30	phd
-TOR002	intell	M	PTA003;PTA005;PTA006;PTB025;PTB022;PTA013;PTA012;PTD021;PTB014;PTA002;PTA001;PTB026	piemonte	26-30	phd
-TOR003	intell	M	PTA002;PTA003;PTB009	piemonte	26-30	laurea
-TOR004	stud	F	PTB002;PTB003;PTB004;PTB005;PTB007;PTD001;PTD005;PTD006;PTD016	piemonte	21-25	laurea-in-corso
-TOR005	stud	M	PTB008;PTB001	abruzzo	31-35	laurea-in-corso
-TOR006	stud	F	PTA018;PTA015;PTA017;PTA016	piemonte	21-25	laurea-in-corso
-TOR007	stud	F	PTB015;PTB023	lombardia	21-25	laurea-in-corso
-TOR009	stud	F	PTB021;PTD011;PTB020;PTB019	sicilia	21-25	laurea-in-corso
-TOR010	N/A	F	PTD013;PTD014	piemonte	N/A	laurea
-TOR015	intell	M	PTB024	piemonte	31-35	phd
-???	N/A	N/A	PTB014	N/A	N/A	_
-BZ001	intell	M	BZA5001;BZA5002;BZA5003;BZA5004;BZA5005;BZA5006;BZA5008	trentino-alto-adige	21-25	laurea
-BZ002	intell	F	BZA5001	trentino-alto-adige	21-25	laurea
-BZ003	stud	F	BZA5002	trentino-alto-adige	21-25	laurea
-BZ004	pens	F	BZA5003	veneto	over85	elem
-BZ005	stud	F	BZA5004	trentino-alto-adige	21-25	laurea-in-corso
-BZ006	stud	M	BZA5005	trentino-alto-adige	26-30	laurea
-BZ007	stud	F	BZA5006	trentino-alto-adige	26-30	phd
-BZ008	tec	M	BZA5007	trentino-alto-adige	26-30	laurea
-BZ009	tec	M	BZA5008;BZA4001	trentino-alto-adige	36-40	laurea
-BZ010	stud	F	BZA5007	trentino-alto-adige	21-25	laurea
-BZ012	non-qualif	F	BZA4001	trentino-alto-adige	41-45	med
-BX001	intell	M	BXA4001	estero	36-40	laurea
-BX002	stud	F	BXA4001	veneto	21-25	laurea
-BX003	stud	F	BXA4001	lombardia	21-25	laurea
-BX004	intell	M	BXA4001	piemonte	26-30	laurea
-PSB001	intell	F	SBIC001	cina	31-35	phd
-PSB002	stud	F	SBIC001	cina	26-30	laurea-in-corso
-PSB003	stud	F	SBIC002	cina	26-30	laurea-in-corso
-PSB004	stud	F	SBIC002	cina	26-30	laurea-in-corso
-PSB005	intell	F	SBCB002;SBCB006;SBCB007;SBCU001;SBCU002;SBCU007;SBCU007bis;SBCU007tris;SBCU008;SBCU008bis;SBIA002;SBIA003;SBIA004;SBIA005;SBIA008;SBIA011;SBIA012;SBIA013;SBIA014;SBIB001;SBIB002;SBIB003;SBIB004;SBIB007;SBIB009;SBIB010;SBIB011;SBIB012;SBIB013;SBIC001;SBIC002;SBIC004;SBIC005;SBIC006;SBIC008;SBIC009;SBIC010;SBIC012;SBIU001;SBIU002;SBIU004;SBIU005;SBIU006;SBIU007;SBIU009;SBIU010;SBIC011	emilia-romagna	31-35	phd
-PSB007	intell	F	SBIU001	ucraina	31-35	phd
-PSB008	intell	F	SBIC004	cina	26-30	laurea
-PSB009	intell	F	SBIC005	cina	21-25	laurea
-PSB010	artig	F	SBIU002	ucraina	51-55	laurea
-PSB011	intell	F	SBIU003	lombardia	41-45	phd
-PSB012	non-qualif	F	SBIU003	ucraina	26-30	laurea
-PSB013	intell	M	SBIC006	cina	26-30	laurea
-PSB014	stud	F	SBIA006;SBIC007	sicilia	21-25	laurea-in-corso
-PSB016	non-qualif	M	SBIA002	marocco	36-40	dip-estero
-PSB017	non-qualif	M	SBIA002;SBIA004	marocco	41-45	dip-estero
-PSB018	intell	F	SBIU004	ucraina	41-45	laurea
-PSB019	intell	F	SBIU005	ucraina	26-30	laurea
-PSB020	stud	F	SBIU006	ucraina	31-35	laurea-in-corso
-PSB021	stud	F	SBIB001	emilia-romagna	16-20	med
-PSB022	pens	F	SBCU001	ucraina	76-80	dip-estero
-PSB023	non-qualif	M	SBIA003	marocco	41-45	med
-PSB024	non-qualif	M	SBIA003	marocco	51-55	dip-estero
-PSB025	non-qualif	M	SBIA004	marocco	36-40	dip-estero
-PSB026	comm	M	SBIB002	bangladesh	36-40	laurea
-PSB027	non-qualif	M	SBIA005	marocco	56-60	laurea
-PSB028	stud	F	SBIB002;SBIB005;SBIB008	calabria	21-25	laurea-in-corso
-PSB029	comm	M	SBIB003	bangladesh	31-35	dip-tec-prof
-PSB030	tec	F	SBIU007	ucraina	46-50	laurea
-PSB031	tec	F	SBIU007	ucraina	36-40	laurea
-PSB033	stud	F	SBIA006;SBIC007;SBCA001	emilia-romagna	21-25	dip-lic
-PSB034	non-qualif	M	SBIA006	marocco	16-20	med
-PSB035	non-qualif	M	SBIC007	cina	51-55	med
-PSB036	stud	M	SBIC008;SBIB005;SBCU007;SBCU007bis;SBCU007tris	lombardia	21-25	laurea-in-corso
-PSB037	comm	M	SBIC008	cina	51-55	laurea
-PSB038	stud	F	SBIC008	emilia-romagna	16-20	med
-PSB039	stud	M	SBIU009	ucraina	16-20	laurea-in-corso
-PSB041	comm	M	SBIB004	bangladesh	36-40	elem
-PSB042	disocc	F	SBIA008	marocco	36-40	dip-estero
-PSB043	disocc	F	SBCA001	marocco	41-45	med
-PSB044	stud	F	SBCA001	campania	21-25	laurea-in-corso
-PSB045	stud	F	SBCA001	marocco	21-25	laurea-in-corso
-PSB046	comm	F	SBIC009	cina	31-35	med
-PSB049	non-qualif	M	SBIB006;SBCB005	bangladesh	26-30	dip-estero
-PSB050	intell	M	SBIB006;SBCB005	marche	26-30	med
-PSB051	disocc	F	SBIB005	bangladesh	36-40	med
-PSB052	non-qualif	F	SBIB005	bangladesh	36-40	dip-estero
-PSB053	disocc	F	SBIB005	bangladesh	31-35	dip-estero
-PSB054	stud	F	SBIB005;SBIB008;SBCC003;SBCB004;SBIB003	abruzzo	21-25	laurea-in-corso
-PSB056	non-qualif	M	SBIB007	bangladesh	66-70	dip-estero
-PSB057	stud	F	SBIB008	bangladesh	31-35	laurea-in-corso
-PSB058	stud	M	SBIB009;SBIB010	bangladesh	16-20	med
-PSB059	stud	M	SBIB010	bangladesh	16-20	med
-PSB062	non-qualif	M	SBIB011	bangladesh	41-45	dip-tec-prof
-PSB063	stud	M	SBIA011	molise	31-35	laurea-in-corso
-PSB064	comm	M	SBIA011	marocco	16-20	dip-estero
-PSB065	disocc	F	SBIA012	marocco	26-30	med
-PSB066	disocc	F	SBIA013;SBIA012	marocco	51-55	dip-estero
-PSB067	artig	F	SBIA013;SBIA014	marocco	41-45	dip-estero
-PSB068	artig	F	SBIA013	marocco	26-30	elem
-PSB069	disocc	F	SBIA013	marocco	46-50	dip-estero
-PSB070	uff	M	SBIU010	ucraina	41-45	laurea
-PSB071	uff	M	SBIB012;SBCB001	lazio	26-30	dip-tec-prof
-PSB072	tec	M	SBIB012;SBCB001	bangladesh	26-30	dip-tec-prof
-PSB073	non-qualif	F	SBIB012;SBCB001	india	26-30	dip-lic
-PSB074	intell	F	SBIB012;SBCB001	albania	21-25	laurea
-PSB075	stud	M	SBIB013	bangladesh	21-25	laurea-in-corso
-PSB076	comm	F	SBIB013	bangladesh	41-45	dip-estero
-PSB077	comm	F	SBIC010	emilia-romagna	21-25	med
-PSB078	comm	M	SBIC011	cina	31-35	dip-tec-prof
-PSB079	disocc	F	SBIA014	marocco	36-40	laurea
-PSB080	disocc	F	SBIA014	marocco	36-40	elem
-PSB081	comm	M	SBIC012	cina	41-45	med
-PSB082	intell	M	SBIC012	bielorussia	31-35	phd
-PSB083	tec	M	SBCA002	emilia-romagna	26-30	dip-tec-prof
-PSB084	disocc	F	SBCA002	marocco	51-55	med
-PSB085	N/A	F	SBCA002	emilia-romagna	26-30	laurea
-PSB086	non-qualif	F	SBCU002;SBCU007;SBCU007bis;SBCU007tris	ucraina	41-45	dip-estero
-PSB087	disocc	F	SBCU002	ucraina	46-50	dip-estero
-PSB088	non-qualif	M	SBCU002	ucraina	41-45	dip-estero
-PSB089	tec	M	SBCU002	friuli-venezia-giulia	31-35	laurea
-PSB090	stud	M	SBCU002	emilia-romagna	26-30	laurea-in-corso
-PSB091	uff	F	SBCU003;SBCU007;SBCU007bis;SBCU007tris;SBCU008;SBCU008bis	ucraina	46-50	laurea
-PSB092	uff	M	SBCU003	lazio	51-55	dip-lic
-PSB093	intell	F	SBCB002;SBCB006;SBCB007	pakistan	61-65	laurea
-PSB094	stud	F	SBCB002;SBCB006	abruzzo	26-30	laurea-in-corso
-PSB095	tec	F	SBCB002;SBCB003;SBCB006;SBCB007	emilia-romagna	21-25	dip-lic
-PSB099	stud	F	SBCA003;SBCA004	marocco	21-25	laurea-in-corso
-PSB100	intell	M	SBCA003;SBCA004	marocco	26-30	laurea
-PSB101	stud	F	SBCC003	cina	21-25	laurea-in-corso
-PSB102	stud	F	SBCC003	cina	26-30	laurea-in-corso
-PSB103	stud	M	SBCC003	emilia-romagna	21-25	laurea-in-corso
-PSB104	stud	F	SBCC004;SBCC008;SBCC009	emilia-romagna	21-25	laurea-in-corso
-PSB105	stud	F	SBCC004;SBCC008;SBCC009	cina	21-25	laurea-in-corso
-PSB106	disocc	M	SBCU005	ucraina	31-35	laurea
-PSB107	tec	F	SBCU005	ucraina	51-55	laurea
-PSB109	intell	F	SBCC005;SBCC006	cina	36-40	laurea
-PSB110	tec	M	SBCC005;SBCC006	emilia-romagna	36-40	laurea
-PSB113	intell	F	SBCC007	cina	36-40	laurea
-PSB114	uff	M	SBCC007	trentino-alto-adige	31-35	laurea
-PSB118	stud	M	SBCB003	stati uniti	21-25	laurea-in-corso
-PSB119	stud	F	SBCC008;SBCC009	cina	21-25	laurea-in-corso
-PSB120	stud	F	SBCC009	cina	21-25	laurea-in-corso
-PSB121	stud	F	SBCC010;SBCC011	cina	21-25	laurea-in-corso
-PSB122	artig	M	SBCC010;SBCC011	emilia-romagna	61-65	med
-PSB125	non-qualif	F	SBCA006	marocco	51-55	laurea-in-corso
-PSB126	stud	F	SBCA006	emilia-romagna	21-25	laurea-in-corso
-PSB127	non-qualif	F	SBCU007;SBCU007bis;SBCU007tris	ucraina	56-60	laurea
-PSB128	non-qualif	F	SBCU007;SBCU007bis;SBCU007tris	ucraina	36-40	laurea
-PSB129	intell	F	SBCU007;SBCU007bis;SBCU007tris	molise	31-35	phd
-PSB130	intell	F	SBCU007;SBCU007bis;SBCU007tris	veneto	26-30	laurea
-PSB133	comm	M	SBCB004	bangladesh	21-25	dip-tec-prof
-PSB134	stud	M	SBCB004	lombardia	26-30	laurea-in-corso
-PSB135	disocc	M	SBCB004	emilia-romagna	21-25	dip-estero
-PSB136	intell	F	SBCC012	basilicata	21-25	laurea-in-corso
-PSB137	intell	F	SBCC012	campania	21-25	laurea-in-corso
-PSB140	uff	F	SBCA008	emilia-romagna	61-65	dip-estero
-PSB141	disocc	F	SBCA008;SBIA018	marocco	31-35	dip-estero
-PSB142	stud	F	SBCA009	emilia-romagna	21-25	laurea-in-corso
-PSB143	stud	F	SBCA009	emilia-romagna	21-25	laurea-in-corso
-PSB144	comm	F	SBIA015	marocco	46-50	elem
-PSB145	disocc	F	SBIA015	marocco	41-45	dip-estero
-PSB146	stud	F	SBIA015;SBIA017	emilia-romagna	21-25	laurea-in-corso
-PSB147	stud	M	SBIA017	marocco	21-25	laurea-in-corso
-PSB149	tec	M	SBCU010	ucraina	31-35	laurea
-PSB150	disocc	F	SBCU010	ucraina	46-50	dip-estero
-PSB151	stud	F	SBCB008	abruzzo	31-35	laurea-in-corso
-PSB152	non-qualif	M	SBCB008	bangladesh	26-30	med
-PSB153	disocc	F	SBIA017	marocco	16-20	med
-PSB156	stud	F	SBIA018	emilia-romagna	21-25	laurea-in-corso
-PSB157	stud	F	SBIA019	emilia-romagna	21-25	laurea-in-corso
-PSB158	comm	M	SBIA019	piemonte	21-25	dip-lic
-PSB159	disocc	F	SBIA019	marocco	46-50	dip-estero
-PSB160	pens	M	SBIA019	marocco	71-75	nessuno
-PSB161	tec	F	SBCA010	emilia-romagna	21-25	laurea
-PSB162	artig	M	SBCA010	marocco	56-60	laurea
-PSB163	tec	M	SBCA010	emilia-romagna	26-30	dip-estero
-PSB164	stud	F	SBCA011	emilia-romagna	21-25	laurea-in-corso
-PSB165	artig	M	SBCA011	marocco	21-25	dip-tec-prof
-PST001	disocc	F	STIS001	peru	31-35	dip-estero
-PST002	disocc	M	STIS001	peru	31-35	dip-estero
-PST003	disocc	M	STIA001	marocco	31-35	dip-estero
-PST004	comm	F	STIA001	peru	21-25	dip-estero
-PST005	disocc	F	STIS003	argentina	51-55	dip-estero
-PST006	comm	F	STIS003	peru	41-45	dip-estero
-PST007	comm	M	STIS004	peru	21-25	dip-estero
-PST008	comm	M	STIS004	argentina	21-25	dip-estero
-PST009	stud	M	STIA002	marocco	16-20	dip-tec-prof
-PST012	disocc	F	STIA004	marocco	51-55	dip-tec-prof
-PST013	tec	M	STIA005	marocco	56-60	laurea
-PST014	non-qualif	M	STIA006	marocco	31-35	med
-PST015	non-qualif	M	STIA007	marocco	26-30	dip-tec-prof
-PST016	disocc	M	STIA008	marocco	41-45	laurea
-PST017	stud	F	STIA009	marocco	21-25	dip-tec-prof
-PST018	stud	F	STIA010	piemonte	21-25	laurea-in-corso
-PST032	disocc	F	STIA012	marocco	36-40	med
-PST034	disocc	F	STIR011	romania	46-50	dip-estero
-PST036	stud	F	STIR012	piemonte	21-25	laurea-in-corso
-PST038	comm	F	STIS005	peru	56-60	laurea
-PST039	tec	F	STIR013	romania	41-45	dip-estero
-PST041	artig	M	STIR014	moldavia	56-60	dip-estero
-PST042	comm	F	STIR015	romania	46-50	laurea
-PST043	stud	M	STIS006	piemonte	16-20	dip-lic
-PST044	disocc	F	STIR016	romania	41-45	dip-estero
-PST045	disocc	F	STIR017	romania	36-40	laurea
-PST046	disocc	F	STIR018	romania	41-45	laurea
-PST047	comm	F	STCS001	peru	61-65	dip-tec-prof
-PST048	tec	M	STCS001	peru	41-45	dip-tec-prof
-PST049	intell	M	STIS008	peru	36-40	laurea
-PST050	non-qualif	F	STIR019	romania	36-40	dip-estero
-PST051	tec	F	STIR020	romania	36-40	dip-estero
-PST052	non-qualif	F	STIR021	romania	41-45	dip-estero
-PST054	stud	M	STIA002	marocco	16-20	dip-lic
-PST055	non-qualif	F	STIR022	romania	46-50	dip-estero
-PST056	stud	F	STIR023	lazio	16-20	dip-tec-prof
-PST057	stud	F	STIR023	piemonte	16-20	dip-lic
-PST058	disocc	F	STIR024	romania	36-40	dip-estero
-PST059	non-qualif	F	STIR025	romania	36-40	dip-estero
-PST060	stud	M	STIR026	piemonte	16-20	dip-tec-prof
-PST061	comm	M	STIS009	peru	51-55	dip-estero
-PST062	stud	F	STIS009	peru	26-30	laurea
-PST063	comm	M	STIS010;STIS011	peru	16-20	med
-PST064	comm	F	STIS012;STCS002	peru	46-50	dip-estero
-PST065	comm	F	STIS012	peru	26-30	med
-PST066	comm	F	STIS011	peru	51-55	dip-estero
-PST067	comm	M	STCS001	peru	41-45	dip-tec-prof
-PST068	comm	F	STCS001	piemonte	36-40	laurea
-PST069	tec	F	STCS001	calabria	61-65	med
-PST072	comm	M	STIS013;STCS002;STCS003;STCS010	peru	31-35	laurea
-PST073	tec	M	STIS014	peru	51-55	laurea
-PST074	stud	F	STIS015	peru	16-20	dip-tec-prof
-PST077	stud	F	STIR027	moldavia	26-30	laurea
-PST078	disocc	F	STIA016	marocco	51-55	med
-PST082	stud	F	STIR027;STIR028;STCR002;STCR005;STCR007	romania	26-30	laurea-in-corso
-PST083	stud	F	STIR029;STCR002;STCR004;STCR005;STCR007;STCR008;STCR016	piemonte	16-20	dip-lic
-PST085	stud	F	STCR002;STCR004;STCR008;STCR009;STCR010;STCR012;STCR013;STCR016	piemonte	11-15	dip-tec-prof
-PST086	stud	F	STCR003;STCR005;STCR006;STCR008;STCR010;STCR013;STCR016	romania	16-20	dip-tec-prof
-PST087	stud	F	STCR003;STCR004;STCR005;STCR006;STCR007;STCR009;STCR010;STCR011;STCR012;STCR013;STCR014;STCR016	piemonte	11-15	med
-PST088	intell	M	STIA017	marocco	61-65	laurea
-PST089	stud	M	STCS002;STCS004	colombia	16-20	dip-tec-prof
-PST090	stud	F	STCS002;STCS003	peru	16-20	dip-tec-prof
-PST091	stud	F	STIR028	romania	26-30	laurea
-PST092	stud	F	STIR030;STCR003;STCR004;STCR005;STCR006;STCR007;STCR008;STCR009;STCR010;STCR011;STCR012;STCR013;STCR014;STCR016	piemonte	16-20	dip-tec-prof
-PST093	stud	F	STCR002;STCR004;STCR005;STCR016	piemonte	11-15	dip-tec-prof
-PST094	intell	F	STIR030;STCR002;STCR003;STCR009;STCR010;STCR013	romania	46-50	laurea
-PST095	tec	F	STIA018	marocco	26-30	laurea
-PST096	stud	F	STIS016;STCS008	piemonte	21-25	laurea-in-corso
-PST097	comm	F	STIS016	peru	51-55	dip-estero
-PST098	stud	F	STCS002;STCS003;STCS004	peru	16-20	dip-tec-prof
-PST099	stud	M	STCS002;STCS004	peru	16-20	med
-PST100	stud	F	STCR005;STCR008	romania	21-25	laurea-in-corso
-PST102	non-qualif	F	STIR029	romania	46-50	dip-estero
-PST103	tec	M	STCS005	sicilia	51-55	dip-lic
-PST104	disocc	F	STCS005	peru	36-40	med
-PST105	comm	F	STCS005	peru	31-35	dip-estero
-PST106	stud	F	STIA019	piemonte	26-30	laurea-in-corso
-PST107	artig	M	STCA002;STCA003;STCA004	marocco	31-35	med
-PST108	artig	M	STCA002;STCA003;STCA004	marocco	31-35	med
-PST109	comm	M	STCA004	marocco	26-30	dip-estero
-PST110	artig	M	STCA002;STCA003;STCA004	marocco	26-30	med
-PST112	stud	F	STCS006	marche	26-30	laurea
-PST113	comm	M	STCS006	piemonte	21-25	dip-tec-prof
-PST114	intell	M	STCS006	piemonte	31-35	laurea
-PST115	stud	F	STCS006	venezuela	21-25	laurea-in-corso
-PST118	stud	F	STCR015	piemonte	16-20	laurea-in-corso
-PST119	artig	F	STCR015	romania	46-50	dip-estero
-PST120	artig	M	STCR015	romania	46-50	dip-estero
-PST121	non-qualif	F	STIA020	marocco	21-25	laurea
-PST122	stud	F	STCS008	piemonte	16-20	dip-tec-prof
-PST123	tec	M	STCS008	peru	46-50	laurea
-PST124	stud	F	STCS008	piemonte	16-20	dip-lic
-PST125	tec	F	STCS008	peru	41-45	dip-tec-prof
-PST127	stud	M	STCS008	piemonte	16-20	dip-tec-prof
-PST133	stud	F	STCA001	sicilia	21-25	laurea-in-corso
-PST134	stud	F	STCA001	puglia	21-25	laurea-in-corso
-PST135	stud	F	STCA001	piemonte	16-20	laurea-in-corso
-PST136	stud	F	STCA001	piemonte	21-25	laurea-in-corso
-PST137	stud	F	STCA001	tunisia	21-25	laurea-in-corso
-PST138	stud	F	STCA001	piemonte	21-25	laurea-in-corso
-PST139	stud	M	STCA001	libano	21-25	laurea
-PST140	comm	M	STIA021	marocco	26-30	dip-estero
-PST141	stud	F	STIA021	marocco	31-35	laurea-in-corso
-PST142	tec	M	STIA021	marocco	51-55	med
-PST143	intell	M	STIA021	piemonte	71-75	laurea
-PST144	stud	F	STIA022	piemonte	21-25	laurea-in-corso
-PST145	stud	F	STCA009	marocco	21-25	laurea-in-corso
-PST146	stud	F	STCA009	sicilia	21-25	laurea-in-corso
-PST147	stud	F	STCA010	marocco	16-20	laurea-in-corso
-PST148	stud	F	STCA010	piemonte	21-25	laurea-in-corso
-PST149	stud	F	STCA010	piemonte	21-25	laurea-in-corso
-PST158	stud	F	STCA012	piemonte	16-20	laurea-in-corso
-PST160	comm	F	STCS009;STCS010	peru	51-55	dip-estero
-PST161	comm	F	STCS009;STCS010	peru	36-40	dip-estero
-PST162	comm	F	STCS009;STCS010	peru	46-50	dip-estero
-PST163	N/A	F	STCS009;STCS010	peru	41-45	dip-estero
-PST164	tec	F	STCS009;STCS010	piemonte	31-35	laurea
-PST165	tec	F	STCS004;STCS010	lazio	36-40	laurea
-PST166	intell	F	STCS009;STCS010	piemonte	51-55	laurea
-PST200	stud	F	STIS001;STIS003;STIA001	puglia	21-25	laurea
-PST201	stud	F	STIS001;STIS004;STIA001	sicilia	21-25	laurea
-PST202	intell	F	STIA002	lombardia	31-35	phd
-PST203	intell	M	STIA002;STIA017;STIA018;STIR029;STIR030;STCR002;STCR003;STCR004;STCR008;STCR009;STIS009;STIS016;STCR010;STCR011;STCR012;STCR013;STCR014;STCR016;STIS012;STIS015;STCS002;STCS003;STCS004	piemonte	36-40	phd
-PST205	stud	M	STIA004;STIA005;STIA006;STIA007;STIA008	piemonte	21-25	laurea-in-corso
-PST206	stud	F	STIA009;STIA010	egitto	21-25	laurea
-PST209	stud	M	STIS011	peru	16-20	dip-tec-prof
-PST210	stud	F	STIS012	peru	16-20	dip-tec-prof
-PST211	intell	F	STIA012;STIA017;STIA018;STCA003;STCA004;STIS005;STIS006;STIS008;STIS009;STIS011;STIS013;STIS014;STIS016;STCS002;STCS004;STCS010;STIR011;STIR012;STIR016;STIR017;STIR018;STIR020;STIR021;STIR022;STIR023;STIR024;STIR025;STIR029;STCR004;STCR005;STCR006;STCR008;STCR009;STCR010;STCR011;STCR012;STCR013;STCR014;STCR016	lombardia	26-30	phd
-PST212	stud	F	STIS010;STIS013;STIS014;STIA012;STIR011;STIR013;STIR014;STIR015;STIR019;STIR020;STIR025;STIR026;STCR013;STCR014;STCS003	friuli-venezia-giulia	26-30	laurea
-PST213	stud	F	STIR013;STIR014;STIR019;STIR020;STIS013;STIS014;STCS002;STCS004	liguria	26-30	laurea
-PST214	stud	F	STCS002;STCS003;STCA012	lombardia	16-20	laurea-in-corso
-PST215	stud	M	STIA021;STCS002	piemonte	21-25	laurea
-PST216	stud	F	STIA019	sardegna	16-20	laurea-in-corso
-PST217	intell	F	STCA002;STCA003;STCA004	lombardia	36-40	phd
-PST219	stud	F	STIA020;STCS003	piemonte	21-25	laurea-in-corso
-PST220	stud	F	STIA020;STCS003	liguria	21-25	laurea-in-corso
-PST222	stud	M	STIA022;STCA009;STCA010	egitto	26-30	laurea
-PST223	stud	F	STIA016	piemonte	21-25	laurea-in-corso
-PST225	stud	F	STIS003	piemonte	21-25	laurea-in-corso
-????	N/A	N/A	STCA002;STCA003;STCR003;STCR006;STCR007;STCR008	N/A	N/A	_
-?????	N/A	N/A	STCA003;STCR006	N/A	N/A	_
-??????	N/A	N/A	STCR006	N/A	N/A	_
+code	occupation	gender	conversations	age-range	study-level
+BO002	studenti	F	BOA3001	21-25	N/A
+BO003	studenti	F	BOA3001	21-25	N/A
+BO005	studenti	F	BOA1025	21-25	N/A
+BO007	studenti	F	BOA3002	21-25	N/A
+BO008	studenti	M	BOA3002	21-25	N/A
+BO009	studenti	F	BOA3002	21-25	N/A
+BO010	studenti	F	BOA3002	21-25	N/A
+BO013	professioni-intellettuali	M	BOD1001	51-55	N/A
+BO014	studenti	F	BOD2001	21-25	N/A
+BO016	studenti	F	BOA3003	21-25	N/A
+BO017	studenti	F	BOA3003	21-25	N/A
+BO018	studenti	F	BOA3003	21-25	N/A
+BO019	studenti	F	BOA3003	21-25	N/A
+BO020	studenti	F	BOA1001	21-25	N/A
+BO021	studenti	F	BOA3004;BOA3006;BOD2005;BOA3007	21-25	N/A
+BO026	professioni-intellettuali	F	BOA1001;BOA1002;BOA1003;BOA1004;BOA1005;BOA1006;BOA1007;BOA1008;BOA1009;BOA1010;BOA1011;BOA1012;BOA1013;BOA1014;BOA1015	56-60	N/A
+BO027	studenti	F	BOA1004	26-30	N/A
+BO028	studenti	F	BOA1002	21-25	N/A
+BO029	studenti	F	BOA1002	21-25	N/A
+BO030	studenti	F	BOA1002	21-25	N/A
+BO031	studenti	F	BOA1002	21-25	N/A
+BO032	studenti	F	BOA1002;BOA1003	21-25	N/A
+BO033	studenti	F	BOA1005	21-25	N/A
+BO034	studenti	F	BOA1006	21-25	N/A
+BO035	studenti	F	BOA1007	21-25	N/A
+BO036	studenti	M	BOA1008	26-30	N/A
+BO037	studenti	F	BOA1009	21-25	N/A
+BO038	studenti	F	BOA1010	21-25	N/A
+BO039	studenti	F	BOA1010	21-25	N/A
+BO040	studenti	F	BOA1011	21-25	N/A
+BO041	studenti	F	BOA1011	26-30	N/A
+BO042	studenti	F	BOA1012	21-25	N/A
+BO043	studenti	F	BOA1013	21-25	N/A
+BO044	studenti	F	BOA1014	26-30	N/A
+BO045	studenti	F	BOA1015	26-30	N/A
+BO046	studenti	F	BOA3004	21-25	N/A
+BO047	studenti	M	BOA3004	21-25	N/A
+BO048	studenti	F	BOA3004;BOA3006;BOA3007	21-25	N/A
+BO049	studenti	F	BOD2006;BOD2007;BOD2008;BOD2010;BOD2011	21-25	N/A
+BO051	studenti	M	BOD2006	26-30	N/A
+BO052	studenti	M	BOD2007	21-25	N/A
+BO053	studenti	M	BOD2008	21-25	N/A
+BO054	studenti	F	BOD2009	21-25	N/A
+BO056	studenti	M	BOD2009	21-25	N/A
+BO057	studenti	F	BOD2003	21-25	N/A
+BO070	studenti	F	BOD2003	N/A	N/A
+BO071	studenti	M	BOA3006;BOA3007	21-25	N/A
+BO072	studenti	M	BOD2005;BOA3006;BOA3007	21-25	N/A
+BO073	studenti	F	BOD2005	21-25	N/A
+BO074	studenti	M	BOD2010	21-25	N/A
+BO075	studenti	M	BOD2011	21-25	N/A
+BO082	professioni-intellettuali	M	BOA1016;BOA1017;BOA1018	41-45	N/A
+BO083	studenti	F	BOA1016	21-25	N/A
+BO084	studenti	F	BOA1017	21-25	N/A
+BO085	studenti	F	BOA1018	21-25	N/A
+BO086	studenti	F	BOA3015	21-25	N/A
+BO087	professioni-intellettuali	M	BOC1001;BOC1002;BOC1003;BOC1004	41-45	N/A
+BO088	studenti	F	BOC1001	21-25	N/A
+BO089	studenti	F	BOC1002	21-25	N/A
+BO090	studenti	M	BOC1003	21-25	N/A
+BO091	studenti	M	BOC1004	21-25	N/A
+BO092	professioni-intellettuali	M	BOC1006;BOD1003	61-65	N/A
+BO093	professioni-intellettuali	F	BOD1004	41-45	N/A
+BO094	professioni-intellettuali	F	BOD1005	66-70	N/A
+BO095	studenti	F	BOA3010;BOA3011;BOA3012;BOA3013	21-25	N/A
+BO096	studenti	F	BOA3010	21-25	N/A
+BO097	studenti	F	BOA3011;BOA3012;BOA3013	21-25	N/A
+BO098	studenti	M	BOD2013	21-25	N/A
+BO099	professioni-intellettuali	F	BOD1006	66-70	N/A
+BO100	professioni-intellettuali	M	BOD1007	31-35	N/A
+BO102	professioni-intellettuali	M	BOD1009	31-35	N/A
+BO103	professioni-intellettuali	M	BOD1010	51-55	N/A
+BO104	professioni-intellettuali	F	BOC1005;BOC1007	36-40	N/A
+BO105	studenti	F	BOC1005	21-25	N/A
+BO112	professioni-intellettuali	F	BOD1011	51-55	N/A
+BO113	studenti	M	BOD2014	21-25	N/A
+BO114	studenti	F	BOD2015	21-25	N/A
+BO115	studenti	M	BOA3015;BOD2013;BOD2014;BOD2015	21-25	N/A
+BO117	professioni-intellettuali	F	BOC1008;BOC1009;BOA1025	36-40	N/A
+BO118	studenti	F	BOD2018	21-25	N/A
+BO119	studenti	F	BOD2016;BOD2017;BOD2019	21-25	N/A
+BO120	studenti	M	BOD2016	26-30	N/A
+BO121	studenti	M	BOD2017	21-25	N/A
+BO122	studenti	M	BOD2019	21-25	N/A
+BO139	studenti	M	BOA3016;BOA3017;BOA3018	21-25	N/A
+BO140	studenti	F	BOD2018	26-30	N/A
+BO141	studenti	F	BOC1008	21-25	N/A
+BO142	studenti	F	BOC1009	21-25	N/A
+BO143	studenti	F	BOC1006	N/A	N/A
+BO144	studenti	F	BOC1007	21-25	N/A
+BO145	studenti	F	BOA3017;BOA3018	21-25	N/A
+BO146	studenti	M	BOA3017	21-25	N/A
+BO147	studenti	M	BOA3017	21-25	N/A
+BO148	studenti	F	BOA3016	21-25	N/A
+BO149	studenti	M	BOA3019	21-25	N/A
+BO150	studenti	M	BOA3019	21-25	N/A
+BO151	studenti	M	BOA3019	21-25	N/A
+BO152	studenti	F	BOA3019;BOA3020	21-25	N/A
+BO153	studenti	F	BOA3020	21-25	N/A
+BO154	studenti	M	BOA3020	21-25	N/A
+BO155	studenti	F	BOA3021	21-25	N/A
+BO156	studenti	M	BOA3021	21-25	N/A
+BO157	studenti	M	BOA3021	21-25	N/A
+BO158	studenti	M	BOA3021	21-25	N/A
+T0032	studenti	M	TOA3005	21-25	N/A
+TO002	professioni-intellettuali	M	TOC1001	46-50	N/A
+TO003	studenti	M	TOC1001	21-25	N/A
+TO004	professioni-intellettuali	M	TOD1002	N/A	N/A
+TO006	professioni-intellettuali	M	TOC1002;TOC1003	56-60	N/A
+TO007	studenti	M	TOC1002	21-25	N/A
+TO008	studenti	M	TOC1003	31-35	N/A
+TO017	professioni-intellettuali	M	TOD1005;TOD1005bis	31-35	N/A
+TO018	professioni-intellettuali	M	TOC1004	61-65	N/A
+TO019	studenti	F	TOC1004	21-25	N/A
+TO020	professioni-intellettuali	F	TOC1004	41-45	N/A
+TO021	studenti	F	TOC1005	21-25	N/A
+TO022	studenti	F	TOC1006	21-25	N/A
+TO023	studenti	M	TOC1007	21-25	N/A
+TO024	professioni-intellettuali	F	TOC1005;TOC1006;TOC1007	56-60	N/A
+TO026	professioni-intellettuali	M	TOA1001;TOA1002	41-45	N/A
+TO027	studenti	M	TOA1001	21-25	N/A
+TO028	studenti	F	TOA1002	21-25	N/A
+TO029	studenti	F	TOA3001;TOA3002;TOA3003	21-25	N/A
+TO030	studenti	F	TOA3005;TOA3006	21-25	N/A
+TO031	studenti	M	TOA3004	21-25	N/A
+TO033	studenti	F	TOA3001	21-25	N/A
+TO034	studenti	F	TOA3001	26-30	N/A
+TO035	studenti	M	TOA3002	21-25	N/A
+TO036	studenti	F	TOA3003	21-25	N/A
+TO037	studenti	F	TOA3003	21-25	N/A
+TO038	studenti	M	TOA3004	21-25	N/A
+TO039	studenti	M	TOA3004	21-25	N/A
+TO040	studenti	F	TOA3004	21-25	N/A
+TO041	studenti	F	TOD2005	21-25	N/A
+TO042	studenti	M	TOD2006	21-25	N/A
+TO043	studenti	F	TOD2007	21-25	N/A
+TO044	studenti	F	TOD2008	21-25	N/A
+TO045	studenti	F	TOD2009	21-25	N/A
+TO046	studenti	M	TOD2010	21-25	N/A
+TO047	studenti	F	TOD2011	21-25	N/A
+TO048	studenti	F	TOA3007;TOA3008;TOA3009	21-25	N/A
+TO050	studenti	M	TOA3007;TOA3008	21-25	N/A
+TO051	studenti	F	TOA3008	26-30	N/A
+TO052	studenti	M	TOA3008;TOA3009	26-30	N/A
+TO053	studenti	F	TOA3009	21-25	N/A
+TO054	studenti	F	TOA3006	N/A	N/A
+TO055	studenti	F	TOD2005;TOD2007;TOD2008;TOD2009;TOD2010;TOD2011	21-25	N/A
+TO056	studenti	F	TOD2012	31-35	N/A
+TO057	studenti	F	TOD2013	26-30	N/A
+TO058	studenti	F	TOD2013	21-25	N/A
+TO059	studenti	F	TOD2014	21-25	N/A
+TO060	studenti	F	TOD2014	21-25	N/A
+TO061	studenti	F	TOA1003	21-25	N/A
+TO062	professioni-intellettuali	F	TOD1008	51-55	N/A
+TO065	professioni-intellettuali	M	TOA1003	51-55	N/A
+TO068	professioni-intellettuali	F	TOD1014	36-40	N/A
+TO069	professioni-intellettuali	M	TOD1015	46-50	N/A
+TO070	professioni-intellettuali	F	TOD1016	46-50	N/A
+TO071	studenti	M	TOD2012;TOD2013;TOD2014;TOD2015;TOD2016;TOA1003	31-35	N/A
+TO072	studenti	F	TOA1004	21-25	N/A
+TO073	studenti	F	TOD2015;TOA1004;TOD2015	21-25	N/A
+TO074	professioni-intellettuali	M	TOA1004;TOA1006	41-45	N/A
+TO075	professioni-intellettuali	M	TOA1005	41-45	N/A
+TO076	studenti	F	TOA1005	21-25	N/A
+TO077	professioni-intellettuali	M	TOD1017	61-65	N/A
+TO078	studenti	F	TOA1006	21-25	N/A
+TO079	studenti	M	TOA1006	21-25	N/A
+TO080	studenti	F	TOD2016	21-25	N/A
+TO081	studenti	F	TOD2002	21-25	N/A
+TO082	studenti	F	TOD2001	21-25	N/A
+TO083	studenti	F	TOD2003	21-25	N/A
+TO084	studenti	F	TOD2004	21-25	N/A
+TO085	studenti	F	TOA3010;TOA3011;TOA3012;TOA3013;TOA3014	21-25	N/A
+TO086	studenti	F	TOA3010;TOA3011	21-25	N/A
+TO087	studenti	F	TOA3011	21-25	N/A
+TO088	studenti	F	TOA3011	21-25	N/A
+TO089	studenti	F	TOA3012	21-25	N/A
+TO090	studenti	F	TOA3012	21-25	N/A
+TO091	studenti	F	TOA3014;TOA3012	21-25	N/A
+TO092	studenti	F	TOA3013	21-25	N/A
+TO093	studenti	M	TOA3013	21-25	N/A
+TO094	studenti	F	TOA3013	21-25	N/A
+TO095	studenti	F	TOA3014	21-25	N/A
+TO999	professioni-intellettuali	M	TOD2001;TOD2002;TOD2003;TOD2004;TOD2006;BOD2001;BOA1025;BOD1001	26-30	N/A
+TO049	N/A	N/A	TOA3007	N/A	N/A
+??	N/A	N/A	BOA1002;BOA1004;BOA1016;BOA3001;BOA3002;BOA3004;BOA3006;BOA3010;BOA3016;BOA3019;BOC1002;BOC1003;BOC1004;BOC1005;BOC1007;BOC1009;BOD1001;BOD1003;BOD1004;BOD1005;BOD1006;BOD1010;BOD1011;BOD2005;BOD2006;BOD2014;TOA1001;TOA1002;TOA1003;TOA1004;TOA1005;TOA3001;TOA3004;TOA3012;TOA3014;TOC1001;TOC1002;TOC1003;TOC1004;TOC1007;TOD1002;TOD1005;TOD1005bis;TOD1008;TOD1014;TOD1015;TOD1016;TOD2002;TOD2010;TOD2013;TOD2014;TOD2015	N/A	N/A
+PKP001	studenti	F	KPS006;KPS005	21-25	laurea-in-corso
+PKP003	studenti	M	KPS005;KPS006	16-20	laurea-in-corso
+PKP004	professioni-intellettuali	F	KPS005;KPS006	51-55	diploma-tecnico-professionale
+PKP005	professioni-esecutive	M	KPS005;KPS006	56-60	diploma-liceale
+PKP006	professioni-intellettuali	F	KPS006	81-85	laurea
+PKP007	professioni-intellettuali	F	KPN001	26-30	dottorato-di-ricerca
+PKP008	pensionati	F	KPN020	56-60	licenza-media
+PKP009	professioni-intellettuali	F	KPN019	56-60	laurea
+PKP010	professioni-esecutive	F	KPS003	51-55	laurea
+PKP011	studenti	M	KPN002	21-25	laurea-in-corso
+PKP012	N/A	F	KPN002	21-25	N/A
+PKP013	studenti	F	KPN003;KPN004;KPN005;KPN007	21-25	laurea-in-corso
+PKP014	disoccupati	F	KPN003;KPN005;KPN006	21-25	laurea
+PKP015	professioni-tecniche	F	KPN003;KPN005	21-25	laurea
+PKP016	professioni-esecutive	F	KPN004;KPN007	51-55	diploma-tecnico-professionale
+PKP017	professioni-esecutive	M	KPN004;KPN007	51-55	dottorato-di-ricerca
+PKP018	professioni-tecniche	F	KPN005	51-55	diploma-tecnico-professionale
+PKP019	pensionati	M	KPN006	81-85	licenza-elementare
+PKP020	studenti	M	KPN006	16-20	laurea-in-corso
+PKP021	professioni-tecniche	M	KPN006	51-55	diploma-tecnico-professionale
+PKP022	pensionati	F	KPN007	76-80	diploma-tecnico-professionale
+PKP023	studenti	M	KPN009	16-20	laurea-in-corso
+PKP024	studenti	F	KPC003;KPN010	21-25	laurea-in-corso
+PKP025	studenti	F	KPC001	21-25	laurea-in-corso
+PKP026	professioni-esecutive	F	KPC001	51-55	diploma-tecnico-professionale
+PKP027	professioni-esecutive	M	KPC004	26-30	laurea
+PKP028	studenti	F	KPC004	26-30	laurea-in-corso
+PKP029	studenti	F	KPN010	21-25	laurea-in-corso
+PKP030	studenti	M	KPN019;KPN020	21-25	laurea-in-corso
+PKP031	studenti	M	KPN002	21-25	laurea-in-corso
+PKP032	professioni-esecutive	M	KPN020	56-60	diploma-tecnico-professionale
+PKP033	professioni-intellettuali	F	KPN031;KPS004	26-30	laurea
+PKP034	pensionati	F	KPS004	81-85	diploma-tecnico-professionale
+PKP035	pensionati	M	KPS004	over85	diploma-tecnico-professionale
+PKP036	professioni-intellettuali	F	KPN031	26-30	laurea
+PKP037	professioni-intellettuali	M	KPN031	26-30	laurea
+PKP038	professioni-intellettuali	F	KPN002	21-25	laurea
+PKP039	professioni-intellettuali	M	KPS008;KPS009;KPS010;KPS011	56-60	laurea
+PKP040	professioni-esecutive	F	KPS008;KPS009;KPS010;KPS011	51-55	laurea
+PKP041	professioni-intellettuali	F	KPS008;KPS009;KPS010;KPS011	21-25	diploma-liceale
+PKP042	professioni-intellettuali	M	KPS009	16-20	diploma-liceale
+PKP043	professioni-intellettuali	M	KPN012;KPS013	21-25	diploma-liceale
+PKP044	professioni-intellettuali	F	KPN012	21-25	diploma-liceale
+PKP045	professioni-intellettuali	M	KPN012	21-25	laurea
+PKP046	professioni-intellettuali	F	KPN012	16-20	diploma-liceale
+PKP047	professioni-intellettuali	M	KPS010	21-25	dottorato-di-ricerca
+PKP048	disoccupati	F	KPS011	81-85	licenza-elementare
+PKP049	disoccupati	F	KPS012	51-55	diploma-tecnico-professionale
+PKP050	professioni-intellettuali	F	KPS012	21-25	diploma-liceale
+PKP051	studenti	F	KPS012	16-20	licenza-media
+PKP052	professioni-intellettuali	F	KPS013	51-55	laurea
+PKP053	studenti	F	KPS013	16-20	licenza-media
+PKP054	studenti	F	KPN009	21-25	laurea-in-corso
+PKP055	commercio-servizi	M	KPN009	21-25	diploma-tecnico-professionale
+PKP056	professioni-intellettuali	F	KPC002	51-55	laurea
+PKP057	studenti	F	KPN013;KPN014;KPN015;KPN016;KPN017	21-25	laurea-in-corso
+PKP058	studenti	F	KPN013	21-25	laurea-in-corso
+PKP059	studenti	F	KPN013	21-25	laurea-in-corso
+PKP060	studenti	M	KPN014	26-30	laurea-in-corso
+PKP061	professioni-non-qualificate	F	KPN015;KPN016;KPN017	56-60	diploma-tecnico-professionale
+PKP062	professioni-tecniche	M	KPN015	56-60	laurea
+PKP063	studenti	M	KPC005;KPC006;KPC007;KPC008	21-25	laurea-in-corso
+PKP064	artigianato-agricoltura	M	KPC005	56-60	licenza-media
+PKP065	professioni-esecutive	F	KPC005	56-60	diploma-tecnico-professionale
+PKP066	pensionati	F	KPC006	76-80	licenza-elementare
+PKP067	studenti	F	KPC007	16-20	laurea-in-corso
+PKP068	studenti	F	KPC007	21-25	laurea-in-corso
+PKP069	professioni-intellettuali	F	KPC008	46-50	dottorato-di-ricerca
+PKP070	studenti	M	KPN022;KPN021;KPN023;KPN024	21-25	laurea-in-corso
+PKP071	studenti	F	KPN023	21-25	laurea-in-corso
+PKP072	N/A	F	KPN021	21-25	N/A
+PKP073	studenti	M	KPN021	16-20	laurea-in-corso
+PKP074	disoccupati	F	KPN021	51-55	licenza-media
+PKP075	studenti	F	KPN022	16-20	licenza-media
+PKP076	artigianato-agricoltura	F	KPN022	56-60	licenza-media
+PKP077	artigianato-agricoltura	M	KPN022	56-60	licenza-media
+PKP078	studenti	F	KPN023	21-25	laurea-in-corso
+PKP079	studenti	F	KPN023	21-25	laurea-in-corso
+PKP080	studenti	F	KPN024	21-25	laurea-in-corso
+PKP081	pensionati	M	KPS015	81-85	diploma-tecnico-professionale
+PKP082	pensionati	F	KPS015	76-80	laurea
+PKP083	studenti	F	KPS015;KPS016;KPS017	21-25	laurea-in-corso
+PKP084	professioni-tecniche	M	KPS016	51-55	dottorato-di-ricerca
+PKP085	studenti	M	KPS016;KPS017	16-20	laurea-in-corso
+PKP086	pensionati	M	KPS017	81-85	licenza-media
+PKP087	pensionati	F	KPS017	81-85	licenza-media
+PKP088	studenti	F	KPC009	21-25	laurea-in-corso
+PKP089	artigianato-agricoltura	F	KPC009	21-25	diploma-tecnico-professionale
+PKP090	studenti	F	KPC009	21-25	laurea-in-corso
+PKP091	studenti	F	KPN010	16-20	laurea-in-corso
+PKP092	studenti	F	KPN010	21-25	laurea-in-corso
+PKP093	studenti	M	KPC003;KPN009;KPC002	21-25	laurea-in-corso
+PKP094	professioni-intellettuali	M	KPC002	51-55	dottorato-di-ricerca
+PKP095	professioni-intellettuali	M	KPS014	61-65	laurea
+PKP096	professioni-intellettuali	F	KPS014	61-65	laurea
+PKP097	professioni-intellettuali	M	KPS014	26-30	laurea
+PKP100	studenti	F	KPS001	21-25	laurea-in-corso
+PKP101	professioni-intellettuali	F	KPS001	56-60	dottorato-di-ricerca
+PKP102	professioni-tecniche	M	KPS001	61-65	diploma-tecnico-professionale
+PKP103	studenti	F	KPS001;KPS002	21-25	laurea-in-corso
+PKP104	studenti	F	KPS002	21-25	laurea-in-corso
+PKP105	professioni-intellettuali	F	KPS002	51-55	dottorato-di-ricerca
+PKP106	professioni-esecutive	F	KPN018	51-55	diploma-tecnico-professionale
+PKP107	studenti	F	KPN025;KPN026	21-25	laurea-in-corso
+PKP108	professioni-intellettuali	F	KPN025	81-85	laurea
+PKP109	professioni-intellettuali	F	KPN025	51-55	laurea
+PKP110	studenti	F	KPN025	16-20	licenza-media
+PKP111	professioni-tecniche	M	KPN026	26-30	laurea
+PKP112	studenti	F	KPN028	21-25	laurea-in-corso
+PKP113	studenti	F	KPN026	21-25	laurea-in-corso
+PKP114	professioni-tecniche	F	KPN026	21-25	laurea
+PKP115	studenti	F	KPN027	16-20	licenza-media
+PKP116	pensionati	F	KPN027	76-80	licenza-elementare
+PKP118	professioni-intellettuali	F	KPN028	51-55	laurea
+PKP119	commercio-servizi	M	KPN028	51-55	licenza-media
+PKP120	studenti	F	KPN011	26-30	laurea-in-corso
+PKP121	studenti	M	KPN011	31-35	laurea-in-corso
+PKP122	professioni-intellettuali	M	KPN011	71-75	dottorato-di-ricerca
+PKP123	disoccupati	F	KPN011	61-65	diploma-tecnico-professionale
+PKP124	studenti	F	KPN002	21-25	laurea-in-corso
+PKP125	studenti	M	KPS021;KPS022;KPS023;KPS024;KPS025	26-30	laurea-in-corso
+PKP126	disoccupati	M	KPS021	26-30	laurea
+PKP127	studenti	F	KPS021	26-30	laurea-in-corso
+PKP128	commercio-servizi	F	KPS022	26-30	diploma-tecnico-professionale
+PKP129	commercio-servizi	F	KPS022	26-30	diploma-tecnico-professionale
+PKP130	professioni-intellettuali	F	KPS023	31-35	laurea
+PKP131	disoccupati	F	KPS024	21-25	diploma-tecnico-professionale
+PKP132	pensionati	F	KPS025	61-65	diploma-tecnico-professionale
+PKP133	pensionati	M	KPS025	71-75	licenza-elementare
+PKP134	professioni-intellettuali	F	KPS007	26-30	laurea
+PKP135	professioni-intellettuali	F	KPS007;KPS003;KPN001	21-25	diploma-liceale
+PKP136	studenti	M	KPN030;KPN029;KPS018	21-25	laurea-in-corso
+PKP137	professioni-intellettuali	F	KPS018	56-60	laurea
+PKP138	professioni-intellettuali	M	KPS018	61-65	laurea
+PKP139	studenti	F	KPN029	21-25	laurea-in-corso
+PKP140	professioni-intellettuali	F	KPN029	26-30	laurea
+PKP141	studenti	F	KPN030	21-25	laurea-in-corso
+PKP142	studenti	F	KPN030	21-25	laurea-in-corso
+PKP143	studenti	F	KPN019	16-20	licenza-media
+PKP144	professioni-intellettuali	M	KPN019	61-65	laurea
+PKP145	studenti	F	KPN018	21-25	laurea-in-corso
+PKP146	professioni-tecniche	M	KPN018	56-60	diploma-tecnico-professionale
+PKP147	studenti	F	KPC011	21-25	laurea-in-corso
+PKP148	pensionati	M	KPC011	81-85	licenza-elementare
+PKP149	pensionati	F	KPC011	76-80	licenza-elementare
+environment	N/A	N/A	KPS007	N/A	_
+BOI001	professioni-esecutive	M	PBC001	61-65	diploma-tecnico-professionale
+BOI002	commercio-servizi	F	PBB001	51-55	diploma-liceale
+BOI003	professioni-esecutive	F	PBB002	56-60	diploma-tecnico-professionale
+BOI004	professioni-intellettuali	F	PBB003	46-50	diploma-liceale
+BOI005	professioni-esecutive	M	PBB003	51-55	diploma-tecnico-professionale
+BOI006	professioni-esecutive	F	PBA001	26-30	laurea
+BOI007	professioni-tecniche	F	PBC002	71-75	licenza-media
+BOI008	professioni-tecniche	M	PBC002	76-80	diploma-liceale
+BOI009	pensionati	F	PBC003	71-75	licenza-elementare
+BOI010	pensionati	M	PBC003	71-75	licenza-media
+BOI011	pensionati	F	PBC004	66-70	laurea
+BOI012	operai	M	PBB004	56-60	diploma-tecnico-professionale
+BOI013	professioni-tecniche	F	PBB004	56-60	diploma-tecnico-professionale
+BOI014	pensionati	F	PBC005	76-80	diploma-liceale
+BOI015	professioni-tecniche	F	PBB005	56-60	diploma-tecnico-professionale
+BOI016	professioni-tecniche	M	PBB005	56-60	diploma-tecnico-professionale
+BOI017	artigianato-agricoltura	F	PBC006	66-70	diploma-liceale
+BOI018	professioni-tecniche	M	PBC006	71-75	laurea
+BOI019	pensionati	F	PBC007	over85	diploma-liceale
+BOI020	professioni-intellettuali	M	PBB006	51-55	laurea
+BOI021	pensionati	F	PBC008	71-75	diploma-liceale
+BOI022	pensionati	M	PBC009	71-75	laurea
+BOI023	pensionati	F	PBC009	71-75	laurea
+BOI024	professioni-tecniche	F	PBB007	36-40	diploma-tecnico-professionale
+BOI025	commercio-servizi	M	PBB007	31-35	diploma-tecnico-professionale
+BOI026	professioni-intellettuali	F	PBB008	46-50	laurea
+BOI027	professioni-intellettuali	M	PBB009	31-35	laurea
+BOI028	professioni-intellettuali	F	PBB009	71-75	laurea
+BOI029	professioni-intellettuali	F	PBC010	61-65	laurea
+BOI030	commercio-servizi	F	PBB010	31-35	licenza-media
+BOI031	commercio-servizi	F	PBB011	31-35	diploma-tecnico-professionale
+BOI032	pensionati	F	PBC011	76-80	diploma-tecnico-professionale
+BOI033	pensionati	F	PBC012	61-65	licenza-media
+BOI034	pensionati	M	PBC012	over85	licenza-elementare
+BOI035	pensionati	F	PBC013	76-80	diploma-tecnico-professionale
+BOI036	pensionati	M	PBC014	76-80	licenza-elementare
+BOI037	pensionati	M	PBC015	61-65	laurea
+BOI038	professioni-intellettuali	M	PBC016	61-65	laurea
+BOI039	commercio-servizi	M	PBB012	51-55	laurea
+BOI040	operai	F	PBB013	46-50	diploma-tecnico-professionale
+BOI041	operai	F	PBB014	46-50	diploma-liceale
+BOI042	pensionati	M	PBC017	71-75	licenza-media
+BOI043	pensionati	M	PBC018	71-75	licenza-media
+BOI044	pensionati	M	PBC019	66-70	diploma-tecnico-professionale
+BOI045	operai	M	PBB015	31-35	diploma-tecnico-professionale
+BOI046	operai	M	PBB015	41-45	diploma-tecnico-professionale
+BOI047	pensionati	M	PBC020	71-75	diploma-liceale
+BOI048	pensionati	M	PBC020	71-75	diploma-liceale
+BOI049	disoccupati	M	PBB016	51-55	diploma-tecnico-professionale
+BOI050	professioni-esecutive	F	PBB017	46-50	diploma-liceale
+BOI051	pensionati	F	PBC021	76-80	licenza-media
+BOI052	professioni-intellettuali	F	PBB018	51-55	laurea
+BOI053	studenti	F	PBA002	21-25	laurea-in-corso
+BOI054	artigianato-agricoltura	M	PBA002	26-30	diploma-tecnico-professionale
+BOI055	pensionati	F	PBC022	76-80	licenza-elementare
+BOI056	professioni-intellettuali	F	PBA003	26-30	laurea
+BOI057	professioni-intellettuali	F	PBB019	51-55	laurea
+BOI058	pensionati	F	PBC023	66-70	licenza-media
+BOI059	professioni-intellettuali	F	PBB020	36-40	laurea
+BOI060	operai	M	PBA004	21-25	diploma-tecnico-professionale
+BOI061	commercio-servizi	F	PBA004	21-25	diploma-tecnico-professionale
+BOI062	studenti	F	PBA004	21-25	laurea-in-corso
+BOI063	professioni-esecutive	M	PBA005	21-25	diploma-tecnico-professionale
+BOI064	disoccupati	F	PBA006	21-25	diploma-liceale
+BOI065	professioni-intellettuali	F	PBA007	16-20	diploma-liceale
+BOI066	commercio-servizi	F	PBA007	21-25	diploma-liceale
+BOI067	disoccupati	F	PBA008	21-25	diploma-tecnico-professionale
+BOI068	operai	F	PBA009	16-20	diploma-tecnico-professionale
+BOI069	artigianato-agricoltura	M	PBA010	21-25	licenza-media
+BOI070	commercio-servizi	M	PBA011	21-25	diploma-tecnico-professionale
+BOI071	commercio-servizi	M	PBA011	16-20	licenza-media
+BOI072	disoccupati	F	PBA012	21-25	diploma-liceale
+BOI073	studenti	M	PBA012	21-25	laurea-in-corso
+BOI074	professioni-esecutive	M	PBA013	21-25	diploma-tecnico-professionale
+BOI075	studenti	F	PBA013	21-25	laurea-in-corso
+BOI076	operai	M	PBA014	21-25	diploma-tecnico-professionale
+BOI077	studenti	F	PBA015	16-20	laurea-in-corso
+BOI078	studenti	M	PBA016	16-20	laurea-in-corso
+BOI079	studenti	M	PBA016	16-20	laurea-in-corso
+BOI080	commercio-servizi	M	PBA017	21-25	diploma-liceale
+BOI081	operai	M	PBA017	21-25	licenza-media
+BOI082	operai	M	PBA018	21-25	diploma-liceale
+BOI083	disoccupati	M	PBA019	21-25	diploma-tecnico-professionale
+BOI084	professioni-esecutive	M	PBA019	21-25	diploma-tecnico-professionale
+BOI085	professioni-esecutive	M	PBB021	36-40	licenza-media
+BOI086	artigianato-agricoltura	F	PBB022	56-60	diploma-tecnico-professionale
+BOI087	professioni-esecutive	M	PBB023	51-55	diploma-tecnico-professionale
+BOI088	professioni-esecutive	F	PBB023	51-55	licenza-media
+BOI089	commercio-servizi	M	PBA020	21-25	diploma-tecnico-professionale
+BOI090	studenti	F	PBA021	21-25	laurea-in-corso
+BOI091	professioni-esecutive	F	PBB024	46-50	diploma-tecnico-professionale
+BOI092	artigianato-agricoltura	F	PBB025	51-55	licenza-media
+BOI093	professioni-tecniche	F	PBB026	51-55	diploma-tecnico-professionale
+BOI094	professioni-tecniche	M	PBB026	56-60	diploma-tecnico-professionale
+BOI096	studenti	F	PBA025	16-20	licenza-media
+BOI097	professioni-esecutive	M	PBB027	31-35	laurea
+BOI098	artigianato-agricoltura	M	PBB027	31-35	diploma-tecnico-professionale
+BOI099	artigianato-agricoltura	M	PBB028	31-35	diploma-tecnico-professionale
+BOI100	artigianato-agricoltura	M	PBB028	31-35	diploma-tecnico-professionale
+BOI101	professioni-tecniche	M	PBB029	31-35	diploma-liceale
+BOI102	professioni-intellettuali	F	PBB030	31-35	laurea
+BOI103	pensionati	F	PBC024	over85	licenza-media
+BOI104	pensionati	F	PBC024	66-70	laurea
+BOI105	professioni-tecniche	M	PBA026	16-20	diploma-tecnico-professionale
+BOI106	professioni-tecniche	M	PBA027	26-30	diploma-tecnico-professionale
+BOI107	professioni-tecniche	F	PBA027	26-30	laurea
+BOI108	commercio-servizi	F	PBB031	56-60	laurea
+BOI109	commercio-servizi	M	PBB031	56-60	diploma-liceale
+BOI110	studenti	F	PBA028	21-25	laurea-in-corso
+BOI111	professioni-esecutive	M	PBA028	21-25	laurea
+BOI112	pensionati	F	PBC025	61-65	laurea
+BOI113	studenti	F	PBA029	16-20	laurea-in-corso
+BOI114	professioni-tecniche	M	PBA029	26-30	diploma-tecnico-professionale
+BOI115	studenti	F	PBA030	16-20	laurea-in-corso
+BOI116	studenti	M	PBA030	21-25	laurea-in-corso
+BOI117	professioni-esecutive	F	PBB032	46-50	laurea
+BOI118	professioni-intellettuali	M	PBB032	51-55	laurea
+BOI119	professioni-intellettuali	M	PBB033	71-75	laurea
+BOR002	studenti	F	PBC005;PBC009;PBC008;PBB003;PBB006	21-25	laurea-in-corso
+BOR003	studenti	F	PBC002;PBA001	21-25	laurea-in-corso
+BOR004	studenti	F	PBC006;PBB008;PBC004	21-25	laurea-in-corso
+BOR005	studenti	M	PBB013;PBB014;PBB007;PBC012;PBC008;PBC007;PBB004	21-25	laurea-in-corso
+BOR006	studenti	M	PBB016;PBB008;PBB012;PBC020	21-25	laurea-in-corso
+BOR007	studenti	F	PBB010;PBB011;PBB009	21-25	laurea-in-corso
+BOR008	studenti	F	PBC011	16-20	laurea-in-corso
+BOR009	studenti	F	PBB015;PBB019;PBC017;PBC013	21-25	laurea-in-corso
+BOR011	studenti	M	PBB017	21-25	laurea-in-corso
+BOR012	studenti	F	PBC021	21-25	laurea
+BOR013	studenti	F	PBB018	21-25	laurea
+BOR014	studenti	F	PBC022	21-25	laurea
+BOR015	studenti	F	PBA003	21-25	laurea
+BOR016	studenti	F	PBC023	21-25	laurea
+BOR017	professioni-tecniche	M	PBB020	21-25	diploma-tecnico-professionale
+BOR018	studenti	F	PBA013;PBA012;PBA004	21-25	laurea-in-corso
+BOR021	studenti	F	PBA011	21-25	laurea-in-corso
+BOR022	studenti	F	PBA018;PBA016;PBA019;PBA017	21-25	laurea-in-corso
+BOR023	studenti	F	PBB021;PBA019	21-25	laurea-in-corso
+BOR024	studenti	F	PBB022	21-25	laurea-in-corso
+BOR027	studenti	F	PBB023	21-25	laurea-in-corso
+BOR029	studenti	M	PBA020	21-25	laurea-in-corso
+BOR032	studenti	F	PBB026	16-20	laurea-in-corso
+BOR037	studenti	F	PBB033	21-25	laurea-in-corso
+BOR001	studenti	F	PBB001;PBB002;PBB005;PBC001;PBC010;PBB012;PBC003	21-25	laurea-in-corso
+BOR010	studenti	F	PBC019;PBA002;PBC018;PBC014;PBC015;PBC016	21-25	laurea-in-corso
+BOR019	studenti	F	PBA009;PBA010;PBA005;PBA014;PBA015	21-25	laurea-in-corso
+BOR020	studenti	F	PBA006;PBA007;PBA008;PBA016	21-25	laurea
+BOR025	studenti	F	PBB022;PBB030;PBC025	21-25	laurea-in-corso
+BOR026	studenti	M	PBB021;PBB023	21-25	laurea-in-corso
+BOR028	studenti	F	PBA029;PBA020	21-25	laurea-in-corso
+BOR030	studenti	F	PBA021;PBB024;PBB025	21-25	laurea-in-corso
+BOR031	studenti	M	PBA028;PBA030;PBB026;PBB032;PBB031	21-25	laurea-in-corso
+BOR035	studenti	F	PBC025;PBB030	21-25	laurea-in-corso
+BOR036	professioni-intellettuali	F	PBB027;PBB028;PBB029;PBC024;PBA027	31-35	dottorato-di-ricerca
+BOR034	studenti	M	PBA025;PBA026	N/A	laurea-in-corso
+TOI001	operai	M	PTA013;PTA001	26-30	diploma-tecnico-professionale
+TOI002	operai	M	PTA002;PTA003	26-30	diploma-tecnico-professionale
+TOI003	operai	M	PTA002;PTA003	26-30	diploma-tecnico-professionale
+TOI005	operai	M	PTA005	26-30	licenza-media
+TOI006	commercio-servizi	M	PTA006	26-30	diploma-tecnico-professionale
+TOI007	commercio-servizi	M	PTA007	21-25	diploma-tecnico-professionale
+TOI008	commercio-servizi	M	PTD020	31-35	diploma-liceale
+TOI009	commercio-servizi	M	PTD022	31-35	diploma-tecnico-professionale
+TOI010	commercio-servizi	M	PTD019	36-40	diploma-liceale
+TOI011	commercio-servizi	M	PTD019	31-35	diploma-tecnico-professionale
+TOI012	operai	M	PTD021	31-35	diploma-tecnico-professionale
+TOI013	operai	M	PTD021	21-25	diploma-tecnico-professionale
+TOI014	disoccupati	M	PTA012	16-20	diploma-tecnico-professionale
+TOI015	operai	M	PTA013	26-30	diploma-tecnico-professionale
+TOI017	pensionati	M	PTB002;PTB003	over85	licenza-elementare
+TOI018	pensionati	F	PTB002;PTB003	81-85	licenza-elementare
+TOI019	pensionati	F	PTB004;PTB005	over85	licenza-elementare
+TOI020	pensionati	F	PTD001	56-60	diploma-tecnico-professionale
+TOI021	pensionati	F	PTB007	66-70	licenza-elementare
+TOI022	pensionati	M	PTB001	61-65	licenza-elementare
+TOI023	pensionati	M	PTB001	76-80	licenza-elementare
+TOI024	pensionati	F	PTB008	76-80	licenza-media
+TOI031	artigianato-agricoltura	M	PTA018	26-30	diploma-liceale
+TOI032	operai	M	PTA015	21-25	diploma-tecnico-professionale
+TOI033	operai	M	PTA016	21-25	diploma-tecnico-professionale
+TOI034	operai	F	PTA017	21-25	diploma-tecnico-professionale
+TOI035	pensionati	F	PTB009	over85	diploma-liceale
+TOI041	professioni-intellettuali	F	PTD007	46-50	laurea
+TOI042	pensionati	M	PTD004	66-70	laurea
+TOI043	professioni-intellettuali	F	PTD004	56-60	laurea
+TOI044	professioni-intellettuali	F	PTD004	56-60	laurea
+TOI048	professioni-intellettuali	F	PTD003	36-40	laurea
+TOI049	pensionati	M	PTB014	over85	licenza-elementare
+TOI050	pensionati	F	PTB014	over85	licenza-elementare
+TOI051	pensionati	F	PTB015	81-85	licenza-media
+TOI052	studenti	F	PTB015	16-20	diploma-liceale
+TOI054	commercio-servizi	F	PTD005	56-60	diploma-tecnico-professionale
+TOI055	commercio-servizi	M	PTD006	36-40	diploma-tecnico-professionale
+TOI056	pensionati	F	PTB018	over85	diploma-tecnico-professionale
+TOI058	operai	M	PTD008	41-45	diploma-tecnico-professionale
+TOI059	professioni-esecutive	F	PTD008	36-40	diploma-tecnico-professionale
+TOI060	professioni-intellettuali	M	PTD009	41-45	laurea
+TOI064	professioni-intellettuali	M	PTD010	41-45	dottorato-di-ricerca
+TOI065	professioni-intellettuali	F	PTD010	36-40	laurea
+TOI066	professioni-intellettuali	F	PTD011	36-40	laurea
+TOI067	pensionati	F	PTB021	76-80	diploma-tecnico-professionale
+TOI068	professioni-intellettuali	M	PTD012	46-50	laurea
+TOI069	pensionati	F	PTB020	66-70	licenza-elementare
+TOI070	pensionati	M	PTB020	71-75	diploma-tecnico-professionale
+TOI071	pensionati	F	PTB019	66-70	diploma-liceale
+TOI072	professioni-intellettuali	F	PTD015	36-40	diploma-liceale
+TOI073	professioni-intellettuali	F	PTD015	36-40	laurea
+TOI074	studenti	F	PTD015	16-20	laurea-in-corso
+TOI075	pensionati	M	PTB022	over85	diploma-tecnico-professionale
+TOI076	disoccupati	F	PTD016	26-30	diploma-tecnico-professionale
+TOI077	imprenditori-dirigenti	M	PTD016	36-40	diploma-tecnico-professionale
+TOI078	imprenditori-dirigenti	M	PTD017	36-40	diploma-liceale
+TOI080	pensionati	M	PTB019	76-80	diploma-tecnico-professionale
+TOI109	pensionati	F	PTB024	76-80	licenza-elementare
+TOI110	professioni-non-qualificate	F	PTB024	56-60	diploma-tecnico-professionale
+TOI111	professioni-intellettuali	F	PTD013	56-60	diploma-liceale
+TOI112	operai	M	PTD014	56-60	licenza-elementare
+TOI113	professioni-intellettuali	M	PTB023	61-65	laurea
+TOI116	pensionati	F	PTB025	66-70	diploma-liceale
+TOI117	pensionati	M	PTB025	71-75	laurea
+TOI118	pensionati	M	PTB026	71-75	licenza-media
+TOI119	pensionati	F	PTB026	71-75	licenza-media
+TOR001	professioni-intellettuali	F	PTA003;PTA005;PTA006;PTA007;PTB025;PTB009;PTB018;PTB022;PTD019;PTD020;PTD022;PTD003;PTA013;PTA012;PTD009;PTD007;PTD021;PTB014;PTA002;PTD010;PTD015;PTD012;PTD008;PTD004;PTA001;PTD017	26-30	dottorato-di-ricerca
+TOR002	professioni-intellettuali	M	PTA003;PTA005;PTA006;PTB025;PTB022;PTA013;PTA012;PTD021;PTB014;PTA002;PTA001;PTB026	26-30	dottorato-di-ricerca
+TOR003	professioni-intellettuali	M	PTA002;PTA003;PTB009	26-30	laurea
+TOR004	studenti	F	PTB002;PTB003;PTB004;PTB005;PTB007;PTD001;PTD005;PTD006;PTD016	21-25	laurea-in-corso
+TOR005	studenti	M	PTB008;PTB001	31-35	laurea-in-corso
+TOR006	studenti	F	PTA018;PTA015;PTA017;PTA016	21-25	laurea-in-corso
+TOR007	studenti	F	PTB015;PTB023	21-25	laurea-in-corso
+TOR009	studenti	F	PTB021;PTD011;PTB020;PTB019	21-25	laurea-in-corso
+TOR010	N/A	F	PTD013;PTD014	N/A	laurea
+TOR015	professioni-intellettuali	M	PTB024	31-35	dottorato-di-ricerca
+???	N/A	N/A	PTB014	N/A	_
+BZ001	professioni-intellettuali	M	BZA5001;BZA5002;BZA5003;BZA5004;BZA5005;BZA5006;BZA5008	21-25	laurea
+BZ002	professioni-intellettuali	F	BZA5001	21-25	laurea
+BZ003	studenti	F	BZA5002	21-25	laurea
+BZ004	pensionati	F	BZA5003	over85	licenza-elementare
+BZ005	studenti	F	BZA5004	21-25	laurea-in-corso
+BZ006	studenti	M	BZA5005	26-30	laurea
+BZ007	studenti	F	BZA5006	26-30	dottorato-di-ricerca
+BZ008	professioni-tecniche	M	BZA5007	26-30	laurea
+BZ009	professioni-tecniche	M	BZA5008;BZA4001	36-40	laurea
+BZ010	studenti	F	BZA5007	21-25	laurea
+BZ012	professioni-non-qualificate	F	BZA4001	41-45	licenza-media
+BX001	professioni-intellettuali	M	BXA4001	36-40	laurea
+BX002	studenti	F	BXA4001	21-25	laurea
+BX003	studenti	F	BXA4001	21-25	laurea
+BX004	professioni-intellettuali	M	BXA4001	26-30	laurea
+PSB001	professioni-intellettuali	F	SBIC001	31-35	dottorato-di-ricerca
+PSB002	studenti	F	SBIC001	26-30	laurea-in-corso
+PSB003	studenti	F	SBIC002	26-30	laurea-in-corso
+PSB004	studenti	F	SBIC002	26-30	laurea-in-corso
+PSB005	professioni-intellettuali	F	SBCB002;SBCB006;SBCB007;SBCU001;SBCU002;SBCU007;SBCU007bis;SBCU007tris;SBCU008;SBCU008bis;SBIA002;SBIA003;SBIA004;SBIA005;SBIA008;SBIA011;SBIA012;SBIA013;SBIA014;SBIB001;SBIB002;SBIB003;SBIB004;SBIB007;SBIB009;SBIB010;SBIB011;SBIB012;SBIB013;SBIC001;SBIC002;SBIC004;SBIC005;SBIC006;SBIC008;SBIC009;SBIC010;SBIC012;SBIU001;SBIU002;SBIU004;SBIU005;SBIU006;SBIU007;SBIU009;SBIU010;SBIC011	31-35	dottorato-di-ricerca
+PSB007	professioni-intellettuali	F	SBIU001	31-35	dottorato-di-ricerca
+PSB008	professioni-intellettuali	F	SBIC004	26-30	laurea
+PSB009	professioni-intellettuali	F	SBIC005	21-25	laurea
+PSB010	artigianato-agricoltura	F	SBIU002	51-55	laurea
+PSB011	professioni-intellettuali	F	SBIU003	41-45	dottorato-di-ricerca
+PSB012	professioni-non-qualificate	F	SBIU003	26-30	laurea
+PSB013	professioni-intellettuali	M	SBIC006	26-30	laurea
+PSB014	studenti	F	SBIA006;SBIC007	21-25	laurea-in-corso
+PSB016	professioni-non-qualificate	M	SBIA002	36-40	titolo-estero
+PSB017	professioni-non-qualificate	M	SBIA002;SBIA004	41-45	titolo-estero
+PSB018	professioni-intellettuali	F	SBIU004	41-45	laurea
+PSB019	professioni-intellettuali	F	SBIU005	26-30	laurea
+PSB020	studenti	F	SBIU006	31-35	laurea-in-corso
+PSB021	studenti	F	SBIB001	16-20	licenza-media
+PSB022	pensionati	F	SBCU001	76-80	titolo-estero
+PSB023	professioni-non-qualificate	M	SBIA003	41-45	licenza-media
+PSB024	professioni-non-qualificate	M	SBIA003	51-55	titolo-estero
+PSB025	professioni-non-qualificate	M	SBIA004	36-40	titolo-estero
+PSB026	commercio-servizi	M	SBIB002	36-40	laurea
+PSB027	professioni-non-qualificate	M	SBIA005	56-60	laurea
+PSB028	studenti	F	SBIB002;SBIB005;SBIB008	21-25	laurea-in-corso
+PSB029	commercio-servizi	M	SBIB003	31-35	diploma-tecnico-professionale
+PSB030	professioni-tecniche	F	SBIU007	46-50	laurea
+PSB031	professioni-tecniche	F	SBIU007	36-40	laurea
+PSB033	studenti	F	SBIA006;SBIC007;SBCA001	21-25	diploma-liceale
+PSB034	professioni-non-qualificate	M	SBIA006	16-20	licenza-media
+PSB035	professioni-non-qualificate	M	SBIC007	51-55	licenza-media
+PSB036	studenti	M	SBIC008;SBIB005;SBCU007;SBCU007bis;SBCU007tris	21-25	laurea-in-corso
+PSB037	commercio-servizi	M	SBIC008	51-55	laurea
+PSB038	studenti	F	SBIC008	16-20	licenza-media
+PSB039	studenti	M	SBIU009	16-20	laurea-in-corso
+PSB041	commercio-servizi	M	SBIB004	36-40	licenza-elementare
+PSB042	disoccupati	F	SBIA008	36-40	titolo-estero
+PSB043	disoccupati	F	SBCA001	41-45	licenza-media
+PSB044	studenti	F	SBCA001	21-25	laurea-in-corso
+PSB045	studenti	F	SBCA001	21-25	laurea-in-corso
+PSB046	commercio-servizi	F	SBIC009	31-35	licenza-media
+PSB049	professioni-non-qualificate	M	SBIB006;SBCB005	26-30	titolo-estero
+PSB050	professioni-intellettuali	M	SBIB006;SBCB005	26-30	licenza-media
+PSB051	disoccupati	F	SBIB005	36-40	licenza-media
+PSB052	professioni-non-qualificate	F	SBIB005	36-40	titolo-estero
+PSB053	disoccupati	F	SBIB005	31-35	titolo-estero
+PSB054	studenti	F	SBIB005;SBIB008;SBCC003;SBCB004;SBIB003	21-25	laurea-in-corso
+PSB056	professioni-non-qualificate	M	SBIB007	66-70	titolo-estero
+PSB057	studenti	F	SBIB008	31-35	laurea-in-corso
+PSB058	studenti	M	SBIB009;SBIB010	16-20	licenza-media
+PSB059	studenti	M	SBIB010	16-20	licenza-media
+PSB062	professioni-non-qualificate	M	SBIB011	41-45	diploma-tecnico-professionale
+PSB063	studenti	M	SBIA011	31-35	laurea-in-corso
+PSB064	commercio-servizi	M	SBIA011	16-20	titolo-estero
+PSB065	disoccupati	F	SBIA012	26-30	licenza-media
+PSB066	disoccupati	F	SBIA013;SBIA012	51-55	titolo-estero
+PSB067	artigianato-agricoltura	F	SBIA013;SBIA014	41-45	titolo-estero
+PSB068	artigianato-agricoltura	F	SBIA013	26-30	licenza-elementare
+PSB069	disoccupati	F	SBIA013	46-50	titolo-estero
+PSB070	professioni-esecutive	M	SBIU010	41-45	laurea
+PSB071	professioni-esecutive	M	SBIB012;SBCB001	26-30	diploma-tecnico-professionale
+PSB072	professioni-tecniche	M	SBIB012;SBCB001	26-30	diploma-tecnico-professionale
+PSB073	professioni-non-qualificate	F	SBIB012;SBCB001	26-30	diploma-liceale
+PSB074	professioni-intellettuali	F	SBIB012;SBCB001	21-25	laurea
+PSB075	studenti	M	SBIB013	21-25	laurea-in-corso
+PSB076	commercio-servizi	F	SBIB013	41-45	titolo-estero
+PSB077	commercio-servizi	F	SBIC010	21-25	licenza-media
+PSB078	commercio-servizi	M	SBIC011	31-35	diploma-tecnico-professionale
+PSB079	disoccupati	F	SBIA014	36-40	laurea
+PSB080	disoccupati	F	SBIA014	36-40	licenza-elementare
+PSB081	commercio-servizi	M	SBIC012	41-45	licenza-media
+PSB082	professioni-intellettuali	M	SBIC012	31-35	dottorato-di-ricerca
+PSB083	professioni-tecniche	M	SBCA002	26-30	diploma-tecnico-professionale
+PSB084	disoccupati	F	SBCA002	51-55	licenza-media
+PSB085	N/A	F	SBCA002	26-30	laurea
+PSB086	professioni-non-qualificate	F	SBCU002;SBCU007;SBCU007bis;SBCU007tris	41-45	titolo-estero
+PSB087	disoccupati	F	SBCU002	46-50	titolo-estero
+PSB088	professioni-non-qualificate	M	SBCU002	41-45	titolo-estero
+PSB089	professioni-tecniche	M	SBCU002	31-35	laurea
+PSB090	studenti	M	SBCU002	26-30	laurea-in-corso
+PSB091	professioni-esecutive	F	SBCU003;SBCU007;SBCU007bis;SBCU007tris;SBCU008;SBCU008bis	46-50	laurea
+PSB092	professioni-esecutive	M	SBCU003	51-55	diploma-liceale
+PSB093	professioni-intellettuali	F	SBCB002;SBCB006;SBCB007	61-65	laurea
+PSB094	studenti	F	SBCB002;SBCB006	26-30	laurea-in-corso
+PSB095	professioni-tecniche	F	SBCB002;SBCB003;SBCB006;SBCB007	21-25	diploma-liceale
+PSB099	studenti	F	SBCA003;SBCA004	21-25	laurea-in-corso
+PSB100	professioni-intellettuali	M	SBCA003;SBCA004	26-30	laurea
+PSB101	studenti	F	SBCC003	21-25	laurea-in-corso
+PSB102	studenti	F	SBCC003	26-30	laurea-in-corso
+PSB103	studenti	M	SBCC003	21-25	laurea-in-corso
+PSB104	studenti	F	SBCC004;SBCC008;SBCC009	21-25	laurea-in-corso
+PSB105	studenti	F	SBCC004;SBCC008;SBCC009	21-25	laurea-in-corso
+PSB106	disoccupati	M	SBCU005	31-35	laurea
+PSB107	professioni-tecniche	F	SBCU005	51-55	laurea
+PSB109	professioni-intellettuali	F	SBCC005;SBCC006	36-40	laurea
+PSB110	professioni-tecniche	M	SBCC005;SBCC006	36-40	laurea
+PSB113	professioni-intellettuali	F	SBCC007	36-40	laurea
+PSB114	professioni-esecutive	M	SBCC007	31-35	laurea
+PSB118	studenti	M	SBCB003	21-25	laurea-in-corso
+PSB119	studenti	F	SBCC008;SBCC009	21-25	laurea-in-corso
+PSB120	studenti	F	SBCC009	21-25	laurea-in-corso
+PSB121	studenti	F	SBCC010;SBCC011	21-25	laurea-in-corso
+PSB122	artigianato-agricoltura	M	SBCC010;SBCC011	61-65	licenza-media
+PSB125	professioni-non-qualificate	F	SBCA006	51-55	laurea-in-corso
+PSB126	studenti	F	SBCA006	21-25	laurea-in-corso
+PSB127	professioni-non-qualificate	F	SBCU007;SBCU007bis;SBCU007tris	56-60	laurea
+PSB128	professioni-non-qualificate	F	SBCU007;SBCU007bis;SBCU007tris	36-40	laurea
+PSB129	professioni-intellettuali	F	SBCU007;SBCU007bis;SBCU007tris	31-35	dottorato-di-ricerca
+PSB130	professioni-intellettuali	F	SBCU007;SBCU007bis;SBCU007tris	26-30	laurea
+PSB133	commercio-servizi	M	SBCB004	21-25	diploma-tecnico-professionale
+PSB134	studenti	M	SBCB004	26-30	laurea-in-corso
+PSB135	disoccupati	M	SBCB004	21-25	titolo-estero
+PSB136	professioni-intellettuali	F	SBCC012	21-25	laurea-in-corso
+PSB137	professioni-intellettuali	F	SBCC012	21-25	laurea-in-corso
+PSB140	professioni-esecutive	F	SBCA008	61-65	titolo-estero
+PSB141	disoccupati	F	SBCA008;SBIA018	31-35	titolo-estero
+PSB142	studenti	F	SBCA009	21-25	laurea-in-corso
+PSB143	studenti	F	SBCA009	21-25	laurea-in-corso
+PSB144	commercio-servizi	F	SBIA015	46-50	licenza-elementare
+PSB145	disoccupati	F	SBIA015	41-45	titolo-estero
+PSB146	studenti	F	SBIA015;SBIA017	21-25	laurea-in-corso
+PSB147	studenti	M	SBIA017	21-25	laurea-in-corso
+PSB149	professioni-tecniche	M	SBCU010	31-35	laurea
+PSB150	disoccupati	F	SBCU010	46-50	titolo-estero
+PSB151	studenti	F	SBCB008	31-35	laurea-in-corso
+PSB152	professioni-non-qualificate	M	SBCB008	26-30	licenza-media
+PSB153	disoccupati	F	SBIA017	16-20	licenza-media
+PSB156	studenti	F	SBIA018	21-25	laurea-in-corso
+PSB157	studenti	F	SBIA019	21-25	laurea-in-corso
+PSB158	commercio-servizi	M	SBIA019	21-25	diploma-liceale
+PSB159	disoccupati	F	SBIA019	46-50	titolo-estero
+PSB160	pensionati	M	SBIA019	71-75	nessuno
+PSB161	professioni-tecniche	F	SBCA010	21-25	laurea
+PSB162	artigianato-agricoltura	M	SBCA010	56-60	laurea
+PSB163	professioni-tecniche	M	SBCA010	26-30	titolo-estero
+PSB164	studenti	F	SBCA011	21-25	laurea-in-corso
+PSB165	artigianato-agricoltura	M	SBCA011	21-25	diploma-tecnico-professionale
+PST001	disoccupati	F	STIS001	31-35	titolo-estero
+PST002	disoccupati	M	STIS001	31-35	titolo-estero
+PST003	disoccupati	M	STIA001	31-35	titolo-estero
+PST004	commercio-servizi	F	STIA001	21-25	titolo-estero
+PST005	disoccupati	F	STIS003	51-55	titolo-estero
+PST006	commercio-servizi	F	STIS003	41-45	titolo-estero
+PST007	commercio-servizi	M	STIS004	21-25	titolo-estero
+PST008	commercio-servizi	M	STIS004	21-25	titolo-estero
+PST009	studenti	M	STIA002	16-20	diploma-tecnico-professionale
+PST012	disoccupati	F	STIA004	51-55	diploma-tecnico-professionale
+PST013	professioni-tecniche	M	STIA005	56-60	laurea
+PST014	professioni-non-qualificate	M	STIA006	31-35	licenza-media
+PST015	professioni-non-qualificate	M	STIA007	26-30	diploma-tecnico-professionale
+PST016	disoccupati	M	STIA008	41-45	laurea
+PST017	studenti	F	STIA009	21-25	diploma-tecnico-professionale
+PST018	studenti	F	STIA010	21-25	laurea-in-corso
+PST032	disoccupati	F	STIA012	36-40	licenza-media
+PST034	disoccupati	F	STIR011	46-50	titolo-estero
+PST036	studenti	F	STIR012	21-25	laurea-in-corso
+PST038	commercio-servizi	F	STIS005	56-60	laurea
+PST039	professioni-tecniche	F	STIR013	41-45	titolo-estero
+PST041	artigianato-agricoltura	M	STIR014	56-60	titolo-estero
+PST042	commercio-servizi	F	STIR015	46-50	laurea
+PST043	studenti	M	STIS006	16-20	diploma-liceale
+PST044	disoccupati	F	STIR016	41-45	titolo-estero
+PST045	disoccupati	F	STIR017	36-40	laurea
+PST046	disoccupati	F	STIR018	41-45	laurea
+PST047	commercio-servizi	F	STCS001	61-65	diploma-tecnico-professionale
+PST048	professioni-tecniche	M	STCS001	41-45	diploma-tecnico-professionale
+PST049	professioni-intellettuali	M	STIS008	36-40	laurea
+PST050	professioni-non-qualificate	F	STIR019	36-40	titolo-estero
+PST051	professioni-tecniche	F	STIR020	36-40	titolo-estero
+PST052	professioni-non-qualificate	F	STIR021	41-45	titolo-estero
+PST054	studenti	M	STIA002	16-20	diploma-liceale
+PST055	professioni-non-qualificate	F	STIR022	46-50	titolo-estero
+PST056	studenti	F	STIR023	16-20	diploma-tecnico-professionale
+PST057	studenti	F	STIR023	16-20	diploma-liceale
+PST058	disoccupati	F	STIR024	36-40	titolo-estero
+PST059	professioni-non-qualificate	F	STIR025	36-40	titolo-estero
+PST060	studenti	M	STIR026	16-20	diploma-tecnico-professionale
+PST061	commercio-servizi	M	STIS009	51-55	titolo-estero
+PST062	studenti	F	STIS009	26-30	laurea
+PST063	commercio-servizi	M	STIS010;STIS011	16-20	licenza-media
+PST064	commercio-servizi	F	STIS012;STCS002	46-50	titolo-estero
+PST065	commercio-servizi	F	STIS012	26-30	licenza-media
+PST066	commercio-servizi	F	STIS011	51-55	titolo-estero
+PST067	commercio-servizi	M	STCS001	41-45	diploma-tecnico-professionale
+PST068	commercio-servizi	F	STCS001	36-40	laurea
+PST069	professioni-tecniche	F	STCS001	61-65	licenza-media
+PST072	commercio-servizi	M	STIS013;STCS002;STCS003;STCS010	31-35	laurea
+PST073	professioni-tecniche	M	STIS014	51-55	laurea
+PST074	studenti	F	STIS015	16-20	diploma-tecnico-professionale
+PST077	studenti	F	STIR027	26-30	laurea
+PST078	disoccupati	F	STIA016	51-55	licenza-media
+PST082	studenti	F	STIR027;STIR028;STCR002;STCR005;STCR007	26-30	laurea-in-corso
+PST083	studenti	F	STIR029;STCR002;STCR004;STCR005;STCR007;STCR008;STCR016	16-20	diploma-liceale
+PST085	studenti	F	STCR002;STCR004;STCR008;STCR009;STCR010;STCR012;STCR013;STCR016	11-15	diploma-tecnico-professionale
+PST086	studenti	F	STCR003;STCR005;STCR006;STCR008;STCR010;STCR013;STCR016	16-20	diploma-tecnico-professionale
+PST087	studenti	F	STCR003;STCR004;STCR005;STCR006;STCR007;STCR009;STCR010;STCR011;STCR012;STCR013;STCR014;STCR016	11-15	licenza-media
+PST088	professioni-intellettuali	M	STIA017	61-65	laurea
+PST089	studenti	M	STCS002;STCS004	16-20	diploma-tecnico-professionale
+PST090	studenti	F	STCS002;STCS003	16-20	diploma-tecnico-professionale
+PST091	studenti	F	STIR028	26-30	laurea
+PST092	studenti	F	STIR030;STCR003;STCR004;STCR005;STCR006;STCR007;STCR008;STCR009;STCR010;STCR011;STCR012;STCR013;STCR014;STCR016	16-20	diploma-tecnico-professionale
+PST093	studenti	F	STCR002;STCR004;STCR005;STCR016	11-15	diploma-tecnico-professionale
+PST094	professioni-intellettuali	F	STIR030;STCR002;STCR003;STCR009;STCR010;STCR013	46-50	laurea
+PST095	professioni-tecniche	F	STIA018	26-30	laurea
+PST096	studenti	F	STIS016;STCS008	21-25	laurea-in-corso
+PST097	commercio-servizi	F	STIS016	51-55	titolo-estero
+PST098	studenti	F	STCS002;STCS003;STCS004	16-20	diploma-tecnico-professionale
+PST099	studenti	M	STCS002;STCS004	16-20	licenza-media
+PST100	studenti	F	STCR005;STCR008	21-25	laurea-in-corso
+PST102	professioni-non-qualificate	F	STIR029	46-50	titolo-estero
+PST103	professioni-tecniche	M	STCS005	51-55	diploma-liceale
+PST104	disoccupati	F	STCS005	36-40	licenza-media
+PST105	commercio-servizi	F	STCS005	31-35	titolo-estero
+PST106	studenti	F	STIA019	26-30	laurea-in-corso
+PST107	artigianato-agricoltura	M	STCA002;STCA003;STCA004	31-35	licenza-media
+PST108	artigianato-agricoltura	M	STCA002;STCA003;STCA004	31-35	licenza-media
+PST109	commercio-servizi	M	STCA004	26-30	titolo-estero
+PST110	artigianato-agricoltura	M	STCA002;STCA003;STCA004	26-30	licenza-media
+PST112	studenti	F	STCS006	26-30	laurea
+PST113	commercio-servizi	M	STCS006	21-25	diploma-tecnico-professionale
+PST114	professioni-intellettuali	M	STCS006	31-35	laurea
+PST115	studenti	F	STCS006	21-25	laurea-in-corso
+PST118	studenti	F	STCR015	16-20	laurea-in-corso
+PST119	artigianato-agricoltura	F	STCR015	46-50	titolo-estero
+PST120	artigianato-agricoltura	M	STCR015	46-50	titolo-estero
+PST121	professioni-non-qualificate	F	STIA020	21-25	laurea
+PST122	studenti	F	STCS008	16-20	diploma-tecnico-professionale
+PST123	professioni-tecniche	M	STCS008	46-50	laurea
+PST124	studenti	F	STCS008	16-20	diploma-liceale
+PST125	professioni-tecniche	F	STCS008	41-45	diploma-tecnico-professionale
+PST127	studenti	M	STCS008	16-20	diploma-tecnico-professionale
+PST133	studenti	F	STCA001	21-25	laurea-in-corso
+PST134	studenti	F	STCA001	21-25	laurea-in-corso
+PST135	studenti	F	STCA001	16-20	laurea-in-corso
+PST136	studenti	F	STCA001	21-25	laurea-in-corso
+PST137	studenti	F	STCA001	21-25	laurea-in-corso
+PST138	studenti	F	STCA001	21-25	laurea-in-corso
+PST139	studenti	M	STCA001	21-25	laurea
+PST140	commercio-servizi	M	STIA021	26-30	titolo-estero
+PST141	studenti	F	STIA021	31-35	laurea-in-corso
+PST142	professioni-tecniche	M	STIA021	51-55	licenza-media
+PST143	professioni-intellettuali	M	STIA021	71-75	laurea
+PST144	studenti	F	STIA022	21-25	laurea-in-corso
+PST145	studenti	F	STCA009	21-25	laurea-in-corso
+PST146	studenti	F	STCA009	21-25	laurea-in-corso
+PST147	studenti	F	STCA010	16-20	laurea-in-corso
+PST148	studenti	F	STCA010	21-25	laurea-in-corso
+PST149	studenti	F	STCA010	21-25	laurea-in-corso
+PST158	studenti	F	STCA012	16-20	laurea-in-corso
+PST160	commercio-servizi	F	STCS009;STCS010	51-55	titolo-estero
+PST161	commercio-servizi	F	STCS009;STCS010	36-40	titolo-estero
+PST162	commercio-servizi	F	STCS009;STCS010	46-50	titolo-estero
+PST163	N/A	F	STCS009;STCS010	41-45	titolo-estero
+PST164	professioni-tecniche	F	STCS009;STCS010	31-35	laurea
+PST165	professioni-tecniche	F	STCS004;STCS010	36-40	laurea
+PST166	professioni-intellettuali	F	STCS009;STCS010	51-55	laurea
+PST200	studenti	F	STIS001;STIS003;STIA001	21-25	laurea
+PST201	studenti	F	STIS001;STIS004;STIA001	21-25	laurea
+PST202	professioni-intellettuali	F	STIA002	31-35	dottorato-di-ricerca
+PST203	professioni-intellettuali	M	STIA002;STIA017;STIA018;STIR029;STIR030;STCR002;STCR003;STCR004;STCR008;STCR009;STIS009;STIS016;STCR010;STCR011;STCR012;STCR013;STCR014;STCR016;STIS012;STIS015;STCS002;STCS003;STCS004	36-40	dottorato-di-ricerca
+PST205	studenti	M	STIA004;STIA005;STIA006;STIA007;STIA008	21-25	laurea-in-corso
+PST206	studenti	F	STIA009;STIA010	21-25	laurea
+PST209	studenti	M	STIS011	16-20	diploma-tecnico-professionale
+PST210	studenti	F	STIS012	16-20	diploma-tecnico-professionale
+PST211	professioni-intellettuali	F	STIA012;STIA017;STIA018;STCA003;STCA004;STIS005;STIS006;STIS008;STIS009;STIS011;STIS013;STIS014;STIS016;STCS002;STCS004;STCS010;STIR011;STIR012;STIR016;STIR017;STIR018;STIR020;STIR021;STIR022;STIR023;STIR024;STIR025;STIR029;STCR004;STCR005;STCR006;STCR008;STCR009;STCR010;STCR011;STCR012;STCR013;STCR014;STCR016	26-30	dottorato-di-ricerca
+PST212	studenti	F	STIS010;STIS013;STIS014;STIA012;STIR011;STIR013;STIR014;STIR015;STIR019;STIR020;STIR025;STIR026;STCR013;STCR014;STCS003	26-30	laurea
+PST213	studenti	F	STIR013;STIR014;STIR019;STIR020;STIS013;STIS014;STCS002;STCS004	26-30	laurea
+PST214	studenti	F	STCS002;STCS003;STCA012	16-20	laurea-in-corso
+PST215	studenti	M	STIA021;STCS002	21-25	laurea
+PST216	studenti	F	STIA019	16-20	laurea-in-corso
+PST217	professioni-intellettuali	F	STCA002;STCA003;STCA004	36-40	dottorato-di-ricerca
+PST219	studenti	F	STIA020;STCS003	21-25	laurea-in-corso
+PST220	studenti	F	STIA020;STCS003	21-25	laurea-in-corso
+PST222	studenti	M	STIA022;STCA009;STCA010	26-30	laurea
+PST223	studenti	F	STIA016	21-25	laurea-in-corso
+PST225	studenti	F	STIS003	21-25	laurea-in-corso
+????	N/A	N/A	STCA002;STCA003;STCR003;STCR006;STCR007;STCR008	N/A	_
+?????	N/A	N/A	STCA003;STCR006	N/A	_
+??????	N/A	N/A	STCR006	N/A	_

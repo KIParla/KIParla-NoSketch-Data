@@ -1,5 +1,5 @@
 <conversation code="SBCA003" full_conversation="https://kiparla.github.io/KIParla-artifacts/Stra-ParlaBO/html/SBCA003.html" type="conversazione-libera" duration="00:21:27" duration_range="15-30 min" participants_number="2" participants="PSB099,PSB100" year="2025" linguistic_annotation="no">
-<transcription_unit begin="60" end="1620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=60&end=1620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+0+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="60" end="1620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=60&end=1620" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+0+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	0-0		
 oh	0-1		
 che	0-2		
@@ -9,14 +9,14 @@ io	0-5
 <pause/>
 cioè	0-7		
 </transcription_unit>
-<transcription_unit begin="2470" end="5280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=2470&end=5280" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+1+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="2470" end="5280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=2470&end=5280" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+1+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ehm	1-0		
 <pause/>
 finisce	1-2		
 a	1-3		
 mezzanotte	1-4		
 </transcription_unit>
-<transcription_unit begin="5280" end="8000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=5280&end=8000" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+2+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="5280" end="8000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=5280&end=8000" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+2+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	2-0		
 okay	2-1		
 allora	2-2		
@@ -24,46 +24,46 @@ davvero	2-3
 ci	2-4		
 sta	2-5		
 </transcription_unit>
-<transcription_unit begin="8300" end="8940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=8300&end=8940" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+3+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="8300" end="8940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=8300&end=8940" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+3+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ci	3-0		
 sta	3-1		
 </transcription_unit>
-<transcription_unit begin="9100" end="10300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=9100&end=10300" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+4+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="9100" end="10300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=9100&end=10300" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+4+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 organizzare	4-0		
 qualcosa	4-1		
 </transcription_unit>
-<transcription_unit begin="10310" end="11750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=10310&end=11750" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+5+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="10310" end="11750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=10310&end=11750" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+5+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 più	5-0		
 o	5-1		
 meno	5-2		
 sai	5-3		
 </transcription_unit>
-<transcription_unit begin="12090" end="12880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=12090&end=12880" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+6+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="12090" end="12880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=12090&end=12880" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+6+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 discuterò	6-0		
 sei	6-1		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="13820" end="15185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=13820&end=15185" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+7+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="13820" end="15185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=13820&end=15185" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+7+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 madonna	7-1		
 </transcription_unit>
-<transcription_unit begin="15185" end="15570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=15185&end=15570" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+8+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="15185" end="15570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=15185&end=15570" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+8+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 bello	8-0		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="15780" end="17060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=15780&end=17060" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+9+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="15780" end="17060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=15780&end=17060" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+9+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 madonna	9-0		
 <pause/>
 bellissimo	9-2		
 </transcription_unit>
-<transcription_unit begin="16480" end="17500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=16480&end=17500" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+10+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="16480" end="17500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=16480&end=17500" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+10+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	10-0		
 sai	10-1		
 </transcription_unit>
-<transcription_unit begin="17630" end="18750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=17630&end=18750" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+11+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="17630" end="18750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=17630&end=18750" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+11+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mamma	11-0		
 mia	11-1		
 </transcription_unit>
-<transcription_unit begin="19200" end="22880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=19200&end=22880" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+12+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="19200" end="22880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=19200&end=22880" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+12+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	12-0		
 beh	12-1		
 oh	12-2		
@@ -79,7 +79,7 @@ non	12-10
 faremo	12-11		
 festa	12-12		
 </transcription_unit>
-<transcription_unit begin="23980" end="26060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=23980&end=26060" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+13+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="23980" end="26060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=23980&end=26060" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+13+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	13-0		
 beh	13-1		
 la	13-2		
@@ -89,19 +89,19 @@ quella	13-5
 <pause/>
 domani	13-7		
 </transcription_unit>
-<transcription_unit begin="27480" end="29710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=27480&end=29710" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+14+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="27480" end="29710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=27480&end=29710" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+14+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 dai	14-0		
 il	14-1		
 ventotto	14-2		
 febbraio	14-3		
 </transcription_unit>
-<transcription_unit begin="30060" end="31660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=30060&end=31660" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+15+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="30060" end="31660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=30060&end=31660" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+15+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 finirà	15-0		
 a	15-1		
 fine	15-2		
 marzo	15-3		
 </transcription_unit>
-<transcription_unit begin="31660" end="35700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=31660&end=35700" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+16+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="31660" end="35700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=31660&end=35700" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+16+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	16-0		
 io	16-1		
 di	16-2		
@@ -116,24 +116,24 @@ corta	16-10
 a	16-11		
 marzo	16-12		
 </transcription_unit>
-<transcription_unit begin="32480" end="33480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=32480&end=33480" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+17+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="32480" end="33480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=32480&end=33480" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+17+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	17-0		
 sì	17-1		
 sì	17-2		
 sì	17-3		
 </transcription_unit>
-<transcription_unit begin="34670" end="35120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=34670&end=35120" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+18+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="34670" end="35120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=34670&end=35120" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+18+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	18-0		
 sì	18-1		
 </transcription_unit>
-<transcription_unit begin="36120" end="37940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=36120&end=37940" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+19+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="36120" end="37940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=36120&end=37940" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+19+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	19-0		
 oh	19-1		
 festeggerai	19-2		
 la	19-3		
 sera	19-4		
 </transcription_unit>
-<transcription_unit begin="36350" end="37950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=36350&end=37950" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+20+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="36350" end="37950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=36350&end=37950" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+20+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	20-0		
 cinque	20-1		
 e	20-2		
@@ -143,7 +143,7 @@ meno	20-5
 un	20-6		
 quarto	20-7		
 </transcription_unit>
-<transcription_unit begin="38220" end="39200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=38220&end=39200" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+21+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="38220" end="39200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=38220&end=39200" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+21+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	21-0		
 alle	21-1		
 cinque	21-2		
@@ -151,7 +151,7 @@ e	21-3
 mezzo	21-4		
 così	21-5		
 </transcription_unit>
-<transcription_unit begin="38970" end="44160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=38970&end=44160" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+22+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="38970" end="44160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=38970&end=44160" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+22+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	22-0		
 <pause/>
 dai	22-2		
@@ -168,7 +168,7 @@ l'	22-12
 <g/>
 inverno	22-13		
 </transcription_unit>
-<transcription_unit begin="43940" end="46890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=43940&end=46890" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+23+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="43940" end="46890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=43940&end=46890" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+23+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 poi	23-0		
 non	23-1		
 so	23-2		
@@ -181,7 +181,7 @@ dopo	23-8
 le	23-9		
 tre	23-10		
 </transcription_unit>
-<transcription_unit begin="47120" end="48950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=47120&end=48950" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+24+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="47120" end="48950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=47120&end=48950" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+24+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	24-0		
 o	24-1		
 festeggerai	24-2		
@@ -189,7 +189,7 @@ dopo	24-3
 il	24-4		
 tre	24-5		
 </transcription_unit>
-<transcription_unit begin="51090" end="55730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=51090&end=55730" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+25+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="51090" end="55730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=51090&end=55730" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+25+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tanto	25-0		
 <pause/>
 cambia	25-2		
@@ -200,7 +200,7 @@ cioè	25-5
 è	25-7		
 uguale	25-8		
 </transcription_unit>
-<transcription_unit begin="55500" end="57480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=55500&end=57480" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+26+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="55500" end="57480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=55500&end=57480" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+26+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 poi	26-0		
 comunque	26-1		
 se	26-2		
@@ -210,10 +210,10 @@ sempre	26-5
 alla	26-6		
 sera	26-7		
 </transcription_unit>
-<transcription_unit begin="58010" end="58950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=58010&end=58950" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+27+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="58010" end="58950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=58010&end=58950" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+27+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	27-0		
 </transcription_unit>
-<transcription_unit begin="58510" end="61340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=58510&end=61340" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+28+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="58510" end="61340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=58510&end=61340" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+28+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 se	28-0		
 la	28-1		
 gente	28-2		
@@ -227,10 +227,10 @@ tiene	28-9
 il	28-10		
 xxxx	28-11		
 </transcription_unit>
-<transcription_unit begin="63610" end="63930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=63610&end=63930" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+29+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="63610" end="63930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=63610&end=63930" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+29+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	29-0		
 </transcription_unit>
-<transcription_unit begin="63720" end="65350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=63720&end=65350" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+30+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="63720" end="65350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=63720&end=65350" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+30+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	30-0		
 dipende	30-1		
 anche	30-2		
@@ -239,7 +239,7 @@ che	30-4
 vuoi	30-5		
 fare	30-6		
 </transcription_unit>
-<transcription_unit begin="66540" end="69090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=66540&end=69090" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+31+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="66540" end="69090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=66540&end=69090" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+31+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	31-0		
 io	31-1		
 una	31-2		
@@ -253,17 +253,17 @@ la	31-9
 scorsa	31-10		
 volta	31-11		
 </transcription_unit>
-<transcription_unit begin="71100" end="71880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=71100&end=71880" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+32+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="71100" end="71880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=71100&end=71880" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+32+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 allora	32-0		
 </transcription_unit>
-<transcription_unit begin="72180" end="73370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=72180&end=73370" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+33+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="72180" end="73370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=72180&end=73370" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+33+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 quando	33-0		
 finisci	33-1		
 </transcription_unit>
-<transcription_unit begin="73780" end="74120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=73780&end=74120" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+34+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="73780" end="74120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=73780&end=74120" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+34+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xx	34-0		
 </transcription_unit>
-<transcription_unit begin="74020" end="75630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=74020&end=75630" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+35+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="74020" end="75630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=74020&end=75630" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+35+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 con	35-0		
 le	35-1		
 persone	35-2		
@@ -271,7 +271,7 @@ che	35-3
 conosco	35-4		
 che	35-5		
 </transcription_unit>
-<transcription_unit begin="77700" end="80970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=77700&end=80970" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+36+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="77700" end="80970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=77700&end=80970" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+36+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 aspetta	36-0		
 ma	36-1		
 cosa	36-2		
@@ -284,7 +284,7 @@ dio	36-8
 can	36-9		
 okay	36-10		
 </transcription_unit>
-<transcription_unit begin="81670" end="84770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=81670&end=84770" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+37+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="81670" end="84770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=81670&end=84770" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+37+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	37-0		
 pensavo	37-1		
 di	37-2		
@@ -297,7 +297,7 @@ le	37-8
 mie	37-9		
 coinquiline	37-10		
 </transcription_unit>
-<transcription_unit begin="85500" end="87310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=85500&end=87310" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+38+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="85500" end="87310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=85500&end=87310" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+38+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 anche	38-0		
 per	38-1		
 qualche	38-2		
@@ -306,7 +306,7 @@ che	38-4
 ho	38-5		
 qua	38-6		
 </transcription_unit>
-<transcription_unit begin="87650" end="91320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=87650&end=91320" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+39+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="87650" end="91320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=87650&end=91320" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+39+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 beh	39-0		
 ci	39-1		
 sta	39-2		
@@ -319,14 +319,14 @@ così	39-8
 le	39-9		
 chiami	39-10		
 </transcription_unit>
-<transcription_unit begin="92110" end="94010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=92110&end=94010" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+40+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="92110" end="94010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=92110&end=94010" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+40+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 poi	40-0		
 tanto	40-1		
 xxx	40-2		
 becchiamo	40-3		
 dopo	40-4		
 </transcription_unit>
-<transcription_unit begin="95480" end="98420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=95480&end=98420" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+41+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="95480" end="98420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=95480&end=98420" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+41+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	41-0		
 vi	41-1		
 hanno	41-2		
@@ -341,19 +341,19 @@ europa	41-10
 <pause/>
 fuori	41-12		
 </transcription_unit>
-<transcription_unit begin="98980" end="100200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=98980&end=100200" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+42+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="98980" end="100200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=98980&end=100200" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+42+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	42-0		
 io	42-1		
 stavo	42-2		
 pensando	42-3		
 </transcription_unit>
-<transcription_unit begin="100210" end="101510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=100210&end=101510" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+43+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="100210" end="101510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=100210&end=101510" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+43+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ho	43-0		
 già	43-1		
 capito	43-2		
 no	43-3		
 </transcription_unit>
-<transcription_unit begin="101530" end="102860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=101530&end=102860" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+44+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="101530" end="102860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=101530&end=102860" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+44+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	44-0		
 ma	44-1		
 io	44-2		
@@ -362,10 +362,10 @@ andare	44-4
 a	44-5		
 cuba	44-6		
 </transcription_unit>
-<transcription_unit begin="101910" end="102190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=101910&end=102190" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+45+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="101910" end="102190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=101910&end=102190" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+45+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	45-0		
 </transcription_unit>
-<transcription_unit begin="103780" end="106830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=103780&end=106830" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+46+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="103780" end="106830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=103780&end=106830" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+46+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	46-0		
 tu	46-1		
 mi	46-2		
@@ -379,13 +379,13 @@ bancarotta	46-9
 ma	46-10		
 oh	46-11		
 </transcription_unit>
-<transcription_unit begin="106900" end="108110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=106900&end=108110" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+47+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="106900" end="108110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=106900&end=108110" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+47+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 io	47-0		
 le	47-1		
 devo	47-2		
 studiare	47-3		
 </transcription_unit>
-<transcription_unit begin="107480" end="112080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=107480&end=112080" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+48+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="107480" end="112080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=107480&end=112080" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+48+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	48-0		
 allora	48-1		
 se	48-2		
@@ -398,14 +398,14 @@ po~	48-8
 certo	48-9		
 contanti	48-10		
 </transcription_unit>
-<transcription_unit begin="109190" end="110020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=109190&end=110020" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+49+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="109190" end="110020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=109190&end=110020" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+49+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	49-0		
 vai	49-1		
 </transcription_unit>
-<transcription_unit begin="112060" end="112390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=112060&end=112390" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+50+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="112060" end="112390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=112060&end=112390" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+50+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	50-0		
 </transcription_unit>
-<transcription_unit begin="113620" end="115430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=113620&end=115430" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+51+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="113620" end="115430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=113620&end=115430" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+51+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 patti	51-0		
 chiari	51-1		
 <pause/>
@@ -413,12 +413,12 @@ già	51-3
 fatti	51-4		
 tut~	51-5		
 </transcription_unit>
-<transcription_unit begin="114890" end="115390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=114890&end=115390" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+52+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="114890" end="115390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=114890&end=115390" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+52+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	52-0		
 mi	52-1		
 a~	52-2		
 </transcription_unit>
-<transcription_unit begin="115420" end="118220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=115420&end=118220" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+53+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="115420" end="118220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=115420&end=118220" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+53+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	53-0		
 non	53-1		
 volevo	53-2		
@@ -432,34 +432,34 @@ anche	53-9
 tu	53-10		
 no	53-11		
 </transcription_unit>
-<transcription_unit begin="116710" end="117140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=116710&end=117140" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+54+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="116710" end="117140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=116710&end=117140" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+54+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	54-0		
 vai	54-1		
 </transcription_unit>
-<transcription_unit begin="117740" end="118020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=117740&end=118020" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+55+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="117740" end="118020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=117740&end=118020" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+55+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	55-0		
 </transcription_unit>
-<transcription_unit begin="119170" end="119530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=119170&end=119530" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+56+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="119170" end="119530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=119170&end=119530" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+56+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	56-0		
 </transcription_unit>
-<transcription_unit begin="119610" end="120330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=119610&end=120330" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+57+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="119610" end="120330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=119610&end=120330" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+57+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 porca	57-0		
 xxx	57-1		
 </transcription_unit>
-<transcription_unit begin="121010" end="122420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=121010&end=122420" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+58+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="121010" end="122420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=121010&end=122420" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+58+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 boh	58-0		
 <pause/>
 amor	58-2		
 cioè	58-3		
 xx	58-4		
 </transcription_unit>
-<transcription_unit begin="121740" end="123000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=121740&end=123000" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+59+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="121740" end="123000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=121740&end=123000" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+59+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	59-0		
 tu	59-1		
 sei	59-2		
 xxxx	59-3		
 </transcription_unit>
-<transcription_unit begin="123110" end="127295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=123110&end=127295" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+60+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="123110" end="127295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=123110&end=127295" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+60+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	60-0		
 costava	60-1		
 tipo	60-2		
@@ -474,18 +474,18 @@ sui	60-10
 quattrocento	60-11		
 euro	60-12		
 </transcription_unit>
-<transcription_unit begin="127295" end="127840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=127295&end=127840" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+61+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="127295" end="127840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=127295&end=127840" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+61+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 di	61-0		
 volo	61-1		
 </transcription_unit>
-<transcription_unit begin="127930" end="128450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=127930&end=128450" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+62+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="127930" end="128450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=127930&end=128450" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+62+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 di	62-0		
 volo	62-1		
 </transcription_unit>
-<transcription_unit begin="128450" end="129150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=128450&end=129150" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+63+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="128450" end="129150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=128450&end=129150" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+63+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 okay	63-0		
 </transcription_unit>
-<transcription_unit begin="130020" end="133020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=130020&end=133020" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+64+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="130020" end="133020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=130020&end=133020" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+64+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	64-0		
 beh	64-1		
 però	64-2		
@@ -495,7 +495,7 @@ mangiare	64-5
 costa	64-6		
 pochissimo	64-7		
 </transcription_unit>
-<transcription_unit begin="130660" end="133270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=130660&end=133270" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+65+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="130660" end="133270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=130660&end=133270" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+65+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 beh	65-0		
 però	65-1		
 una	65-2		
@@ -504,13 +504,13 @@ settimana	65-3
 una	65-5		
 settimana	65-6		
 </transcription_unit>
-<transcription_unit begin="133270" end="134190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=133270&end=134190" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+66+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="133270" end="134190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=133270&end=134190" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+66+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	66-0		
 non	66-1		
 di	66-2		
 più	66-3		
 </transcription_unit>
-<transcription_unit begin="134340" end="136620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=134340&end=136620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+67+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="134340" end="136620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=134340&end=136620" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+67+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	67-0		
 okay	67-1		
 va	67-2		
@@ -518,13 +518,13 @@ bene	67-3
 va	67-4		
 bene	67-5		
 </transcription_unit>
-<transcription_unit begin="136740" end="138480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=136740&end=138480" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+68+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="136740" end="138480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=136740&end=138480" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+68+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 okay	68-0		
 cosa	68-1		
 pensavi	68-2		
 tu	68-3		
 </transcription_unit>
-<transcription_unit begin="139910" end="141950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=139910&end=141950" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+69+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="139910" end="141950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=139910&end=141950" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+69+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 pensavo	69-0		
 due	69-1		
 settimane	69-2		
@@ -532,7 +532,7 @@ qualcosa	69-3
 del	69-4		
 genere	69-5		
 </transcription_unit>
-<transcription_unit begin="141960" end="144350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=141960&end=144350" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+70+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="141960" end="144350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=141960&end=144350" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+70+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mah	70-0		
 ehm	70-1		
 no	70-2		
@@ -542,21 +542,21 @@ paese	70-5
 cosa	70-6		
 pensavi	70-7		
 </transcription_unit>
-<transcription_unit begin="144720" end="147900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=144720&end=147900" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+71+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="144720" end="147900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=144720&end=147900" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+71+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	71-0		
 io	71-1		
 pensavo	71-2		
 che	71-3		
 eh	71-4		
 </transcription_unit>
-<transcription_unit begin="148210" end="150700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=148210&end=150700" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+72+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="148210" end="150700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=148210&end=150700" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+72+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 stessi	72-0		
 per	72-1		
 dire	72-2		
 eh	72-3		
 xx	72-4		
 </transcription_unit>
-<transcription_unit begin="152030" end="154950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=152030&end=154950" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+73+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="152030" end="154950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=152030&end=154950" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+73+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	73-0		
 me	73-1		
 l'	73-2		
@@ -573,7 +573,7 @@ volta	73-10
 per	73-11		
 quello	73-12		
 </transcription_unit>
-<transcription_unit begin="153970" end="157260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=153970&end=157260" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+74+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="153970" end="157260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=153970&end=157260" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+74+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	74-0		
 ma	74-1		
 eh	74-2		
@@ -590,7 +590,7 @@ andare	74-12
 quando	74-13		
 vuoi	74-14		
 </transcription_unit>
-<transcription_unit begin="157610" end="162710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=157610&end=162710" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+75+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="157610" end="162710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=157610&end=162710" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+75+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	75-0		
 volevo	75-1		
 fare	75-2		
@@ -611,7 +611,7 @@ era	75-16
 è	75-17		
 finita	75-18		
 </transcription_unit>
-<transcription_unit begin="163620" end="165967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=163620&end=165967" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+76+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="163620" end="165967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=163620&end=165967" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+76+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 io	76-0		
 non	76-1		
 l'	76-2		
@@ -628,13 +628,13 @@ ho	76-10
 mai	76-11		
 fatto	76-12		
 </transcription_unit>
-<transcription_unit begin="163880" end="165240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=163880&end=165240" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+77+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="163880" end="165240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=163880&end=165240" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+77+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mi	77-0		
 sembrava	77-1		
 x	77-2		
 finita	77-3		
 </transcription_unit>
-<transcription_unit begin="165990" end="169210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=165990&end=169210" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+78+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="165990" end="169210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=165990&end=169210" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+78+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 che	78-0		
 cazzo	78-1		
 vuoi	78-2		
@@ -648,7 +648,7 @@ voglio	78-9
 un	78-10		
 viaggio	78-11		
 </transcription_unit>
-<transcription_unit begin="172190" end="175950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=172190&end=175950" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+79+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="172190" end="175950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=172190&end=175950" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+79+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	79-0		
 ci	79-1		
 sta	79-2		
@@ -661,7 +661,7 @@ ispira	79-8
 un	79-9		
 b~	79-10		
 </transcription_unit>
-<transcription_unit begin="176110" end="179240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=176110&end=179240" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+80+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="176110" end="179240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=176110&end=179240" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+80+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	80-0		
 poi	80-1		
 vai	80-2		
@@ -678,7 +678,7 @@ nell'	80-12
 <g/>
 isola	80-13		
 </transcription_unit>
-<transcription_unit begin="179270" end="182660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=179270&end=182660" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+81+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="179270" end="182660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=179270&end=182660" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+81+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	81-0		
 ma	81-1		
 io	81-2		
@@ -690,7 +690,7 @@ cioè	81-7
 <pause/>
 no	81-9		
 </transcription_unit>
-<transcription_unit begin="180370" end="186180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=180370&end=186180" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+82+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="180370" end="186180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=180370&end=186180" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+82+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 non	82-0		
 è	82-1		
 che	82-2		
@@ -710,7 +710,7 @@ dell'	82-14
 america	82-15		
 latina	82-16		
 </transcription_unit>
-<transcription_unit begin="187100" end="191270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=187100&end=191270" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+83+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="187100" end="191270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=187100&end=191270" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+83+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 che	83-0		
 son	83-1		
 tutti	83-2		
@@ -724,7 +724,7 @@ di	83-9
 nome	83-10		
 xxxxx	83-11		
 </transcription_unit>
-<transcription_unit begin="191290" end="195890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=191290&end=195890" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+84+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="191290" end="195890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=191290&end=195890" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+84+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	84-0		
 vabbè	84-1		
 quello	84-2		
@@ -740,19 +740,19 @@ vuoi	84-11
 diventare	84-12		
 a~	84-13		
 </transcription_unit>
-<transcription_unit begin="194710" end="196400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=194710&end=196400" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+85+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="194710" end="196400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=194710&end=196400" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+85+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sai	85-0		
 cosa	85-1		
 ci	85-2		
 sarebbe	85-3		
 miami	85-4		
 </transcription_unit>
-<transcription_unit begin="196600" end="197740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=196600&end=197740" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+86+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="196600" end="197740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=196600&end=197740" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+86+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	86-0		
 no	86-1		
 no	86-2		
 </transcription_unit>
-<transcription_unit begin="196850" end="198740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=196850&end=198740" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+87+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="196850" end="198740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=196850&end=198740" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+87+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	87-0		
 se	87-1		
 vai	87-2		
@@ -764,12 +764,12 @@ andare	87-7
 in	87-8		
 america	87-9		
 </transcription_unit>
-<transcription_unit begin="199100" end="199950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=199100&end=199950" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+88+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="199100" end="199950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=199100&end=199950" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+88+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 io	88-0		
 non	88-1		
 voglio	88-2		
 </transcription_unit>
-<transcription_unit begin="199250" end="200780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=199250&end=200780" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+89+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="199250" end="200780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=199250&end=200780" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+89+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xx	89-0		
 miami	89-1		
 che	89-2		
@@ -777,7 +777,7 @@ fa	89-3
 più	89-4		
 xx	89-5		
 </transcription_unit>
-<transcription_unit begin="200810" end="203500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=200810&end=203500" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+90+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="200810" end="203500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=200810&end=203500" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+90+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	90-0		
 io	90-1		
 non	90-2		
@@ -789,7 +789,7 @@ miami	90-7
 cioè	90-8		
 xxx	90-9		
 </transcription_unit>
-<transcription_unit begin="204520" end="207530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=204520&end=207530" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+91+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="204520" end="207530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=204520&end=207530" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+91+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	91-0		
 è	91-1		
 un	91-2		
@@ -801,26 +801,26 @@ e	91-7
 basta	91-8		
 cioè	91-9		
 </transcription_unit>
-<transcription_unit begin="207560" end="209590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=207560&end=209590" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+92+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="207560" end="209590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=207560&end=209590" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+92+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 non	92-0		
 è	92-1		
 vero	92-2		
 bellissimo	92-3		
 miami	92-4		
 </transcription_unit>
-<transcription_unit begin="209680" end="210660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=209680&end=210660" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+93+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="209680" end="210660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=209680&end=210660" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+93+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tu	93-0		
 ci	93-1		
 sei	93-2		
 stata	93-3		
 </transcription_unit>
-<transcription_unit begin="210790" end="214060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=210790&end=214060" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+94+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="210790" end="214060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=210790&end=214060" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+94+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	94-0		
 secondo	94-1		
 me	94-2		
 sì	94-3		
 </transcription_unit>
-<transcription_unit begin="210810" end="214060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=210810&end=214060" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+95+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="210810" end="214060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=210810&end=214060" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+95+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	95-0		
 però	95-1		
 xxxx	95-2		
@@ -830,12 +830,12 @@ quello	95-5
 che	95-6		
 dici	95-7		
 </transcription_unit>
-<transcription_unit begin="214090" end="215190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=214090&end=215190" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+96+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="214090" end="215190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=214090&end=215190" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+96+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 piuttosto	96-0		
 las	96-1		
 vegas	96-2		
 </transcription_unit>
-<transcription_unit begin="215640" end="218250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=215640&end=218250" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+97+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="215640" end="218250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=215640&end=218250" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+97+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 miami	97-0		
 è	97-1		
 una	97-2		
@@ -848,15 +848,15 @@ non	97-8
 è	97-9		
 vero	97-10		
 </transcription_unit>
-<transcription_unit begin="216270" end="217250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=216270&end=217250" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+98+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="216270" end="217250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=216270&end=217250" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+98+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	98-0		
 è	98-1		
 uguale	98-2		
 </transcription_unit>
-<transcription_unit begin="218270" end="218580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=218270&end=218580" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+99+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="218270" end="218580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=218270&end=218580" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+99+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	99-0		
 </transcription_unit>
-<transcription_unit begin="218890" end="221200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=218890&end=221200" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+100+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="218890" end="221200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=218890&end=221200" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+100+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 miami	100-0		
 è	100-1		
 un	100-2		
@@ -866,7 +866,7 @@ mare	100-5
 è	100-6		
 bellissimo	100-7		
 </transcription_unit>
-<transcription_unit begin="221750" end="225075" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=221750&end=225075" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+101+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="221750" end="225075" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=221750&end=225075" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+101+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	101-0		
 basta	101-1		
 cu~	101-2		
@@ -881,7 +881,7 @@ l'	101-10
 <g/>
 america	101-11		
 </transcription_unit>
-<transcription_unit begin="225075" end="227370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=225075&end=227370" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+102+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="225075" end="227370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=225075&end=227370" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+102+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	102-0		
 mh	102-1		
 com'	102-2		
@@ -891,7 +891,7 @@ il	102-4
 gran	102-5		
 canyon	102-6		
 </transcription_unit>
-<transcription_unit begin="228410" end="232500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=228410&end=232500" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+103+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="228410" end="232500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=228410&end=232500" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+103+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	103-0		
 no	103-1		
 io	103-2		
@@ -905,20 +905,20 @@ lo	103-9
 sai	103-10		
 cosa	103-11		
 </transcription_unit>
-<transcription_unit begin="232910" end="233680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=232910&end=233680" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+104+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="232910" end="233680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=232910&end=233680" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+104+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 il	104-0		
 perù	104-1		
 </transcription_unit>
-<transcription_unit begin="234340" end="235100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=234340&end=235100" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+105+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="234340" end="235100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=234340&end=235100" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+105+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 anche	105-0		
 a	105-1		
 me	105-2		
 </transcription_unit>
-<transcription_unit begin="235250" end="235960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=235250&end=235960" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+106+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="235250" end="235960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=235250&end=235960" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+106+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 il	106-0		
 perù	106-1		
 </transcription_unit>
-<transcription_unit begin="236770" end="240430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=236770&end=240430" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+107+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="236770" end="240430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=236770&end=240430" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+107+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 farei	107-0		
 eh	107-1		
 co~	107-2		
@@ -932,7 +932,7 @@ un	107-9
 botto	107-10		
 andare	107-11		
 </transcription_unit>
-<transcription_unit begin="239980" end="242880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=239980&end=242880" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+108+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="239980" end="242880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=239980&end=242880" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+108+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	108-0		
 xxxx	108-1		
 che	108-2		
@@ -940,11 +940,11 @@ sarebbe	108-3
 vabbè	108-4		
 xxx	108-5		
 </transcription_unit>
-<transcription_unit begin="240650" end="241440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=240650&end=241440" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+109+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="240650" end="241440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=240650&end=241440" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+109+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 in	109-0		
 perù	109-1		
 </transcription_unit>
-<transcription_unit begin="243050" end="247840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=243050&end=247840" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+110+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="243050" end="247840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=243050&end=247840" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+110+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 conosci	110-0		
 xxxx	110-1		
 è	110-2		
@@ -960,7 +960,7 @@ di	110-10
 quelli	110-11		
 che	110-12		
 </transcription_unit>
-<transcription_unit begin="248110" end="250930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=248110&end=250930" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+111+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="248110" end="250930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=248110&end=250930" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+111+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tipo	111-0		
 uno	111-1		
 centrale	111-2		
@@ -971,7 +971,7 @@ tipo	111-6
 un	111-7		
 tour	111-8		
 </transcription_unit>
-<transcription_unit begin="252430" end="257110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=252430&end=257110" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+112+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="252430" end="257110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=252430&end=257110" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+112+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ti	112-0		
 fermo	112-1		
 già	112-2		
@@ -987,7 +987,7 @@ beata	112-11
 <pause/>
 accidente	112-13		
 </transcription_unit>
-<transcription_unit begin="257190" end="260490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=257190&end=260490" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+113+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="257190" end="260490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=257190&end=260490" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+113+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 fare	113-0		
 il	113-1		
 tour	113-2		
@@ -1000,25 +1000,25 @@ prendere	113-8
 tre	113-9		
 settimane	113-10		
 </transcription_unit>
-<transcription_unit begin="260500" end="261900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=260500&end=261900" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+114+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="260500" end="261900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=260500&end=261900" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+114+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	114-0		
 due	114-1		
 </transcription_unit>
-<transcription_unit begin="260540" end="261790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=260540&end=261790" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+115+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="260540" end="261790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=260540&end=261790" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+115+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 una	115-0		
 settimana	115-1		
 pe~	115-2		
 </transcription_unit>
-<transcription_unit begin="262270" end="263455" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=262270&end=263455" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+116+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="262270" end="263455" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=262270&end=263455" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+116+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 du~	116-0		
 eh	116-1		
 due	116-2		
 settimane	116-3		
 </transcription_unit>
-<transcription_unit begin="263455" end="263800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=263455&end=263800" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+117+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="263455" end="263800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=263455&end=263800" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+117+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 due	117-0		
 </transcription_unit>
-<transcription_unit begin="264610" end="266780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=264610&end=266780" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+118+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="264610" end="266780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=264610&end=266780" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+118+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	118-0		
 stiamo	118-1		
 <pause/>
@@ -1027,7 +1027,7 @@ in	118-4
 america	118-5		
 latina	118-6		
 </transcription_unit>
-<transcription_unit begin="266310" end="270620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=266310&end=270620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+119+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="266310" end="270620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=266310&end=270620" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+119+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	119-0		
 non	119-1		
 è	119-2		
@@ -1046,10 +1046,10 @@ fuori	119-14
 di	119-15		
 casa	119-16		
 </transcription_unit>
-<transcription_unit begin="270780" end="271390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=270780&end=271390" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+120+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="270780" end="271390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=270780&end=271390" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+120+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	120-0		
 </transcription_unit>
-<transcription_unit begin="271490" end="276300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=271490&end=276300" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+121+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="271490" end="276300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=271490&end=276300" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+121+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	121-0		
 mi	121-1		
 dirai	121-2		
@@ -1072,7 +1072,7 @@ vai	121-17
 in	121-18		
 marocco	121-19		
 </transcription_unit>
-<transcription_unit begin="276370" end="279120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=276370&end=279120" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+122+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="276370" end="279120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=276370&end=279120" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+122+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ti	122-0		
 rimane	122-1		
 una	122-2		
@@ -1083,7 +1083,7 @@ fare	122-6
 colazio~	122-7		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="280930" end="284760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=280930&end=284760" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+123+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="280930" end="284760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=280930&end=284760" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+123+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	123-1		
 perché	123-2		
 ti	123-3		
@@ -1094,7 +1094,7 @@ eh	123-7
 cioè	123-8		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="284800" end="287180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=284800&end=287180" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+125+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="284800" end="287180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=284800&end=287180" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+125+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 beh	125-0		
 perché	125-1		
 perché	125-2		
@@ -1107,7 +1107,7 @@ primi	125-8
 di	125-9		
 marzo	125-10		
 </transcription_unit>
-<transcription_unit begin="287110" end="292200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=287110&end=292200" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+126+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="287110" end="292200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=287110&end=292200" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+126+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	126-0		
 lui	126-1		
 eh	126-2		
@@ -1123,7 +1123,7 @@ mai	126-11
 visti	126-12		
 xxx	126-13		
 </transcription_unit>
-<transcription_unit begin="291000" end="294540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=291000&end=294540" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+127+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="291000" end="294540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=291000&end=294540" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+127+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	127-0		
 vabbè	127-1		
 i	127-2		
@@ -1138,10 +1138,10 @@ saluti	127-10
 e	127-11		
 torni	127-12		
 </transcription_unit>
-<transcription_unit begin="293220" end="293580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=293220&end=293580" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+128+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="293220" end="293580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=293220&end=293580" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+128+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	128-0		
 </transcription_unit>
-<transcription_unit begin="294690" end="299690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=294690&end=299690" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+129+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="294690" end="299690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=294690&end=299690" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+129+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	129-0		
 sì	129-1		
 va~	129-2		
@@ -1160,7 +1160,7 @@ piccolo	129-14
 il	129-15		
 marocco	129-16		
 </transcription_unit>
-<transcription_unit begin="300190" end="302980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=300190&end=302980" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+130+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="300190" end="302980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=300190&end=302980" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+130+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	130-0		
 però	130-1		
 sarebbe	130-2		
@@ -1172,7 +1172,7 @@ dell'	130-6
 america	130-7		
 latina	130-8		
 </transcription_unit>
-<transcription_unit begin="303190" end="311620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=303190&end=311620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+131+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="303190" end="311620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=303190&end=311620" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+131+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 boh	131-0		
 io	131-1		
 <pause/>
@@ -1204,7 +1204,7 @@ biglietto	131-27
 adesso	131-28		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="311550" end="313330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=311550&end=313330" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+132+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="311550" end="313330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=311550&end=313330" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+132+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 io	132-0		
 posso	132-1		
 cioè	132-2		
@@ -1212,7 +1212,7 @@ lo	132-3
 faccio	132-4		
 xx	132-5		
 </transcription_unit>
-<transcription_unit begin="312390" end="315920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=312390&end=315920" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+133+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="312390" end="315920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=312390&end=315920" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+133+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 io	133-0		
 torno	133-1		
 eh	133-2		
@@ -1226,16 +1226,16 @@ vedo	133-8
 il	133-10		
 costo	133-11		
 </transcription_unit>
-<transcription_unit begin="315940" end="317220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=315940&end=317220" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+134+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="315940" end="317220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=315940&end=317220" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+134+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 guardiamo	134-0		
 l	134-1		
 xarīṭa	134-2		
 intanto	134-3		
 </transcription_unit>
-<transcription_unit begin="317400" end="317860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=317400&end=317860" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+136+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="317400" end="317860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=317400&end=317860" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+136+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	136-0		
 </transcription_unit>
-<transcription_unit begin="317910" end="319440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=317910&end=319440" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+137+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="317910" end="319440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=317910&end=319440" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+137+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	137-0		
 tipo	137-1		
 i	137-2		
@@ -1244,7 +1244,7 @@ che	137-4
 potremmo	137-5		
 andare	137-6		
 </transcription_unit>
-<transcription_unit begin="318250" end="320530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=318250&end=320530" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+138+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="318250" end="320530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=318250&end=320530" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+138+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 paesi	138-0		
 che	138-1		
 non	138-2		
@@ -1255,7 +1255,7 @@ certi	138-6
 sono	138-7		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="320210" end="321230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=320210&end=321230" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+139+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="320210" end="321230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=320210&end=321230" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+139+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	139-0		
 io	139-1		
 so	139-2		
@@ -1264,10 +1264,10 @@ com'	139-3
 è	139-4		
 fatta	139-5		
 </transcription_unit>
-<transcription_unit begin="321250" end="321570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=321250&end=321570" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+140+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="321250" end="321570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=321250&end=321570" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+140+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	140-0		
 </transcription_unit>
-<transcription_unit begin="321610" end="324570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=321610&end=324570" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+141+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="321610" end="324570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=321610&end=324570" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+141+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	141-0		
 comunque	141-1		
 paesi	141-2		
@@ -1282,10 +1282,10 @@ puoi	141-10
 spostarti	141-11		
 meglio	141-12		
 </transcription_unit>
-<transcription_unit begin="323290" end="323660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=323290&end=323660" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+142+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="323290" end="323660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=323290&end=323660" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+142+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	142-0		
 </transcription_unit>
-<transcription_unit begin="324700" end="329200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=324700&end=329200" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+143+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="324700" end="329200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=324700&end=329200" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+143+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	143-0		
 cioè	143-1		
 se	143-2		
@@ -1300,7 +1300,7 @@ sono	143-10
 tutti	143-11		
 grossi	143-12		
 </transcription_unit>
-<transcription_unit begin="329300" end="330720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=329300&end=330720" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+144+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="329300" end="330720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=329300&end=330720" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+144+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	144-0		
 ma	144-1		
 non	144-2		
@@ -1309,10 +1309,10 @@ c'	144-3
 entra	144-4		
 niente	144-5		
 </transcription_unit>
-<transcription_unit begin="330170" end="330590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=330170&end=330590" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+145+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="330170" end="330590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=330170&end=330590" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+145+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	145-0		
 </transcription_unit>
-<transcription_unit begin="330910" end="333680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=330910&end=333680" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+146+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="330910" end="333680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=330910&end=333680" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+146+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	146-0		
 puoi	146-1		
 fare	146-2		
@@ -1324,12 +1324,12 @@ abbiamo	146-7
 fatto	146-8		
 noi	146-9		
 </transcription_unit>
-<transcription_unit begin="330950" end="332370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=330950&end=332370" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+147+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="330950" end="332370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=330950&end=332370" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+147+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	147-0		
 tipo	147-1		
 colombia	147-2		
 </transcription_unit>
-<transcription_unit begin="333680" end="337480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=333680&end=337480" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+148+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="333680" end="337480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=333680&end=337480" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+148+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	148-0		
 ma	148-1		
 con	148-2		
@@ -1347,7 +1347,7 @@ tipo	148-13
 un	148-14		
 tour	148-15		
 </transcription_unit>
-<transcription_unit begin="335820" end="343760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=335820&end=343760" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+149+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="335820" end="343760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=335820&end=343760" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+149+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	149-0		
 interni	149-1		
 interni	149-2		
@@ -1370,11 +1370,11 @@ brasile	149-17
 costano	149-18		
 pochissimo	149-19		
 </transcription_unit>
-<transcription_unit begin="343980" end="344780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=343980&end=344780" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+150+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="343980" end="344780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=343980&end=344780" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+150+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sono	150-0		
 sicuro	150-1		
 </transcription_unit>
-<transcription_unit begin="344810" end="347470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=344810&end=347470" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+151+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="344810" end="347470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=344810&end=347470" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+151+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 x	151-0		
 dal	151-1		
 canada	151-2		
@@ -1384,7 +1384,7 @@ canada	151-4
 costano	151-6		
 tantissimo	151-7		
 </transcription_unit>
-<transcription_unit begin="347480" end="352780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=347480&end=352780" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+152+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="347480" end="352780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=347480&end=352780" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+152+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	152-0		
 da	152-1		
 canada	152-2		
@@ -1404,11 +1404,11 @@ tre	152-15
 fusi	152-16		
 orari	152-17		
 </transcription_unit>
-<transcription_unit begin="347810" end="348430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=347810&end=348430" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+153+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="347810" end="348430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=347810&end=348430" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+153+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 dal	153-0		
 canada	153-1		
 </transcription_unit>
-<transcription_unit begin="350990" end="354420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=350990&end=354420" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+154+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="350990" end="354420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=350990&end=354420" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+154+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	154-0		
 è	154-1		
 un	154-2		
@@ -1419,7 +1419,7 @@ eh	154-5
 un	154-7		
 continente	154-8		
 </transcription_unit>
-<transcription_unit begin="353700" end="356170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=353700&end=356170" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+155+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="353700" end="356170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=353700&end=356170" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+155+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	155-0		
 <pause/>
 dicevo	155-2		
@@ -1431,7 +1431,7 @@ così	155-6
 cioè	155-8		
 interno	155-9		
 </transcription_unit>
-<transcription_unit begin="356150" end="358590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=356150&end=358590" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+156+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="356150" end="358590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=356150&end=358590" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+156+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	156-0		
 sì	156-1		
 no	156-2		
@@ -1444,11 +1444,11 @@ si	156-8
 può	156-9		
 vedere	156-10		
 </transcription_unit>
-<transcription_unit begin="358290" end="359110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=358290&end=359110" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+157+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="358290" end="359110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=358290&end=359110" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+157+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 allora	157-0		
 vediamo	157-1		
 </transcription_unit>
-<transcription_unit begin="359580" end="366460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=359580&end=366460" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+158+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="359580" end="366460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=359580&end=366460" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+158+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	158-0		
 no	158-1		
 perché	158-2		
@@ -1472,24 +1472,24 @@ l'	158-18
 è	158-19		
 long	158-20		
 </transcription_unit>
-<transcription_unit begin="369880" end="371690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=369880&end=371690" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+159+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="369880" end="371690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=369880&end=371690" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+159+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 brasile	159-0		
 <pause/>
 no	159-2		
 </transcription_unit>
-<transcription_unit begin="372270" end="373220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=372270&end=373220" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+160+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="372270" end="373220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=372270&end=373220" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+160+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tipo	160-0		
 </transcription_unit>
-<transcription_unit begin="374010" end="376970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=374010&end=376970" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+161+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="374010" end="376970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=374010&end=376970" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+161+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 bolivia	161-0		
 perù	161-1		
 ecuador	161-2		
 colombia	161-3		
 </transcription_unit>
-<transcription_unit begin="377820" end="378790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=377820&end=378790" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+162+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="377820" end="378790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=377820&end=378790" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+162+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 venezuela	162-0		
 </transcription_unit>
-<transcription_unit begin="380880" end="382900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=380880&end=382900" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+163+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="380880" end="382900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=380880&end=382900" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+163+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 bogotà	163-0		
 che	163-1		
 lì	163-2		
@@ -1498,14 +1498,14 @@ fermano	163-4
 per	163-5		
 droga	163-6		
 </transcription_unit>
-<transcription_unit begin="382220" end="384540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=382220&end=384540" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+164+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="382220" end="384540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=382220&end=384540" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+164+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 guyana	164-0		
 bellissima	164-1		
 <pause/>
 suriname	164-3		
 pure	164-4		
 </transcription_unit>
-<transcription_unit begin="387730" end="389425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=387730&end=389425" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+165+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="387730" end="389425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=387730&end=389425" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+165+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tra	165-0		
 l'	165-1		
 <g/>
@@ -1513,10 +1513,10 @@ altro	165-2
 nella	165-3		
 guyana	165-4		
 </transcription_unit>
-<transcription_unit begin="389425" end="389820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=389425&end=389820" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+166+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="389425" end="389820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=389425&end=389820" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+166+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	166-0		
 </transcription_unit>
-<transcription_unit begin="389900" end="393400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=389900&end=393400" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+167+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="389900" end="393400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=389900&end=393400" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+167+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ci	167-0		
 possiamo	167-1		
 andare	167-2		
@@ -1530,7 +1530,7 @@ perché	167-9
 è	167-10		
 francese	167-11		
 </transcription_unit>
-<transcription_unit begin="393400" end="397590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=393400&end=397590" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+168+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="393400" end="397590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=393400&end=397590" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+168+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xx	168-0		
 anche	168-1		
 per	168-2		
@@ -1549,25 +1549,25 @@ sei	168-14
 cittadino	168-15		
 italiano	168-16		
 </transcription_unit>
-<transcription_unit begin="396030" end="396880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=396030&end=396880" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+169+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="396030" end="396880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=396030&end=396880" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+169+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 solo	169-0		
 no	169-1		
 </transcription_unit>
-<transcription_unit begin="398860" end="400750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=398860&end=400750" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+170+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="398860" end="400750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=398860&end=400750" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+170+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	170-0		
 no	170-1		
 è	170-2		
 senza	170-3		
 visto	170-4		
 </transcription_unit>
-<transcription_unit begin="399590" end="401370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=399590&end=401370" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+171+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="399590" end="401370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=399590&end=401370" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+171+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 che	171-0		
 bello	171-1		
 come	171-2		
 xxxxx	171-3		
 milano	171-4		
 </transcription_unit>
-<transcription_unit begin="402010" end="405160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=402010&end=405160" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+172+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="402010" end="405160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=402010&end=405160" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+172+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 oppure	172-0		
 ci	172-1		
 sta	172-2		
@@ -1576,7 +1576,7 @@ venezuela	172-4
 colombia	172-5		
 ecuador	172-6		
 </transcription_unit>
-<transcription_unit begin="405180" end="408230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=405180&end=408230" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+173+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="405180" end="408230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=405180&end=408230" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+173+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	173-0		
 sì	173-1		
 <pause/>
@@ -1589,7 +1589,7 @@ anche	173-8
 te	173-9		
 cioè	173-10		
 </transcription_unit>
-<transcription_unit begin="408230" end="411240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=408230&end=411240" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+174+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="408230" end="411240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=408230&end=411240" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+174+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mizzica	174-0		
 non	174-1		
 è	174-2		
@@ -1600,21 +1600,21 @@ la	174-6
 xxx	174-7		
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="408780" end="411120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=408780&end=411120" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+175+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="408780" end="411120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=408780&end=411120" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+175+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 adesso	175-1		
 faccio	175-2		
 <pause/>
 bolivia	175-4		
 </transcription_unit>
-<transcription_unit begin="411380" end="411710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=411380&end=411710" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+176+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="411380" end="411710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=411380&end=411710" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+176+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	176-0		
 </transcription_unit>
-<transcription_unit begin="411740" end="413070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=411740&end=413070" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+177+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="411740" end="413070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=411740&end=413070" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+177+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 paraguay	177-0		
 <pause/>
 cile	177-2		
 </transcription_unit>
-<transcription_unit begin="413090" end="415270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=413090&end=415270" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+178+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="413090" end="415270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=413090&end=415270" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+178+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mizzica	178-0		
 <pause/>
 cioè	178-2		
@@ -1623,7 +1623,7 @@ non	178-3
 che	178-5		
 abbiamo	178-6		
 </transcription_unit>
-<transcription_unit begin="415420" end="419910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=415420&end=419910" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+179+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="415420" end="419910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=415420&end=419910" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+179+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	179-0		
 il	179-1		
 il	179-2		
@@ -1638,7 +1638,7 @@ nostro	179-10
 budget	179-11		
 eh	179-12		
 </transcription_unit>
-<transcription_unit begin="418520" end="422810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=418520&end=422810" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+180+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="418520" end="422810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=418520&end=422810" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+180+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 allora	180-0		
 io	180-1		
 direi	180-2		
@@ -1652,7 +1652,7 @@ tipo	180-9
 cioè	180-10		
 grossi	180-11		
 </transcription_unit>
-<transcription_unit begin="421850" end="424820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=421850&end=424820" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+181+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="421850" end="424820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=421850&end=424820" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+181+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 prima	181-0		
 cosa	181-1		
 quant'	181-2		
@@ -1666,7 +1666,7 @@ soltanto	181-8
 di	181-9		
 voli	181-10		
 </transcription_unit>
-<transcription_unit begin="425830" end="430690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=425830&end=430690" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+182+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="425830" end="430690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=425830&end=430690" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+182+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 da	182-0		
 qua	182-1		
 a	182-2		
@@ -1689,11 +1689,11 @@ parlo	182-18
 del	182-19		
 viaggio	182-20		
 </transcription_unit>
-<transcription_unit begin="426220" end="427020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=426220&end=427020" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+183+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="426220" end="427020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=426220&end=427020" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+183+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 oltre	183-0		
 no	183-1		
 </transcription_unit>
-<transcription_unit begin="431730" end="436570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=431730&end=436570" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+184+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="431730" end="436570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=431730&end=436570" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+184+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	184-0		
 ehi	184-1		
 ehi	184-2		
@@ -1701,7 +1701,7 @@ ehi	184-3
 ehi	184-4		
 ehi	184-5		
 </transcription_unit>
-<transcription_unit begin="435740" end="439720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=435740&end=439720" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+185+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="435740" end="439720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=435740&end=439720" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+185+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 x	185-0		
 immagino	185-1		
 per	185-2		
@@ -1711,7 +1711,7 @@ cosa	185-5
 <pause/>
 xxxxxx	185-7		
 </transcription_unit>
-<transcription_unit begin="438200" end="442400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=438200&end=442400" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+186+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="438200" end="442400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=438200&end=442400" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+186+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 le	186-0		
 storie	186-1		
 del	186-2		
@@ -1725,7 +1725,7 @@ mi	186-9
 ma	186-10		
 mo	186-11		
 </transcription_unit>
-<transcription_unit begin="442690" end="444120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=442690&end=444120" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+187+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="442690" end="444120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=442690&end=444120" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+187+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 te	187-0		
 sei	187-1		
 peggio	187-2		
@@ -1733,7 +1733,7 @@ di	187-3
 me	187-4		
 veh	187-5		
 </transcription_unit>
-<transcription_unit begin="444150" end="446460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=444150&end=446460" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+188+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="444150" end="446460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=444150&end=446460" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+188+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 a	188-0		
 me	188-1		
 non	188-2		
@@ -1751,7 +1751,7 @@ goder	188-12
 la	188-13		
 vita	188-14		
 </transcription_unit>
-<transcription_unit begin="446630" end="448490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=446630&end=448490" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+189+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="446630" end="448490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=446630&end=448490" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+189+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 te	189-0		
 sei	189-1		
 peggio	189-2		
@@ -1759,13 +1759,13 @@ di	189-3
 me	189-4		
 veh	189-5		
 </transcription_unit>
-<transcription_unit begin="446640" end="448130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=446640&end=448130" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+190+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="446640" end="448130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=446640&end=448130" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+190+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxxxx	190-0		
 </transcription_unit>
-<transcription_unit begin="448430" end="449390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=448430&end=449390" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+191+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="448430" end="449390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=448430&end=449390" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+191+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxxxx	191-0		
 </transcription_unit>
-<transcription_unit begin="450100" end="451610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=450100&end=451610" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+192+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="450100" end="451610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=450100&end=451610" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+192+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 se	192-0		
 non	192-1		
 la	192-2		
@@ -1775,11 +1775,11 @@ quando	192-5
 la	192-6		
 vivi	192-7		
 </transcription_unit>
-<transcription_unit begin="453893" end="454753" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=453893&end=454753" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+193+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="453893" end="454753" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=453893&end=454753" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+193+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	193-0		
 vai	193-1		
 </transcription_unit>
-<transcription_unit begin="454920" end="459060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=454920&end=459060" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+194+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="454920" end="459060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=454920&end=459060" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+194+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 poi	194-0		
 soprattutto	194-1		
 tu	194-2		
@@ -1804,7 +1804,7 @@ voglia	194-19
 di	194-20		
 girare	194-21		
 </transcription_unit>
-<transcription_unit begin="459500" end="462180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=459500&end=462180" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+195+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="459500" end="462180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=459500&end=462180" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+195+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	195-0		
 no	195-1		
 io	195-2		
@@ -1815,10 +1815,10 @@ bene	195-6
 no	195-7		
 no	195-8		
 </transcription_unit>
-<transcription_unit begin="460370" end="463020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=460370&end=463020" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+196+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="460370" end="463020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=460370&end=463020" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+196+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxxxxxxxx	196-0		
 </transcription_unit>
-<transcription_unit begin="462540" end="465830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=462540&end=465830" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+197+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="462540" end="465830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=462540&end=465830" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+197+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 non	197-0		
 c'	197-1		
 <g/>
@@ -1833,16 +1833,16 @@ qua	197-9
 io	197-10		
 vado	197-11		
 </transcription_unit>
-<transcription_unit begin="465340" end="466073" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=465340&end=466073" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+198+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="465340" end="466073" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=465340&end=466073" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+198+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	198-0		
 </transcription_unit>
-<transcription_unit begin="466780" end="468420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=466780&end=468420" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+199+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="466780" end="468420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=466780&end=468420" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+199+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	199-0		
 allora	199-1		
 io	199-2		
 direi	199-3		
 </transcription_unit>
-<transcription_unit begin="468920" end="471800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=468920&end=471800" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+200+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="468920" end="471800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=468920&end=471800" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+200+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 a	200-0		
 me	200-1		
 l'	200-2		
@@ -1854,14 +1854,14 @@ per	200-6
 niente	200-7		
 xxxx	200-8		
 </transcription_unit>
-<transcription_unit begin="472730" end="474330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=472730&end=474330" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+201+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="472730" end="474330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=472730&end=474330" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+201+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 colombia	201-0		
 venezuela	201-1		
 </transcription_unit>
-<transcription_unit begin="475630" end="476240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=475630&end=476240" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+202+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="475630" end="476240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=475630&end=476240" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+202+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 guyana	202-0		
 </transcription_unit>
-<transcription_unit begin="477490" end="480250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=477490&end=480250" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+203+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="477490" end="480250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=477490&end=480250" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+203+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ehm	203-0		
 ehm	203-1		
 cioè	203-2		
@@ -1872,21 +1872,21 @@ cioè	203-5
 facile	203-7		
 cioè	203-8		
 </transcription_unit>
-<transcription_unit begin="480580" end="481200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=480580&end=481200" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+204+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="480580" end="481200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=480580&end=481200" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+204+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	204-0		
 </transcription_unit>
-<transcription_unit begin="480630" end="482980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=480630&end=482980" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+205+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="480630" end="482980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=480630&end=482980" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+205+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 colombia	205-0		
 venezuela	205-1		
 <pause/>
 e	205-3		
 guyana	205-4		
 </transcription_unit>
-<transcription_unit begin="483900" end="485620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=483900&end=485620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+206+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="483900" end="485620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=483900&end=485620" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+206+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 guyana	206-0		
 cioè	206-1		
 </transcription_unit>
-<transcription_unit begin="486190" end="491660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=486190&end=491660" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+207+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="486190" end="491660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=486190&end=491660" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+207+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 guyana	207-0		
 surina~	207-1		
 solamente	207-2		
@@ -1910,12 +1910,12 @@ francese	207-17
 e	207-18		
 suriname	207-19		
 </transcription_unit>
-<transcription_unit begin="492020" end="494070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=492020&end=494070" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+208+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="492020" end="494070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=492020&end=494070" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+208+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxxx	208-0		
 <pause/>
 cioè	208-2		
 </transcription_unit>
-<transcription_unit begin="494090" end="496560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=494090&end=496560" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+209+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="494090" end="496560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=494090&end=496560" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+209+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	209-0		
 non	209-1		
 dico	209-2		
@@ -1929,20 +1929,20 @@ francese	209-8
 beli~	209-10		
 bellissima	209-11		
 </transcription_unit>
-<transcription_unit begin="496560" end="497840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=496560&end=497840" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+210+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="496560" end="497840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=496560&end=497840" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+210+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	210-0		
 dove	210-1		
 vuoi	210-2		
 cioè	210-3		
 </transcription_unit>
-<transcription_unit begin="499920" end="501510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=499920&end=501510" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+211+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="499920" end="501510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=499920&end=501510" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+211+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 guardiamo	211-0		
 intanto	211-1		
 questo	211-2		
 posto	211-3		
 qua	211-4		
 </transcription_unit>
-<transcription_unit begin="500620" end="502580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=500620&end=502580" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+212+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="500620" end="502580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=500620&end=502580" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+212+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 beh	212-0		
 sta~	212-1		
 eh	212-2		
@@ -1952,22 +1952,22 @@ c'	212-3
 eh	212-5		
 vai	212-6		
 </transcription_unit>
-<transcription_unit begin="503750" end="506240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=503750&end=506240" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+213+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="503750" end="506240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=503750&end=506240" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+213+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	213-0		
 xxx	213-1		
 <pause/>
 dalla	213-3		
 guyana	213-4		
 </transcription_unit>
-<transcription_unit begin="507200" end="508910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=507200&end=508910" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+214+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="507200" end="508910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=507200&end=508910" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+214+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 che	214-0		
 carino	214-1		
 </transcription_unit>
-<transcription_unit begin="510760" end="511900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=510760&end=511900" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+215+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="510760" end="511900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=510760&end=511900" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+215+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	215-0		
 e	215-1		
 </transcription_unit>
-<transcription_unit begin="511270" end="512690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=511270&end=512690" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+216+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="511270" end="512690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=511270&end=512690" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+216+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	216-0		
 vai	216-1		
 a	216-2		
@@ -1975,7 +1975,7 @@ farti	216-3
 un	216-4		
 safari	216-5		
 </transcription_unit>
-<transcription_unit begin="515480" end="519860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=515480&end=519860" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+217+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="515480" end="519860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=515480&end=519860" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+217+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	217-0		
 vabbè	217-1		
 guarda	217-2		
@@ -1990,7 +1990,7 @@ c'	217-9
 è	217-10		
 grenada	217-11		
 </transcription_unit>
-<transcription_unit begin="520420" end="522420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=520420&end=522420" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+218+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="520420" end="522420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=520420&end=522420" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+218+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 allora	218-0		
 le	218-1		
 le	218-2		
@@ -1998,30 +1998,30 @@ isole	218-3
 sono	218-4		
 stupende	218-5		
 </transcription_unit>
-<transcription_unit begin="522430" end="523907" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=522430&end=523907" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+219+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="522430" end="523907" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=522430&end=523907" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+219+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 okay	219-0		
 <pause/>
 okay	219-2		
 </transcription_unit>
-<transcription_unit begin="523230" end="523900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=523230&end=523900" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+220+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="523230" end="523900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=523230&end=523900" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+220+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 le	220-0		
 isole	220-1		
 </transcription_unit>
-<transcription_unit begin="524200" end="524810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=524200&end=524810" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+221+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="524200" end="524810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=524200&end=524810" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+221+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	221-0		
 ne	221-1		
 </transcription_unit>
-<transcription_unit begin="524700" end="526990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=524700&end=526990" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+222+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="524700" end="526990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=524700&end=526990" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+222+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	222-0		
 le	222-1		
 isole	222-2		
 costano	222-3		
 xxxxare	222-4		
 </transcription_unit>
-<transcription_unit begin="526090" end="526450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=526090&end=526450" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+223+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="526090" end="526450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=526090&end=526450" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+223+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	223-0		
 </transcription_unit>
-<transcription_unit begin="526990" end="530030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=526990&end=530030" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+224+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="526990" end="530030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=526990&end=530030" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+224+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 c'	224-0		
 <g/>
 è	224-1		
@@ -2033,26 +2033,26 @@ rimaniamo	224-5
 un	224-7		
 focus	224-8		
 </transcription_unit>
-<transcription_unit begin="530730" end="531800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=530730&end=531800" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+225+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="530730" end="531800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=530730&end=531800" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+225+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 abbiamo	225-0		
 detto	225-1		
 </transcription_unit>
-<transcription_unit begin="532810" end="534100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=532810&end=534100" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+226+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="532810" end="534100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=532810&end=534100" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+226+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 porca	226-0		
 di	226-1		
 quella	226-2		
 miseria	226-3		
 </transcription_unit>
-<transcription_unit begin="534730" end="535650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=534730&end=535650" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+227+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="534730" end="535650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=534730&end=535650" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+227+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 l'	227-0		
 <g/>
 avevo	227-1		
 detto	227-2		
 </transcription_unit>
-<transcription_unit begin="536010" end="536510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=536010&end=536510" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+228+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="536010" end="536510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=536010&end=536510" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+228+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 bogotà	228-0		
 </transcription_unit>
-<transcription_unit begin="536610" end="539250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=536610&end=539250" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+229+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="536610" end="539250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=536610&end=539250" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+229+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	229-0		
 n~	229-1		
 è	229-2		
@@ -2066,22 +2066,22 @@ hai	229-9
 i~	229-10		
 no	229-11		
 </transcription_unit>
-<transcription_unit begin="538030" end="538970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=538030&end=538970" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+230+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="538030" end="538970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=538030&end=538970" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+230+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 quant'	230-0		
 <g/>
 è	230-1		
 bogotà	230-2		
 </transcription_unit>
-<transcription_unit begin="539650" end="539910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=539650&end=539910" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+231+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="539650" end="539910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=539650&end=539910" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+231+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	231-0		
 </transcription_unit>
-<transcription_unit begin="539910" end="541450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=539910&end=541450" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+232+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="539910" end="541450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=539910&end=541450" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+232+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cartagena	232-0		
 <pause/>
 è	232-2		
 bellissima	232-3		
 </transcription_unit>
-<transcription_unit begin="541550" end="549010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=541550&end=549010" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+233+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="541550" end="549010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=541550&end=549010" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+233+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 a	233-0		
 cartagena	233-1		
 <pause/>
@@ -2104,7 +2104,7 @@ andare	233-18
 a	233-19		
 cartagena	233-20		
 </transcription_unit>
-<transcription_unit begin="549540" end="550700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=549540&end=550700" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+234+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="549540" end="550700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=549540&end=550700" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+234+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	234-0		
 non	234-1		
 c'	234-2		
@@ -2113,13 +2113,13 @@ ha	234-3
 il	234-4		
 volo	234-5		
 </transcription_unit>
-<transcription_unit begin="551050" end="551640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=551050&end=551640" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+235+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="551050" end="551640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=551050&end=551640" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+235+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cazzo	235-0		
 ne	235-1		
 so	235-2		
 io	235-3		
 </transcription_unit>
-<transcription_unit begin="551480" end="553360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=551480&end=553360" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+236+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="551480" end="553360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=551480&end=553360" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+236+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	236-0		
 non	236-1		
 c'	236-2		
@@ -2129,22 +2129,22 @@ te	236-4
 lo	236-5		
 sicuro	236-6		
 </transcription_unit>
-<transcription_unit begin="553830" end="555860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=553830&end=555860" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+237+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="553830" end="555860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=553830&end=555860" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+237+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	237-0		
 a	237-1		
 vedere	237-2		
 <pause/>
 skyscanner	237-4		
 </transcription_unit>
-<transcription_unit begin="560240" end="561410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=560240&end=561410" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+238+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="560240" end="561410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=560240&end=561410" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+238+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cartagena	238-0		
 </transcription_unit>
-<transcription_unit begin="563770" end="565060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=563770&end=565060" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+239+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="563770" end="565060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=563770&end=565060" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+239+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 kətbi	239-0		
 ʕa	239-1		
 cartagena	239-2		
 </transcription_unit>
-<transcription_unit begin="565210" end="569270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=565210&end=569270" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+241+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="565210" end="569270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=565210&end=569270" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+241+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	241-0		
 c'	241-1		
 <g/>
@@ -2162,7 +2162,7 @@ c'	241-9
 cartagena	241-11		
 xx	241-12		
 </transcription_unit>
-<transcription_unit begin="568100" end="569493" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=568100&end=569493" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+243+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="568100" end="569493" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=568100&end=569493" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+243+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ce	243-0		
 ne	243-1		
 vuole	243-2		
@@ -2170,7 +2170,7 @@ uno	243-3
 che	243-4		
 vai	243-5		
 </transcription_unit>
-<transcription_unit begin="569520" end="571310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=569520&end=571310" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+244+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="569520" end="571310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=569520&end=571310" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+244+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ce	244-0		
 ne	244-1		
 sono	244-2		
@@ -2181,16 +2181,16 @@ chiama	244-6
 cartagena	244-7		
 mille	244-8		
 </transcription_unit>
-<transcription_unit begin="571330" end="571790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=571330&end=571790" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+245+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="571330" end="571790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=571330&end=571790" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+245+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	245-0		
 </transcription_unit>
-<transcription_unit begin="576120" end="577770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=576120&end=577770" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+247+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="576120" end="577770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=576120&end=577770" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+247+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	247-0		
 <pause/>
 a	247-2		
 caso	247-3		
 </transcription_unit>
-<transcription_unit begin="577800" end="580670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=577800&end=580670" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+248+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="577800" end="580670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=577800&end=580670" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+248+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 c'	248-0		
 <g/>
 è	248-1		
@@ -2201,7 +2201,7 @@ ma	248-5
 è	248-6		
 caxx	248-7		
 </transcription_unit>
-<transcription_unit begin="577960" end="579250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=577960&end=579250" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+249+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="577960" end="579250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=577960&end=579250" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+249+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 beh	249-0		
 oggi	249-1		
 non	249-2		
@@ -2209,14 +2209,14 @@ te	249-3
 lo	249-4		
 da	249-5		
 </transcription_unit>
-<transcription_unit begin="584890" end="586600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=584890&end=586600" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+250+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="584890" end="586600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=584890&end=586600" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+250+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 visto	250-0		
 c'	250-1		
 <g/>
 è	250-2		
 cartagena	250-3		
 </transcription_unit>
-<transcription_unit begin="584890" end="588210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=584890&end=588210" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+251+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="584890" end="588210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=584890&end=588210" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+251+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xx	251-0		
 aspe'	251-1		
 eh	251-2		
@@ -2234,7 +2234,7 @@ c'	251-10
 lo	251-12		
 scalo	251-13		
 </transcription_unit>
-<transcription_unit begin="587460" end="590820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=587460&end=590820" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+252+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="587460" end="590820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=587460&end=590820" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+252+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	252-0		
 ma	252-1		
 lo	252-2		
@@ -2250,22 +2250,22 @@ lo	252-11
 farai	252-12		
 altrove	252-13		
 </transcription_unit>
-<transcription_unit begin="588580" end="590330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=588580&end=590330" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+253+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="588580" end="590330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=588580&end=590330" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+253+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 c'	253-0		
 <g/>
 è	253-1		
 <pause/>
 minchia	253-3		
 </transcription_unit>
-<transcription_unit begin="591240" end="591790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=591240&end=591790" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+254+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="591240" end="591790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=591240&end=591790" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+254+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 madrid	254-0		
 </transcription_unit>
-<transcription_unit begin="591650" end="592900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=591650&end=592900" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+255+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="591650" end="592900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=591650&end=592900" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+255+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 madrid	255-0		
 eh	255-1		
 bogotà	255-2		
 </transcription_unit>
-<transcription_unit begin="593100" end="595220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=593100&end=595220" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+256+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="593100" end="595220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=593100&end=595220" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+256+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 x	256-0		
 x	256-1		
 x	256-2		
@@ -2274,11 +2274,11 @@ x	256-4
 x	256-5		
 x	256-6		
 </transcription_unit>
-<transcription_unit begin="595480" end="596330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=595480&end=596330" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+257+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="595480" end="596330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=595480&end=596330" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+257+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 wajh-ək	257-0		
 qāsiḥ	257-1		
 </transcription_unit>
-<transcription_unit begin="596340" end="600410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=596340&end=600410" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+259+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="596340" end="600410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=596340&end=600410" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+259+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 secondo	259-0		
 me	259-1		
 uno	259-2		
@@ -2301,13 +2301,13 @@ lo	259-17
 dà	259-18		
 diretto	259-19		
 </transcription_unit>
-<transcription_unit begin="596650" end="598370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=596650&end=598370" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+260+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="596650" end="598370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=596650&end=598370" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+260+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 deve	260-0		
 avere	260-1		
 sempre	260-2		
 ragione	260-3		
 </transcription_unit>
-<transcription_unit begin="600070" end="602670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=600070&end=602670" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+261+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="600070" end="602670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=600070&end=602670" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+261+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	261-0		
 va	261-1		
 bene	261-2		
@@ -2317,7 +2317,7 @@ hai	261-5
 ragione	261-6		
 ca~	261-7		
 </transcription_unit>
-<transcription_unit begin="601310" end="602600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=601310&end=602600" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+262+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="601310" end="602600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=601310&end=602600" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+262+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 adesso	262-0		
 metto	262-1		
 un'	262-2		
@@ -2325,7 +2325,7 @@ un'	262-2
 altra	262-3		
 data	262-4		
 </transcription_unit>
-<transcription_unit begin="602870" end="603920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=602870&end=603920" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+263+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="602870" end="603920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=602870&end=603920" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+263+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 adesso	263-0		
 metto	263-1		
 un'	263-2		
@@ -2333,10 +2333,10 @@ un'	263-2
 altra	263-3		
 data	263-4		
 </transcription_unit>
-<transcription_unit begin="603420" end="603620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=603420&end=603620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+264+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="603420" end="603620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=603420&end=603620" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+264+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	264-0		
 </transcription_unit>
-<transcription_unit begin="605240" end="608500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=605240&end=608500" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+265+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="605240" end="608500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=605240&end=608500" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+265+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	265-0		
 vai	265-1		
 a	265-2		
@@ -2350,11 +2350,11 @@ cartagena	265-9
 <pause/>
 cioè	265-11		
 </transcription_unit>
-<transcription_unit begin="607220" end="607850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=607220&end=607850" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+266+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="607220" end="607850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=607220&end=607850" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+266+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	266-0		
 eh	266-1		
 </transcription_unit>
-<transcription_unit begin="608390" end="613230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=608390&end=613230" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+267+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="608390" end="613230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=608390&end=613230" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+267+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	267-0		
 è	267-1		
 sicura	267-2		
@@ -2375,10 +2375,10 @@ trovare	267-16
 il	267-17		
 volo	267-18		
 </transcription_unit>
-<transcription_unit begin="609830" end="610190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=609830&end=610190" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+268+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="609830" end="610190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=609830&end=610190" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+268+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	268-0		
 </transcription_unit>
-<transcription_unit begin="613590" end="616270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=613590&end=616270" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+269+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="613590" end="616270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=613590&end=616270" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+269+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mentre	269-0		
 quelle	269-1		
 devi	269-2		
@@ -2388,14 +2388,14 @@ forza	269-5
 spostamento	269-6		
 interno	269-7		
 </transcription_unit>
-<transcription_unit begin="617660" end="618770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=617660&end=618770" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+270+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="617660" end="618770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=617660&end=618770" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+270+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	270-0		
 comunque	270-1		
 </transcription_unit>
-<transcription_unit begin="621800" end="622460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=621800&end=622460" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+271+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="621800" end="622460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=621800&end=622460" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+271+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	271-0		
 </transcription_unit>
-<transcription_unit begin="623020" end="626500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=623020&end=626500" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+272+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="623020" end="626500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=623020&end=626500" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+272+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 allora	272-0		
 guarda	272-1		
 gua~	272-2		
@@ -2404,7 +2404,7 @@ no	272-4
 aspetta	272-5		
 xx	272-6		
 </transcription_unit>
-<transcription_unit begin="623040" end="626470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=623040&end=626470" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+273+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="623040" end="626470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=623040&end=626470" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+273+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	273-0		
 che	273-1		
 se	273-2		
@@ -2416,7 +2416,7 @@ bogotà	273-7
 e	273-8		
 cartagena	273-9		
 </transcription_unit>
-<transcription_unit begin="626600" end="630220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=626600&end=630220" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+274+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="626600" end="630220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=626600&end=630220" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+274+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 stai	274-0		
 per	274-1		
 arrivare	274-2		
@@ -2425,7 +2425,7 @@ venezuela	274-4
 sicuramente	274-5		
 no	274-6		
 </transcription_unit>
-<transcription_unit begin="628420" end="630210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=628420&end=630210" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+275+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="628420" end="630210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=628420&end=630210" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+275+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 anche	275-0		
 più	275-1		
 facile	275-2		
@@ -2433,7 +2433,7 @@ facile	275-2
 più	275-4		
 vicino	275-5		
 </transcription_unit>
-<transcription_unit begin="630720" end="632810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=630720&end=632810" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+276+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="630720" end="632810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=630720&end=632810" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+276+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 con	276-0		
 cosa	276-1		
 vuoi	276-2		
@@ -2443,7 +2443,7 @@ col	276-5
 pullman	276-6		
 xx	276-7		
 </transcription_unit>
-<transcription_unit begin="632890" end="635270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=632890&end=635270" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+277+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="632890" end="635270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=632890&end=635270" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+277+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	277-0		
 o	277-1		
 col	277-2		
@@ -2455,7 +2455,7 @@ l'	277-6
 aereo	277-7		
 perché	277-8		
 </transcription_unit>
-<transcription_unit begin="633190" end="637370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=633190&end=637370" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+278+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="633190" end="637370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=633190&end=637370" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+278+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 non	278-0		
 con	278-1		
 l'	278-2		
@@ -2476,7 +2476,7 @@ fare	278-14
 pem	278-15		
 pem	278-16		
 </transcription_unit>
-<transcription_unit begin="637790" end="642130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=637790&end=642130" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+279+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="637790" end="642130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=637790&end=642130" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+279+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	279-0		
 essendo	279-1		
 comunque	279-2		
@@ -2497,32 +2497,32 @@ c'	279-14
 <g/>
 è	279-15		
 </transcription_unit>
-<transcription_unit begin="641010" end="642470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=641010&end=642470" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+280+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="641010" end="642470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=641010&end=642470" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+280+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	280-0		
 <pause/>
 vai	280-2		
 a	280-3		
 vedere	280-4		
 </transcription_unit>
-<transcription_unit begin="643010" end="644760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=643010&end=644760" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+281+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="643010" end="644760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=643010&end=644760" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+281+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 su	281-0		
 sky~	281-1		
 <pause/>
 skyscanner	281-3		
 </transcription_unit>
-<transcription_unit begin="644780" end="645590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=644780&end=645590" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+282+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="644780" end="645590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=644780&end=645590" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+282+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 skyscanner	282-0		
 </transcription_unit>
-<transcription_unit begin="645700" end="647240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=645700&end=647240" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+283+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="645700" end="647240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=645700&end=647240" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+283+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	283-0		
 escono	283-1		
 x	283-2		
 aeroporti	283-3		
 </transcription_unit>
-<transcription_unit begin="649540" end="649960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=649540&end=649960" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+284+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="649540" end="649960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=649540&end=649960" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+284+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	284-0		
 </transcription_unit>
-<transcription_unit begin="661710" end="663160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=661710&end=663160" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+285+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="661710" end="663160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=661710&end=663160" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+285+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	285-0		
 neanch'	285-1		
 <g/>
@@ -2530,13 +2530,13 @@ io	285-2
 <pause/>
 cosa	285-4		
 </transcription_unit>
-<transcription_unit begin="663180" end="664760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=663180&end=664760" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+286+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="663180" end="664760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=663180&end=664760" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+286+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 la	286-0		
 capitale	286-1		
 della	286-2		
 venezuela	286-3		
 </transcription_unit>
-<transcription_unit begin="668080" end="670150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=668080&end=670150" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+287+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="668080" end="670150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=668080&end=670150" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+287+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 dai	287-0		
 non	287-1		
 xmarmi	287-2		
@@ -2544,7 +2544,7 @@ in	287-3
 ste	287-4		
 xxxxx	287-5		
 </transcription_unit>
-<transcription_unit begin="669980" end="671860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=669980&end=671860" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+288+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="669980" end="671860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=669980&end=671860" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+288+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	288-0		
 mi	288-1		
 ero	288-2		
@@ -2553,36 +2553,36 @@ cosa	288-4
 bisogna	288-5		
 fare	288-6		
 </transcription_unit>
-<transcription_unit begin="672190" end="673460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=672190&end=673460" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+289+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="672190" end="673460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=672190&end=673460" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+289+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	289-0		
 andare	289-1		
 a	289-2		
 venezuela	289-3		
 </transcription_unit>
-<transcription_unit begin="674770" end="676690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=674770&end=676690" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+290+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="674770" end="676690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=674770&end=676690" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+290+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 argh	290-0		
 perché	290-1		
 esco	290-2		
 ogni	290-3		
 volta	290-4		
 </transcription_unit>
-<transcription_unit begin="677380" end="678090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=677380&end=678090" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+291+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="677380" end="678090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=677380&end=678090" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+291+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 caracas	291-0		
 </transcription_unit>
-<transcription_unit begin="686750" end="687640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=686750&end=687640" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+292+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="686750" end="687640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=686750&end=687640" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+292+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 dove	292-0		
 scali	292-1		
 </transcription_unit>
-<transcription_unit begin="689100" end="690290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=689100&end=690290" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+293+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="689100" end="690290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=689100&end=690290" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+293+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 diciassette	293-0		
 ore	293-1		
 </transcription_unit>
-<transcription_unit begin="690290" end="690967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=690290&end=690967" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+294+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="690290" end="690967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=690290&end=690967" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+294+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cazzo	294-0		
 vuol	294-1		
 dire	294-2		
 </transcription_unit>
-<transcription_unit begin="691790" end="695310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=691790&end=695310" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+295+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="691790" end="695310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=691790&end=695310" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+295+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	295-0		
 eh	295-1		
 devi	295-2		
@@ -2599,7 +2599,7 @@ su	295-12
 in	295-13		
 cima	295-14		
 </transcription_unit>
-<transcription_unit begin="695630" end="698400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=695630&end=698400" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+296+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="695630" end="698400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=695630&end=698400" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+296+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	296-0		
 non	296-1		
 ci	296-2		
@@ -2611,39 +2611,39 @@ paesino	296-7
 piccolo	296-8		
 sicuramente	296-9		
 </transcription_unit>
-<transcription_unit begin="698660" end="699670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=698660&end=699670" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+297+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="698660" end="699670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=698660&end=699670" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+297+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	297-0		
 qua	297-1		
 c'	297-2		
 <g/>
 è	297-3		
 </transcription_unit>
-<transcription_unit begin="699810" end="700650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=699810&end=700650" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+298+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="699810" end="700650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=699810&end=700650" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+298+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 dove	298-0		
 </transcription_unit>
-<transcription_unit begin="701060" end="701910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=701060&end=701910" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+299+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="701060" end="701910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=701060&end=701910" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+299+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 caracas	299-0		
 </transcription_unit>
-<transcription_unit begin="703140" end="705480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=703140&end=705480" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+300+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="703140" end="705480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=703140&end=705480" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+300+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	300-0		
 è	300-1		
 quel	300-2		
 xx	300-3		
 xx	300-4		
 </transcription_unit>
-<transcription_unit begin="705480" end="706350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=705480&end=706350" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+301+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="705480" end="706350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=705480&end=706350" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+301+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 da	301-0		
 quanto	301-1		
 xxx	301-2		
 </transcription_unit>
-<transcription_unit begin="705880" end="707340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=705880&end=707340" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+302+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="705880" end="707340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=705880&end=707340" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+302+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tu	302-0		
 stai	302-1		
 facendo	302-2		
 xx	302-3		
 xx	302-4		
 </transcription_unit>
-<transcription_unit begin="709430" end="711550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=709430&end=711550" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+303+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="709430" end="711550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=709430&end=711550" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+303+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 è	303-0		
 per	303-1		
 quello	303-2		
@@ -2657,7 +2657,7 @@ l'	303-9
 <g/>
 aereo	303-10		
 </transcription_unit>
-<transcription_unit begin="712660" end="715690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=712660&end=715690" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+304+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="712660" end="715690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=712660&end=715690" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+304+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	304-0		
 è	304-1		
 difficile	304-2		
@@ -2666,7 +2666,7 @@ trovare	304-4
 <pause/>
 quel	304-6		
 </transcription_unit>
-<transcription_unit begin="716030" end="718550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=716030&end=718550" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+305+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="716030" end="718550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=716030&end=718550" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+305+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	305-0		
 bogotà	305-1		
 è	305-2		
@@ -2678,7 +2678,7 @@ non	305-7
 è	305-8		
 semplice	305-9		
 </transcription_unit>
-<transcription_unit begin="717830" end="723370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=717830&end=723370" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+306+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="717830" end="723370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=717830&end=723370" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+306+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 lo	306-0		
 so	306-1		
 però	306-2		
@@ -2696,7 +2696,7 @@ qualcos'	306-13
 <g/>
 altro	306-14		
 </transcription_unit>
-<transcription_unit begin="722170" end="727870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=722170&end=727870" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+307+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="722170" end="727870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=722170&end=727870" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+307+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ascolta	307-0		
 secondo	307-1		
 me	307-2		
@@ -2713,14 +2713,14 @@ xx	307-12
 il	307-13		
 bus	307-14		
 </transcription_unit>
-<transcription_unit begin="727880" end="729580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=727880&end=729580" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+308+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="727880" end="729580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=727880&end=729580" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+308+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	308-0		
 prova	308-1		
 a	308-2		
 vedere	308-3		
 book	308-4		
 </transcription_unit>
-<transcription_unit begin="729860" end="731730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=729860&end=731730" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+309+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="729860" end="731730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=729860&end=731730" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+309+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 poi	309-0		
 c'	309-1		
 <g/>
@@ -2731,13 +2731,13 @@ che	309-5
 è	309-6		
 carina	309-7		
 </transcription_unit>
-<transcription_unit begin="733800" end="735460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=733800&end=735460" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+310+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="733800" end="735460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=733800&end=735460" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+310+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	310-0		
 bisognerà	310-1		
 organizzarla	310-2		
 bene	310-3		
 </transcription_unit>
-<transcription_unit begin="735930" end="737950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=735930&end=737950" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+311+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="735930" end="737950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=735930&end=737950" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+311+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	311-0		
 non	311-1		
 è	311-2		
@@ -2745,7 +2745,7 @@ solo	311-3
 cose	311-4		
 che	311-5		
 </transcription_unit>
-<transcription_unit begin="736650" end="739360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=736650&end=739360" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+312+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="736650" end="739360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=736650&end=739360" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+312+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 bisogna	312-0		
 vedere	312-1		
 più	312-2		
@@ -2760,7 +2760,7 @@ settimana	312-10
 ci	312-11		
 sta	312-12		
 </transcription_unit>
-<transcription_unit begin="739880" end="741380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=739880&end=741380" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+313+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="739880" end="741380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=739880&end=741380" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+313+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	313-0		
 te	313-1		
 la	313-2		
@@ -2769,11 +2769,11 @@ un	313-4
 po'	313-5		
 meglio	313-6		
 </transcription_unit>
-<transcription_unit begin="742080" end="742590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=742080&end=742590" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+314+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="742080" end="742590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=742080&end=742590" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+314+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	314-0		
 ah	314-1		
 </transcription_unit>
-<transcription_unit begin="743030" end="748160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=743030&end=748160" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+315+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="743030" end="748160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=743030&end=748160" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+315+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 anche	315-0		
 perché	315-1		
 il	315-2		
@@ -2801,11 +2801,11 @@ ti	315-21
 va	315-22		
 via	315-23		
 </transcription_unit>
-<transcription_unit begin="746560" end="747010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=746560&end=747010" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+316+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="746560" end="747010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=746560&end=747010" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+316+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	316-0		
 beh	316-1		
 </transcription_unit>
-<transcription_unit begin="748160" end="749660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=748160&end=749660" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+317+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="748160" end="749660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=748160&end=749660" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+317+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	317-0		
 pure	317-1		
 io	317-2		
@@ -2813,7 +2813,7 @@ in	317-3
 giappone	317-4		
 sì	317-5		
 </transcription_unit>
-<transcription_unit begin="748170" end="749940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=748170&end=749940" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+318+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="748170" end="749940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=748170&end=749940" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+318+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 al	318-0		
 ritorno	318-1		
 la	318-2		
@@ -2821,39 +2821,39 @@ stessa	318-3
 cosa	318-4		
 quindi	318-5		
 </transcription_unit>
-<transcription_unit begin="750970" end="752400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=750970&end=752400" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+319+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="750970" end="752400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=750970&end=752400" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+319+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ti	319-0		
 sei	319-1		
 già	319-2		
 bruciato	319-3		
 </transcription_unit>
-<transcription_unit begin="753350" end="754020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=753350&end=754020" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+320+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="753350" end="754020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=753350&end=754020" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+320+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 due	320-0		
 giorni	320-1		
 </transcription_unit>
-<transcription_unit begin="754230" end="754720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=754230&end=754720" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+321+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="754230" end="754720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=754230&end=754720" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+321+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	321-0		
 sì	321-1		
 </transcription_unit>
-<transcription_unit begin="756670" end="757820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=756670&end=757820" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+322+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="756670" end="757820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=756670&end=757820" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+322+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	322-0		
 allora	322-1		
 sarebbe	322-2		
 </transcription_unit>
-<transcription_unit begin="759250" end="760950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=759250&end=760950" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+323+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="759250" end="760950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=759250&end=760950" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+323+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 medellin	323-0		
 cioè	323-1		
 avevo	323-2		
 guarda~	323-3		
 </transcription_unit>
-<transcription_unit begin="760960" end="761300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=760960&end=761300" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+324+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="760960" end="761300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=760960&end=761300" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+324+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	324-0		
 ah	324-1		
 </transcription_unit>
-<transcription_unit begin="761830" end="762510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=761830&end=762510" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+325+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="761830" end="762510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=761830&end=762510" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+325+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 medellin	325-0		
 </transcription_unit>
-<transcription_unit begin="763300" end="766070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=763300&end=766070" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+326+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="763300" end="766070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=763300&end=766070" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+326+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	326-0		
 quella	326-1		
 la	326-2		
@@ -2862,15 +2862,15 @@ tranquillamente	326-4
 col	326-5		
 pullman	326-6		
 </transcription_unit>
-<transcription_unit begin="763590" end="764550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=763590&end=764550" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+327+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="763590" end="764550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=763590&end=764550" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+327+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	327-0		
 sarebbe	327-1		
 xaṭā	327-2		
 </transcription_unit>
-<transcription_unit begin="766110" end="766930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=766110&end=766930" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+329+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="766110" end="766930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=766110&end=766930" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+329+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 esatto	329-0		
 </transcription_unit>
-<transcription_unit begin="767260" end="770320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=767260&end=770320" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+330+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="767260" end="770320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=767260&end=770320" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+330+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	330-0		
 poi	330-1		
 da	330-2		
@@ -2890,7 +2890,7 @@ va	330-13
 a	330-14		
 cartagena	330-15		
 </transcription_unit>
-<transcription_unit begin="771040" end="774620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=771040&end=774620" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+331+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="771040" end="774620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=771040&end=774620" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+331+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 da	331-0		
 cartagena	331-1		
 si	331-2		
@@ -2904,7 +2904,7 @@ qua	331-9
 col	331-10		
 bus	331-11		
 </transcription_unit>
-<transcription_unit begin="773860" end="776590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=773860&end=776590" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+332+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="773860" end="776590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=773860&end=776590" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+332+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	332-0		
 ma	332-1		
 <pause/>
@@ -2913,7 +2913,7 @@ no	332-4
 no	332-5		
 no	332-6		
 </transcription_unit>
-<transcription_unit begin="777030" end="781550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=777030&end=781550" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+333+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="777030" end="781550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=777030&end=781550" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+333+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 te	333-0		
 ti	333-1		
 sembra	333-2		
@@ -2929,7 +2929,7 @@ l'	333-10
 a	333-11		
 long	333-12		
 </transcription_unit>
-<transcription_unit begin="781850" end="784680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=781850&end=784680" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+334+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="781850" end="784680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=781850&end=784680" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+334+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vediamo	334-0		
 quanto	334-1		
 è	334-2		
@@ -2940,14 +2940,14 @@ barranquilla	334-6
 per	334-7		
 esempio	334-8		
 </transcription_unit>
-<transcription_unit begin="786810" end="788670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=786810&end=788670" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+335+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="786810" end="788670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=786810&end=788670" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+335+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 devi	335-0		
 vedere	335-1		
 da	335-2		
 <pause/>
 bogotà	335-4		
 </transcription_unit>
-<transcription_unit begin="789880" end="791560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=789880&end=791560" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+336+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="789880" end="791560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=789880&end=791560" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+336+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	336-0		
 abbiamo	336-1		
 detto	336-2		
@@ -2956,7 +2956,7 @@ bogotà	336-4
 a	336-5		
 xx	336-6		
 </transcription_unit>
-<transcription_unit begin="791220" end="793830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=791220&end=793830" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+337+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="791220" end="793830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=791220&end=793830" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+337+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	337-0		
 non	337-1		
 da	337-2		
@@ -2967,14 +2967,14 @@ l'	337-6
 <g/>
 altra	337-7		
 </transcription_unit>
-<transcription_unit begin="794490" end="795240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=794490&end=795240" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+338+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="794490" end="795240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=794490&end=795240" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+338+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	338-0		
 medellin	338-1		
 </transcription_unit>
-<transcription_unit begin="794750" end="795220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=794750&end=795220" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+339+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="794750" end="795220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=794750&end=795220" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+339+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 medellin	339-0		
 </transcription_unit>
-<transcription_unit begin="795740" end="797560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=795740&end=797560" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+340+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="795740" end="797560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=795740&end=797560" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+340+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	340-0		
 abbiamo	340-1		
 detto	340-2		
@@ -2985,7 +2985,7 @@ lì	340-6
 in	340-7		
 aereo	340-8		
 </transcription_unit>
-<transcription_unit begin="797580" end="800027" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=797580&end=800027" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+341+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="797580" end="800027" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=797580&end=800027" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+341+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	341-0		
 okay	341-1		
 ah	341-2		
@@ -2995,13 +2995,13 @@ ah	341-5
 dicevo	341-6		
 cioè	341-7		
 </transcription_unit>
-<transcription_unit begin="797793" end="799890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=797793&end=799890" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+342+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="797793" end="799890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=797793&end=799890" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+342+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	342-0		
 è	342-1		
 lontano	342-2		
 cioè	342-3		
 </transcription_unit>
-<transcription_unit begin="800120" end="805045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=800120&end=805045" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+343+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="800120" end="805045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=800120&end=805045" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+343+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	343-0		
 dicevo	343-1		
 in	343-2		
@@ -3025,7 +3025,7 @@ tempo	343-19
 ci	343-20		
 metti	343-21		
 </transcription_unit>
-<transcription_unit begin="805045" end="807900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=805045&end=807900" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+344+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="805045" end="807900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=805045&end=807900" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+344+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	344-0		
 è	344-1		
 soltanto	344-2		
@@ -3036,7 +3036,7 @@ vuoi	344-6
 met~	344-7		
 stare	344-8		
 </transcription_unit>
-<transcription_unit begin="807930" end="811010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=807930&end=811010" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+345+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="807930" end="811010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=807930&end=811010" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+345+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 allora	345-0		
 vediamo	345-1		
 ancora	345-2		
@@ -3049,7 +3049,7 @@ quant'	345-6
 in	345-8		
 bus	345-9		
 </transcription_unit>
-<transcription_unit begin="812200" end="815600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=812200&end=815600" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+346+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="812200" end="815600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=812200&end=815600" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+346+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	346-0		
 perché	346-1		
 stai	346-2		
@@ -3060,15 +3060,15 @@ posti	346-5
 okay	346-7		
 belli	346-8		
 </transcription_unit>
-<transcription_unit begin="812390" end="812980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=812390&end=812980" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+347+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="812390" end="812980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=812390&end=812980" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+347+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 più	347-0		
 o	347-1		
 meno	347-2		
 </transcription_unit>
-<transcription_unit begin="814660" end="815340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=814660&end=815340" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+348+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="814660" end="815340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=814660&end=815340" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+348+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	348-0		
 </transcription_unit>
-<transcription_unit begin="815800" end="819800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=815800&end=819800" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+349+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="815800" end="819800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=815800&end=819800" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+349+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	349-0		
 <pause/>
 che	349-2		
@@ -3082,7 +3082,7 @@ settimane	349-9
 fai	349-10		
 fatica	349-11		
 </transcription_unit>
-<transcription_unit begin="820050" end="824750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=820050&end=824750" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+350+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="820050" end="824750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=820050&end=824750" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+350+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	350-0		
 due	350-1		
 settiman~	350-2		
@@ -3094,7 +3094,7 @@ colombia	350-7
 eh	350-8		
 eh	350-9		
 </transcription_unit>
-<transcription_unit begin="824780" end="827660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=824780&end=827660" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+351+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="824780" end="827660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=824780&end=827660" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+351+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	351-0		
 novantadue	351-1		
 chilometri	351-2		
@@ -3103,43 +3103,43 @@ non	351-4
 è	351-5		
 lontana	351-6		
 </transcription_unit>
-<transcription_unit begin="827980" end="828930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=827980&end=828930" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+352+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="827980" end="828930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=827980&end=828930" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+352+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 quello	352-0		
 va	352-1		
 bene	352-2		
 </transcription_unit>
-<transcription_unit begin="828960" end="829860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=828960&end=829860" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+353+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="828960" end="829860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=828960&end=829860" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+353+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	353-0		
 ci	353-1		
 sta	353-2		
 </transcription_unit>
-<transcription_unit begin="830500" end="831520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=830500&end=831520" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+354+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="830500" end="831520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=830500&end=831520" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+354+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	354-0		
 no	354-1		
 okay	354-2		
 </transcription_unit>
-<transcription_unit begin="831520" end="832380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=831520&end=832380" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+355+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="831520" end="832380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=831520&end=832380" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+355+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 un'	355-0		
 <g/>
 ora	355-1		
 e	355-2		
 quaranta	355-3		
 </transcription_unit>
-<transcription_unit begin="833480" end="835260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=833480&end=835260" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+356+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="833480" end="835260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=833480&end=835260" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+356+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	356-0		
 io	356-1		
 dico	356-2		
 per	356-3		
 questo	356-4		
 </transcription_unit>
-<transcription_unit begin="835850" end="837220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=835850&end=837220" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+357+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="835850" end="837220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=835850&end=837220" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+357+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 hādīk	357-0		
 gəlna	357-1		
 lī-k	357-2		
 il	357-3		
 volo	357-4		
 </transcription_unit>
-<transcription_unit begin="837250" end="842780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=837250&end=842780" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+359+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="837250" end="842780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=837250&end=842780" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+359+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 il	359-0		
 volo	359-1		
 ma	359-2		
@@ -3158,13 +3158,13 @@ sali	359-14
 e	359-15		
 sali	359-16		
 </transcription_unit>
-<transcription_unit begin="843110" end="844350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=843110&end=844350" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+360+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="843110" end="844350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=843110&end=844350" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+360+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cosa	360-0		
 non	360-1		
 ho	360-2		
 capito	360-3		
 </transcription_unit>
-<transcription_unit begin="844600" end="848750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=844600&end=848750" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+361+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="844600" end="848750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=844600&end=848750" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+361+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 da	361-0		
 medellin	361-1		
 <pause/>
@@ -3180,7 +3180,7 @@ tornare	361-10
 a	361-11		
 bogotà	361-12		
 </transcription_unit>
-<transcription_unit begin="849080" end="852820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=849080&end=852820" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+362+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="849080" end="852820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=849080&end=852820" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+362+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	362-0		
 qua~	362-1		
 a~	362-2		
@@ -3197,21 +3197,21 @@ bogotà	362-12
 a	362-13		
 salire	362-14		
 </transcription_unit>
-<transcription_unit begin="855180" end="855950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=855180&end=855950" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+363+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="855180" end="855950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=855180&end=855950" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+363+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vediamo	363-0		
 </transcription_unit>
-<transcription_unit begin="857160" end="858030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=857160&end=858030" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+364+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="857160" end="858030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=857160&end=858030" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+364+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 è	364-0		
 per	364-1		
 quello	364-2		
 </transcription_unit>
-<transcription_unit begin="858040" end="858760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=858040&end=858760" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+365+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="858040" end="858760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=858040&end=858760" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+365+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 medellin	365-0		
 </transcription_unit>
-<transcription_unit begin="860590" end="861640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=860590&end=861640" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+366+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="860590" end="861640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=860590&end=861640" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+366+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cartagena	366-0		
 </transcription_unit>
-<transcription_unit begin="867150" end="869960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=867150&end=869960" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+367+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="867150" end="869960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=867150&end=869960" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+367+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mmm	367-0		
 xx	367-1		
 diretto	367-2		
@@ -3222,11 +3222,11 @@ l'	367-6
 <g/>
 altro	367-7		
 </transcription_unit>
-<transcription_unit begin="870060" end="870570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=870060&end=870570" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+368+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="870060" end="870570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=870060&end=870570" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+368+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tre	368-0		
 euro	368-1		
 </transcription_unit>
-<transcription_unit begin="870620" end="873140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=870620&end=873140" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+369+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="870620" end="873140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=870620&end=873140" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+369+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ventitré	369-0		
 euro	369-1		
 <pause/>
@@ -3235,7 +3235,7 @@ costa	369-4
 un	369-5		
 cazzo	369-6		
 </transcription_unit>
-<transcription_unit begin="879620" end="881710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=879620&end=881710" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+370+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="879620" end="881710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=879620&end=881710" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+370+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 un'	370-0		
 <g/>
 ora	370-1		
@@ -3244,23 +3244,23 @@ dieci	370-3
 <pause/>
 diretto	370-5		
 </transcription_unit>
-<transcription_unit begin="882010" end="882910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=882010&end=882910" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+371+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="882010" end="882910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=882010&end=882910" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+371+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 da	371-0		
 medellin	371-1		
 </transcription_unit>
-<transcription_unit begin="883720" end="884900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=883720&end=884900" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+372+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="883720" end="884900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=883720&end=884900" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+372+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 già	372-0		
 così	372-1		
 ci	372-2		
 sta	372-3		
 </transcription_unit>
-<transcription_unit begin="884520" end="885820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=884520&end=885820" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+373+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="884520" end="885820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=884520&end=885820" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+373+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 da	373-0		
 medellin	373-1		
 a	373-2		
 cartagena	373-3		
 </transcription_unit>
-<transcription_unit begin="891790" end="896500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=891790&end=896500" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+374+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="891790" end="896500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=891790&end=896500" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+374+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	374-0		
 questo	374-1		
 è	374-2		
@@ -3282,17 +3282,17 @@ tutto	374-17
 prima	374-18		
 xx	374-19		
 </transcription_unit>
-<transcription_unit begin="893670" end="897230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=893670&end=897230" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+375+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="893670" end="897230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=893670&end=897230" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+375+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	375-0		
 però	375-1		
 però	375-2		
 sì	375-3		
 ma	375-4		
 </transcription_unit>
-<transcription_unit begin="897810" end="898080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=897810&end=898080" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+376+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="897810" end="898080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=897810&end=898080" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+376+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cosa	376-0		
 </transcription_unit>
-<transcription_unit begin="898093" end="903833" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=898093&end=903833" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+377+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="898093" end="903833" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=898093&end=903833" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+377+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	377-0		
 secondo	377-1		
 me	377-2		
@@ -3313,12 +3313,12 @@ poi	377-16
 potrei	377-17		
 sbagliarmi	377-18		
 </transcription_unit>
-<transcription_unit begin="903870" end="904660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=903870&end=904660" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+378+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="903870" end="904660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=903870&end=904660" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+378+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mh	378-0		
 no	378-1		
 no	378-2		
 </transcription_unit>
-<transcription_unit begin="904660" end="909550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=904660&end=909550" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+379+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="904660" end="909550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=904660&end=909550" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+379+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 se	379-0		
 vogliamo	379-1		
 vedere	379-2		
@@ -3333,7 +3333,7 @@ in	379-10
 una	379-11		
 città	379-12		
 </transcription_unit>
-<transcription_unit begin="909753" end="917170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=909753&end=917170" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+380+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="909753" end="917170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=909753&end=917170" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+380+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 fai	380-0		
 fatica	380-1		
 a	380-2		
@@ -3362,14 +3362,14 @@ all'	380-24
 <g/>
 altro	380-25		
 </transcription_unit>
-<transcription_unit begin="917700" end="919130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=917700&end=919130" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+381+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="917700" end="919130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=917700&end=919130" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+381+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	381-0		
 allora	381-1		
 bisogna	381-2		
 scegliere	381-3		
 tra	381-4		
 </transcription_unit>
-<transcription_unit begin="918400" end="920690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=918400&end=920690" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+382+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="918400" end="920690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=918400&end=920690" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+382+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 secondo	382-0		
 me	382-1		
 hai	382-2		
@@ -3378,7 +3378,7 @@ xxxx	382-4
 un	382-5		
 posto	382-6		
 </transcription_unit>
-<transcription_unit begin="919620" end="923000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=919620&end=923000" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+383+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="919620" end="923000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=919620&end=923000" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+383+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 bisogna	383-0		
 scegliere	383-1		
 una	383-2		
@@ -3391,10 +3391,10 @@ perché	383-8
 arrivi	383-9		
 lì	383-10		
 </transcription_unit>
-<transcription_unit begin="921700" end="922050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=921700&end=922050" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+384+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="921700" end="922050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=921700&end=922050" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+384+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	384-0		
 </transcription_unit>
-<transcription_unit begin="923910" end="926460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=923910&end=926460" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+385+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="923910" end="926460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=923910&end=926460" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+385+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	385-0		
 allora	385-1		
 bogotà	385-2		
@@ -3403,7 +3403,7 @@ direttamente	385-4
 a	385-5		
 cartagena	385-6		
 </transcription_unit>
-<transcription_unit begin="927000" end="928560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=927000&end=928560" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+386+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="927000" end="928560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=927000&end=928560" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+386+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 poi	386-0		
 da	386-1		
 cartagena	386-2		
@@ -3411,7 +3411,7 @@ vai	386-3
 a	386-4		
 venezuela	386-5		
 </transcription_unit>
-<transcription_unit begin="928750" end="931640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=928750&end=931640" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+387+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="928750" end="931640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=928750&end=931640" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+387+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	387-0		
 quindi	387-1		
 fai	387-2		
@@ -3423,26 +3423,26 @@ eh	387-7
 tutto	387-8		
 okay	387-9		
 </transcription_unit>
-<transcription_unit begin="930250" end="931730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=930250&end=931730" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+388+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="930250" end="931730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=930250&end=931730" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+388+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 solo	388-0		
 due	388-1		
 xxx	388-2		
 e	388-3		
 </transcription_unit>
-<transcription_unit begin="931800" end="933230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=931800&end=933230" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+389+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="931800" end="933230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=931800&end=933230" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+389+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	389-0		
 perché	389-1		
 te	389-2		
 dicevi	389-3		
 </transcription_unit>
-<transcription_unit begin="931940" end="932250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=931940&end=932250" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+390+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="931940" end="932250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=931940&end=932250" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+390+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	390-0		
 </transcription_unit>
-<transcription_unit begin="933470" end="934120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=933470&end=934120" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+391+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="933470" end="934120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=933470&end=934120" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+391+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 volevi	391-0		
 fare	391-1		
 </transcription_unit>
-<transcription_unit begin="933590" end="935360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=933590&end=935360" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+392+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="933590" end="935360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=933590&end=935360" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+392+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	392-0		
 perché	392-1		
 se	392-2		
@@ -3450,10 +3450,10 @@ era	392-3
 più	392-4		
 fattibile	392-5		
 </transcription_unit>
-<transcription_unit begin="934640" end="935110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=934640&end=935110" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+393+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="934640" end="935110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=934640&end=935110" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+393+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 anche	393-0		
 </transcription_unit>
-<transcription_unit begin="935410" end="937970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=935410&end=937970" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+394+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="935410" end="937970" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=935410&end=937970" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+394+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 anche	394-0		
 questo	394-1		
 però	394-2		
@@ -3463,7 +3463,7 @@ non	394-5
 è	394-6		
 fattibile	394-7		
 </transcription_unit>
-<transcription_unit begin="938220" end="941780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=938220&end=941780" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+395+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="938220" end="941780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=938220&end=941780" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+395+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 allora	395-0		
 <pause/>
 abbiamo	395-2		
@@ -3477,17 +3477,17 @@ abbiamo	395-9
 due	395-10		
 settimane	395-11		
 </transcription_unit>
-<transcription_unit begin="938980" end="940090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=938980&end=940090" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+396+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="938980" end="940090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=938980&end=940090" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+396+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 secondo	396-0		
 me	396-1		
 non	396-2		
 è	396-3		
 fattibile	396-4		
 </transcription_unit>
-<transcription_unit begin="941790" end="942100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=941790&end=942100" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+397+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="941790" end="942100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=941790&end=942100" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+397+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 okay	397-0		
 </transcription_unit>
-<transcription_unit begin="942110" end="943690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=942110&end=943690" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+398+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="942110" end="943690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=942110&end=943690" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+398+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 due	398-0		
 giorni	398-1		
 te	398-2		
@@ -3501,7 +3501,7 @@ andata	398-8
 e	398-9		
 ritorno	398-10		
 </transcription_unit>
-<transcription_unit begin="943690" end="946920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=943690&end=946920" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+399+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="943690" end="946920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=943690&end=946920" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+399+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	399-0		
 okay	399-1		
 ti	399-2		
@@ -3513,11 +3513,11 @@ rimangono	399-7
 tredici	399-8		
 giorni	399-9		
 </transcription_unit>
-<transcription_unit begin="947020" end="948390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=947020&end=948390" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+400+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="947020" end="948390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=947020&end=948390" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+400+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tred~	400-0		
 okay	400-1		
 </transcription_unit>
-<transcription_unit begin="948400" end="952000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=948400&end=952000" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+401+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="948400" end="952000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=948400&end=952000" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+401+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tredici	401-0		
 giorni	401-1		
 <pause/>
@@ -3532,27 +3532,27 @@ rimani	401-10
 due	401-11		
 giorni	401-12		
 </transcription_unit>
-<transcription_unit begin="952850" end="953420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=952850&end=953420" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+402+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="952850" end="953420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=952850&end=953420" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+402+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 okay	402-0		
 </transcription_unit>
-<transcription_unit begin="954240" end="955750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=954240&end=955750" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+403+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="954240" end="955750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=954240&end=955750" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+403+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 poi	403-0		
 parti	403-1		
 per	403-2		
 cartagena	403-3		
 </transcription_unit>
-<transcription_unit begin="956110" end="957060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=956110&end=957060" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+404+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="956110" end="957060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=956110&end=957060" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+404+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ce	404-0		
 rimane	404-1		
 tre	404-2		
 </transcription_unit>
-<transcription_unit begin="957210" end="958670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=957210&end=958670" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+405+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="957210" end="958670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=957210&end=958670" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+405+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 due	405-0		
 anche	405-1		
 lì	405-2		
 mettiamo	405-3		
 </transcription_unit>
-<transcription_unit begin="958780" end="963990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=958780&end=963990" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+406+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="958780" end="963990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=958780&end=963990" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+406+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	406-0		
 è	406-1		
 piccolina	406-2		
@@ -3579,29 +3579,29 @@ più	406-21
 due	406-22		
 giorni	406-23		
 </transcription_unit>
-<transcription_unit begin="958980" end="959380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=958980&end=959380" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+407+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="958980" end="959380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=958980&end=959380" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+407+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 okay	407-0		
 </transcription_unit>
-<transcription_unit begin="960010" end="960820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=960010&end=960820" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+408+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="960010" end="960820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=960010&end=960820" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+408+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	408-0		
 okay	408-1		
 </transcription_unit>
-<transcription_unit begin="961870" end="962450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=961870&end=962450" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+409+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="961870" end="962450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=961870&end=962450" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+409+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 va	409-0		
 bene	409-1		
 </transcription_unit>
-<transcription_unit begin="964000" end="964460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=964000&end=964460" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+410+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="964000" end="964460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=964000&end=964460" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+410+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 okay	410-0		
 </transcription_unit>
-<transcription_unit begin="964020" end="964700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=964020&end=964700" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+411+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="964020" end="964700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=964020&end=964700" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+411+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 son	411-0		
 già	411-1		
 quattro	411-2		
 </transcription_unit>
-<transcription_unit begin="965110" end="965820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=965110&end=965820" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+412+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="965110" end="965820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=965110&end=965820" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+412+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 quattro	412-0		
 </transcription_unit>
-<transcription_unit begin="966050" end="969470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=966050&end=969470" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+413+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="966050" end="969470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=966050&end=969470" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+413+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	413-0		
 poi	413-1		
 da	413-2		
@@ -3614,13 +3614,13 @@ vai	413-8
 in	413-9		
 venezuela	413-10		
 </transcription_unit>
-<transcription_unit begin="966120" end="967620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=966120&end=967620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+414+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="966120" end="967620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=966120&end=967620" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+414+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 al	414-0		
 terzo	414-1		
 giorno	414-2		
 parti	414-3		
 </transcription_unit>
-<transcription_unit begin="969610" end="971170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=969610&end=971170" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+415+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="969610" end="971170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=969610&end=971170" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+415+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 bisogna	415-0		
 scegliere	415-1		
 qual	415-2		
@@ -3629,20 +3629,20 @@ il	415-4
 posto	415-5		
 dove	415-6		
 </transcription_unit>
-<transcription_unit begin="969660" end="969860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=969660&end=969860" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+416+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="969660" end="969860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=969660&end=969860" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+416+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	416-0		
 </transcription_unit>
-<transcription_unit begin="971020" end="973720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=971020&end=973720" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+417+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="971020" end="973720" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=971020&end=973720" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+417+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	417-0		
 eh	417-1		
 </transcription_unit>
-<transcription_unit begin="973120" end="975620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=973120&end=975620" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+418+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="973120" end="975620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=973120&end=975620" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+418+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 dal	418-0		
 venezuela	418-1		
 <pause/>
 caracas	418-3		
 </transcription_unit>
-<transcription_unit begin="976840" end="980580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=976840&end=980580" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+419+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="976840" end="980580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=976840&end=980580" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+419+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	419-0		
 scusami	419-1		
 ma	419-2		
@@ -3659,7 +3659,7 @@ l'	419-11
 <g/>
 inflazione	419-12		
 </transcription_unit>
-<transcription_unit begin="985170" end="988680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=985170&end=988680" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+420+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="985170" end="988680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=985170&end=988680" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+420+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	420-0		
 perché	420-1		
 la	420-2		
@@ -3674,7 +3674,7 @@ l'	420-9
 <g/>
 inflazione	420-10		
 </transcription_unit>
-<transcription_unit begin="990680" end="993470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=990680&end=993470" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+421+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="990680" end="993470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=990680&end=993470" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+421+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	421-0		
 comunque	421-1		
 si	421-2		
@@ -3685,41 +3685,41 @@ un	421-6
 solo	421-7		
 posto	421-8		
 </transcription_unit>
-<transcription_unit begin="992110" end="992430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=992110&end=992430" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+422+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="992110" end="992430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=992110&end=992430" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+422+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	422-0		
 </transcription_unit>
-<transcription_unit begin="993150" end="994280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=993150&end=994280" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+423+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="993150" end="994280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=993150&end=994280" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+423+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	423-0		
 ma	423-1		
 fallo	423-2		
 </transcription_unit>
-<transcription_unit begin="993980" end="994230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=993980&end=994230" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+424+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="993980" end="994230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=993980&end=994230" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+424+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	424-0		
 </transcription_unit>
-<transcription_unit begin="995270" end="996830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=995270&end=996830" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+425+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="995270" end="996830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=995270&end=996830" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+425+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 che	425-0		
 può	425-1		
 essere	425-2		
 caracas	425-3		
 </transcription_unit>
-<transcription_unit begin="998360" end="999900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=998360&end=999900" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+426+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="998360" end="999900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=998360&end=999900" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+426+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	426-0		
 da	426-1		
 caracas	426-2		
 la	426-3		
 guyana	426-4		
 </transcription_unit>
-<transcription_unit begin="999920" end="1000080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=999920&end=1000080" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+427+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="999920" end="1000080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=999920&end=1000080" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+427+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	427-0		
 </transcription_unit>
-<transcription_unit begin="1001140" end="1001790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1001140&end=1001790" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+428+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1001140" end="1001790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1001140&end=1001790" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+428+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	428-0		
 </transcription_unit>
-<transcription_unit begin="1002480" end="1003260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1002480&end=1003260" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+429+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1002480" end="1003260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1002480&end=1003260" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+429+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cosa	429-0		
 perché	429-1		
 </transcription_unit>
-<transcription_unit begin="1003473" end="1007900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1003473&end=1007900" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+430+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1003473" end="1007900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1003473&end=1007900" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+430+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	430-0		
 perché	430-1		
 ti	430-2		
@@ -3734,7 +3734,7 @@ così	430-10
 no	430-11		
 troppo	430-12		
 </transcription_unit>
-<transcription_unit begin="1011000" end="1017060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1011000&end=1017060" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+431+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1011000" end="1017060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1011000&end=1017060" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+431+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 guarda	431-0		
 che	431-1		
 sono	431-2		
@@ -3770,12 +3770,12 @@ fai	431-30
 a	431-31		
 farli	431-32		
 </transcription_unit>
-<transcription_unit begin="1017230" end="1017980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1017230&end=1017980" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+432+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1017230" end="1017980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1017230&end=1017980" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+432+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	432-0		
 qual	432-1		
 è	432-2		
 </transcription_unit>
-<transcription_unit begin="1018690" end="1022350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1018690&end=1022350" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+433+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1018690" end="1022350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1018690&end=1022350" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+433+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	433-0		
 due	433-1		
 posti	433-2		
@@ -3788,17 +3788,17 @@ cioè	433-8
 ad	433-9		
 esempio	433-10		
 </transcription_unit>
-<transcription_unit begin="1023970" end="1024630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1023970&end=1024630" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+434+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1023970" end="1024630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1023970&end=1024630" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+434+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perù	434-0		
 </transcription_unit>
-<transcription_unit begin="1025310" end="1025750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1025310&end=1025750" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+435+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1025310" end="1025750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1025310&end=1025750" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+435+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 via	435-0		
 </transcription_unit>
-<transcription_unit begin="1026820" end="1027640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1026820&end=1027640" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+436+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1026820" end="1027640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1026820&end=1027640" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+436+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 e	436-0		
 colombia	436-1		
 </transcription_unit>
-<transcription_unit begin="1029327" end="1035740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1029327&end=1035740" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+437+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1029327" end="1035740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1029327&end=1035740" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+437+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 arrivi	437-0		
 in	437-1		
 perù	437-2		
@@ -3823,11 +3823,11 @@ torni	437-19
 a	437-20		
 casa	437-21		
 </transcription_unit>
-<transcription_unit begin="1036090" end="1036640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1036090&end=1036640" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+438+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1036090" end="1036640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1036090&end=1036640" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+438+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tanto	438-0		
 è	438-1		
 </transcription_unit>
-<transcription_unit begin="1036670" end="1039240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1036670&end=1039240" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+439+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1036670" end="1039240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1036670&end=1039240" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+439+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 è	439-0		
 l'	439-1		
 <g/>
@@ -3840,7 +3840,7 @@ l'	439-7
 <g/>
 aereo	439-8		
 </transcription_unit>
-<transcription_unit begin="1039400" end="1041120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1039400&end=1041120" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+440+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1039400" end="1041120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1039400&end=1041120" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+440+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	440-0		
 a	440-1		
 sto	440-2		
@@ -3849,7 +3849,7 @@ sarebbe	440-4
 meglio	440-5		
 fare	440-6		
 </transcription_unit>
-<transcription_unit begin="1041160" end="1045050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1041160&end=1045050" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+441+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1041160" end="1045050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1041160&end=1045050" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+441+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xx	441-0		
 cioè	441-1		
 <pause/>
@@ -3860,7 +3860,7 @@ perù	441-6
 e	441-7		
 cile	441-8		
 </transcription_unit>
-<transcription_unit begin="1041980" end="1043790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1041980&end=1043790" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+442+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1041980" end="1043790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1041980&end=1043790" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+442+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perù	442-0		
 e	442-1		
 cile	442-2		
@@ -3869,14 +3869,14 @@ sono	442-4
 più	442-5		
 carini	442-6		
 </transcription_unit>
-<transcription_unit begin="1045510" end="1047000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1045510&end=1047000" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+443+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1045510" end="1047000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1045510&end=1047000" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+443+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	443-0		
 ma	443-1		
 te	443-2		
 hai	443-3		
 detto	443-4		
 </transcription_unit>
-<transcription_unit begin="1046800" end="1049110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1046800&end=1049110" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+444+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1046800" end="1049110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1046800&end=1049110" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+444+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 la	444-0		
 colombia	444-1		
 è	444-2		
@@ -3886,7 +3886,7 @@ meno	444-5
 mh	444-6		
 xx	444-7		
 </transcription_unit>
-<transcription_unit begin="1047810" end="1051900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1047810&end=1051900" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+445+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1047810" end="1051900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1047810&end=1051900" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+445+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	445-0		
 ma	445-1		
 se	445-2		
@@ -3899,7 +3899,7 @@ piace	445-8
 cioè	445-9		
 xxxxx	445-10		
 </transcription_unit>
-<transcription_unit begin="1050700" end="1054660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1050700&end=1054660" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+446+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1050700" end="1054660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1050700&end=1054660" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+446+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 quello	446-0		
 che	446-1		
 piace	446-2		
@@ -3917,40 +3917,40 @@ che	446-13
 è	446-14		
 tradizionale	446-15		
 </transcription_unit>
-<transcription_unit begin="1054660" end="1055193" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1054660&end=1055193" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+447+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1054660" end="1055193" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1054660&end=1055193" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+447+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	447-0		
 scusa	447-1		
 </transcription_unit>
-<transcription_unit begin="1056970" end="1057840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1056970&end=1057840" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+448+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1056970" end="1057840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1056970&end=1057840" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+448+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 per	448-0		
 il	448-1		
 resto	448-2		
 </transcription_unit>
-<transcription_unit begin="1060380" end="1060670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1060380&end=1060670" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+449+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1060380" end="1060670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1060380&end=1060670" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+449+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	449-0		
 </transcription_unit>
-<transcription_unit begin="1060990" end="1062235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1060990&end=1062235" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+450+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1060990" end="1062235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1060990&end=1062235" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+450+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	450-0		
 dov'	450-1		
 <g/>
 è	450-2		
 cartagena	450-3		
 </transcription_unit>
-<transcription_unit begin="1062235" end="1063210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1062235&end=1063210" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+451+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1062235" end="1063210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1062235&end=1063210" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+451+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xx	451-0		
 che	451-1		
 vuole	451-2		
 fare	451-3		
 </transcription_unit>
-<transcription_unit begin="1063230" end="1063580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1063230&end=1063580" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+452+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1063230" end="1063580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1063230&end=1063580" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+452+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ah	452-0		
 okay	452-1		
 </transcription_unit>
-<transcription_unit begin="1064260" end="1065260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1064260&end=1065260" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+453+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1064260" end="1065260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1064260&end=1065260" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+453+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	453-0		
 xx	453-1		
 </transcription_unit>
-<transcription_unit begin="1065290" end="1067767" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1065290&end=1067767" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+454+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1065290" end="1067767" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1065290&end=1067767" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+454+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	454-0		
 <pause/>
 non	454-2		
@@ -3961,7 +3961,7 @@ cioè	454-6
 secondo	454-7		
 me	454-8		
 </transcription_unit>
-<transcription_unit begin="1067810" end="1068930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1067810&end=1068930" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+455+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1067810" end="1068930" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1067810&end=1068930" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+455+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sai	455-0		
 se	455-1		
 no	455-2		
@@ -3970,7 +3970,7 @@ cos'	455-3
 è	455-4		
 bellissimo	455-5		
 </transcription_unit>
-<transcription_unit begin="1068930" end="1071000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1068930&end=1071000" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+456+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1068930" end="1071000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1068930&end=1071000" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+456+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	456-0		
 perché	456-1		
 tanto	456-2		
@@ -3979,19 +3979,19 @@ l'	456-4
 <g/>
 aereo	456-5		
 </transcription_unit>
-<transcription_unit begin="1071360" end="1074110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1071360&end=1074110" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+457+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1071360" end="1074110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1071360&end=1074110" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+457+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 è	457-0		
 bellissima	457-1		
 panamà	457-2		
 xxxx	457-3		
 nicaragua	457-4		
 </transcription_unit>
-<transcription_unit begin="1074120" end="1077030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1074120&end=1077030" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+458+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1074120" end="1077030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1074120&end=1077030" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+458+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	458-0		
 ciaone	458-1		
 va	458-2		
 </transcription_unit>
-<transcription_unit begin="1076530" end="1080560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1076530&end=1080560" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+459+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1076530" end="1080560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1076530&end=1080560" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+459+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	459-0		
 questo	459-1		
 qua	459-2		
@@ -4005,14 +4005,14 @@ tutto	459-9
 cioè	459-10		
 mare	459-11		
 </transcription_unit>
-<transcription_unit begin="1077630" end="1080310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1077630&end=1080310" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+460+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1077630" end="1080310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1077630&end=1080310" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+460+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 andale	460-0		
 x	460-1		
 <pause/>
 ma	460-3		
 no	460-4		
 </transcription_unit>
-<transcription_unit begin="1080740" end="1082580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1080740&end=1082580" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+461+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1080740" end="1082580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1080740&end=1082580" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+461+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	461-0		
 c'	461-1		
 <g/>
@@ -4024,7 +4024,7 @@ capito	461-6
 è	461-7		
 mare	461-8		
 </transcription_unit>
-<transcription_unit begin="1080750" end="1082480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1080750&end=1082480" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+462+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1080750" end="1082480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1080750&end=1082480" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+462+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	462-0		
 è	462-1		
 tutto	462-2		
@@ -4032,13 +4032,13 @@ mare	462-3
 ma	462-4		
 qui	462-5		
 </transcription_unit>
-<transcription_unit begin="1082680" end="1084820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1082680&end=1084820" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+463+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1082680" end="1084820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1082680&end=1084820" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+463+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	463-0		
 no	463-1		
 dai	463-2		
 facciam~	463-3		
 </transcription_unit>
-<transcription_unit begin="1085000" end="1088250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1085000&end=1088250" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+464+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1085000" end="1088250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1085000&end=1088250" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+464+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	464-0		
 ci	464-1		
 hanno	464-2		
@@ -4050,7 +4050,7 @@ mare	464-6
 di	464-8		
 sabbia	464-9		
 </transcription_unit>
-<transcription_unit begin="1088810" end="1093530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1088810&end=1093530" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+465+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1088810" end="1093530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1088810&end=1093530" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+465+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 con	465-0		
 il	465-1		
 mare	465-2		
@@ -4068,37 +4068,37 @@ esperienza	465-13
 del	465-14		
 genere	465-15		
 </transcription_unit>
-<transcription_unit begin="1090140" end="1090750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1090140&end=1090750" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+466+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1090140" end="1090750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1090140&end=1090750" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+466+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxx	466-0		
 </transcription_unit>
-<transcription_unit begin="1093760" end="1094280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1093760&end=1094280" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+467+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1093760" end="1094280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1093760&end=1094280" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+467+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vai	467-0		
 </transcription_unit>
-<transcription_unit begin="1094450" end="1095810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1094450&end=1095810" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+468+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1094450" end="1095810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1094450&end=1095810" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+468+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxxxxx	468-0		
 </transcription_unit>
-<transcription_unit begin="1094720" end="1096150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1094720&end=1096150" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+469+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1094720" end="1096150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1094720&end=1096150" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+469+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	469-0		
 perù	469-1		
 xx	469-2		
 x	469-3		
 eh	469-4		
 </transcription_unit>
-<transcription_unit begin="1097680" end="1098460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1097680&end=1098460" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+470+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1097680" end="1098460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1097680&end=1098460" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+470+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 lima	470-0		
 cuzco	470-1		
 </transcription_unit>
-<transcription_unit begin="1098580" end="1099510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1098580&end=1099510" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+471+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1098580" end="1099510" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1098580&end=1099510" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+471+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	471-0		
 sì	471-1		
 </transcription_unit>
-<transcription_unit begin="1100700" end="1102430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1100700&end=1102430" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+472+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1100700" end="1102430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1100700&end=1102430" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+472+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 lima	472-0		
 cuzco	472-1		
 e	472-2		
 santiago	472-3		
 </transcription_unit>
-<transcription_unit begin="1103280" end="1105830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1103280&end=1105830" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+473+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1103280" end="1105830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1103280&end=1105830" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+473+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cosa	473-0		
 <pause/>
 lima	473-2		
@@ -4108,25 +4108,25 @@ santi~	473-5
 ma	473-6		
 sì	473-7		
 </transcription_unit>
-<transcription_unit begin="1104280" end="1105780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1104280&end=1105780" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+474+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1104280" end="1105780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1104280&end=1105780" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+474+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 lima	474-0		
 cuzco	474-1		
 e	474-2		
 santiago	474-3		
 </transcription_unit>
-<transcription_unit begin="1106080" end="1107310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1106080&end=1107310" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+475+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1106080" end="1107310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1106080&end=1107310" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+475+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	475-0		
 però	475-1		
 son	475-2		
 due	475-3		
 aerei	475-4		
 </transcription_unit>
-<transcription_unit begin="1107340" end="1109020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1107340&end=1109020" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+476+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1107340" end="1109020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1107340&end=1109020" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+476+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	476-0		
 ritorni	476-1		
 eh	476-2		
 </transcription_unit>
-<transcription_unit begin="1109200" end="1110670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1109200&end=1110670" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+477+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1109200" end="1110670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1109200&end=1110670" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+477+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	477-0		
 per	477-1		
 me	477-2		
@@ -4134,13 +4134,13 @@ si	477-3
 può	477-4		
 fare	477-5		
 </transcription_unit>
-<transcription_unit begin="1109200" end="1110670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1109200&end=1110670" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+478+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1109200" end="1110670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1109200&end=1110670" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+478+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 secondo	478-0		
 me	478-1		
 ci	478-2		
 sta	478-3		
 </transcription_unit>
-<transcription_unit begin="1110710" end="1113420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1110710&end=1113420" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+479+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1110710" end="1113420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1110710&end=1113420" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+479+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	479-0		
 in	479-1		
 aereo	479-2		
@@ -4151,7 +4151,7 @@ che	479-5
 in	479-7		
 aereo	479-8		
 </transcription_unit>
-<transcription_unit begin="1114900" end="1117630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1114900&end=1117630" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+480+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1114900" end="1117630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1114900&end=1117630" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+480+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 stasera	480-0		
 facciamo	480-1		
 sta	480-2		
@@ -4160,21 +4160,21 @@ cosa	480-3
 così	480-5		
 poi	480-6		
 </transcription_unit>
-<transcription_unit begin="1116050" end="1118600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1116050&end=1118600" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+481+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1116050" end="1118600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1116050&end=1118600" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+481+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	481-0		
 indaga	481-1		
 <pause/>
 indaga	481-3		
 bene	481-4		
 </transcription_unit>
-<transcription_unit begin="1118660" end="1120330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1118660&end=1120330" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+482+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1118660" end="1120330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1118660&end=1120330" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+482+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 te	482-0		
 te	482-1		
 avevi	482-2		
 i	482-3		
 voli	482-4		
 </transcription_unit>
-<transcription_unit begin="1122180" end="1124280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1122180&end=1124280" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+483+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1122180" end="1124280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1122180&end=1124280" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+483+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	483-0		
 più	483-1		
 xxx	483-2		
@@ -4182,7 +4182,7 @@ quante	483-3
 robe	483-4		
 servono	483-5		
 </transcription_unit>
-<transcription_unit begin="1125690" end="1128710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1125690&end=1128710" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+484+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1125690" end="1128710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1125690&end=1128710" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+484+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 io	484-0		
 te	484-1		
 l'	484-2		
@@ -4197,7 +4197,7 @@ qua~	484-9
 <pause/>
 cioè	484-11		
 </transcription_unit>
-<transcription_unit begin="1128730" end="1130570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1128730&end=1130570" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+485+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1128730" end="1130570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1128730&end=1130570" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+485+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 però	485-0		
 il	485-1		
 perù	485-2		
@@ -4208,13 +4208,13 @@ perché	485-6
 è	485-7		
 lontano	485-8		
 </transcription_unit>
-<transcription_unit begin="1130590" end="1132240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1130590&end=1132240" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+486+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1130590" end="1132240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1130590&end=1132240" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+486+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	486-0		
 è	486-1		
 in	486-2		
 aereo	486-3		
 </transcription_unit>
-<transcription_unit begin="1132780" end="1134580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1132780&end=1134580" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+487+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1132780" end="1134580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1132780&end=1134580" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+487+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	487-0		
 ma	487-1		
 l'	487-2		
@@ -4226,14 +4226,14 @@ se	487-6
 è	487-7		
 fattibiile	487-8		
 </transcription_unit>
-<transcription_unit begin="1134670" end="1136480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1134670&end=1136480" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+488+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1134670" end="1136480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1134670&end=1136480" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+488+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 perché	488-0		
 non	488-1		
 è	488-2		
 fattibile	488-3		
 scusami	488-4		
 </transcription_unit>
-<transcription_unit begin="1135840" end="1137890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1135840&end=1137890" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+489+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1135840" end="1137890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1135840&end=1137890" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+489+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 per	489-0		
 i	489-1		
 costi	489-2		
@@ -4245,7 +4245,7 @@ se	489-7
 quanto	489-8		
 costa	489-9		
 </transcription_unit>
-<transcription_unit begin="1138800" end="1142350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1138800&end=1142350" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+490+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1138800" end="1142350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1138800&end=1142350" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+490+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 tanto	490-0		
 xxxx	490-1		
 due	490-2		
@@ -4254,7 +4254,7 @@ eh	490-4
 due	490-5		
 piani	490-6		
 </transcription_unit>
-<transcription_unit begin="1142680" end="1144990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1142680&end=1144990" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+491+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1142680" end="1144990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1142680&end=1144990" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+491+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 il	491-0		
 primo	491-1		
 e	491-2		
@@ -4262,10 +4262,10 @@ il	491-3
 secondo	491-4		
 xxx	491-5		
 </transcription_unit>
-<transcription_unit begin="1143900" end="1145460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1143900&end=1145460" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+492+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1143900" end="1145460" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1143900&end=1145460" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+492+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xxxxxxx	492-0		
 </transcription_unit>
-<transcription_unit begin="1145600" end="1148070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1145600&end=1148070" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+493+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1145600" end="1148070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1145600&end=1148070" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+493+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	493-0		
 <pause/>
 cioè	493-2		
@@ -4275,10 +4275,10 @@ tra	493-5
 i	493-6		
 due	493-7		
 </transcription_unit>
-<transcription_unit begin="1149840" end="1150120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1149840&end=1150120" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+494+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1149840" end="1150120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1149840&end=1150120" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+494+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	494-0		
 </transcription_unit>
-<transcription_unit begin="1158060" end="1160990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1158060&end=1160990" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+495+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1158060" end="1160990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1158060&end=1160990" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+495+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 mettiamo	495-0		
 già	495-1		
 una	495-2		
@@ -4288,7 +4288,7 @@ il	495-5
 due	495-6		
 marzo	495-7		
 </transcription_unit>
-<transcription_unit begin="1161020" end="1163790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1161020&end=1163790" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+496+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1161020" end="1163790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1161020&end=1163790" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+496+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	496-0		
 tre	496-1		
 marzo	496-2		
@@ -4296,10 +4296,10 @@ aprile	496-3
 ah	496-4		
 okay	496-5		
 </transcription_unit>
-<transcription_unit begin="1161600" end="1162040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1161600&end=1162040" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+497+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1161600" end="1162040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1161600&end=1162040" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+497+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 aprile	497-0		
 </transcription_unit>
-<transcription_unit begin="1163920" end="1168370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1163920&end=1168370" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+498+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1163920" end="1168370" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1163920&end=1168370" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+498+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	498-0		
 fino	498-1		
 a	498-2		
@@ -4316,7 +4316,7 @@ dicembre	498-12
 costa	498-13		
 pochissimo	498-14		
 </transcription_unit>
-<transcription_unit begin="1169410" end="1174650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1169410&end=1174650" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+499+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1169410" end="1174650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1169410&end=1174650" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+499+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	499-0		
 vabbè	499-1		
 è	499-2		
@@ -4332,7 +4332,7 @@ domani	499-11
 è	499-12		
 cioè	499-13		
 </transcription_unit>
-<transcription_unit begin="1176480" end="1179650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1176480&end=1179650" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+500+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1176480" end="1179650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1176480&end=1179650" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+500+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vabbè	500-0		
 mettiamo	500-1		
 aprile	500-2		
@@ -4341,13 +4341,13 @@ si	500-4
 vede	500-5		
 proprio	500-6		
 </transcription_unit>
-<transcription_unit begin="1180370" end="1182620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1180370&end=1182620" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+501+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1180370" end="1182620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1180370&end=1182620" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+501+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	501-0		
 dic~	501-1		
 dicembre	501-2		
 magari	501-3		
 </transcription_unit>
-<transcription_unit begin="1183214" end="1185520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1183214&end=1185520" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+502+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1183214" end="1185520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1183214&end=1185520" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+502+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	502-0		
 magari	502-1		
 no	502-2		
@@ -4357,15 +4357,15 @@ non	502-5
 posso	502-6		
 partire	502-7		
 </transcription_unit>
-<transcription_unit begin="1186090" end="1186850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1186090&end=1186850" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+503+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1186090" end="1186850" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1186090&end=1186850" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+503+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 da	503-0		
 lima	503-1		
 </transcription_unit>
-<transcription_unit begin="1187030" end="1188250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1187030&end=1188250" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+504+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1187030" end="1188250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1187030&end=1188250" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+504+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	504-0		
 lima	504-1		
 </transcription_unit>
-<transcription_unit begin="1189680" end="1192050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1189680&end=1192050" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+505+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1189680" end="1192050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1189680&end=1192050" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+505+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	505-0		
 anche	505-1		
 le	505-2		
@@ -4374,15 +4374,15 @@ natalizie	505-4
 potremmo	505-5		
 firmare	505-6		
 </transcription_unit>
-<transcription_unit begin="1191450" end="1192880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1191450&end=1192880" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+506+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1191450" end="1192880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1191450&end=1192880" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+506+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 sì	506-0		
 sì	506-1		
 no	506-2		
 </transcription_unit>
-<transcription_unit begin="1193120" end="1193820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1193120&end=1193820" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+507+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1193120" end="1193820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1193120&end=1193820" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+507+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xx	507-0		
 </transcription_unit>
-<transcription_unit begin="1194410" end="1197760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1194410&end=1197760" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+508+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1194410" end="1197760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1194410&end=1197760" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+508+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	508-0		
 i	508-1		
 giorni	508-2		
@@ -4396,7 +4396,7 @@ c'	508-7
 la	508-9		
 chiusura	508-10		
 </transcription_unit>
-<transcription_unit begin="1197390" end="1199960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1197390&end=1199960" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+509+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1197390" end="1199960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1197390&end=1199960" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+509+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 comunque	509-0		
 dal	509-1		
 cioè	509-2		
@@ -4404,12 +4404,12 @@ possiamo	509-3
 sempre	509-4		
 xx	509-5		
 </transcription_unit>
-<transcription_unit begin="1200040" end="1200910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1200040&end=1200910" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+510+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1200040" end="1200910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1200040&end=1200910" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+510+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 da	510-0		
 cosa	510-1		
 da	510-2		
 </transcription_unit>
-<transcription_unit begin="1201700" end="1204470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1201700&end=1204470" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+511+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1201700" end="1204470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1201700&end=1204470" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+511+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 dal	511-0		
 perù	511-1		
 a	511-2		
@@ -4418,33 +4418,33 @@ sì	511-4
 eh	511-5		
 al	511-6		
 </transcription_unit>
-<transcription_unit begin="1204690" end="1205110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1204690&end=1205110" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+512+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1204690" end="1205110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1204690&end=1205110" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+512+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	512-0		
 </transcription_unit>
-<transcription_unit begin="1205980" end="1208780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1205980&end=1208780" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+513+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1205980" end="1208780" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1205980&end=1208780" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+513+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	513-0		
 eh	513-1		
 mi	513-2		
 sento	513-3		
 xxxx	513-4		
 </transcription_unit>
-<transcription_unit begin="1209950" end="1210760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1209950&end=1210760" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+514+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1209950" end="1210760" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1209950&end=1210760" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+514+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 dal	514-0		
 perù	514-1		
 al	514-2		
 cile	514-3		
 </transcription_unit>
-<transcription_unit begin="1211000" end="1211470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1211000&end=1211470" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+515+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1211000" end="1211470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1211000&end=1211470" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+515+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 eh	515-0		
 </transcription_unit>
-<transcription_unit begin="1213090" end="1214890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1213090&end=1214890" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+516+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1213090" end="1214890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1213090&end=1214890" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+516+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 io	516-0		
 vorrei	516-1		
 qualcosa	516-2		
 ma	516-3		
 xx	516-4		
 </transcription_unit>
-<transcription_unit begin="1217470" end="1221210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1217470&end=1221210" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+517+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1217470" end="1221210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1217470&end=1221210" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+517+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 son	517-0		
 tanti	517-1		
 <pause/>
@@ -4460,7 +4460,7 @@ dall'	517-11
 <g/>
 italia	517-12		
 </transcription_unit>
-<transcription_unit begin="1222590" end="1224580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1222590&end=1224580" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+518+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1222590" end="1224580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1222590&end=1224580" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+518+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vuol	518-0		
 dire	518-1		
 che	518-2		
@@ -4471,7 +4471,7 @@ solo	518-6
 di	518-7		
 voli	518-8		
 </transcription_unit>
-<transcription_unit begin="1225680" end="1229580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1225680&end=1229580" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+519+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1225680" end="1229580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1225680&end=1229580" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+519+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 infatti	519-0		
 se	519-1		
 xxx	519-2		
@@ -4485,7 +4485,7 @@ due	519-9
 paesi	519-10		
 confinanti	519-11		
 </transcription_unit>
-<transcription_unit begin="1230010" end="1232590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1230010&end=1232590" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+520+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1230010" end="1232590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1230010&end=1232590" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+520+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 costa	520-0		
 di	520-1		
 meno	520-2		
@@ -4496,7 +4496,7 @@ se	520-6
 vuoi	520-7		
 xxx	520-8		
 </transcription_unit>
-<transcription_unit begin="1231010" end="1233740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1231010&end=1233740" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+521+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1231010" end="1233740" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1231010&end=1233740" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+521+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 xx	521-0		
 faccio	521-1		
 eh	521-2		
@@ -4507,7 +4507,7 @@ faccio	521-6
 io	521-7		
 cioè	521-8		
 </transcription_unit>
-<transcription_unit begin="1233910" end="1235540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1233910&end=1235540" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+522+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1233910" end="1235540" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1233910&end=1235540" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+522+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ti	522-0		
 faccio	522-1		
 capire	522-2		
@@ -4516,10 +4516,10 @@ come	522-4
 si	522-5		
 fa	522-6		
 </transcription_unit>
-<transcription_unit begin="1236390" end="1237100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1236390&end=1237100" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+523+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1236390" end="1237100" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1236390&end=1237100" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+523+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 guarda	523-0		
 </transcription_unit>
-<transcription_unit begin="1238230" end="1240890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1238230&end=1240890" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+524+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1238230" end="1240890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1238230&end=1240890" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+524+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 vediam~	524-0		
 xx	524-1		
 chi	524-2		
@@ -4529,31 +4529,31 @@ ha	524-4
 chiesto	524-5		
 scusami	524-6		
 </transcription_unit>
-<transcription_unit begin="1255240" end="1256130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1255240&end=1256130" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+525+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1255240" end="1256130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1255240&end=1256130" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+525+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cos'	525-0		
 <g/>
 hai	525-1		
 xx	525-2		
 xx	525-3		
 </transcription_unit>
-<transcription_unit begin="1256710" end="1257420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1256710&end=1257420" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+526+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1256710" end="1257420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1256710&end=1257420" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+526+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 il	526-0		
 visto	526-1		
 </transcription_unit>
-<transcription_unit begin="1258090" end="1260120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1258090&end=1260120" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+527+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1258090" end="1260120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1258090&end=1260120" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+527+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	527-0		
 qua	527-1		
 le	527-2		
 chiedono	527-3		
 praticamente	527-4		
 </transcription_unit>
-<transcription_unit begin="1261260" end="1263070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1261260&end=1263070" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+528+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1261260" end="1263070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1261260&end=1263070" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+528+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 il	528-0		
 numero	528-1		
 di	528-2		
 prenotazione	528-3		
 </transcription_unit>
-<transcription_unit begin="1263100" end="1268070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1263100&end=1268070" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+529+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1263100" end="1268070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1263100&end=1268070" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+529+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 ma	529-0		
 no	529-1		
 c'	529-2		
@@ -4569,7 +4569,7 @@ numero	529-10
 di	529-11		
 telefono	529-12		
 </transcription_unit>
-<transcription_unit begin="1268180" end="1270320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1268180&end=1270320" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+530+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1268180" end="1270320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1268180&end=1270320" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+530+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 no	530-0		
 ma	530-1		
 io	530-2		
@@ -4580,7 +4580,7 @@ l'	530-6
 <g/>
 altro	530-7		
 </transcription_unit>
-<transcription_unit begin="1272090" end="1274950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1272090&end=1274950" participant_code="PSB099" participant_occupation="stud" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+531+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1272090" end="1274950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1272090&end=1274950" participant_code="PSB099" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+531+%C2%B7+PSB099%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 qua	531-0		
 ci	531-1		
 deve	531-2		
@@ -4595,7 +4595,7 @@ di	531-10
 telefono	531-11		
 quello	531-12		
 </transcription_unit>
-<transcription_unit begin="1283990" end="1286500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1283990&end=1286500" participant_code="PSB100" participant_occupation="intell" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+532+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
+<transcription_unit begin="1283990" end="1286500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA003&begin=1283990&end=1286500" participant_code="PSB100" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA003+%C2%B7+TU+532+%C2%B7+PSB100%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA003.html">
 cioè	532-0		
 si	532-1		
 ma	532-2		

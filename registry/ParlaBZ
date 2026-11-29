@@ -1,5 +1,5 @@
 MAINTAINER "caterina.mauri@unibo.it"
-INFO       "ParlaBZ (release v2.0.1, annotation level 0)"
+INFO       "ParlaBZ (release v2.0.2, annotation level 0)"
 NAME       "ParlaBZ"
 PATH       '/corpora/ParlaBZ/indexed/'
 ENCODING   "UTF-8"

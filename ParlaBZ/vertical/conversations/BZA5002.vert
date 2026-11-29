@@ -1,5 +1,5 @@
-<conversation code="BZA5002" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBZ/html/BZA5002.html" type="intervista-semistrutturata:linguistic-biography" duration="00:30:11" duration_range="30-60 min" participants_number="2" participants="BZ001,BZ003" year="2021" linguistic_annotation="no">
-<transcription_unit begin="1600" end="6020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1600&end=6020" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+0+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<conversation code="BZA5002" full_conversation="https://kiparla.github.io/KIParla-artifacts/ParlaBZ/html/BZA5002.html" type="intervista-semistrutturata:biografia-linguistica" duration="00:30:11" duration_range="30-60 min" participants_number="2" participants="BZ001,BZ003" year="2021" linguistic_annotation="no">
+<transcription_unit begin="1600" end="6020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1600&end=6020" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+0+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ecco	0-0				
 allora	0-1				
 come	0-2				
@@ -18,7 +18,7 @@ tua	0-14
 vita	0-15				
 eh	0-16				
 </transcription_unit>
-<transcription_unit begin="6230" end="12550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=6230&end=12550" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+1+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="6230" end="12550" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=6230&end=12550" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+1+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sempre	1-0				
 da	1-1				
 un	1-2				
@@ -45,7 +45,7 @@ parlano	1-22
 in	1-23				
 famiglia	1-24				
 </transcription_unit>
-<transcription_unit begin="12955" end="16615" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=12955&end=16615" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+2+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="12955" end="16615" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=12955&end=16615" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+2+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 magari	2-0				
 se	2-1				
 vuoi	2-2				
@@ -60,7 +60,7 @@ dall'	2-10
 <g/>
 infanzia	2-11				
 </transcription_unit>
-<transcription_unit begin="17070" end="23950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=17070&end=23950" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+3+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="17070" end="23950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=17070&end=23950" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+3+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	3-0				
 quali	3-1				
 lin-	3-2				
@@ -93,11 +93,11 @@ fatto	3-28
 allo	3-29				
 studio	3-30				
 </transcription_unit>
-<transcription_unit begin="17985" end="18485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=17985&end=18485" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+4+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="17985" end="18485" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=17985&end=18485" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+4+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	4-0				
 mh	4-1				
 </transcription_unit>
-<transcription_unit begin="24345" end="27135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=24345&end=27135" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+5+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="24345" end="27135" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=24345&end=27135" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+5+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	5-0				
 anche	5-1				
 da	5-2				
@@ -111,7 +111,7 @@ o	5-9
 in	5-10				
 famiglia	5-11				
 </transcription_unit>
-<transcription_unit begin="27405" end="29650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=27405&end=29650" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+6+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="27405" end="29650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=27405&end=29650" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+6+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 che	6-0				
 lingue	6-1				
 si	6-2				
@@ -124,14 +124,14 @@ più	6-8
 a	6-9				
 cuore	6-10				
 </transcription_unit>
-<transcription_unit begin="29650" end="29922" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=29650&end=29922" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+7+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="29650" end="29922" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=29650&end=29922" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+7+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	7-0				
 </transcription_unit>
-<transcription_unit begin="29922" end="30820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=29922&end=30820" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+8+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="29922" end="30820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=29922&end=30820" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+8+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 molto	8-0				
 liberamente	8-1				
 </transcription_unit>
-<transcription_unit begin="31175" end="36925" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=31175&end=36925" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+9+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="31175" end="36925" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=31175&end=36925" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+9+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 okay	9-0				
 allora	9-1				
 sono	9-2				
@@ -146,7 +146,7 @@ parla	9-10
 solamente	9-11				
 italiano	9-12				
 </transcription_unit>
-<transcription_unit begin="37592" end="44112" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=37592&end=44112" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+10+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="37592" end="44112" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=37592&end=44112" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+10+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	10-0				
 quindi	10-1				
 mh	10-2				
@@ -165,7 +165,7 @@ mamma	10-14
 è	10-15				
 siciliana	10-16				
 </transcription_unit>
-<transcription_unit begin="44762" end="48842" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=44762&end=48842" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+11+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="44762" end="48842" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=44762&end=48842" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+11+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	11-0				
 quindi	11-1				
 molto	11-2				
@@ -178,7 +178,7 @@ in	11-8
 in	11-9				
 siciliano	11-10				
 </transcription_unit>
-<transcription_unit begin="49677" end="53107" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=49677&end=53107" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+12+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="49677" end="53107" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=49677&end=53107" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+12+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	12-0				
 le	12-1				
 altre	12-2				
@@ -190,13 +190,13 @@ invece	12-7
 a	12-8				
 scuola	12-9				
 </transcription_unit>
-<transcription_unit begin="53347" end="54817" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=53347&end=54817" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+13+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="53347" end="54817" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=53347&end=54817" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+13+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	13-0				
 a	13-1				
 partire	13-2				
 da	13-3				
 </transcription_unit>
-<transcription_unit begin="55507" end="61927" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=55507&end=61927" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+14+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="55507" end="61927" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=55507&end=61927" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+14+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 penso	14-0				
 all'	14-1				
 <g/>
@@ -219,7 +219,7 @@ ne	14-17
 sono	14-18				
 sicura	14-19				
 </transcription_unit>
-<transcription_unit begin="62679" end="66829" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=62679&end=66829" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+15+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="62679" end="66829" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=62679&end=66829" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+15+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	15-0				
 sicuramente	15-1				
 poi	15-2				
@@ -232,10 +232,10 @@ l'	15-8
 <g/>
 inglese	15-9				
 </transcription_unit>
-<transcription_unit begin="67569" end="68699" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=67569&end=68699" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+16+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="67569" end="68699" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=67569&end=68699" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+16+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	16-0				
 </transcription_unit>
-<transcription_unit begin="68969" end="75749" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=68969&end=75749" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+17+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="68969" end="75749" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=68969&end=75749" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+17+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 alle	17-0				
 elementari	17-1				
 mi	17-2				
@@ -259,16 +259,16 @@ tedesco	17-19
 è	17-20				
 sparito	17-21				
 </transcription_unit>
-<transcription_unit begin="76404" end="77864" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=76404&end=77864" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+18+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="76404" end="77864" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=76404&end=77864" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+18+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	18-0				
 a	18-1				
 partire	18-2				
 da	18-3				
 </transcription_unit>
-<transcription_unit begin="78124" end="78964" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=78124&end=78964" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+19+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="78124" end="78964" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=78124&end=78964" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+19+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 penso	19-0				
 </transcription_unit>
-<transcription_unit begin="79199" end="80559" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=79199&end=80559" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+20+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="79199" end="80559" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=79199&end=80559" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+20+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 più	20-0				
 o	20-1				
 meno	20-2				
@@ -277,7 +277,7 @@ fine	20-4
 delle	20-5				
 medie	20-6				
 </transcription_unit>
-<transcription_unit begin="81184" end="90574" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=81184&end=90574" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+21+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="81184" end="90574" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=81184&end=90574" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+21+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	21-0				
 <pause/>
 mh	21-2				
@@ -311,7 +311,7 @@ questa	21-29
 lingua	21-30				
 </transcription_unit>
 <nvb descr="ridendo"/>
-<transcription_unit begin="91264" end="96904" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=91264&end=96904" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+22+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="91264" end="96904" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=91264&end=96904" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+22+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	22-0				
 mentre	22-1				
 con	22-2				
@@ -330,7 +330,7 @@ dalle	22-13
 dalle	22-14				
 elementari	22-15				
 </transcription_unit>
-<transcription_unit begin="97535" end="107145" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=97535&end=107145" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+23+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="97535" end="107145" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=97535&end=107145" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+23+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	23-0				
 e	23-1				
 poi	23-2				
@@ -354,7 +354,7 @@ mesi	23-19
 in	23-20				
 irlanda	23-21				
 </transcription_unit>
-<transcription_unit begin="107805" end="113365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=107805&end=113365" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+24+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="107805" end="113365" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=107805&end=113365" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+24+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	24-0				
 diciamo	24-1				
 che	24-2				
@@ -373,10 +373,10 @@ affezionata	24-13
 come	24-14				
 lingua	24-15				
 </transcription_unit>
-<transcription_unit begin="113925" end="114995" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=113925&end=114995" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+25+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="113925" end="114995" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=113925&end=114995" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+25+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	25-0				
 </transcription_unit>
-<transcription_unit begin="116315" end="118825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=116315&end=118825" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+26+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="116315" end="118825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=116315&end=118825" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+26+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	26-0				
 lo	26-1				
 so	26-2				
@@ -388,7 +388,7 @@ saperlo	26-7
 anche	26-8				
 meglio	26-9				
 </transcription_unit>
-<transcription_unit begin="119325" end="125405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=119325&end=125405" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+27+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="119325" end="125405" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=119325&end=125405" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+27+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 poi	27-0				
 lo	27-1				
 studio	27-2				
@@ -411,7 +411,7 @@ università	27-15
 ma	27-16				
 non	27-17				
 </transcription_unit>
-<transcription_unit begin="125940" end="132080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=125940&end=132080" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+28+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="125940" end="132080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=125940&end=132080" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+28+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 diciamo	28-0				
 che	28-1				
 questo	28-2				
@@ -434,17 +434,17 @@ c'	28-17
 ero	28-18				
 già	28-19				
 </transcription_unit>
-<transcription_unit begin="132350" end="133090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=132350&end=133090" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+29+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="132350" end="133090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=132350&end=133090" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+29+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	29-0				
 </transcription_unit>
-<transcription_unit begin="133875" end="136245" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=133875&end=136245" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+30+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="133875" end="136245" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=133875&end=136245" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+30+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	30-0				
 e	30-1				
 niente	30-2				
 quindi	30-3				
 questo	30-4				
 </transcription_unit>
-<transcription_unit begin="137425" end="144275" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=137425&end=144275" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+31+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="137425" end="144275" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=137425&end=144275" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+31+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 all'	31-0				
 <g/>
 inizio	31-1				
@@ -469,16 +469,16 @@ che	31-19
 rapporto	31-20				
 hai	31-21				
 </transcription_unit>
-<transcription_unit begin="143535" end="145335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=143535&end=145335" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+32+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="143535" end="145335" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=143535&end=145335" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+32+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 allora	32-0				
 io	32-1				
 ehm	32-2				
 </transcription_unit>
-<transcription_unit begin="145590" end="146770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=145590&end=146770" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+33+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="145590" end="146770" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=145590&end=146770" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+33+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 capisco	33-0				
 tutto	33-1				
 </transcription_unit>
-<transcription_unit begin="146965" end="153455" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=146965&end=153455" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+34+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="146965" end="153455" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=146965&end=153455" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+34+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 o	34-0				
 almeno	34-1				
 quasi	34-2				
@@ -503,7 +503,7 @@ le	34-20
 sue	34-21				
 sorelle	34-22				
 </transcription_unit>
-<transcription_unit begin="154015" end="162825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=154015&end=162825" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+35+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="154015" end="162825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=154015&end=162825" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+35+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	35-0				
 oppure	35-1				
 quando	35-2				
@@ -534,11 +534,11 @@ del	35-25
 del	35-26				
 paesino	35-27				
 </transcription_unit>
-<transcription_unit begin="163405" end="164955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=163405&end=164955" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+36+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="163405" end="164955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=163405&end=164955" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+36+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	36-0				
 quindi	36-1				
 </transcription_unit>
-<transcription_unit begin="165145" end="171085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=165145&end=171085" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+37+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="165145" end="171085" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=165145&end=171085" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+37+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	37-0				
 <pause/>
 capire	37-2				
@@ -558,7 +558,7 @@ i	37-15
 miei	37-16				
 amici	37-17				
 </transcription_unit>
-<transcription_unit begin="171510" end="176860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=171510&end=176860" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+38+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="171510" end="176860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=171510&end=176860" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+38+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 parlavano	38-0				
 in	38-1				
 dialetto	38-2				
@@ -574,7 +574,7 @@ italiano	38-11
 perché	38-12				
 non	38-13				
 </transcription_unit>
-<transcription_unit begin="177140" end="181340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=177140&end=181340" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+39+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="177140" end="181340" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=177140&end=181340" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+39+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	39-0				
 non	39-1				
 lo	39-2				
@@ -589,7 +589,7 @@ poterlo	39-10
 usare	39-11				
 ecco	39-12				
 </transcription_unit>
-<transcription_unit begin="181485" end="183945" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=181485&end=183945" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+40+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="181485" end="183945" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=181485&end=183945" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+40+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	40-0				
 c'	40-1				
 <g/>
@@ -605,7 +605,7 @@ da	40-10
 da	40-11				
 provarci	40-12				
 </transcription_unit>
-<transcription_unit begin="183180" end="187040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=183180&end=187040" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+41+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="183180" end="187040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=183180&end=187040" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+41+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 no	41-0				
 non	41-1				
 ci	41-2				
@@ -623,7 +623,7 @@ ma	41-13
 io	41-14				
 no	41-15				
 </transcription_unit>
-<transcription_unit begin="187380" end="191980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=187380&end=191980" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+42+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="187380" end="191980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=187380&end=191980" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+42+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 finché	42-0				
 una	42-1				
 lingua	42-2				
@@ -640,7 +640,7 @@ non	42-12
 la	42-13				
 parlo	42-14				
 </transcription_unit>
-<transcription_unit begin="192405" end="197200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=192405&end=197200" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+43+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="192405" end="197200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=192405&end=197200" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+43+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	43-0				
 cosa	43-1				
 ti	43-2				
@@ -660,10 +660,10 @@ sapevi	43-15
 il	43-16				
 tedesco	43-17				
 </transcription_unit>
-<transcription_unit begin="198390" end="199560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=198390&end=199560" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+44+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="198390" end="199560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=198390&end=199560" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+44+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	44-0				
 </transcription_unit>
-<transcription_unit begin="200380" end="204220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=200380&end=204220" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+45+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="200380" end="204220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=200380&end=204220" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+45+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ma	45-0				
 di	45-1				
 questo	45-2				
@@ -675,14 +675,14 @@ abbastanza	45-7
 straniti	45-8				
 quando	45-9				
 </transcription_unit>
-<transcription_unit begin="204805" end="207225" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=204805&end=207225" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+46+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="204805" end="207225" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=204805&end=207225" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+46+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	46-0				
 quando	46-1				
 dicevo	46-2				
 che	46-3				
 abitavo	46-4				
 </transcription_unit>
-<transcription_unit begin="207610" end="212960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=207610&end=212960" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+47+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="207610" end="212960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=207610&end=212960" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+47+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	47-0				
 a	47-1				
 bolzano	47-2				
@@ -701,7 +701,7 @@ ridere	47-14
 come	47-15				
 cosa	47-16				
 </transcription_unit>
-<transcription_unit begin="213980" end="220560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=213980&end=220560" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+48+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="213980" end="220560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=213980&end=220560" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+48+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	48-0				
 invece	48-1				
 come	48-2				
@@ -726,7 +726,7 @@ rispetto	48-19
 al	48-20				
 tedesco	48-21				
 </transcription_unit>
-<transcription_unit begin="221215" end="228295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=221215&end=228295" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+49+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="221215" end="228295" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=221215&end=228295" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+49+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 perché	49-0				
 o-	49-1				
 <pause/>
@@ -746,7 +746,7 @@ non	49-15
 riuscivo	49-16				
 a	49-17				
 </transcription_unit>
-<transcription_unit begin="228835" end="231765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=228835&end=231765" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+50+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="228835" end="231765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=228835&end=231765" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+50+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ad	50-0				
 arrivare	50-1				
 ma	50-2				
@@ -759,21 +759,21 @@ superiore	50-8
 in	50-9				
 poi	50-10				
 </transcription_unit>
-<transcription_unit begin="232345" end="233185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=232345&end=233185" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+51+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="232345" end="233185" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=232345&end=233185" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+51+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	51-0				
 </transcription_unit>
-<transcription_unit begin="233580" end="235270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=233580&end=235270" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+52+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="233580" end="235270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=233580&end=235270" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+52+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	52-0				
 quindi	52-1				
 non	52-2				
 </transcription_unit>
-<transcription_unit begin="235550" end="237230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=235550&end=237230" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+53+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="235550" end="237230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=235550&end=237230" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+53+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	53-0				
 riuscivo	53-1				
 più	53-2				
 a	53-3				
 </transcription_unit>
-<transcription_unit begin="237835" end="244695" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=237835&end=244695" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+54+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="237835" end="244695" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=237835&end=244695" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+54+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 probabilmente	54-0				
 a	54-1				
 vedere	54-2				
@@ -798,7 +798,7 @@ non	54-20
 apprezzarla	54-21				
 più	54-22				
 </transcription_unit>
-<transcription_unit begin="245585" end="249995" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=245585&end=249995" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+55+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="245585" end="249995" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=245585&end=249995" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+55+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	55-0				
 non	55-1				
 ti	55-2				
@@ -818,21 +818,21 @@ fuori	55-15
 da	55-16				
 scuola	55-17				
 </transcription_unit>
-<transcription_unit begin="251175" end="254285" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=251175&end=254285" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+56+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="251175" end="254285" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=251175&end=254285" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+56+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	56-0				
 <pause/>
 penso	56-2				
 mai	56-3				
 </transcription_unit>
-<transcription_unit begin="254720" end="255180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=254720&end=255180" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+57+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="254720" end="255180" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=254720&end=255180" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+57+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 solam-	57-0				
 </transcription_unit>
-<transcription_unit begin="254735" end="255635" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=254735&end=255635" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+58+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="254735" end="255635" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=254735&end=255635" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+58+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 al	58-0				
 lavoro	58-1				
 neanche	58-2				
 </transcription_unit>
-<transcription_unit begin="256980" end="261430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=256980&end=261430" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+59+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="256980" end="261430" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=256980&end=261430" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+59+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	59-0				
 <pause/>
 sì	59-2				
@@ -845,13 +845,13 @@ ho	59-8
 lavorato	59-9				
 in	59-10				
 </transcription_unit>
-<transcription_unit begin="261650" end="263200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=261650&end=263200" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+60+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="261650" end="263200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=261650&end=263200" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+60+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 in	60-0				
 negozio	60-1				
 un	60-2				
 anno	60-3				
 </transcription_unit>
-<transcription_unit begin="263885" end="270305" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=263885&end=270305" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+61+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="263885" end="270305" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=263885&end=270305" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+61+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	61-0				
 era	61-1				
 un	61-2				
@@ -871,17 +871,17 @@ tedesco	61-15
 per	61-16				
 cui	61-17				
 </transcription_unit>
-<transcription_unit begin="270510" end="270890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=270510&end=270890" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+62+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="270510" end="270890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=270510&end=270890" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+62+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	62-0				
 </transcription_unit>
-<transcription_unit begin="271465" end="273475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=271465&end=273475" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+63+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="271465" end="273475" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=271465&end=273475" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+63+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 pian	63-0				
 piano	63-1				
 impari	63-2				
 a	63-3				
 parlarlo	63-4				
 </transcription_unit>
-<transcription_unit begin="274095" end="278375" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=274095&end=278375" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+64+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="274095" end="278375" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=274095&end=278375" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+64+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	64-0				
 era	64-1				
 bastava	64-2				
@@ -894,7 +894,7 @@ dire	64-8
 quindi	64-9				
 non	64-10				
 </transcription_unit>
-<transcription_unit begin="278900" end="281170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=278900&end=281170" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+65+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="278900" end="281170" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=278900&end=281170" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+65+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	65-0				
 è	65-1				
 sicuramente	65-2				
@@ -903,10 +903,10 @@ il	65-4
 mio	65-5				
 tedesco	65-6				
 </transcription_unit>
-<transcription_unit begin="281830" end="283280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=281830&end=283280" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+66+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="281830" end="283280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=281830&end=283280" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+66+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	66-0				
 </transcription_unit>
-<transcription_unit begin="283880" end="288800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=283880&end=288800" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+67+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="283880" end="288800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=283880&end=288800" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+67+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 anche	67-0				
 quand'	67-1				
 <g/>
@@ -923,12 +923,12 @@ tedesco	67-10
 germanico	67-11				
 lui	67-12				
 </transcription_unit>
-<transcription_unit begin="289210" end="291360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=289210&end=291360" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+68+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="289210" end="291360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=289210&end=291360" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+68+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	68-0				
 ogni	68-1				
 tanto	68-2				
 </transcription_unit>
-<transcription_unit begin="291630" end="296820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=291630&end=296820" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+69+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="291630" end="296820" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=291630&end=296820" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+69+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	69-0				
 dicevamo	69-1				
 due	69-2				
@@ -946,7 +946,7 @@ di	69-13
 noi	69-14				
 perché	69-15				
 </transcription_unit>
-<transcription_unit begin="297260" end="301110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=297260&end=301110" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+70+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="297260" end="301110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=297260&end=301110" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+70+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	70-0				
 preferivo	70-1				
 io	70-2				
@@ -957,7 +957,7 @@ più	70-6
 fluida	70-7				
 quindi	70-8				
 </transcription_unit>
-<transcription_unit begin="301400" end="302600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=301400&end=302600" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+71+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="301400" end="302600" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=301400&end=302600" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+71+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 parlavo	71-0				
 in	71-1				
 inglese	71-2				
@@ -965,7 +965,7 @@ anche	71-3
 con	71-4				
 lui	71-5				
 </transcription_unit>
-<transcription_unit begin="303225" end="309525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=303225&end=309525" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+72+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="303225" end="309525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=303225&end=309525" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+72+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	72-0				
 invece	72-1				
 riguardo	72-2				
@@ -995,7 +995,7 @@ di	72-24
 andare	72-25				
 lì	72-26				
 </transcription_unit>
-<transcription_unit begin="309703" end="310923" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=309703&end=310923" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+73+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="309703" end="310923" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=309703&end=310923" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+73+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	73-0				
 <pause/>
 che	73-2				
@@ -1004,7 +1004,7 @@ ti	73-4
 ha	73-5				
 lasciato	73-6				
 </transcription_unit>
-<transcription_unit begin="310628" end="316388" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=310628&end=316388" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+74+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="310628" end="316388" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=310628&end=316388" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+74+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 allora	74-0				
 ho	74-1				
 deciso	74-2				
@@ -1019,7 +1019,7 @@ il	74-10
 mio	74-11				
 inglese	74-12				
 </transcription_unit>
-<transcription_unit begin="317117" end="322597" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=317117&end=322597" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+75+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="317117" end="322597" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=317117&end=322597" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+75+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	75-0				
 ho	75-1				
 scelto	75-2				
@@ -1036,7 +1036,7 @@ viveva	75-10
 in	75-12				
 irlanda	75-13				
 </transcription_unit>
-<transcription_unit begin="323112" end="331152" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=323112&end=331152" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+76+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="323112" end="331152" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=323112&end=331152" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+76+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	76-0				
 e	76-1				
 quindi	76-2				
@@ -1055,7 +1055,7 @@ intercultura	76-14
 o	76-15				
 comunque	76-16				
 </transcription_unit>
-<transcription_unit begin="331692" end="333462" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=331692&end=333462" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+77+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="331692" end="333462" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=331692&end=333462" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+77+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	77-0				
 queste	77-1				
 non	77-2				
@@ -1063,12 +1063,12 @@ so	77-3
 come	77-4				
 s-	77-5				
 </transcription_unit>
-<transcription_unit begin="333732" end="335122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=333732&end=335122" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+78+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="333732" end="335122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=333732&end=335122" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+78+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	78-0				
 compagnie	78-1				
 boh	78-2				
 </transcription_unit>
-<transcription_unit begin="335632" end="340912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=335632&end=340912" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+79+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="335632" end="340912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=335632&end=340912" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+79+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	79-0				
 e	79-1				
 quindi	79-2				
@@ -1085,7 +1085,7 @@ famiglia	79-12
 e	79-13				
 una	79-14				
 </transcription_unit>
-<transcription_unit begin="341582" end="344142" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=341582&end=344142" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+80+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="341582" end="344142" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=341582&end=344142" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+80+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 una	80-0				
 casa	80-1				
 eh	80-2				
@@ -1096,7 +1096,7 @@ un-	80-6
 una	80-7				
 scuola	80-8				
 </transcription_unit>
-<transcription_unit begin="344797" end="355677" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=344797&end=355677" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+81+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="344797" end="355677" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=344797&end=355677" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+81+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	81-0				
 e	81-1				
 niente	81-2				
@@ -1128,13 +1128,13 @@ inesistente	81-27
 a	81-28				
 casa	81-29				
 </transcription_unit>
-<transcription_unit begin="356512" end="358472" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=356512&end=358472" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+82+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="356512" end="358472" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=356512&end=358472" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+82+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	82-0				
 e	82-1				
 un	82-2				
 cane	82-3				
 </transcription_unit>
-<transcription_unit begin="358832" end="364810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=358832&end=364810" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+83+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="358832" end="364810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=358832&end=364810" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+83+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 anche	83-0				
 <pause/>
 che	83-2				
@@ -1157,24 +1157,24 @@ più	83-18
 un	83-19				
 terremoto	83-20				
 </transcription_unit>
-<transcription_unit begin="365586" end="366386" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=365586&end=366386" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+84+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="365586" end="366386" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=365586&end=366386" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+84+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	84-0				
 </transcription_unit>
-<transcription_unit begin="367251" end="369001" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=367251&end=369001" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+85+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="367251" end="369001" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=367251&end=369001" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+85+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	85-0				
 niente	85-1				
 poi	85-2				
 a	85-3				
 scuola	85-4				
 </transcription_unit>
-<transcription_unit begin="369761" end="373131" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=369761&end=373131" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+86+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="369761" end="373131" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=369761&end=373131" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+86+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ho	86-0				
 conosciuto	86-1				
 era	86-2				
 prevalentemente	86-3				
 mh	86-4				
 </transcription_unit>
-<transcription_unit begin="373411" end="378271" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=373411&end=378271" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+87+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="373411" end="378271" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=373411&end=378271" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+87+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 comunque	87-0				
 irlandes-	87-1				
 c'	87-2				
@@ -1189,7 +1189,7 @@ due	87-9
 due	87-10				
 persone	87-11				
 </transcription_unit>
-<transcription_unit begin="378631" end="384241" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=378631&end=384241" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+88+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="378631" end="384241" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=378631&end=384241" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+88+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 una	88-0				
 ragazza	88-1				
 di	88-2				
@@ -1209,7 +1209,7 @@ di	88-15
 bolzano	88-16				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="384496" end="388726" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=384496&end=388726" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+90+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="384496" end="388726" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=384496&end=388726" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+90+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	90-0				
 com'	90-1				
 <g/>
@@ -1227,7 +1227,7 @@ un	90-12
 anno	90-13				
 lui	90-14				
 </transcription_unit>
-<transcription_unit begin="389596" end="396426" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=389596&end=396426" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+91+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="389596" end="396426" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=389596&end=396426" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+91+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	91-0				
 per	91-1				
 il	91-2				
@@ -1249,7 +1249,7 @@ l'	91-16
 <g/>
 inglese	91-17				
 </transcription_unit>
-<transcription_unit begin="396926" end="406226" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=396926&end=406226" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+92+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="396926" end="406226" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=396926&end=406226" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+92+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	92-0				
 col	92-1				
 fatto	92-2				
@@ -1283,7 +1283,7 @@ spagnolo	92-29
 e	92-30				
 quindi	92-31				
 </transcription_unit>
-<transcription_unit begin="406946" end="409126" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=406946&end=409126" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+93+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="406946" end="409126" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=406946&end=409126" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+93+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	93-0				
 non	93-1				
 è	93-2				
@@ -1293,7 +1293,7 @@ un'	93-4
 ottima	93-5				
 cosa	93-6				
 </transcription_unit>
-<transcription_unit begin="409816" end="417566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=409816&end=417566" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+94+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="409816" end="417566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=409816&end=417566" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+94+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	94-0				
 quindi	94-1				
 comunque	94-2				
@@ -1318,7 +1318,7 @@ non	94-20
 eran	94-21				
 italiane	94-22				
 </transcription_unit>
-<transcription_unit begin="418236" end="421526" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=418236&end=421526" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+95+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="418236" end="421526" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=418236&end=421526" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+95+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	95-0				
 quindi	95-1				
 è	95-2				
@@ -1330,7 +1330,7 @@ ottima	95-6
 esperienza	95-7				
 per	95-8				
 </transcription_unit>
-<transcription_unit begin="422376" end="424446" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=422376&end=424446" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+96+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="422376" end="424446" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=422376&end=424446" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+96+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 per	96-0				
 migliorarsi	96-1				
 inoltr-	96-2				
@@ -1338,18 +1338,18 @@ sì	96-3
 inoltre	96-4				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="424926" end="426416" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=424926&end=426416" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+97+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="424926" end="426416" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=424926&end=426416" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+97+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 poi	97-1				
 ho	97-2				
 </transcription_unit>
 <nvb descr="ridendo"/>
-<transcription_unit begin="427156" end="428566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=427156&end=428566" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+98+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="427156" end="428566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=427156&end=428566" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+98+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	98-0				
 </transcription_unit>
-<transcription_unit begin="429836" end="430666" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=429836&end=430666" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+99+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="429836" end="430666" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=429836&end=430666" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+99+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	99-0				
 </transcription_unit>
-<transcription_unit begin="431296" end="438006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=431296&end=438006" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+100+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="431296" end="438006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=431296&end=438006" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+100+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	100-0				
 ho	100-1				
 fatto	100-2				
@@ -1366,25 +1366,25 @@ nazionalità	100-11
 filippini	100-13				
 serb-	100-14				
 </transcription_unit>
-<transcription_unit begin="438556" end="439746" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=438556&end=439746" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+101+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="438556" end="439746" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=438556&end=439746" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+101+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	101-0				
 </transcription_unit>
-<transcription_unit begin="440646" end="441586" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=440646&end=441586" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+102+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="440646" end="441586" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=440646&end=441586" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+102+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	102-0				
 mh	102-1				
 </transcription_unit>
-<transcription_unit begin="441941" end="442871" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=441941&end=442871" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+103+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="441941" end="442871" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=441941&end=442871" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+103+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 rumeni	103-0				
 </transcription_unit>
-<transcription_unit begin="443271" end="444041" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=443271&end=444041" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+104+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="443271" end="444041" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=443271&end=444041" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+104+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	104-0				
 </transcription_unit>
-<transcription_unit begin="444821" end="446511" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=444821&end=446511" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+105+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="444821" end="446511" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=444821&end=446511" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+105+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 irlandesi	105-0				
 <pause/>
 e	105-2				
 </transcription_unit>
-<transcription_unit begin="447341" end="448861" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=447341&end=448861" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+106+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="447341" end="448861" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=447341&end=448861" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+106+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	106-0				
 mi	106-1				
 pare	106-2				
@@ -1392,7 +1392,7 @@ che	106-3
 questo	106-4				
 fossero	106-5				
 </transcription_unit>
-<transcription_unit begin="449721" end="452241" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=449721&end=452241" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+107+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="449721" end="452241" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=449721&end=452241" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+107+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 le	107-0				
 nazionalità	107-1				
 che	107-2				
@@ -1405,7 +1405,7 @@ più	107-6
 a	107-8				
 scuola	107-9				
 </transcription_unit>
-<transcription_unit begin="453121" end="454441" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=453121&end=454441" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+108+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="453121" end="454441" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=453121&end=454441" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+108+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	108-0				
 l'	108-1				
 <g/>
@@ -1417,7 +1417,7 @@ com'	108-5
 <g/>
 è	108-6				
 </transcription_unit>
-<transcription_unit begin="454796" end="461856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=454796&end=461856" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+109+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="454796" end="461856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=454796&end=461856" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+109+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 l'	109-0				
 <g/>
 inglese	109-1				
@@ -1443,7 +1443,7 @@ adesso	109-17
 quello	109-19				
 che	109-20				
 </transcription_unit>
-<transcription_unit begin="462616" end="465716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=462616&end=465716" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+110+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="462616" end="465716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=462616&end=465716" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+110+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 conos-	110-0				
 che	110-1				
 <pause/>
@@ -1454,7 +1454,7 @@ sento	110-6
 più	110-7				
 familiare	110-8				
 </transcription_unit>
-<transcription_unit begin="466201" end="474351" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=466201&end=474351" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+111+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="466201" end="474351" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=466201&end=474351" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+111+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 è	111-0				
 tutto	111-1				
 molto	111-2				
@@ -1480,7 +1480,7 @@ perché	111-21
 in	111-22				
 inglese	111-23				
 </transcription_unit>
-<transcription_unit begin="474861" end="480191" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=474861&end=480191" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+112+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="474861" end="480191" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=474861&end=480191" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+112+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quasi	112-0				
 mai	112-1				
 succede	112-2				
@@ -1494,14 +1494,14 @@ strano	112-9
 leggere	112-10				
 come	112-11				
 </transcription_unit>
-<transcription_unit begin="480941" end="481601" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=480941&end=481601" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+113+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="480941" end="481601" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=480941&end=481601" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+113+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	113-0				
 </transcription_unit>
-<transcription_unit begin="481846" end="482386" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=481846&end=482386" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+114+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="481846" end="482386" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=481846&end=482386" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+114+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 cioè	114-0				
 sì	114-1				
 </transcription_unit>
-<transcription_unit begin="482831" end="484531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=482831&end=484531" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+115+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="482831" end="484531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=482831&end=484531" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+115+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 leggere	115-0				
 come	115-1				
 era	115-2				
@@ -1509,19 +1509,19 @@ scritto	115-3
 la	115-4				
 parola	115-5				
 </transcription_unit>
-<transcription_unit begin="485591" end="486531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=485591&end=486531" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+116+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="485591" end="486531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=485591&end=486531" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+116+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	116-0				
 </transcription_unit>
-<transcription_unit begin="488776" end="489006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=488776&end=489006" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+117+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="488776" end="489006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=488776&end=489006" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+117+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	117-0				
 </transcription_unit>
-<transcription_unit begin="489266" end="491716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=489266&end=491716" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+118+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="489266" end="491716" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=489266&end=491716" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+118+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	118-0				
 comunque	118-1				
 erano	118-2				
 facevano	118-3				
 </transcription_unit>
-<transcription_unit begin="491986" end="493946" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=491986&end=493946" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+119+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="491986" end="493946" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=491986&end=493946" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+119+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ridere	119-0				
 loro	119-1				
 quando	119-2				
@@ -1530,7 +1530,7 @@ tra	119-4
 di	119-5				
 loro	119-6				
 </transcription_unit>
-<transcription_unit begin="494306" end="497046" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=494306&end=497046" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+120+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="494306" end="497046" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=494306&end=497046" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+120+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	120-0				
 poi	120-1				
 c'	120-2				
@@ -1543,7 +1543,7 @@ anche	120-6
 il	120-7				
 gaelico	120-8				
 </transcription_unit>
-<transcription_unit begin="497621" end="503680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=497621&end=503680" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+121+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="497621" end="503680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=497621&end=503680" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+121+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	121-0				
 che	121-1				
 è	121-2				
@@ -1559,10 +1559,10 @@ inglese	121-10
 </transcription_unit>
 <pause/>
 <nvb descr=".h; ridendo"/>
-<transcription_unit begin="504785" end="505835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=504785&end=505835" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+122+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="504785" end="505835" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=504785&end=505835" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+122+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	122-0				
 </transcription_unit>
-<transcription_unit begin="506195" end="508965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=506195&end=508965" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+123+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="506195" end="508965" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=506195&end=508965" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+123+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	123-0				
 quello	123-1				
 non	123-2				
@@ -1573,7 +1573,7 @@ proprio	123-5
 imparato	123-6				
 perché	123-7				
 </transcription_unit>
-<transcription_unit begin="509505" end="513400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=509505&end=513400" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+124+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="509505" end="513400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=509505&end=513400" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+124+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 a	124-0				
 scuola	124-1				
 c'	124-2				
@@ -1588,7 +1588,7 @@ di	124-9
 di	124-10				
 gaelico	124-11				
 </transcription_unit>
-<transcription_unit begin="513817" end="521757" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=513817&end=521757" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+125+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="513817" end="521757" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=513817&end=521757" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+125+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	125-0				
 gli	125-1				
 studenti	125-2				
@@ -1612,7 +1612,7 @@ era	125-18
 inutile	125-19				
 comunque	125-20				
 </transcription_unit>
-<transcription_unit begin="522297" end="530647" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=522297&end=530647" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+126+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="522297" end="530647" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=522297&end=530647" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+126+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 farlo	126-0				
 per	126-1				
 un	126-2				
@@ -1641,7 +1641,7 @@ e	126-24
 molto	126-25				
 difficile	126-26				
 </transcription_unit>
-<transcription_unit begin="531197" end="533087" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=531197&end=533087" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+127+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="531197" end="533087" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=531197&end=533087" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+127+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 è	127-0				
 molto	127-1				
 diverso	127-2				
@@ -1650,17 +1650,17 @@ dall'	127-4
 <g/>
 inglese	127-5				
 </transcription_unit>
-<transcription_unit begin="532557" end="533067" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=532557&end=533067" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+128+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="532557" end="533067" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=532557&end=533067" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+128+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	128-0				
 </transcription_unit>
-<transcription_unit begin="533287" end="534787" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=533287&end=534787" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+129+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="533287" end="534787" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=533287&end=534787" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+129+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ad	129-0				
 esempio	129-1				
 </transcription_unit>
-<transcription_unit begin="535642" end="536442" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=535642&end=536442" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+130+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="535642" end="536442" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=535642&end=536442" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+130+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	130-0				
 </transcription_unit>
-<transcription_unit begin="537597" end="540687" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=537597&end=540687" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+131+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="537597" end="540687" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=537597&end=540687" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+131+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eva	131-0				
 il	131-1				
 nome	131-2				
@@ -1669,7 +1669,7 @@ eh	131-4
 che	131-5				
 dici	131-6				
 </transcription_unit>
-<transcription_unit begin="540927" end="543697" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=540927&end=543697" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+132+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="540927" end="543697" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=540927&end=543697" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+132+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eva	132-0				
 <pause/>
 normalmente	132-2				
@@ -1677,13 +1677,13 @@ era	132-3
 scritto	132-4				
 aoife	132-5				
 </transcription_unit>
-<transcription_unit begin="544157" end="544307" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=544157&end=544307" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+133+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="544157" end="544307" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=544157&end=544307" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+133+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	133-0				
 </transcription_unit>
-<transcription_unit begin="544537" end="545487" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=544537&end=545487" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+134+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="544537" end="545487" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=544537&end=545487" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+134+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 o	134-0				
 </transcription_unit>
-<transcription_unit begin="546487" end="554527" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=546487&end=554527" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+135+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="546487" end="554527" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=546487&end=554527" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+135+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	135-0				
 adesso	135-1				
 non	135-2				
@@ -1715,7 +1715,7 @@ con	135-24
 dublino	135-25				
 con	135-26				
 </transcription_unit>
-<transcription_unit begin="554877" end="556617" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=554877&end=556617" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+136+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="554877" end="556617" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=554877&end=556617" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+136+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sia	136-0				
 nella	136-1				
 scrittura	136-2				
@@ -1723,13 +1723,13 @@ che	136-3
 nella	136-4				
 pronuncia	136-5				
 </transcription_unit>
-<transcription_unit begin="556132" end="556612" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=556132&end=556612" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+137+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="556132" end="556612" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=556132&end=556612" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+137+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	137-0				
 </transcription_unit>
-<transcription_unit begin="556717" end="556937" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=556717&end=556937" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+138+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="556717" end="556937" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=556717&end=556937" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+138+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	138-0				
 </transcription_unit>
-<transcription_unit begin="557912" end="560172" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=557912&end=560172" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+139+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="557912" end="560172" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=557912&end=560172" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+139+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	139-0				
 invece	139-1				
 rispetto	139-2				
@@ -1741,7 +1741,7 @@ d'	139-5
 irlanda	139-6				
 che	139-7				
 </transcription_unit>
-<transcription_unit begin="560477" end="569797" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=560477&end=569797" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+140+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="560477" end="569797" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=560477&end=569797" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+140+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 comunque	140-0				
 appunto	140-1				
 dicevi	140-2				
@@ -1778,7 +1778,7 @@ sapevi	140-29
 cosa	140-30				
 aspettarti	140-31				
 </transcription_unit>
-<transcription_unit begin="570252" end="572392" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=570252&end=572392" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+141+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="570252" end="572392" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=570252&end=572392" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+141+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 oppure	141-0				
 è	141-1				
 stata	141-2				
@@ -1786,7 +1786,7 @@ una	141-3
 sorpresa	141-4				
 diciamo	141-5				
 </transcription_unit>
-<transcription_unit begin="573167" end="582457" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=573167&end=582457" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+142+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="573167" end="582457" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=573167&end=582457" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+142+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	142-0				
 diciamo	142-1				
 che	142-2				
@@ -1815,19 +1815,19 @@ esercizi	142-24
 listening	142-25				
 eccetera	142-26				
 </transcription_unit>
-<transcription_unit begin="582727" end="584537" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=582727&end=584537" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+143+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="582727" end="584537" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=582727&end=584537" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+143+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 son	143-0				
 sempre	143-1				
 british	143-2				
 </transcription_unit>
-<transcription_unit begin="584787" end="587377" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=584787&end=587377" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+144+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="584787" end="587377" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=584787&end=587377" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+144+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	144-0				
 è	144-1				
 una	144-2				
 parlata	144-3				
 diversa	144-4				
 </transcription_unit>
-<transcription_unit begin="587947" end="592287" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=587947&end=592287" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+145+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="587947" end="592287" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=587947&end=592287" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+145+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	145-0				
 per	145-1				
 fortuna	145-2				
@@ -1839,12 +1839,12 @@ non	145-7
 era	145-8				
 così	145-9				
 </transcription_unit>
-<transcription_unit begin="592757" end="594507" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=592757&end=594507" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+146+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="592757" end="594507" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=592757&end=594507" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+146+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 incomprensibile	146-0				
 come	146-1				
 alcuni	146-2				
 </transcription_unit>
-<transcription_unit begin="594781" end="597961" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=594781&end=597961" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+147+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="594781" end="597961" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=594781&end=597961" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+147+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	147-0				
 alcuni	147-1				
 parlano	147-2				
@@ -1854,7 +1854,7 @@ molto	147-5
 stretta	147-6				
 quindi	147-7				
 </transcription_unit>
-<transcription_unit begin="598456" end="601546" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=598456&end=601546" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+148+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="598456" end="601546" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=598456&end=601546" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+148+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 era	148-0				
 difficile	148-1				
 capirli	148-2				
@@ -1863,12 +1863,12 @@ lei	148-4
 parlava	148-5				
 mh	148-6				
 </transcription_unit>
-<transcription_unit begin="601766" end="602766" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=601766&end=602766" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+149+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="601766" end="602766" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=601766&end=602766" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+149+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 in	149-0				
 modo	149-1				
 chiaro	149-2				
 </transcription_unit>
-<transcription_unit begin="603011" end="605091" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=603011&end=605091" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+150+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="603011" end="605091" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=603011&end=605091" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+150+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 che	150-0				
 capi-	150-1				
 capivo	150-2				
@@ -1877,7 +1877,7 @@ dall'	150-4
 <g/>
 inizio	150-5				
 </transcription_unit>
-<transcription_unit begin="605901" end="608941" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=605901&end=608941" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+151+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="605901" end="608941" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=605901&end=608941" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+151+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	151-0				
 quindi	151-1				
 non	151-2				
@@ -1887,7 +1887,7 @@ parecchi	151-5
 problemi	151-6				
 almeno	151-7				
 </transcription_unit>
-<transcription_unit begin="609326" end="610856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=609326&end=610856" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+152+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="609326" end="610856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=609326&end=610856" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+152+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	152-0				
 con	152-1				
 la	152-2				
@@ -1896,7 +1896,7 @@ parte	152-4
 delle	152-5				
 persone	152-6				
 </transcription_unit>
-<transcription_unit begin="611106" end="614056" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=611106&end=614056" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+153+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="611106" end="614056" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=611106&end=614056" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+153+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	153-0				
 neanche	153-1				
 a	153-2				
@@ -1906,7 +1906,7 @@ bene	153-5
 tutti	153-6				
 quindi	153-7				
 </transcription_unit>
-<transcription_unit begin="614866" end="617106" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=614866&end=617106" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+154+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="614866" end="617106" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=614866&end=617106" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+154+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	154-0				
 c'	154-1				
 <g/>
@@ -1916,7 +1916,7 @@ un	154-4
 grande	154-5				
 ostacolo	154-6				
 </transcription_unit>
-<transcription_unit begin="617631" end="622511" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=617631&end=622511" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+155+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="617631" end="622511" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=617631&end=622511" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+155+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	155-0				
 ti	155-1				
 sei	155-2				
@@ -1941,17 +1941,17 @@ inglese	155-17
 che	155-18				
 conoscevi	155-19				
 </transcription_unit>
-<transcription_unit begin="623556" end="625066" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=623556&end=625066" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+156+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="623556" end="625066" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=623556&end=625066" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+156+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mah	156-0				
 devo	156-1				
 dire	156-2				
 di	156-3				
 no	156-4				
 </transcription_unit>
-<transcription_unit begin="625896" end="626636" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=625896&end=626636" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+157+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="625896" end="626636" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=625896&end=626636" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+157+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	157-0				
 </transcription_unit>
-<transcription_unit begin="627621" end="630021" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=627621&end=630021" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+158+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="627621" end="630021" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=627621&end=630021" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+158+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 no	158-0				
 non	158-1				
 non	158-2				
@@ -1960,7 +1960,7 @@ sono	158-4
 preoccupata	158-5				
 sinceramente	158-6				
 </transcription_unit>
-<transcription_unit begin="631386" end="633486" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=631386&end=633486" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+159+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="631386" end="633486" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=631386&end=633486" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+159+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	159-0				
 in	159-1				
 germania	159-2				
@@ -1971,7 +1971,7 @@ sei	159-6
 mai	159-7				
 stata	159-8				
 </transcription_unit>
-<transcription_unit begin="633951" end="637221" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=633951&end=637221" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+160+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="633951" end="637221" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=633951&end=637221" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+160+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mai	160-0				
 stata	160-1				
 in	160-2				
@@ -1983,7 +1983,7 @@ in	160-7
 in	160-8				
 austria	160-9				
 </transcription_unit>
-<transcription_unit begin="638031" end="644651" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=638031&end=644651" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+161+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="638031" end="644651" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=638031&end=644651" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+161+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	161-0				
 però	161-1				
 in	161-2				
@@ -2008,19 +2008,19 @@ germania	161-19
 mi	161-21				
 piacerebbe	161-22				
 </transcription_unit>
-<transcription_unit begin="645301" end="646961" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=645301&end=646961" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+162+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="645301" end="646961" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=645301&end=646961" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+162+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	162-0				
 <pause/>
 per	162-2				
 adesso	162-3				
 no	162-4				
 </transcription_unit>
-<transcription_unit begin="647266" end="648106" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=647266&end=648106" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+163+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="647266" end="648106" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=647266&end=648106" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+163+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 chissà	163-0				
 in	163-1				
 futuro	163-2				
 </transcription_unit>
-<transcription_unit begin="648231" end="652181" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=648231&end=652181" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+164+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="648231" end="652181" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=648231&end=652181" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+164+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ti	164-0				
 piacerebbe	164-1				
 per	164-2				
@@ -2036,22 +2036,22 @@ del	164-11
 paese	164-12				
 diciamo	164-13				
 </transcription_unit>
-<transcription_unit begin="651611" end="652201" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=651611&end=652201" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+165+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="651611" end="652201" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=651611&end=652201" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+165+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 allora	165-0				
 </transcription_unit>
-<transcription_unit begin="653341" end="654831" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=653341&end=654831" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+166+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="653341" end="654831" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=653341&end=654831" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+166+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sono	166-0				
 curiosa	166-1				
 del	166-2				
 paese	166-3				
 </transcription_unit>
-<transcription_unit begin="655381" end="656711" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=655381&end=656711" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+167+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="655381" end="656711" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=655381&end=656711" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+167+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	167-0				
 anche	167-1				
 della	167-2				
 lingua	167-3				
 </transcription_unit>
-<transcription_unit begin="657411" end="665281" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=657411&end=665281" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+168+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="657411" end="665281" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=657411&end=665281" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+168+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 nel	168-0				
 senso	168-1				
 che	168-2				
@@ -2076,7 +2076,7 @@ magari	168-20
 essendo	168-21				
 immersa	168-22				
 </transcription_unit>
-<transcription_unit begin="665641" end="669371" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=665641&end=669371" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+169+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="665641" end="669371" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=665641&end=669371" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+169+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 in	169-0				
 un	169-1				
 contesto	169-2				
@@ -2093,7 +2093,7 @@ s-	169-11
 il	169-12				
 tedesco	169-13				
 </transcription_unit>
-<transcription_unit begin="669811" end="673371" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=669811&end=673371" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+170+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="669811" end="673371" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=669811&end=673371" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+170+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 magari	170-0				
 incomincierei	170-1				
 a	170-2				
@@ -2104,7 +2104,7 @@ più	170-6
 fluida	170-7				
 e	170-8				
 </transcription_unit>
-<transcription_unit begin="673636" end="678296" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=673636&end=678296" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+171+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="673636" end="678296" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=673636&end=678296" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+171+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	171-0				
 eccetera	171-1				
 e	171-2				
@@ -2118,7 +2118,7 @@ meglio	171-9
 <pause/>
 poi	171-11				
 </transcription_unit>
-<transcription_unit begin="679461" end="681631" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=679461&end=681631" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+172+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="679461" end="681631" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=679461&end=681631" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+172+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	172-0				
 sicuramente	172-1				
 un	172-2				
@@ -2130,7 +2130,7 @@ due	172-7
 le	172-8				
 cose	172-9				
 </transcription_unit>
-<transcription_unit begin="682811" end="692551" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=682811&end=692551" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+173+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="682811" end="692551" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=682811&end=692551" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+173+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	173-0				
 una	173-1				
 volta	173-2				
@@ -2160,7 +2160,7 @@ o	173-23
 leggendo	173-24				
 libri	173-25				
 </transcription_unit>
-<transcription_unit begin="693376" end="701246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=693376&end=701246" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+174+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="693376" end="701246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=693376&end=701246" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+174+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 allora	174-0				
 sicuramente	174-1				
 vabbè	174-2				
@@ -2179,7 +2179,7 @@ sempre	174-14
 è	174-15				
 inglese	174-16				
 </transcription_unit>
-<transcription_unit begin="701986" end="705336" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=701986&end=705336" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+175+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="701986" end="705336" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=701986&end=705336" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+175+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	175-0				
 i	175-1				
 film	175-2				
@@ -2190,7 +2190,7 @@ ogni	175-6
 tanto	175-7				
 no	175-8				
 </transcription_unit>
-<transcription_unit begin="705536" end="709306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=705536&end=709306" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+176+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="705536" end="709306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=705536&end=709306" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+176+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 dipende	176-0				
 dal-	176-1				
 dalle	176-2				
@@ -2206,7 +2206,7 @@ ne	176-11
 ho	176-12				
 voglia	176-13				
 </transcription_unit>
-<transcription_unit begin="709936" end="711856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=709936&end=711856" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+177+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="709936" end="711856" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=709936&end=711856" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+177+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	177-0				
 l'	177-1				
 <g/>
@@ -2216,10 +2216,10 @@ cos'	177-4
 <g/>
 era	177-5				
 </transcription_unit>
-<transcription_unit begin="712361" end="713291" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=712361&end=713291" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+178+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="712361" end="713291" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=712361&end=713291" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+178+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	178-0				
 </transcription_unit>
-<transcription_unit begin="713701" end="716501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=713701&end=716501" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+179+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="713701" end="716501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=713701&end=716501" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+179+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 film	179-0				
 musica	179-1				
 libri	179-2				
@@ -2227,25 +2227,25 @@ eh	179-3
 libri	179-4				
 mh	179-5				
 </transcription_unit>
-<transcription_unit begin="713906" end="714656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=713906&end=714656" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+180+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="713906" end="714656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=713906&end=714656" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+180+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	180-0				
 libri	180-1				
 </transcription_unit>
-<transcription_unit begin="717126" end="718556" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=717126&end=718556" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+181+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="717126" end="718556" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=717126&end=718556" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+181+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mi	181-0				
 è	181-1				
 capitato	181-2				
 raramente	181-3				
 </transcription_unit>
-<transcription_unit begin="719256" end="719990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=719256&end=719990" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+182+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="719256" end="719990" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=719256&end=719990" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+182+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	182-0				
 </transcription_unit>
-<transcription_unit begin="720466" end="722826" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=720466&end=722826" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+183+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="720466" end="722826" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=720466&end=722826" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+183+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	183-0				
 comunque	183-1				
 ho	183-2				
 </transcription_unit>
-<transcription_unit begin="723246" end="731086" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=723246&end=731086" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+184+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="723246" end="731086" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=723246&end=731086" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+184+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ogni	184-0				
 tanto	184-1				
 sento	184-2				
@@ -2268,7 +2268,7 @@ un	184-18
 po'	184-19				
 allenata	184-20				
 </transcription_unit>
-<transcription_unit begin="731691" end="737921" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=731691&end=737921" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+185+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="731691" end="737921" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=731691&end=737921" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+185+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 per	185-0				
 il	185-1				
 resto	185-2				
@@ -2286,7 +2286,7 @@ con	185-13
 la	185-14				
 lingua	185-15				
 </transcription_unit>
-<transcription_unit begin="738401" end="741541" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=738401&end=741541" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+186+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="738401" end="741541" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=738401&end=741541" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+186+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 a	186-0				
 parte	186-1				
 appunto	186-2				
@@ -2295,7 +2295,7 @@ film	186-4
 o	186-5				
 canzoni	186-6				
 </transcription_unit>
-<transcription_unit begin="742266" end="749656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=742266&end=749656" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+187+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="742266" end="749656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=742266&end=749656" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+187+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	187-0				
 questa	187-1				
 cosa	187-2				
@@ -2321,7 +2321,7 @@ lingua	187-21
 e	187-22				
 sicuramente	187-23				
 </transcription_unit>
-<transcription_unit begin="750236" end="756476" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=750236&end=756476" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+188+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="750236" end="756476" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=750236&end=756476" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+188+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	188-0				
 anche	188-1				
 se	188-2				
@@ -2345,7 +2345,7 @@ averla	188-19
 perso	188-20				
 ecco	188-21				
 </transcription_unit>
-<transcription_unit begin="758491" end="761471" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=758491&end=761471" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+189+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="758491" end="761471" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=758491&end=761471" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+189+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	189-0				
 quindi	189-1				
 diciamo	189-2				
@@ -2355,10 +2355,10 @@ anche	189-5
 se	189-6				
 magari	189-7				
 </transcription_unit>
-<transcription_unit begin="762146" end="763206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=762146&end=763206" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+190+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="762146" end="763206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=762146&end=763206" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+190+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	190-0				
 </transcription_unit>
-<transcription_unit begin="764831" end="771931" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=764831&end=771931" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+191+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="764831" end="771931" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=764831&end=771931" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+191+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 diciamo	191-0				
 vivi	191-1				
 in	191-2				
@@ -2389,11 +2389,11 @@ quello	191-26
 che	191-27				
 dici	191-28				
 </transcription_unit>
-<transcription_unit begin="772796" end="773626" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=772796&end=773626" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+192+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="772796" end="773626" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=772796&end=773626" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+192+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	192-0				
 sì	192-1				
 </transcription_unit>
-<transcription_unit begin="774046" end="778686" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=774046&end=778686" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+193+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="774046" end="778686" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=774046&end=778686" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+193+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ma	193-0				
 attrave-	193-1				
 perché	193-2				
@@ -2406,7 +2406,7 @@ video	193-8
 su	193-9				
 youtube	193-10				
 </transcription_unit>
-<transcription_unit begin="779131" end="784331" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=779131&end=784331" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+194+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="779131" end="784331" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=779131&end=784331" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+194+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	194-0				
 film	194-1				
 su	194-2				
@@ -2420,7 +2420,7 @@ molto	194-9
 più	194-10				
 facile	194-11				
 </transcription_unit>
-<transcription_unit begin="784887" end="792277" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=784887&end=792277" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+195+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="784887" end="792277" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=784887&end=792277" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+195+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 che	195-0				
 i	195-1				
 film	195-2				
@@ -2446,7 +2446,7 @@ in	195-21
 altre	195-22				
 lingue	195-23				
 </transcription_unit>
-<transcription_unit begin="793027" end="799997" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=793027&end=799997" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+196+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="793027" end="799997" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=793027&end=799997" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+196+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	196-0				
 quindi	196-1				
 magari	196-2				
@@ -2467,7 +2467,7 @@ parlare	196-16
 in	196-17				
 inglese	196-18				
 </transcription_unit>
-<transcription_unit begin="800837" end="807857" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=800837&end=807857" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+197+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="800837" end="807857" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=800837&end=807857" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+197+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	197-0				
 quello	197-1				
 sare-	197-2				
@@ -2489,7 +2489,7 @@ di	197-17
 dire	197-18				
 che	197-19				
 </transcription_unit>
-<transcription_unit begin="808452" end="810832" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=808452&end=810832" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+198+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="808452" end="810832" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=808452&end=810832" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+198+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	198-0				
 ho	198-1				
 più	198-2				
@@ -2503,14 +2503,14 @@ con	198-8
 il	198-9				
 tedesco	198-10				
 </transcription_unit>
-<transcription_unit begin="811537" end="812017" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=811537&end=812017" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+199+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="811537" end="812017" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=811537&end=812017" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+199+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	199-0				
 mh	199-1				
 </transcription_unit>
-<transcription_unit begin="812312" end="812812" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=812312&end=812812" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+200+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="812312" end="812812" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=812312&end=812812" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+200+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	200-0				
 </transcription_unit>
-<transcription_unit begin="813047" end="818967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=813047&end=818967" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+201+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="813047" end="818967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=813047&end=818967" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+201+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ancora	201-0				
 all'	201-1				
 <g/>
@@ -2533,7 +2533,7 @@ tedesco	201-17
 al	201-18				
 lavoro	201-19				
 </transcription_unit>
-<transcription_unit begin="819335" end="821505" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=819335&end=821505" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+202+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="819335" end="821505" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=819335&end=821505" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+202+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	202-0				
 lì	202-1				
 era	202-2				
@@ -2541,7 +2541,7 @@ hochdeutsch	202-3
 oppure	202-4				
 dialetto	202-5				
 </transcription_unit>
-<transcription_unit begin="823075" end="824325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=823075&end=824325" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+203+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="823075" end="824325" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=823075&end=824325" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+203+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 io	203-0				
 il	203-1				
 dialetto	203-2				
@@ -2549,7 +2549,7 @@ non	203-3
 lo	203-4				
 so	203-5				
 </transcription_unit>
-<transcription_unit begin="824665" end="831165" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=824665&end=831165" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+204+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="824665" end="831165" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=824665&end=831165" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+204+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	204-0				
 io	204-1				
 parlavo	204-2				
@@ -2571,13 +2571,13 @@ il	204-17
 dialetto	204-18				
 proprio	204-19				
 </transcription_unit>
-<transcription_unit begin="831471" end="834481" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=831471&end=834481" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+205+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="831471" end="834481" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=831471&end=834481" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+205+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 capisco	205-0				
 a	205-1				
 mh	205-2				
 qualcosa	205-3				
 </transcription_unit>
-<transcription_unit begin="835011" end="836651" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=835011&end=836651" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+206+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="835011" end="836651" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=835011&end=836651" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+206+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 se	206-0				
 uno	206-1				
 mi	206-2				
@@ -2586,11 +2586,11 @@ più	206-4
 o	206-5				
 meno	206-6				
 </transcription_unit>
-<transcription_unit begin="836906" end="838006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=836906&end=838006" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+207+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="836906" end="838006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=836906&end=838006" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+207+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	207-0				
 capisco	207-1				
 </transcription_unit>
-<transcription_unit begin="838296" end="842606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=838296&end=842606" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+208+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="838296" end="842606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=838296&end=842606" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+208+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 a	208-0				
 meno	208-1				
 che	208-2				
@@ -2607,7 +2607,7 @@ veramente	208-12
 in	208-13				
 difficoltà	208-14				
 </transcription_unit>
-<transcription_unit begin="843216" end="847406" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=843216&end=847406" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+209+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="843216" end="847406" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=843216&end=847406" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+209+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	209-0				
 quindi	209-1				
 vabbè	209-2				
@@ -2623,18 +2623,18 @@ imparato	209-11
 a	209-12				
 scuola	209-13				
 </transcription_unit>
-<transcription_unit begin="847946" end="849496" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=847946&end=849496" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+210+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="847946" end="849496" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=847946&end=849496" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+210+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	210-0				
 </transcription_unit>
-<transcription_unit begin="850366" end="850906" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=850366&end=850906" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+211+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="850366" end="850906" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=850366&end=850906" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+211+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	211-0				
 </transcription_unit>
-<transcription_unit begin="851211" end="853481" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=851211&end=853481" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+212+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="851211" end="853481" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=851211&end=853481" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+212+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 invece	212-0				
 ad	212-1				
 esempio	212-2				
 </transcription_unit>
-<transcription_unit begin="853931" end="859541" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=853931&end=859541" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+213+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="853931" end="859541" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=853931&end=859541" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+213+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 andando	213-0				
 a	213-1				
 lavorare	213-2				
@@ -2653,7 +2653,7 @@ a	213-13
 dei	213-14				
 bambini	213-15				
 </transcription_unit>
-<transcription_unit begin="860141" end="870931" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=860141&end=870931" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+214+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="860141" end="870931" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=860141&end=870931" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+214+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	214-0				
 e	214-1				
 la	214-2				
@@ -2690,7 +2690,7 @@ quello	214-31
 di	214-32				
 bolzano	214-33				
 </transcription_unit>
-<transcription_unit begin="871681" end="883201" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=871681&end=883201" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+215+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="871681" end="883201" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=871681&end=883201" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+215+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	215-0				
 fatto	215-1				
 sta	215-2				
@@ -2728,7 +2728,7 @@ difficile	215-32
 farsi	215-33				
 capire	215-34				
 </transcription_unit>
-<transcription_unit begin="883676" end="886006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=883676&end=886006" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+216+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="883676" end="886006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=883676&end=886006" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+216+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	216-0				
 uguale	216-1				
 mi	216-2				
@@ -2737,7 +2737,7 @@ successo	216-4
 a	216-5				
 laces	216-6				
 </transcription_unit>
-<transcription_unit begin="886586" end="888236" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=886586&end=888236" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+217+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="886586" end="888236" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=886586&end=888236" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+217+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	217-0				
 più	217-1				
 o	217-2				
@@ -2746,14 +2746,14 @@ la	217-4
 stessa	217-5				
 cosa	217-6				
 </transcription_unit>
-<transcription_unit begin="889206" end="891860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=889206&end=891860" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+218+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="889206" end="891860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=889206&end=891860" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+218+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	218-0				
 quindi	218-1				
 sì	218-2				
 <pause/>
 mh	218-4				
 </transcription_unit>
-<transcription_unit begin="892096" end="895766" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=892096&end=895766" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+219+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="892096" end="895766" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=892096&end=895766" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+219+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	219-0				
 i-	219-1				
 ad	219-2				
@@ -2767,19 +2767,19 @@ lavoravo	219-8
 nel	219-9				
 negozio	219-10				
 </transcription_unit>
-<transcription_unit begin="896106" end="898806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=896106&end=898806" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+220+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="896106" end="898806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=896106&end=898806" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+220+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 venivano	220-0				
 sia	220-1				
 <pause/>
 tedeschi	220-3				
 </transcription_unit>
-<transcription_unit begin="899081" end="901401" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=899081&end=901401" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+221+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="899081" end="901401" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=899081&end=901401" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+221+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 germanici	221-0				
 che	221-1				
 <pause/>
 ehm	221-3				
 </transcription_unit>
-<transcription_unit begin="902016" end="904476" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=902016&end=904476" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+222+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="902016" end="904476" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=902016&end=904476" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+222+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 altoatesini	222-0				
 quindi	222-1				
 che	222-2				
@@ -2787,7 +2787,7 @@ parlavano	222-3
 in	222-4				
 dialetto	222-5				
 </transcription_unit>
-<transcription_unit begin="905351" end="910120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=905351&end=910120" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+223+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="905351" end="910120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=905351&end=910120" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+223+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	223-0				
 io	223-1				
 in	223-2				
@@ -2805,7 +2805,7 @@ io	223-13
 ecco	223-14				
 </transcription_unit>
 <nvb descr="ridendo"/>
-<transcription_unit begin="910940" end="920000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=910940&end=920000" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+224+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="910940" end="920000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=910940&end=920000" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+224+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	224-0				
 c'	224-1				
 <g/>
@@ -2837,7 +2837,7 @@ l'	224-26
 <g/>
 infanzia	224-27				
 </transcription_unit>
-<transcription_unit begin="921005" end="930875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=921005&end=930875" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+225+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="921005" end="930875" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=921005&end=930875" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+225+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sicuramente	225-0				
 eh	225-1				
 se	225-2				
@@ -2869,7 +2869,7 @@ da	225-26
 piccola	225-27				
 magari	225-28				
 </transcription_unit>
-<transcription_unit begin="931235" end="939095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=931235&end=939095" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+226+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="931235" end="939095" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=931235&end=939095" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+226+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 vieni	226-0				
 esposta	226-1				
 a	226-2				
@@ -2890,7 +2890,7 @@ cinque	226-16
 anni	226-17				
 così	226-18				
 </transcription_unit>
-<transcription_unit begin="940010" end="944110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=940010&end=944110" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+227+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="940010" end="944110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=940010&end=944110" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+227+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	227-0				
 per	227-1				
 il	227-2				
@@ -2900,7 +2900,7 @@ degli	227-5
 amici	227-6				
 mh	227-7				
 </transcription_unit>
-<transcription_unit begin="944985" end="948585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=944985&end=948585" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+228+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="944985" end="948585" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=944985&end=948585" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+228+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	228-0				
 avere	228-1				
 delle	228-2				
@@ -2910,7 +2910,7 @@ amici	228-5
 <pause/>
 mh	228-7				
 </transcription_unit>
-<transcription_unit begin="948970" end="955610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=948970&end=955610" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+229+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="948970" end="955610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=948970&end=955610" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+229+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 di	229-0				
 madrelingua	229-1				
 tedesca	229-2				
@@ -2933,7 +2933,7 @@ cerchie	229-18
 di	229-19				
 amici	229-20				
 </transcription_unit>
-<transcription_unit begin="956325" end="960045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=956325&end=960045" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+230+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="956325" end="960045" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=956325&end=960045" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+230+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	230-0				
 che	230-1				
 mh	230-2				
@@ -2944,7 +2944,7 @@ fatta	230-6
 eran	230-7				
 sempre	230-8				
 </transcription_unit>
-<transcription_unit begin="960470" end="967910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=960470&end=967910" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+231+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="960470" end="967910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=960470&end=967910" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+231+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 italiane	231-0				
 cioè	231-1				
 parlavano	231-2				
@@ -2962,7 +2962,7 @@ amica	231-13
 che	231-14				
 lei	231-15				
 </transcription_unit>
-<transcription_unit begin="968435" end="970445" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=968435&end=970445" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+232+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="968435" end="970445" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=968435&end=970445" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+232+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 cioè	232-0				
 una	232-1				
 delle	232-2				
@@ -2974,7 +2974,7 @@ dell'	232-7
 <g/>
 infanzia	232-8				
 </transcription_unit>
-<transcription_unit begin="970985" end="974955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=970985&end=974955" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+233+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="970985" end="974955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=970985&end=974955" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+233+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 lei	233-0				
 aveva	233-1				
 la	233-2				
@@ -2988,29 +2988,29 @@ della	233-9
 val	233-10				
 sarentino	233-11				
 </transcription_unit>
-<transcription_unit begin="975395" end="976605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=975395&end=976605" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+234+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="975395" end="976605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=975395&end=976605" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+234+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	234-0				
 della	234-1				
 val	234-2				
 </transcription_unit>
-<transcription_unit begin="976985" end="978235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=976985&end=978235" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+235+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="976985" end="978235" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=976985&end=978235" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+235+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	235-0				
 di	235-1				
 sarentino	235-2				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="977225" end="978255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=977225&end=978255" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+236+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="977225" end="978255" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=977225&end=978255" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+236+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 vabbe	236-1				
 </transcription_unit>
-<transcription_unit begin="978445" end="978905" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=978445&end=978905" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+237+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="978445" end="978905" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=978445&end=978905" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+237+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 boh	237-0				
 </transcription_unit>
-<transcription_unit begin="979390" end="980630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=979390&end=980630" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+238+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="979390" end="980630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=979390&end=980630" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+238+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	238-0				
 di	238-1				
 sarentino	238-2				
 </transcription_unit>
-<transcription_unit begin="980915" end="984935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=980915&end=984935" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+239+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="980915" end="984935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=980915&end=984935" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+239+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	239-0				
 e	239-1				
 quindi	239-2				
@@ -3023,7 +3023,7 @@ tedesco	239-8
 ogni	239-9				
 tanto	239-10				
 </transcription_unit>
-<transcription_unit begin="985650" end="992250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=985650&end=992250" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+240+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="985650" end="992250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=985650&end=992250" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+240+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 volevo	240-0				
 parla-	240-1				
 provare	240-2				
@@ -3049,7 +3049,7 @@ parlare	240-20
 in	240-21				
 italiano	240-22				
 </transcription_unit>
-<transcription_unit begin="992665" end="998525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=992665&end=998525" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+241+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="992665" end="998525" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=992665&end=998525" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+241+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	241-0				
 quindi	241-1				
 alla	241-2				
@@ -3069,7 +3069,7 @@ con	241-15
 sua	241-16				
 mamma	241-17				
 </transcription_unit>
-<transcription_unit begin="999092" end="1003202" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=999092&end=1003202" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+242+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="999092" end="1003202" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=999092&end=1003202" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+242+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 nonostante	242-0				
 la	242-1				
 mamma	242-2				
@@ -3081,7 +3081,7 @@ di	242-7
 madrelingua	242-8				
 tedesca	242-9				
 </transcription_unit>
-<transcription_unit begin="1003912" end="1009122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1003912&end=1009122" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+243+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1003912" end="1009122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1003912&end=1009122" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+243+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 proprio	243-0				
 perché	243-1				
 lei	243-2				
@@ -3101,7 +3101,7 @@ le	243-14
 scuole	243-15				
 italiane	243-16				
 </transcription_unit>
-<transcription_unit begin="1010732" end="1018362" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1010732&end=1018362" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+244+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1010732" end="1018362" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1010732&end=1018362" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+244+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	244-0				
 quindi	244-1				
 comunque	244-2				
@@ -3134,7 +3134,7 @@ un'	244-28
 <g/>
 opportunità	244-29				
 </transcription_unit>
-<transcription_unit begin="1019432" end="1025062" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1019432&end=1025062" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+245+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1019432" end="1025062" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1019432&end=1025062" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+245+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	245-0				
 sicuramente	245-1				
 sì	245-2				
@@ -3154,7 +3154,7 @@ delle	245-15
 due	245-16				
 lingue	245-17				
 </transcription_unit>
-<transcription_unit begin="1025342" end="1032192" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1025342&end=1032192" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+246+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1025342" end="1032192" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1025342&end=1032192" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+246+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 tendi	246-0				
 poi	246-1				
 a	246-2				
@@ -3175,7 +3175,7 @@ amicizie	246-16
 che	246-17				
 magari	246-18				
 </transcription_unit>
-<transcription_unit begin="1032552" end="1035612" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1032552&end=1035612" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+247+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1032552" end="1035612" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1032552&end=1035612" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+247+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 vanno	247-0				
 in	247-1				
 quella	247-2				
@@ -3187,14 +3187,14 @@ più	247-7
 difficile	247-8				
 dopo	247-9				
 </transcription_unit>
-<transcription_unit begin="1035947" end="1036617" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1035947&end=1036617" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+248+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1035947" end="1036617" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1035947&end=1036617" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+248+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 cambiare	248-0				
 </transcription_unit>
-<transcription_unit begin="1037467" end="1038337" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1037467&end=1038337" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+249+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1037467" end="1038337" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1037467&end=1038337" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+249+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 se	249-0				
 invece	249-1				
 </transcription_unit>
-<transcription_unit begin="1038617" end="1041287" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1038617&end=1041287" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+250+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1038617" end="1041287" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1038617&end=1041287" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+250+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	250-0				
 si	250-1				
 comincia	250-2				
@@ -3203,7 +3203,7 @@ magari	250-4
 alle	250-5				
 elementari	250-6				
 </transcription_unit>
-<transcription_unit begin="1041897" end="1044377" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1041897&end=1044377" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+251+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1041897" end="1044377" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1041897&end=1044377" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+251+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	251-0				
 dato	251-1				
 che	251-2				
@@ -3212,11 +3212,11 @@ non	251-4
 hai	251-5				
 tante	251-6				
 </transcription_unit>
-<transcription_unit begin="1044772" end="1045912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1044772&end=1045912" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+252+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1044772" end="1045912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1044772&end=1045912" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+252+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 amicizie	252-0				
 prima	252-1				
 </transcription_unit>
-<transcription_unit begin="1046647" end="1053127" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1046647&end=1053127" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+253+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1046647" end="1053127" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1046647&end=1053127" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+253+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 o	253-0				
 comunque	253-1				
 le	253-2				
@@ -3234,7 +3234,7 @@ alle	253-13
 medie	253-14				
 o	253-15				
 </transcription_unit>
-<transcription_unit begin="1054082" end="1057512" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1054082&end=1057512" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+254+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1054082" end="1057512" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1054082&end=1057512" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+254+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 o	254-0				
 se	254-1				
 devi	254-2				
@@ -3247,19 +3247,19 @@ diventa	254-8
 molto	254-9				
 difficile	254-10				
 </transcription_unit>
-<transcription_unit begin="1057882" end="1060592" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1057882&end=1060592" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+255+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1057882" end="1060592" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1057882&end=1060592" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+255+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	255-0				
 sì	255-1				
 sicuramente	255-2				
 fare	255-3				
 le	255-4				
 </transcription_unit>
-<transcription_unit begin="1060842" end="1062142" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1060842&end=1062142" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+256+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1060842" end="1062142" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1060842&end=1062142" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+256+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 fare	256-0				
 le	256-1				
 scuole	256-2				
 </transcription_unit>
-<transcription_unit begin="1062722" end="1066872" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1062722&end=1066872" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+257+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1062722" end="1066872" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1062722&end=1066872" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+257+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 iniziare	257-0				
 <pause/>
 le	257-2				
@@ -3275,7 +3275,7 @@ modo	257-10
 per	257-11				
 avvicinarsi	257-12				
 </transcription_unit>
-<transcription_unit begin="1067312" end="1070062" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1067312&end=1070062" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+258+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1067312" end="1070062" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1067312&end=1070062" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+258+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	258-0				
 invece	258-1				
 altre	258-2				
@@ -3288,33 +3288,33 @@ dall'	258-8
 <g/>
 inglese	258-9				
 </transcription_unit>
-<transcription_unit begin="1070292" end="1073452" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1070292&end=1073452" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+259+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1070292" end="1073452" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1070292&end=1073452" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+259+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 allora	259-0				
 ho	259-1				
 studiato	259-2				
 mh	259-3				
 </transcription_unit>
-<transcription_unit begin="1073667" end="1075337" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1073667&end=1075337" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+260+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1073667" end="1075337" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1073667&end=1075337" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+260+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 francese	260-0				
 e	260-1				
 spagnolo	260-2				
 </transcription_unit>
-<transcription_unit begin="1075647" end="1076497" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1075647&end=1076497" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+261+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1075647" end="1076497" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1075647&end=1076497" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+261+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 alle	261-0				
 superiori	261-1				
 </transcription_unit>
-<transcription_unit begin="1077297" end="1079477" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1077297&end=1079477" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+262+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1077297" end="1079477" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1077297&end=1079477" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+262+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	262-0				
 il	262-1				
 francese	262-2				
 </transcription_unit>
-<transcription_unit begin="1079747" end="1082057" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1079747&end=1082057" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+263+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1079747" end="1082057" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1079747&end=1082057" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+263+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	263-0				
 mi	263-1				
 piace	263-2				
 però	263-3				
 </transcription_unit>
-<transcription_unit begin="1082617" end="1085577" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1082617&end=1085577" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+264+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1082617" end="1085577" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1082617&end=1085577" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+264+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	264-0				
 non	264-1				
 così	264-2				
@@ -3323,14 +3323,14 @@ comunque	264-4
 come	264-5				
 lingua	264-6				
 </transcription_unit>
-<transcription_unit begin="1086087" end="1086757" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1086087&end=1086757" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+265+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1086087" end="1086757" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1086087&end=1086757" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+265+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	265-0				
 </transcription_unit>
-<transcription_unit begin="1087387" end="1088847" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1087387&end=1088847" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+266+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1087387" end="1088847" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1087387&end=1088847" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+266+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 lo	266-0				
 trovo	266-1				
 </transcription_unit>
-<transcription_unit begin="1089142" end="1092912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1089142&end=1092912" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+267+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1089142" end="1092912" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1089142&end=1092912" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+267+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 anche	267-0				
 quello	267-1				
 abbastanza	267-2				
@@ -3341,7 +3341,7 @@ mh	267-6
 per	267-7				
 la	267-8				
 </transcription_unit>
-<transcription_unit begin="1093712" end="1104612" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1093712&end=1104612" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+268+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1093712" end="1104612" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1093712&end=1104612" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+268+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	268-0				
 per	268-1				
 la	268-2				
@@ -3376,7 +3376,7 @@ fanno	268-30
 fanno	268-31				
 errori	268-32				
 </transcription_unit>
-<transcription_unit begin="1105407" end="1108777" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1105407&end=1108777" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+269+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1105407" end="1108777" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1105407&end=1108777" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+269+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mentre	269-0				
 per	269-1				
 quanto	269-2				
@@ -3385,7 +3385,7 @@ lo	269-4
 spagnolo	269-5				
 è	269-6				
 </transcription_unit>
-<transcription_unit begin="1109207" end="1114667" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1109207&end=1114667" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+270+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1109207" end="1114667" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1109207&end=1114667" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+270+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 una	270-0				
 delle	270-1				
 lingue	270-2				
@@ -3401,7 +3401,7 @@ approfondirlo	270-11
 sicuramente	270-12				
 infatti	270-13				
 </transcription_unit>
-<transcription_unit begin="1115052" end="1117812" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1115052&end=1117812" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+271+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1115052" end="1117812" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1115052&end=1117812" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+271+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 adesso	271-0				
 se	271-1				
 avrò	271-2				
@@ -3412,7 +3412,7 @@ tempo	271-6
 lo	271-7				
 farò	271-8				
 </transcription_unit>
-<transcription_unit begin="1118307" end="1122487" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1118307&end=1122487" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+272+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1118307" end="1122487" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1118307&end=1122487" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+272+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 purtroppo	272-0				
 però	272-1				
 ho	272-2				
@@ -3427,11 +3427,11 @@ anni	272-10
 di	272-11				
 superiori	272-12				
 </transcription_unit>
-<transcription_unit begin="1123042" end="1124670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1123042&end=1124670" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+273+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1123042" end="1124670" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1123042&end=1124670" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+273+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	273-0				
 quindi	273-1				
 </transcription_unit>
-<transcription_unit begin="1124672" end="1126402" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1124672&end=1126402" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+274+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1124672" end="1126402" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1124672&end=1126402" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+274+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 cioè	274-0				
 due	274-1				
 anni	274-2				
@@ -3440,17 +3440,17 @@ spagnolo	274-4
 alle	274-5				
 superriori	274-6				
 </transcription_unit>
-<transcription_unit begin="1126142" end="1127640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1126142&end=1127640" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+275+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1126142" end="1127640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1126142&end=1127640" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+275+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	275-0				
 due	275-1				
 anni	275-2				
 sì	275-3				
 esatto	275-4				
 </transcription_unit>
-<transcription_unit begin="1126722" end="1127102" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1126722&end=1127102" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+276+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1126722" end="1127102" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1126722&end=1127102" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+276+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 okay	276-0				
 </transcription_unit>
-<transcription_unit begin="1127837" end="1133087" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1127837&end=1133087" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+277+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1127837" end="1133087" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1127837&end=1133087" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+277+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 perché	277-0				
 avrei	277-1				
 dovuto	277-2				
@@ -3476,7 +3476,7 @@ fatto	277-20
 lo	277-21				
 spagnolo	277-22				
 </transcription_unit>
-<transcription_unit begin="1133797" end="1141910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1133797&end=1141910" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+278+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1133797" end="1141910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1133797&end=1141910" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+278+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	278-0				
 ho	278-1				
 studiato	278-2				
@@ -3505,7 +3505,7 @@ studiare	278-24
 già	278-25				
 letteratura	278-26				
 </transcription_unit>
-<transcription_unit begin="1142178" end="1149998" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1142178&end=1149998" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+279+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1142178" end="1149998" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1142178&end=1149998" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+279+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	279-0				
 devo	279-1				
 dire	279-2				
@@ -3531,7 +3531,7 @@ molto	279-21
 più	279-22				
 simile	279-23				
 </transcription_unit>
-<transcription_unit begin="1150508" end="1156548" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1150508&end=1156548" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+280+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1150508" end="1156548" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1150508&end=1156548" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+280+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 all'	280-0				
 <g/>
 italiano	280-1				
@@ -3549,7 +3549,7 @@ due	280-12
 anni	280-13				
 così	280-14				
 </transcription_unit>
-<transcription_unit begin="1156798" end="1159678" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1156798&end=1159678" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+281+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1156798" end="1159678" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1156798&end=1159678" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+281+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	281-0				
 sarei	281-1				
 riuscita	281-2				
@@ -3560,7 +3560,7 @@ neanche	281-6
 una	281-7				
 parola	281-8				
 </transcription_unit>
-<transcription_unit begin="1160023" end="1168853" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1160023&end=1168853" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+282+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1160023" end="1168853" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1160023&end=1168853" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+282+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 invece	282-0				
 col-	282-1				
 con	282-2				
@@ -3590,7 +3590,7 @@ stata	282-25
 non	282-26				
 so	282-27				
 </transcription_unit>
-<transcription_unit begin="1169113" end="1170963" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1169113&end=1170963" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+283+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1169113" end="1170963" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1169113&end=1170963" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+283+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 una	283-0				
 lingua	283-1				
 studiata	283-2				
@@ -3599,7 +3599,7 @@ da	283-4
 parecchi	283-5				
 anni	283-6				
 </transcription_unit>
-<transcription_unit begin="1171671" end="1175861" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1171671&end=1175861" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+284+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1171671" end="1175861" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1171671&end=1175861" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+284+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	284-0				
 al	284-1				
 di	284-2				
@@ -3622,15 +3622,15 @@ in	284-17
 qualche	284-18				
 modo	284-19				
 </transcription_unit>
-<transcription_unit begin="1176921" end="1177901" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1176921&end=1177901" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+285+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1176921" end="1177901" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1176921&end=1177901" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+285+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	285-0				
 </transcription_unit>
-<transcription_unit begin="1179486" end="1180896" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1179486&end=1180896" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+286+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1179486" end="1180896" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1179486&end=1180896" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+286+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 il	286-0				
 francese	286-1				
 no	286-2				
 </transcription_unit>
-<transcription_unit begin="1181336" end="1186776" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1181336&end=1186776" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+287+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1181336" end="1186776" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1181336&end=1186776" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+287+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 lo	287-0				
 spagnolo	287-1				
 ci	287-2				
@@ -3645,7 +3645,7 @@ sono	287-10
 spagnole	287-11				
 quindi	287-12				
 </transcription_unit>
-<transcription_unit begin="1187381" end="1195821" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1187381&end=1195821" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+288+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1187381" end="1195821" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1187381&end=1195821" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+288+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ogni	288-0				
 tanto	288-1				
 <pause/>
@@ -3675,7 +3675,7 @@ anche	288-22
 in	288-23				
 spagnolo	288-24				
 </transcription_unit>
-<transcription_unit begin="1196256" end="1204800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1196256&end=1204800" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+289+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1196256" end="1204800" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1196256&end=1204800" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+289+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	289-0				
 <pause/>
 mh	289-2				
@@ -3701,17 +3701,17 @@ detto	289-21
 quindi	289-22				
 sì	289-23				
 </transcription_unit>
-<transcription_unit begin="1205526" end="1205936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1205526&end=1205936" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+290+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1205526" end="1205936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1205526&end=1205936" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+290+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	290-0				
 eh	290-1				
 ehm	290-2				
 </transcription_unit>
-<transcription_unit begin="1206216" end="1207226" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1206216&end=1207226" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+291+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1206216" end="1207226" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1206216&end=1207226" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+291+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 francese	291-0				
 no	291-1				
 invece	291-2				
 </transcription_unit>
-<transcription_unit begin="1207696" end="1209186" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1207696&end=1209186" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+292+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1207696" end="1209186" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1207696&end=1209186" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+292+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	292-0				
 in	292-1				
 spagna	292-2				
@@ -3720,7 +3720,7 @@ sei	292-4
 mai	292-5				
 stata	292-6				
 </transcription_unit>
-<transcription_unit begin="1209306" end="1216396" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1209306&end=1216396" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+293+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1209306" end="1216396" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1209306&end=1216396" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+293+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	293-0				
 no	293-1				
 neanche	293-2				
@@ -3744,24 +3744,24 @@ sono	293-19
 mai	293-20				
 stata	293-21				
 </transcription_unit>
-<transcription_unit begin="1216656" end="1217596" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1216656&end=1217596" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+294+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1216656" end="1217596" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1216656&end=1217596" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+294+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 stata	294-0				
 in	294-1				
 portogallo	294-2				
 </transcription_unit>
-<transcription_unit begin="1218861" end="1220031" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1218861&end=1220031" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+295+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1218861" end="1220031" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1218861&end=1220031" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+295+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	295-0				
 il	295-1				
 portoghese	295-2				
 ti	295-3				
 piace	295-4				
 </transcription_unit>
-<transcription_unit begin="1220171" end="1221201" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1220171&end=1221201" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+296+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1220171" end="1221201" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1220171&end=1221201" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+296+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	296-0				
 anche	296-1				
 molto	296-2				
 </transcription_unit>
-<transcription_unit begin="1221471" end="1224001" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1221471&end=1224001" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+297+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1221471" end="1224001" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1221471&end=1224001" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+297+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	297-0				
 sembra	297-1				
 molto	297-2				
@@ -3769,10 +3769,10 @@ musicale	297-3
 come	297-4				
 lingua	297-5				
 </transcription_unit>
-<transcription_unit begin="1224441" end="1225251" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1224441&end=1225251" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+298+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1224441" end="1225251" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1224441&end=1225251" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+298+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	298-0				
 </transcription_unit>
-<transcription_unit begin="1226631" end="1229501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1226631&end=1229501" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+299+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1226631" end="1229501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1226631&end=1229501" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+299+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	299-0				
 e	299-1				
 poi	299-2				
@@ -3783,7 +3783,7 @@ innamorata	299-5
 di	299-7				
 lisbona	299-8				
 </transcription_unit>
-<transcription_unit begin="1229771" end="1233211" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1229771&end=1233211" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+300+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1229771" end="1233211" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1229771&end=1233211" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+300+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 un	300-0				
 paese	300-1				
 bellissimo	300-2				
@@ -3792,7 +3792,7 @@ portogallo	300-4
 secondo	300-5				
 me	300-6				
 </transcription_unit>
-<transcription_unit begin="1233816" end="1237206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1233816&end=1237206" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+301+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1233816" end="1237206" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1233816&end=1237206" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+301+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	301-0				
 sarebbe	301-1				
 bello	301-2				
@@ -3802,16 +3802,16 @@ il	301-5
 brasile	301-6				
 sicuramente	301-7				
 </transcription_unit>
-<transcription_unit begin="1237596" end="1238276" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1237596&end=1238276" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+302+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1237596" end="1238276" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1237596&end=1238276" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+302+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	302-0				
 </transcription_unit>
-<transcription_unit begin="1238601" end="1239761" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1238601&end=1239761" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+303+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1238601" end="1239761" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1238601&end=1239761" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+303+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 una	303-0				
 bella	303-1				
 meta	303-2				
 sarebbe	303-3				
 </transcription_unit>
-<transcription_unit begin="1240746" end="1246570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1240746&end=1246570" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+304+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1240746" end="1246570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1240746&end=1246570" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+304+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	304-0				
 lingue	304-1				
 magari	304-2				
@@ -3831,13 +3831,13 @@ particolarmente	304-15
 ci	304-16				
 sono	304-17				
 </transcription_unit>
-<transcription_unit begin="1246213" end="1248553" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1246213&end=1248553" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+305+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1246213" end="1248553" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1246213&end=1248553" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+305+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 allora	305-0				
 ho	305-1				
 il	305-2				
 giapponese	305-3				
 </transcription_unit>
-<transcription_unit begin="1248948" end="1252728" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1248948&end=1252728" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+306+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1248948" end="1252728" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1248948&end=1252728" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+306+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 anche	306-0				
 qui	306-1				
 ho	306-2				
@@ -3847,10 +3847,10 @@ serie	306-5
 in	306-6				
 giapponese	306-7				
 </transcription_unit>
-<transcription_unit begin="1253403" end="1254393" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1253403&end=1254393" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+307+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1253403" end="1254393" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1253403&end=1254393" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+307+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	307-0				
 </transcription_unit>
-<transcription_unit begin="1254993" end="1262703" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1254993&end=1262703" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+308+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1254993" end="1262703" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1254993&end=1262703" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+308+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 comunque	308-0				
 sembra	308-1				
 molto	308-2				
@@ -3871,11 +3871,11 @@ distante	308-15
 anni	308-16				
 luce	308-17				
 </transcription_unit>
-<transcription_unit begin="1263243" end="1264723" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1263243&end=1264723" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+309+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1263243" end="1264723" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1263243&end=1264723" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+309+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	309-0				
 però	309-1				
 </transcription_unit>
-<transcription_unit begin="1265038" end="1271248" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1265038&end=1271248" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+310+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1265038" end="1271248" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1265038&end=1271248" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+310+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mi	310-0				
 ispira	310-1				
 molto	310-2				
@@ -3894,19 +3894,19 @@ a	310-14
 visitarlo	310-15				
 e	310-16				
 </transcription_unit>
-<transcription_unit begin="1272138" end="1272598" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1272138&end=1272598" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+311+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1272138" end="1272598" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1272138&end=1272598" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+311+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	311-0				
 </transcription_unit>
-<transcription_unit begin="1272873" end="1273273" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1272873&end=1273273" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+312+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1272873" end="1273273" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1272873&end=1273273" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+312+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	312-0				
 </transcription_unit>
-<transcription_unit begin="1275278" end="1275988" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1275278&end=1275988" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+313+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1275278" end="1275988" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1275278&end=1275988" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+313+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 niente	313-0				
 </transcription_unit>
-<transcription_unit begin="1276388" end="1277428" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1276388&end=1277428" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+314+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1276388" end="1277428" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1276388&end=1277428" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+314+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	314-0				
 </transcription_unit>
-<transcription_unit begin="1278143" end="1284443" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1278143&end=1284443" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+315+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1278143" end="1284443" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1278143&end=1284443" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+315+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ma	315-0				
 vediamo	315-1				
 cosa	315-2				
@@ -3925,15 +3925,15 @@ vita	315-13
 attribuisci	315-15				
 diciamo	315-16				
 </transcription_unit>
-<transcription_unit begin="1284778" end="1286198" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1284778&end=1286198" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+316+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1284778" end="1286198" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1284778&end=1286198" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+316+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	316-0				
 queste	316-1				
 lingue	316-2				
 </transcription_unit>
-<transcription_unit begin="1286733" end="1287263" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1286733&end=1287263" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+317+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1286733" end="1287263" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1286733&end=1287263" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+317+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 a	317-0				
 </transcription_unit>
-<transcription_unit begin="1287623" end="1294113" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1287623&end=1294113" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+318+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1287623" end="1294113" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1287623&end=1294113" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+318+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 degli	318-0				
 ambiti	318-1				
 specifici	318-2				
@@ -3956,22 +3956,22 @@ o	318-18
 dei	318-19				
 momenti	318-20				
 </transcription_unit>
-<transcription_unit begin="1292883" end="1293313" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1292883&end=1293313" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+319+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1292883" end="1293313" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1292883&end=1293313" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+319+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	319-0				
 </transcription_unit>
-<transcription_unit begin="1294613" end="1294943" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1294613&end=1294943" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+320+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1294613" end="1294943" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1294613&end=1294943" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+320+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	320-0				
 </transcription_unit>
-<transcription_unit begin="1295543" end="1296803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1295543&end=1296803" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+321+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1295543" end="1296803" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1295543&end=1296803" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+321+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 oppure	321-0				
 oppure	321-1				
 no	321-2				
 </transcription_unit>
-<transcription_unit begin="1296948" end="1298808" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1296948&end=1298808" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+322+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1296948" end="1298808" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1296948&end=1298808" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+322+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 be'	322-0				
 sicuramente	322-1				
 </transcription_unit>
-<transcription_unit begin="1300663" end="1307023" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1300663&end=1307023" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+323+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1300663" end="1307023" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1300663&end=1307023" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+323+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	323-0				
 l'	323-1				
 <g/>
@@ -3990,7 +3990,7 @@ estero	323-12
 in	323-13				
 irlanda	323-14				
 </transcription_unit>
-<transcription_unit begin="1307668" end="1314778" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1307668&end=1314778" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+324+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1307668" end="1314778" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1307668&end=1314778" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+324+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	324-0				
 però	324-1				
 un	324-2				
@@ -4010,7 +4010,7 @@ mh	324-15
 essendo	324-16				
 abitando	324-17				
 </transcription_unit>
-<transcription_unit begin="1315088" end="1317638" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1315088&end=1317638" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+325+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1315088" end="1317638" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1315088&end=1317638" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+325+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 in	325-0				
 un	325-1				
 in	325-2				
@@ -4018,7 +4018,7 @@ una	325-3
 città	325-4				
 bilingue	325-5				
 </transcription_unit>
-<transcription_unit begin="1318048" end="1320908" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1318048&end=1320908" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+326+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1318048" end="1320908" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1318048&end=1320908" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+326+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 il	326-0				
 tedesco	326-1				
 comunque	326-2				
@@ -4028,7 +4028,7 @@ stato	326-5
 parte	326-6				
 di	326-7				
 </transcription_unit>
-<transcription_unit begin="1321648" end="1329628" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1321648&end=1329628" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+327+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1321648" end="1329628" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1321648&end=1329628" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+327+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	327-0				
 di	327-1				
 me	327-2				
@@ -4056,7 +4056,7 @@ persone	327-23
 o	327-24				
 con	327-25				
 </transcription_unit>
-<transcription_unit begin="1329853" end="1334823" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1329853&end=1334823" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+328+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1329853" end="1334823" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1329853&end=1334823" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+328+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 situazioni	328-0				
 in	328-1				
 cui	328-2				
@@ -4072,13 +4072,13 @@ parte	328-11
 lo	328-12				
 stesso	328-13				
 </transcription_unit>
-<transcription_unit begin="1335303" end="1336703" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1335303&end=1336703" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+329+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1335303" end="1336703" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1335303&end=1336703" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+329+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 della	329-0				
 vita	329-1				
 ehm	329-2				
 </transcription_unit>
 <nvb descr="schiocca_le_labbra"/>
-<transcription_unit begin="1337838" end="1342578" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1337838&end=1342578" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+331+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1337838" end="1342578" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1337838&end=1342578" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+331+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 il	331-0				
 francese	331-1				
 e	331-2				
@@ -4094,16 +4094,16 @@ mh	331-11
 delle	331-12				
 superiori	331-13				
 </transcription_unit>
-<transcription_unit begin="1342813" end="1344133" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1342813&end=1344133" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+332+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1342813" end="1344133" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1342813&end=1344133" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+332+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	332-0				
 null'	332-1				
 <g/>
 altro	332-2				
 </transcription_unit>
-<transcription_unit begin="1345328" end="1345568" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1345328&end=1345568" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+333+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1345328" end="1345568" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1345328&end=1345568" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+333+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	333-0				
 </transcription_unit>
-<transcription_unit begin="1346463" end="1350903" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1346463&end=1350903" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+334+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1346463" end="1350903" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1346463&end=1350903" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+334+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	334-0				
 adesso	334-1				
 forse	334-2				
@@ -4118,7 +4118,7 @@ cioè	334-10
 hai	334-11				
 mh	334-12				
 </transcription_unit>
-<transcription_unit begin="1351258" end="1353768" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1351258&end=1353768" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+335+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1351258" end="1353768" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1351258&end=1353768" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+335+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 l'	335-0				
 <g/>
 idea	335-1				
@@ -4130,10 +4130,10 @@ solo	335-6
 in	335-7				
 inglese	335-8				
 </transcription_unit>
-<transcription_unit begin="1354148" end="1354428" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1354148&end=1354428" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+336+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1354148" end="1354428" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1354148&end=1354428" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+336+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	336-0				
 </transcription_unit>
-<transcription_unit begin="1354523" end="1358081" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1354523&end=1358081" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+337+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1354523" end="1358081" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1354523&end=1358081" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+337+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sarebbe	337-0				
 la	337-1				
 prima	337-2				
@@ -4149,10 +4149,10 @@ diciamo	337-10
 che	337-11				
 effettivamente	337-12				
 </transcription_unit>
-<transcription_unit begin="1356953" end="1357303" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1356953&end=1357303" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+338+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1356953" end="1357303" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1356953&end=1357303" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+338+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	338-0				
 </transcription_unit>
-<transcription_unit begin="1358083" end="1363193" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1358083&end=1363193" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+339+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1358083" end="1363193" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1358083&end=1363193" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+339+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	339-0				
 la	339-1				
 cosa	339-2				
@@ -4169,7 +4169,7 @@ molto	339-12
 di	339-13				
 più	339-14				
 </transcription_unit>
-<transcription_unit begin="1363783" end="1366713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1363783&end=1366713" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+340+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1363783" end="1366713" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1363783&end=1366713" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+340+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	340-0				
 studiando	340-1				
 magari	340-2				
@@ -4178,14 +4178,14 @@ lingua	340-4
 piuttosto	340-5				
 che	340-6				
 </transcription_unit>
-<transcription_unit begin="1366973" end="1371153" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1366973&end=1371153" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+341+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1366973" end="1371153" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1366973&end=1371153" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+341+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	341-0				
 facendo	341-1				
 esercizi	341-2				
 di	341-3				
 grammatica	341-4				
 </transcription_unit>
-<transcription_unit begin="1371648" end="1375978" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1371648&end=1375978" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+342+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1371648" end="1375978" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1371648&end=1375978" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+342+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 o	342-0				
 eh	342-1				
 sì	342-2				
@@ -4196,11 +4196,11 @@ scrivendo	342-6
 un	342-7				
 temino	342-8				
 </transcription_unit>
-<transcription_unit begin="1376428" end="1377288" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1376428&end=1377288" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+343+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1376428" end="1377288" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1376428&end=1377288" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+343+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ogni	343-0				
 tanto	343-1				
 </transcription_unit>
-<transcription_unit begin="1378533" end="1382613" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1378533&end=1382613" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+344+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1378533" end="1382613" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1378533&end=1382613" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+344+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	344-0				
 sicuramente	344-1				
 sarà	344-2				
@@ -4214,14 +4214,14 @@ l'	344-8
 inglese	344-9				
 bene	344-10				
 </transcription_unit>
-<transcription_unit begin="1383308" end="1385508" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1383308&end=1385508" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+345+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1383308" end="1385508" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1383308&end=1385508" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+345+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	345-0				
 anche	345-1				
 se	345-2				
 comunque	345-3				
 non	345-4				
 </transcription_unit>
-<transcription_unit begin="1385813" end="1392043" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1385813&end=1392043" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+346+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1385813" end="1392043" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1385813&end=1392043" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+346+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	346-0				
 sento	346-1				
 che	346-2				
@@ -4245,7 +4245,7 @@ tutta	346-19
 in	346-20				
 inglese	346-21				
 </transcription_unit>
-<transcription_unit begin="1392363" end="1394963" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1392363&end=1394963" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+347+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1392363" end="1394963" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1392363&end=1394963" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+347+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 con	347-0				
 anche	347-1				
 materie	347-2				
@@ -4256,12 +4256,12 @@ non	347-6
 riprendo	347-7				
 da	347-8				
 </transcription_unit>
-<transcription_unit begin="1395358" end="1396628" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1395358&end=1396628" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+348+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1395358" end="1396628" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1395358&end=1396628" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+348+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 da	348-0				
 diversi	348-1				
 anni	348-2				
 </transcription_unit>
-<transcription_unit begin="1396908" end="1404178" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1396908&end=1404178" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+349+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1396908" end="1404178" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1396908&end=1404178" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+349+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	349-0				
 e	349-1				
 quindi	349-2				
@@ -4292,7 +4292,7 @@ una	349-25
 complicazione	349-26				
 ulteriore	349-27				
 </transcription_unit>
-<transcription_unit begin="1405528" end="1407698" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1405528&end=1407698" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+350+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1405528" end="1407698" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1405528&end=1407698" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+350+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	350-0				
 hai	350-1				
 mai	350-2				
@@ -4303,7 +4303,7 @@ all'	350-6
 <g/>
 estero	350-7				
 </transcription_unit>
-<transcription_unit begin="1408958" end="1414210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1408958&end=1414210" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+351+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1408958" end="1414210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1408958&end=1414210" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+351+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	351-0				
 però	351-1				
 purtroppo	351-2				
@@ -4317,17 +4317,17 @@ che	351-8
 ho	351-9				
 scelto	351-10				
 </transcription_unit>
-<transcription_unit begin="1414319" end="1415159" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1414319&end=1415159" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+352+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1414319" end="1415159" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1414319&end=1415159" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+352+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	352-0				
 </transcription_unit>
-<transcription_unit begin="1414544" end="1415164" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1414544&end=1415164" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+353+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1414544" end="1415164" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1414544&end=1415164" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+353+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 cioè	353-0				
 </transcription_unit>
-<transcription_unit begin="1415309" end="1416279" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1415309&end=1416279" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+354+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1415309" end="1416279" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1415309&end=1416279" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+354+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	354-0				
 turismo	354-1				
 </transcription_unit>
-<transcription_unit begin="1417029" end="1423469" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1417029&end=1423469" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+355+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1417029" end="1423469" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1417029&end=1423469" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+355+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	355-0				
 paesi	355-1				
 anglofoni	355-2				
@@ -4343,7 +4343,7 @@ l'	355-11
 <g/>
 italia	355-12				
 </transcription_unit>
-<transcription_unit begin="1424224" end="1428394" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1424224&end=1428394" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+356+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1424224" end="1428394" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1424224&end=1428394" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+356+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	356-0				
 l'	356-1				
 <g/>
@@ -4355,11 +4355,11 @@ così	356-6
 tanto	356-7				
 è	356-8				
 </transcription_unit>
-<transcription_unit begin="1428664" end="1429364" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1428664&end=1429364" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+357+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1428664" end="1429364" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1428664&end=1429364" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+357+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 la	357-0				
 spagna	357-1				
 </transcription_unit>
-<transcription_unit begin="1429959" end="1433859" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1429959&end=1433859" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+358+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1429959" end="1433859" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1429959&end=1433859" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+358+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	358-0				
 sicuramente	358-1				
 la	358-2				
@@ -4370,7 +4370,7 @@ bellissimo	358-6
 paese	358-7				
 però	358-8				
 </transcription_unit>
-<transcription_unit begin="1434644" end="1443794" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1434644&end=1443794" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+359+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1434644" end="1443794" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1434644&end=1443794" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+359+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 per	359-0				
 il	359-1				
 momento	359-2				
@@ -4400,14 +4400,14 @@ ho	359-25
 modo	359-26				
 di	359-27				
 </transcription_unit>
-<transcription_unit begin="1444304" end="1445974" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1444304&end=1445974" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+360+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1444304" end="1445974" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1444304&end=1445974" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+360+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 di	360-0				
 riprendere	360-1				
 anche	360-2				
 lo	360-3				
 spagnolo	360-4				
 </transcription_unit>
-<transcription_unit begin="1447114" end="1455084" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1447114&end=1455084" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+361+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1447114" end="1455084" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1447114&end=1455084" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+361+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	361-0				
 quindi	361-1				
 avendo	361-2				
@@ -4443,7 +4443,7 @@ studiato	361-31
 inglese	361-32				
 tedesco	361-33				
 </transcription_unit>
-<transcription_unit begin="1455444" end="1462964" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1455444&end=1462964" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+362+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1455444" end="1462964" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1455444&end=1462964" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+362+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 allora	362-0				
 le	362-1				
 lingue	362-2				
@@ -4464,7 +4464,7 @@ importanti	362-16
 avrei	362-17				
 preferito	362-18				
 </transcription_unit>
-<transcription_unit begin="1463529" end="1466609" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1463529&end=1466609" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+363+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1463529" end="1466609" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1463529&end=1466609" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+363+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 fare	363-0				
 al	363-1				
 loro	363-2				
@@ -4472,24 +4472,24 @@ posto	363-3
 più	363-4				
 materie	363-5				
 </transcription_unit>
-<transcription_unit begin="1466964" end="1469644" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1466964&end=1469644" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+364+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1466964" end="1469644" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1466964&end=1469644" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+364+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 economiche	364-0				
 sociologiche	364-1				
 </transcription_unit>
-<transcription_unit begin="1469979" end="1471539" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1469979&end=1471539" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+365+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1469979" end="1471539" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1469979&end=1471539" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+365+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 in	365-0				
 linea	365-1				
 con	365-2				
 il	365-3				
 turismo	365-4				
 </transcription_unit>
-<transcription_unit begin="1472174" end="1474174" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1472174&end=1474174" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+366+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1472174" end="1474174" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1472174&end=1474174" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+366+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 più	366-0				
 che	366-1				
 fare	366-2				
 queste	366-3				
 </transcription_unit>
-<transcription_unit begin="1474639" end="1480079" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1474639&end=1480079" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+367+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1474639" end="1480079" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1474639&end=1480079" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+367+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 due	367-0				
 lingue	367-1				
 che	367-2				
@@ -4508,7 +4508,7 @@ mh	367-13
 in	367-15				
 partenza	367-16				
 </transcription_unit>
-<transcription_unit begin="1480684" end="1486214" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1480684&end=1486214" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+368+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1480684" end="1486214" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1480684&end=1486214" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+368+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	368-0				
 non	368-1				
 mi	368-2				
@@ -4527,7 +4527,7 @@ che	368-14
 sapevo	368-15				
 già	368-16				
 </transcription_unit>
-<transcription_unit begin="1487074" end="1489664" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1487074&end=1489664" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+369+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1487074" end="1489664" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1487074&end=1489664" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+369+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	369-0				
 proprio	369-1				
 per	369-2				
@@ -4537,7 +4537,7 @@ preferito	369-5
 fare	369-6				
 altro	369-7				
 </transcription_unit>
-<transcription_unit begin="1492054" end="1505380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1492054&end=1505380" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+370+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1492054" end="1505380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1492054&end=1505380" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+370+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	370-0				
 tra	370-1				
 i	370-2				
@@ -4587,14 +4587,14 @@ più	370-44
 efficace	370-45				
 anche	370-46				
 </transcription_unit>
-<transcription_unit begin="1504912" end="1507582" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1504912&end=1507582" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+371+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1504912" end="1507582" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1504912&end=1507582" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+371+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 guardare	371-0				
 una	371-1				
 serie	371-2				
 <pause/>
 sì	371-4				
 </transcription_unit>
-<transcription_unit begin="1507952" end="1514302" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1507952&end=1514302" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+372+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1507952" end="1514302" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1507952&end=1514302" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+372+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 oppure	372-0				
 parlare	372-1				
 direttamente	372-2				
@@ -4614,14 +4614,14 @@ ne	372-15
 sono	372-16				
 accorta	372-17				
 </transcription_unit>
-<transcription_unit begin="1514752" end="1517272" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1514752&end=1517272" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+373+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1514752" end="1517272" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1514752&end=1517272" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+373+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 andando	373-0				
 in	373-1				
 irlanda	373-2				
 e	373-3				
 essendo	373-4				
 </transcription_unit>
-<transcription_unit begin="1517847" end="1523627" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1517847&end=1523627" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+374+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1517847" end="1523627" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1517847&end=1523627" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+374+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 costantemente	374-0				
 sottoposta	374-1				
 a	374-2				
@@ -4638,7 +4638,7 @@ a	374-12
 quella	374-13				
 cosa	374-14				
 </transcription_unit>
-<transcription_unit begin="1524142" end="1526462" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1524142&end=1526462" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+375+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1524142" end="1526462" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1524142&end=1526462" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+375+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mentre	375-0				
 avendo	375-1				
 sempre	375-2				
@@ -4648,19 +4648,19 @@ opportunità	375-4
 di	375-5				
 parlare	375-6				
 </transcription_unit>
-<transcription_unit begin="1526707" end="1528347" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1526707&end=1528347" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+376+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1526707" end="1528347" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1526707&end=1528347" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+376+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	376-0				
 nella	376-1				
 tua	376-2				
 lingua	376-3				
 </transcription_unit>
-<transcription_unit begin="1528962" end="1530782" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1528962&end=1530782" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+377+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1528962" end="1530782" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1528962&end=1530782" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+377+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 tendi	377-0				
 poi	377-1				
 magari	377-2				
 a	377-3				
 </transcription_unit>
-<transcription_unit begin="1531227" end="1534247" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1531227&end=1534247" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+378+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1531227" end="1534247" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1531227&end=1534247" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+378+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ad	378-0				
 essere	378-1				
 più	378-2				
@@ -4675,7 +4675,7 @@ la	378-10
 tua	378-11				
 lingua	378-12				
 </transcription_unit>
-<transcription_unit begin="1534752" end="1539832" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1534752&end=1539832" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+379+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1534752" end="1539832" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1534752&end=1539832" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+379+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	379-0				
 sicuramente	379-1				
 avere	379-2				
@@ -4688,7 +4688,7 @@ ehm	379-8
 <pause/>
 madrelingua	379-10				
 </transcription_unit>
-<transcription_unit begin="1540267" end="1544117" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1540267&end=1544117" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+380+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1540267" end="1544117" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1540267&end=1544117" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+380+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 di	380-0				
 quella	380-1				
 specifica	380-2				
@@ -4702,10 +4702,10 @@ imparare	380-9
 è	380-10				
 meglio	380-11				
 </transcription_unit>
-<transcription_unit begin="1544857" end="1546057" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1544857&end=1546057" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+381+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1544857" end="1546057" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1544857&end=1546057" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+381+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ehm	381-0				
 </transcription_unit>
-<transcription_unit begin="1547092" end="1551290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1547092&end=1551290" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+382+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1547092" end="1551290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1547092&end=1551290" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+382+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 o	382-0				
 ancora	382-1				
 meglio	382-2				
@@ -4723,7 +4723,7 @@ immerso	382-13
 <pause/>
 proprio	382-15				
 </transcription_unit>
-<transcription_unit begin="1552962" end="1559782" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1552962&end=1559782" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+383+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1552962" end="1559782" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1552962&end=1559782" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+383+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 okay	383-0				
 progetti	383-1				
 per	383-2				
@@ -4746,18 +4746,18 @@ il	383-18
 tedesco	383-19				
 invece	383-20				
 </transcription_unit>
-<transcription_unit begin="1558057" end="1559217" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1558057&end=1559217" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+384+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1558057" end="1559217" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1558057&end=1559217" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+384+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 s-	384-0				
 <pause/>
 sì	384-2				
 </transcription_unit>
-<transcription_unit begin="1560007" end="1561817" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1560007&end=1561817" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+385+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1560007" end="1561817" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1560007&end=1561817" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+385+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 per	385-0				
 il	385-1				
 tedesco	385-2				
 chissà	385-3				
 </transcription_unit>
-<transcription_unit begin="1562087" end="1565967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1562087&end=1565967" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+386+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1562087" end="1565967" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1562087&end=1565967" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+386+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	386-0				
 è	386-1				
 nei	386-2				
@@ -4770,19 +4770,19 @@ mese	386-8
 in	386-9				
 germania	386-10				
 </transcription_unit>
-<transcription_unit begin="1566692" end="1568742" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1566692&end=1568742" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+387+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1566692" end="1568742" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1566692&end=1568742" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+387+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 per	387-0				
 riuscire	387-1				
 a	387-2				
 </transcription_unit>
-<transcription_unit begin="1569402" end="1572530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1569402&end=1572530" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+388+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1569402" end="1572530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1569402&end=1572530" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+388+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 migliorarlo	388-0				
 consolidarlo	388-1				
 non	388-2				
 so	388-3				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1572941" end="1576801" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1572941&end=1576801" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+389+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1572941" end="1576801" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1572941&end=1576801" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+389+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	389-0				
 perché	389-1				
 ancora	389-2				
@@ -4795,12 +4795,12 @@ su	389-8
 questa	389-9				
 lingua	389-10				
 </transcription_unit>
-<transcription_unit begin="1577796" end="1579086" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1577796&end=1579086" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+390+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1577796" end="1579086" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1577796&end=1579086" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+390+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 quindi	390-0				
 non	390-1				
 so	390-2				
 </transcription_unit>
-<transcription_unit begin="1579556" end="1583306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1579556&end=1583306" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+391+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1579556" end="1583306" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1579556&end=1583306" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+391+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	391-0				
 sicuramente	391-1				
 una	391-2				
@@ -4810,7 +4810,7 @@ che	391-5
 dovrei	391-6				
 fare	391-7				
 </transcription_unit>
-<transcription_unit begin="1584096" end="1586176" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1584096&end=1586176" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+392+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1584096" end="1586176" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1584096&end=1586176" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+392+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	392-0				
 però	392-1				
 non	392-2				
@@ -4819,7 +4819,7 @@ quando	392-4
 lo	392-5				
 farò	392-6				
 </transcription_unit>
-<transcription_unit begin="1587901" end="1591691" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1587901&end=1591691" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+393+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1587901" end="1591691" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1587901&end=1591691" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+393+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 c'	393-0				
 <g/>
 è	393-1				
@@ -4835,13 +4835,13 @@ aneddoto	393-9
 qualche	393-10				
 esperienza	393-11				
 </transcription_unit>
-<transcription_unit begin="1591941" end="1593591" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1591941&end=1593591" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+394+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1591941" end="1593591" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1591941&end=1593591" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+394+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sempre	394-0				
 su	394-1				
 questi	394-2				
 temi	394-3				
 </transcription_unit>
-<transcription_unit begin="1595191" end="1600811" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1595191&end=1600811" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+395+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1595191" end="1600811" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1595191&end=1600811" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+395+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	395-0				
 <pause/>
 può	395-2				
@@ -4859,7 +4859,7 @@ irlanda	395-13
 da	395-14				
 poco	395-15				
 </transcription_unit>
-<transcription_unit begin="1601486" end="1604136" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1601486&end=1604136" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+396+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1601486" end="1604136" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1601486&end=1604136" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+396+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	396-0				
 quindi	396-1				
 alcune	396-2				
@@ -4868,10 +4868,10 @@ non	396-4
 le	396-5				
 sapevo	396-6				
 </transcription_unit>
-<transcription_unit begin="1604626" end="1605646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1604626&end=1605646" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+397+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1604626" end="1605646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1604626&end=1605646" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+397+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	397-0				
 </transcription_unit>
-<transcription_unit begin="1606171" end="1615021" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1606171&end=1615021" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+398+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1606171" end="1615021" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1606171&end=1615021" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+398+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 magari	398-0				
 più	398-1				
 dei	398-2				
@@ -4902,7 +4902,7 @@ questa	398-25
 determinata	398-27				
 cosa	398-28				
 </transcription_unit>
-<transcription_unit begin="1615261" end="1621451" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1615261&end=1621451" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+399+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1615261" end="1621451" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1615261&end=1621451" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+399+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	399-0				
 ero	399-1				
 nella	399-2				
@@ -4922,7 +4922,7 @@ che	399-15
 sta	399-16				
 arrivando	399-17				
 </transcription_unit>
-<transcription_unit begin="1622101" end="1627321" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1622101&end=1627321" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+400+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1622101" end="1627321" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1622101&end=1627321" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+400+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	400-0				
 e	400-1				
 allora	400-2				
@@ -4934,7 +4934,7 @@ irlandese	400-6
 andata	400-8				
 giù	400-9				
 </transcription_unit>
-<transcription_unit begin="1627726" end="1631096" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1627726&end=1631096" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+401+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1627726" end="1631096" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1627726&end=1631096" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+401+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	401-0				
 e	401-1				
 mi	401-2				
@@ -4945,7 +4945,7 @@ volevo	401-6
 una	401-7				
 granita	401-8				
 </transcription_unit>
-<transcription_unit begin="1631586" end="1636806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1631586&end=1636806" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+402+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1631586" end="1636806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1631586&end=1636806" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+402+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	402-0				
 però	402-1				
 me	402-2				
@@ -4967,7 +4967,7 @@ piaceva	402-16
 la	402-17				
 granita	402-18				
 </transcription_unit>
-<transcription_unit begin="1637321" end="1639841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1637321&end=1639841" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+403+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1637321" end="1639841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1637321&end=1639841" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+403+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	403-0				
 mh	403-1				
 granita	403-2				
@@ -4976,7 +4976,7 @@ inglese	403-4
 è	403-5				
 slushy	403-6				
 </transcription_unit>
-<transcription_unit begin="1640316" end="1650726" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1640316&end=1650726" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+404+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1640316" end="1650726" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1640316&end=1650726" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+404+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	404-0				
 io	404-1				
 all'	404-2				
@@ -5011,7 +5011,7 @@ colorante	404-30
 rosso	404-31				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1651166" end="1655496" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1651166&end=1655496" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+406+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1651166" end="1655496" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1651166&end=1655496" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+406+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	406-0				
 me	406-1				
 lo	406-2				
@@ -5030,7 +5030,7 @@ non	406-14
 mi	406-15				
 andava	406-16				
 </transcription_unit>
-<transcription_unit begin="1655716" end="1660566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1655716&end=1660566" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+407+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1655716" end="1660566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1655716&end=1660566" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+407+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	407-0				
 io	407-1				
 pensavo	407-2				
@@ -5051,7 +5051,7 @@ sushi	407-15
 per	407-16				
 cena	407-17				
 </transcription_unit>
-<transcription_unit begin="1661396" end="1666096" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1661396&end=1666096" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+408+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1661396" end="1666096" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1661396&end=1666096" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+408+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	408-0				
 non	408-1				
 c'	408-2				
@@ -5068,7 +5068,7 @@ siciliana	408-11
 invece	408-12				
 che	408-13				
 </transcription_unit>
-<transcription_unit begin="1665351" end="1671381" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1665351&end=1671381" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+409+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1665351" end="1671381" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1665351&end=1671381" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+409+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 no	409-0				
 non	409-1				
 c'	409-2				
@@ -5092,16 +5092,16 @@ la	409-18
 lingua	409-19				
 rossa	409-20				
 </transcription_unit>
-<transcription_unit begin="1671951" end="1673171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1671951&end=1673171" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+410+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1671951" end="1673171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1671951&end=1673171" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+410+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	410-0				
 ghiaccio	410-1				
 tritato	410-2				
 </transcription_unit>
-<transcription_unit begin="1674316" end="1674736" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1674316&end=1674736" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+411+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1674316" end="1674736" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1674316&end=1674736" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+411+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 basta	411-0				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1675031" end="1678531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1675031&end=1678531" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+412+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1675031" end="1678531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1675031&end=1678531" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+412+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	412-1				
 altre	412-2				
 <pause/>
@@ -5112,10 +5112,10 @@ come	412-7
 come	412-8				
 questo	412-9				
 </transcription_unit>
-<transcription_unit begin="1679006" end="1679746" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1679006&end=1679746" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+413+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1679006" end="1679746" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1679006&end=1679746" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+413+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	413-0				
 </transcription_unit>
-<transcription_unit begin="1680111" end="1681341" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1680111&end=1681341" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+414+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1680111" end="1681341" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1680111&end=1681341" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+414+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	414-0				
 ce	414-1				
 n'	414-2				
@@ -5125,7 +5125,7 @@ forse	414-4
 anche	414-5				
 uno	414-6				
 </transcription_unit>
-<transcription_unit begin="1681881" end="1683641" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1681881&end=1683641" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+415+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1681881" end="1683641" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1681881&end=1683641" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+415+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 legato	415-0				
 a	415-1				
 bisquit	415-2				
@@ -5134,7 +5134,7 @@ no	415-4
 quello	415-5				
 forse	415-6				
 </transcription_unit>
-<transcription_unit begin="1683646" end="1686596" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1683646&end=1686596" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+416+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1683646" end="1686596" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1683646&end=1686596" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+416+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ah	416-0				
 no	416-1				
 ma	416-2				
@@ -5145,7 +5145,7 @@ delle	416-6
 medie	416-7				
 quando	416-8				
 </transcription_unit>
-<transcription_unit begin="1687186" end="1690246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1687186&end=1690246" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+417+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1687186" end="1690246" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1687186&end=1690246" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+417+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 ero	417-0				
 andata	417-1				
 in	417-2				
@@ -5158,7 +5158,7 @@ sì	417-8
 alle	417-9				
 medie	417-10				
 </transcription_unit>
-<transcription_unit begin="1691121" end="1694471" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1691121&end=1694471" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+418+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1691121" end="1694471" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1691121&end=1694471" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+418+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	418-0				
 ero	418-1				
 andata	418-2				
@@ -5172,7 +5172,7 @@ andare	418-9
 a	418-10				
 londra	418-11				
 </transcription_unit>
-<transcription_unit begin="1695021" end="1698231" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1695021&end=1698231" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+419+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1695021" end="1698231" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1695021&end=1698231" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+419+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	419-0				
 per	419-1				
 due	419-2				
@@ -5184,16 +5184,16 @@ mio	419-7
 inglese	419-8				
 era	419-9				
 </transcription_unit>
-<transcription_unit begin="1698491" end="1700531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1698491&end=1700531" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+420+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1698491" end="1700531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1698491&end=1700531" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+420+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 in	420-0				
 una	420-1				
 fase	420-2				
 acerba	420-3				
 </transcription_unit>
-<transcription_unit begin="1701376" end="1702196" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1701376&end=1702196" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+421+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1701376" end="1702196" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1701376&end=1702196" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+421+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	421-0				
 </transcription_unit>
-<transcription_unit begin="1702871" end="1710721" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1702871&end=1710721" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+422+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1702871" end="1710721" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1702871&end=1710721" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+422+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 tutti	422-0				
 i	422-1				
 miei	422-2				
@@ -5218,7 +5218,7 @@ sola	422-19
 completamente	422-20				
 sola	422-21				
 </transcription_unit>
-<transcription_unit begin="1710961" end="1712881" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1710961&end=1712881" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+423+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1710961" end="1712881" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1710961&end=1712881" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+423+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 in	423-0				
 mezzo	423-1				
 a	423-2				
@@ -5226,14 +5226,14 @@ due	423-3
 signore	423-4				
 inglesi	423-5				
 </transcription_unit>
-<transcription_unit begin="1713206" end="1714646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1713206&end=1714646" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+424+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1713206" end="1714646" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1713206&end=1714646" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+424+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 è	424-0				
 passata	424-1				
 l'	424-2				
 <g/>
 hostess	424-3				
 </transcription_unit>
-<transcription_unit begin="1714901" end="1721001" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1714901&end=1721001" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+425+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1714901" end="1721001" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1714901&end=1721001" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+425+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	425-0				
 mi	425-1				
 fa	425-2				
@@ -5254,7 +5254,7 @@ in	425-16
 in	425-17				
 aereo	425-18				
 </transcription_unit>
-<transcription_unit begin="1721876" end="1725486" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1721876&end=1725486" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+426+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1721876" end="1725486" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1721876&end=1725486" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+426+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	426-0				
 io	426-1				
 vedevo	426-2				
@@ -5269,7 +5269,7 @@ ho	426-10
 detto	426-11				
 bisquit	426-12				
 </transcription_unit>
-<transcription_unit begin="1725946" end="1731946" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1725946&end=1731946" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+427+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1725946" end="1731946" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1725946&end=1731946" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+427+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	427-0				
 tutte	427-1				
 mi	427-2				
@@ -5293,13 +5293,13 @@ bisquit	427-18
 <pause/>
 bisquit	427-20				
 </transcription_unit>
-<transcription_unit begin="1732731" end="1733821" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1732731&end=1733821" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+428+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1732731" end="1733821" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1732731&end=1733821" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+428+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	428-0				
 e	428-1				
 non	428-2				
 capivano	428-3				
 </transcription_unit>
-<transcription_unit begin="1734561" end="1740841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1734561&end=1740841" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+429+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1734561" end="1740841" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1734561&end=1740841" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+429+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	429-0				
 e	429-1				
 a	429-2				
@@ -5323,7 +5323,7 @@ ah	429-19
 bisquits	429-20				
 </transcription_unit>
 <nvb descr="ride"/>
-<transcription_unit begin="1741511" end="1745991" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1741511&end=1745991" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+431+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1741511" end="1745991" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1741511&end=1745991" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+431+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	431-0				
 basta	431-1				
 <pause/>
@@ -5345,7 +5345,7 @@ cosa	431-17
 volessi	431-18				
 però	431-19				
 </transcription_unit>
-<transcription_unit begin="1746596" end="1752586" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1746596&end=1752586" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+432+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1746596" end="1752586" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1746596&end=1752586" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+432+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 un	432-0				
 pochino	432-1				
 di	432-2				
@@ -5364,7 +5364,7 @@ che	432-14
 cambiasse	432-15				
 molto	432-16				
 </transcription_unit>
-<transcription_unit begin="1753176" end="1755966" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1753176&end=1755966" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+433+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1753176" end="1755966" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1753176&end=1755966" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+433+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	433-0				
 invece	433-1				
 rispetto	433-2				
@@ -5375,7 +5375,7 @@ l'	433-5
 inglese	433-6				
 americano	433-7				
 </transcription_unit>
-<transcription_unit begin="1756946" end="1761576" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1756946&end=1761576" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+434+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1756946" end="1761576" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1756946&end=1761576" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+434+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 eh	434-0				
 l'	434-1				
 <g/>
@@ -5388,12 +5388,12 @@ rispetto	434-7
 al	434-8				
 british	434-9				
 </transcription_unit>
-<transcription_unit begin="1762396" end="1763776" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1762396&end=1763776" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+435+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1762396" end="1763776" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1762396&end=1763776" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+435+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 cambia	435-0				
 alcune	435-1				
 cose	435-2				
 </transcription_unit>
-<transcription_unit begin="1764421" end="1767391" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1764421&end=1767391" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+436+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1764421" end="1767391" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1764421&end=1767391" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+436+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	436-0				
 molte	436-1				
 parole	436-2				
@@ -5401,7 +5401,7 @@ si	436-3
 pronunciano	436-4				
 diversamente	436-5				
 </transcription_unit>
-<transcription_unit begin="1768551" end="1770781" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1768551&end=1770781" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+437+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1768551" end="1770781" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1768551&end=1770781" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+437+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	437-0				
 comunque	437-1				
 lo	437-2				
@@ -5410,7 +5410,7 @@ bene	437-4
 anche	437-5				
 quello	437-6				
 </transcription_unit>
-<transcription_unit begin="1771991" end="1774021" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1771991&end=1774021" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+438+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1771991" end="1774021" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1771991&end=1774021" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+438+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sì	438-0				
 <pause/>
 non	438-2				
@@ -5420,7 +5420,7 @@ ho	438-5
 grandi	438-6				
 problemi	438-7				
 </transcription_unit>
-<transcription_unit begin="1774551" end="1778251" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1774551&end=1778251" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+439+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1774551" end="1778251" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1774551&end=1778251" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+439+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 e	439-0				
 magari	439-1				
 sono	439-2				
@@ -5432,10 +5432,10 @@ il	439-7
 il	439-8				
 british	439-9				
 </transcription_unit>
-<transcription_unit begin="1778936" end="1779796" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1778936&end=1779796" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+440+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1778936" end="1779796" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1778936&end=1779796" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+440+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	440-0				
 </transcription_unit>
-<transcription_unit begin="1780141" end="1786061" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1780141&end=1786061" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+441+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1780141" end="1786061" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1780141&end=1786061" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+441+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 però	441-0				
 dipende	441-1				
 a	441-2				
@@ -5455,7 +5455,7 @@ americani	441-15
 quindi	441-16				
 comunque	441-17				
 </transcription_unit>
-<transcription_unit begin="1786686" end="1793516" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1786686&end=1793516" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+442+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1786686" end="1793516" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1786686&end=1793516" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+442+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 non	442-0				
 so	442-1				
 sicuramente	442-2				
@@ -5474,7 +5474,7 @@ mentre	442-13
 poi	442-14				
 comunque	442-15				
 </transcription_unit>
-<transcription_unit begin="1794366" end="1801076" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1794366&end=1801076" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+443+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1794366" end="1801076" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1794366&end=1801076" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+443+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 film	443-0				
 video	443-1				
 eccetera	443-2				
@@ -5488,21 +5488,21 @@ ogni	443-9
 caso	443-10				
 entrambi	443-11				
 </transcription_unit>
-<transcription_unit begin="1801636" end="1802356" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1801636&end=1802356" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+444+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1801636" end="1802356" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1801636&end=1802356" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+444+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 mh	444-0				
 </transcription_unit>
-<transcription_unit begin="1803031" end="1804141" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1803031&end=1804141" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+445+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1803031" end="1804141" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1803031&end=1804141" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+445+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 sono	445-0				
 conosciuti	445-1				
 ecco	445-2				
 </transcription_unit>
-<transcription_unit begin="1805381" end="1805821" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1805381&end=1805821" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+446+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1805381" end="1805821" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1805381&end=1805821" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+446+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 okay	446-0				
 </transcription_unit>
-<transcription_unit begin="1806356" end="1806866" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1806356&end=1806866" participant_code="BZ001" participant_occupation="intell" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+447+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1806356" end="1806866" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1806356&end=1806866" participant_code="BZ001" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+447+%C2%B7+BZ001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 grazie	447-0				
 </transcription_unit>
-<transcription_unit begin="1807626" end="1808136" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1807626&end=1808136" participant_code="BZ003" participant_occupation="stud" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+448+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
+<transcription_unit begin="1807626" end="1808136" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BZA5002&begin=1807626&end=1808136" participant_code="BZ003" participant_occupation="studenti" participant_gender="F" participant_school_region="trentino-alto-adige:alto-adige" participant_age_range="21-25" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaBZ/issues/new?template=transcription-error.yml&title=%5BBZA5002+%C2%B7+TU+448+%C2%B7+BZ003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBZ%2Fhtml%2FBZA5002.html">
 niente	448-0				
 </transcription_unit>
 </conversation>

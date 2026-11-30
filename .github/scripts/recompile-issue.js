@@ -2,7 +2,7 @@
 // against one persistent tracking issue rather than opening a new issue per
 // release — recompiling the running NoSketch Engine instance stays a manual
 // step (a GitHub Actions runner has no access to that host); see
-// docs/modules/nosketch/pages/technical.adoc#production-deployment.
+// https://kiparla.github.io/kiparla-docs/search/technical.html#production-deployment.
 //
 //   - An open issue with `label` already exists  -> comment the item on it.
 //   - The most recent issue with `label` is closed -> reopen it, then comment.
@@ -65,7 +65,7 @@ async function fileRecompileItem(github, context, core, { label, assignee, item 
         "`vertical/source` (or the KIParla aggregate) is regenerated. Each " +
         "line still needs `make compile-<corpus>` — and, once ready, a " +
         "production redeploy — run manually. See " +
-        "docs/modules/nosketch/pages/technical.adoc#production-deployment.",
+        "https://kiparla.github.io/kiparla-docs/search/technical.html#production-deployment.",
       "",
       line,
     ].join("\n"),

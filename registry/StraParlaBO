@@ -6,6 +6,7 @@ ENCODING   "UTF-8"
 LANGUAGE   "Italian"
 VERTICAL   '/corpora/StraParlaBO/vertical/source'
 INFOHREF   "https://kiparla.github.io/kiparla-docs/core/annotation/levels.html"
+TAGSETDOC  "https://kiparla.github.io/kiparla-docs/core/annotation/lemmatization.html"
 DOCSTRUCTURE conversation
 
 ATTRIBUTE word
@@ -16,10 +17,14 @@ ATTRIBUTE span {
     LABEL "Trascrizione (span)"
 }
 ATTRIBUTE lemma {
-    LABEL "Lemma"
+    LABEL      "Lemma"
+    MULTIVALUE "1"
+    MULTISEP   "+"
 }
 ATTRIBUTE upos {
-    LABEL "PoS"
+    LABEL      "PoS"
+    MULTIVALUE "1"
+    MULTISEP   "+"
 }
 ATTRIBUTE variety {
     LABEL "Codice (token)"
@@ -27,15 +32,28 @@ ATTRIBUTE variety {
 ATTRIBUTE nonce {
     LABEL "Forma occasionale/non standard (token)"
 }
-ATTRIBUTE lc {
-    LABEL      "word (lowercase)"
+ATTRIBUTE lemma_lc {
+    LABEL      "lemma (lowercase)"
     DYNAMIC    utf8lowercase
     DYNLIB     internal
     ARG1       "C"
     FUNTYPE    s
-    FROMATTR   word
+    FROMATTR   lemma
+    MULTIVALUE "1"
+    MULTISEP   "+"
     TYPE       index
     TRANSQUERY yes
+}
+ATTRIBUTE tag {
+    LABEL      "PoS (tag)"
+    DYNAMIC    utf8uppercase
+    DYNLIB     internal
+    ARG1       "C"
+    FUNTYPE    s
+    FROMATTR   upos
+    MULTIVALUE "1"
+    MULTISEP   "+"
+    TYPE       index
 }
 
 STRUCTURE conversation {
@@ -158,3 +176,5 @@ STRUCTURE nvb {
 
 SUBCORPATTRS "conversation.linguistic_annotation,conversation.type,conversation.duration_range,conversation.participants_number,conversation.participants,conversation.languages,conversation.collection_point,conversation.year,conversation.community,transcription_unit.participant_code,transcription_unit.participant_occupation,transcription_unit.participant_gender,transcription_unit.participant_birth_region,transcription_unit.participant_age_range,transcription_unit.participant_study_level,transcription_unit.participant_mothertongue,transcription_unit.participant_age_of_arrival_italy,transcription_unit.participant_years_in_italy"
 SHORTREF     "=conversation.code"
+WPOSLIST     ",aggettivo,ADJ,preposizione,ADP,avverbio,ADV,ausiliare,AUX,congiunzione coordinante,CCONJ,determinante,DET,interiezione,INTJ,nome,NOUN,numerale,NUM,particella,PART,pronome,PRON,nome proprio,PROPN,congiunzione subordinante,SCONJ,verbo,VERB,altro,X"
+LPOSLIST     ",aggettivo,ADJ,preposizione,ADP,avverbio,ADV,ausiliare,AUX,congiunzione coordinante,CCONJ,determinante,DET,interiezione,INTJ,nome,NOUN,numerale,NUM,particella,PART,pronome,PRON,nome proprio,PROPN,congiunzione subordinante,SCONJ,verbo,VERB,altro,X"

@@ -5,7 +5,7 @@ PATH       '/corpora/StraParlaTO/indexed/'
 ENCODING   "UTF-8"
 LANGUAGE   "Italian"
 VERTICAL   '/corpora/StraParlaTO/vertical/source'
-INFOHREF   "https://kiparla.github.io/docs-site/portal/1.0/nosketch/annotation-levels.html"
+INFOHREF   "https://kiparla.github.io/kiparla-docs/core/annotation/levels.html"
 DOCSTRUCTURE conversation
 
 ATTRIBUTE word

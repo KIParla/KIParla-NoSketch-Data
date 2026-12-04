@@ -3200,7 +3200,7 @@ le	478-3	le
 fiere	478-4	fiere		
 sono	478-5	sono		
 <pause/>
-il	478-7	[il]		
+il	478-7	il]		
 quattordici	478-8	quattordici		
 de	478-9	de		
 marzo	478-10	marzo		
@@ -6577,7 +6577,7 @@ eh	975-0	eh
 <pause/>
 che	975-2	che		
 <pause/>
-stra	975-4	[stra]		
+stra	975-4	stra]		
 vecchie	975-5	vecchie		
 quelle	975-6	quelle		
 xx	975-7	[xx]		
@@ -7755,7 +7755,7 @@ come	1141-3	come
 funghi	1141-4	funghi		
 freschi	1141-5	freschi		
 <pause/>
-gli	1141-7	[(gli)]		
+gli	1141-7	(gli)]		
 danno	1141-8	danno		
 un	1141-9	un		
 buon	1141-10	buon		
@@ -9529,7 +9529,7 @@ mulin	1382-3	mulin
 del	1382-4	del		
 popolo	1382-5	popolo		
 <pause/>
-qui	1382-7	[qui		
+qui	1382-7	qui		
 nel	1382-8	n]el		
 borgo	1382-9	[bor]go		
 </transcription_unit>

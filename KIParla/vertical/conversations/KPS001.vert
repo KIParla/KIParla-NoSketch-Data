@@ -8070,7 +8070,7 @@ visto	1221-8	visto)
 federico	1221-9	federico,		
 marianna	1221-10	maria:nna		
 <pause/>
-e	1221-12	[e		
+e	1221-12	e		
 xx	1221-13	xx]		
 </transcription_unit>
 <transcription_unit begin="1789051" end="1789936" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS001&begin=1789051&end=1789936" participant_code="PKP103" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS001+%C2%B7+TU+1222+%C2%B7+PKP103%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS001.html">

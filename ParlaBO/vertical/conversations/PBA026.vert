@@ -6642,7 +6642,7 @@ mio	870-2	mio
 allenatore	870-3	allenatore				
 non	870-4	non				
 riusciva	870-5	riusciva				
-più	870-6	[più]				
+più	870-6	[più				
 <pause/>
 a	870-8	a				
 seguirmi	870-9	seguirmi				

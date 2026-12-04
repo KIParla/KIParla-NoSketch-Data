@@ -733,7 +733,7 @@ non	69-5	non
 vai	69-6	[vai:::]				
 </transcription_unit>
 <transcription_unit begin="216981" end="223810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA010&begin=216981&end=223810" participant_code="BOI069" participant_occupation="artigianato-agricoltura" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="licenza-media" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA010+%C2%B7+TU+70+%C2%B7+BOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA010.html" contains_code_variation="no">
-non	70-0	[non]				
+non	70-0	[non				
 <pause/>
 non	70-2	non				
 spesso	70-3	spesso				

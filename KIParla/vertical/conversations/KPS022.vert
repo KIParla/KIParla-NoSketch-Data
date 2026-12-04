@@ -2502,7 +2502,7 @@ chiudo	318-13	chiudo
 gli	318-14	gl]i		
 occhi	318-15	occhi		
 <pause/>
-me	318-17	[me		
+me	318-17	me		
 lo	318-18	lo		
 ricordo	318-19	ricordo		
 ancora	318-20	ancora]		

@@ -8041,7 +8041,7 @@ la	971-12	la
 nostra	971-13	nostra		
 giornata	971-14	giorna[ta		
 <pause/>
-cioè	971-16	>cioè<]		
+cioè	971-16	>cioè<		
 <pause/>
 c'	971-18	c'		
 <g/>

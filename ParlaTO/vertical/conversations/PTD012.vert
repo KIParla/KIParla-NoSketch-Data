@@ -8963,7 +8963,7 @@ alè	815-8	A:::LÈ]
 <transcription_unit begin="2635301" end="2637504" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD012&begin=2635301&end=2637504" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD012+%C2%B7+TU+816+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD012.html" contains_code_variation="no">
 certo	816-0	[certo				
 <pause/>
-chiaro	816-2	chiaro]				
+chiaro	816-2	chiaro				
 <pause/>
 chiaro	816-4	chiaro				
 </transcription_unit>

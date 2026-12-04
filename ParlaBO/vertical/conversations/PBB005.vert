@@ -2495,7 +2495,7 @@ cosa	269-10	c[osa
 che	269-11	che				
 c'	269-12	c'				
 <g/>
-e~	269-13	e~]				
+e~	269-13	e~				
 <pause/>
 eh	269-15	eh				
 </transcription_unit>

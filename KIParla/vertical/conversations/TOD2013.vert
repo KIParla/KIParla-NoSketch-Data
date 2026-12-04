@@ -7368,7 +7368,7 @@ bon	726-15	[(bon)].
 okay	727-0	[okay].		
 </transcription_unit>
 <transcription_unit begin="1811741" end="1814830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=1811741&end=1814830" participant_code="TO057" participant_occupation="studenti" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+728+%C2%B7+TO057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
-eh	728-0	[e:::h]		
+eh	728-0	[e:::h		
 <pause/>
 dopo	728-2	dopo		
 un	728-3	un		
@@ -8897,7 +8897,7 @@ separatamente	875-1	<se]paratament[e>
 diciamo	875-2	diciamo].		
 </transcription_unit>
 <transcription_unit begin="2190525" end="2194339" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=2190525&end=2194339" participant_code="TO058" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+876+%C2%B7+TO058%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
-sep~	876-0	[sep~]		
+sep~	876-0	[sep~		
 <pause/>
 sì	876-2	sì		
 separatamente	876-3	separatamente		
@@ -10854,7 +10854,7 @@ yes	1051-0	[yes]
 <pause/>
 <nvb descr="ride"/>
 <transcription_unit begin="2645544" end="2647566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=2645544&end=2647566" participant_code="TO057" participant_occupation="studenti" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+1052+%C2%B7+TO057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
-esa~	1052-0	[esa~]		
+esa~	1052-0	[esa~		
 <pause/>
 esatto	1052-2	esatto.		
 </transcription_unit>
@@ -15046,7 +15046,7 @@ capirlo	1503-10	capirlo.
 <transcription_unit begin="3725609" end="3727554" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=3725609&end=3727554" participant_code="TO057" participant_occupation="studenti" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+1504+%C2%B7+TO057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
 te	1504-0	te		
 lo	1504-1	lo		
-dico	1504-2	[dico]		
+dico	1504-2	[dico		
 <pause/>
 te	1504-4	te		
 lo	1504-5	lo		
@@ -15211,7 +15211,7 @@ parola	1519-8	parola,
 con	1520-0	con		
 lo	1520-1	lo		
 schema	1520-2	schema		
-cacik	1520-3	caci:[k]		
+cacik	1520-3	caci:[k		
 <pause/>
 quindi	1520-5	quindi		
 consonante	1520-6	consonante		
@@ -15394,7 +15394,7 @@ realtà	1542-3	real[tà
 vorrei	1542-4	vorre]:i		
 farlo	1542-5	farlo		
 <pause/>
-ma	1542-7	[ma		
+ma	1542-7	ma		
 io	1542-8	io		
 non	1542-9	non]		
 so	1542-10	so		
@@ -15628,7 +15628,7 @@ se	1568-10	se
 vuoi	1568-11	vuoi::		
 te	1568-12	te::		
 <pause/>
-te	1568-14	[te		
+te	1568-14	te		
 lo	1568-15	lo		
 do	1568-16	do]		
 quello	1568-17	quello		
@@ -16117,7 +16117,7 @@ eh	1626-0	[e::h
 ha	1626-1	ha		
 ragione	1626-2	rag]ione		
 però	1626-3	però		
-uno	1626-4	[uno]		
+uno	1626-4	[uno		
 <pause/>
 uno	1626-6	[uno		
 è	1626-7	è		

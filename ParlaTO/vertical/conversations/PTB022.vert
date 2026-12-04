@@ -312,7 +312,7 @@ non	51-4	non
 non	51-6	non				
 ricordo	51-7	ricordo				
 <pause/>
-esattamente	51-9	[esatta]mente.				
+esattamente	51-9	esatta]mente.				
 </transcription_unit>
 <transcription_unit begin="93797" end="95052" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB022&begin=93797&end=95052" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB022+%C2%B7+TU+52+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB022.html" contains_code_variation="no">
 ahah	52-0	[ahah				
@@ -6029,7 +6029,7 @@ eh	870-0	e::h
 no	870-1	[no]				
 </transcription_unit>
 <transcription_unit begin="2006958" end="2008283" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB022&begin=2006958&end=2008283" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB022+%C2%B7+TU+871+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB022.html" contains_code_variation="no">
-io	871-0	[io]				
+io	871-0	[io				
 <pause/>
 ho	871-2	ho				
 chiesto	871-3	chiesto				

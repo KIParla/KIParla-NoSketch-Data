@@ -1972,7 +1972,7 @@ che	175-9	che
 una	175-11	una				
 cosa	175-12	cosa				
 <pause/>
-diciamo	175-14	[diciamo]				
+diciamo	175-14	diciamo]				
 </transcription_unit>
 <transcription_unit begin="620810" end="621920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB021&begin=620810&end=621920" participant_code="BOI085" participant_occupation="professioni-esecutive" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="36-40" participant_study_level="licenza-media" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB021+%C2%B7+TU+176+%C2%B7+BOI085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB021.html" contains_code_variation="no">
 allora	176-0	[allora				

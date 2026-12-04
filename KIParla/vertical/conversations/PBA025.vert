@@ -1452,7 +1452,7 @@ sta	174-1	sta
 a	174-2	a		
 dieta	174-3	dieta		
 per	174-4	per:		
-eh	174-5	[e:h]		
+eh	174-5	[e:h		
 <pause/>
 smaltire	174-7	smaltire		
 </transcription_unit>

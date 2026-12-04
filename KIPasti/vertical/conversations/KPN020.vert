@@ -22,7 +22,7 @@ per	2-3	per
 il	2-4	il				
 pranzo	2-5	pranzo::				
 <pause/>
-no	2-7	[no				
+no	2-7	no				
 cosa	2-8	cosa				
 facciamo	2-9	facciamo]?				
 </transcription_unit>
@@ -37,7 +37,7 @@ covid	3-5	covid]
 <transcription_unit begin="9630" end="14810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=9630&end=14810" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_birth_region="estero" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="altro" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+4+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
 eh	4-0	[e:h				
 il	4-1	il				
-pranzo	4-2	pranzo]				
+pranzo	4-2	pranzo				
 <pause/>
 esatto	4-4	esatto				
 cioè	4-5	cioè				
@@ -332,7 +332,7 @@ pipette	36-1	pipette
 con	36-2	con				
 salmone	36-3	salmone:				
 <pause/>
-e	36-5	[e				
+e	36-5	e				
 pomodori	36-6	>°pomodori°<]				
 </transcription_unit>
 <transcription_unit begin="68810" end="70630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=68810&end=70630" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_birth_region="estero" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="altro" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+37+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
@@ -372,11 +372,11 @@ noi	41-6	noi
 ieri	41-7	ieri				
 sera	41-8	sera				
 <pause/>
-sì	41-10	[°sì°]				
+sì	41-10	°sì°]				
 </transcription_unit>
 <transcription_unit begin="79460" end="80680" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=79460&end=80680" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_birth_region="veneto" participant_age_range="56-60" participant_study_level="licenza-media" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+42+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
 ah	42-0	[ah				
-sì	42-1	sì:]?				
+sì	42-1	sì:?				
 <pause/>
 dove	42-3	dove?				
 </transcription_unit>
@@ -938,7 +938,7 @@ era	100-14	era
 tanta	100-15	tanta				
 gente	100-16	gente:				
 lo	100-17	[lo				
-stesso	100-18	(stesso)]				
+stesso	100-18	(stesso)				
 <pause/>
 cioè	100-20	>cioè				
 non	100-21	non				
@@ -1019,7 +1019,7 @@ bah	107-0	[bah]
 <transcription_unit begin="217810" end="220450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=217810&end=220450" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_birth_region="veneto" participant_age_range="56-60" participant_study_level="licenza-media" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+108+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
 ma	108-0	[ma				
 mascherine	108-1	masche]rine?				
-sì	108-2	[sì]				
+sì	108-2	[sì				
 <pause/>
 e	108-4	e				
 allora	108-5	allora				
@@ -1063,12 +1063,12 @@ senza	114-4	senza
 mascherina	114-5	mascherina				
 prima	114-6	prima				
 <pause/>
-e	114-8	[°e				
+e	114-8	°e				
 dopo	114-9	dopo°]				
 </transcription_unit>
 <transcription_unit begin="230005" end="231625" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=230005&end=231625" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_birth_region="veneto" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+115+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
 beh	115-0	[beh				
-sì	115-1	°sì°]				
+sì	115-1	°sì°				
 <pause/>
 eh	115-3	eh				
 sì	115-4	sì				
@@ -1413,7 +1413,7 @@ semafori	157-6	semafori
 xxxxxxx	158-0	xxxxxxx				
 ogni	158-1	ogni				
 <pause/>
-son	158-3	[son				
+son	158-3	son				
 tipo	158-4	tipo				
 <pause/>
 cinque	158-6	cinque				
@@ -1493,7 +1493,7 @@ ze	170-0	ze
 queo	170-1	queo				
 de	170-2	de:				
 <pause/>
-che	170-4	[che				
+che	170-4	che				
 vendeva	170-5	vendeva]				
 ricambi	170-6	ricambi				
 </transcription_unit>
@@ -1931,7 +1931,7 @@ in	216-2	in
 mensa	216-3	mensa				
 io	216-4	io				
 <pause/>
-a	216-6	[a				
+a	216-6	a				
 mangiare	216-7	mangiare]				
 <pause/>
 in	216-9	in				
@@ -2203,7 +2203,7 @@ andare	247-8	andare
 a	247-9	a				
 casa	247-10	casa>				
 <pause/>
-via	247-12	[viA]				
+via	247-12	viA]				
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="516350" end="520870" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=516350&end=520870" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_birth_region="estero" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="altro" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+249+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
@@ -2214,7 +2214,7 @@ qua	249-3	qua
 che	249-4	che				
 urla	249-5	urla::				
 <pause/>
-un	249-7	[un				
+un	249-7	un				
 locale	249-8	locale				
 chiuso	249-9	chiuso]				
 </transcription_unit>
@@ -2486,7 +2486,7 @@ poi	273-2	poi]
 <transcription_unit begin="580160" end="582666" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=580160&end=582666" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_birth_region="veneto" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+274+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
 all~	274-0	[all~				
 loro	274-1	loro				
-vengono	274-2	vengono:]				
+vengono	274-2	vengono:				
 <pause/>
 no	274-4	NO				
 no	274-5	NO				
@@ -3690,7 +3690,7 @@ facciamo	401-7	facciamo
 a	401-8	a				
 mezzogiorno	401-9	mezzogiorno				
 <pause/>
-domenica	401-11	[domenica]				
+domenica	401-11	domenica]				
 </transcription_unit>
 <transcription_unit begin="843830" end="845300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=843830&end=845300" participant_code="PKP032" participant_occupation="professioni-esecutive" participant_gender="M" participant_birth_region="estero" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="altro" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+402+%C2%B7+PKP032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
 sì	402-0	[°sì				
@@ -3886,7 +3886,7 @@ fioi	422-13	fioi			non specificato
 che	422-14	che			non specificato	
 magno	422-15	magno			non specificato	
 <pause/>
-cioè	422-17	[cioè]			non specificato	
+cioè	422-17	cioè]			non specificato	
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="892040" end="899860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=892040&end=899860" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_birth_region="veneto" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+424+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
@@ -4154,7 +4154,7 @@ allora	449-1	allora
 sì	449-2	sì				
 <pause/>
 ho	449-4	ho				
-capito	449-5	capito:]				
+capito	449-5	capito:				
 <pause/>
 era	449-7	era				
 vicino	449-8	vicino				
@@ -4164,7 +4164,7 @@ a	449-11	a
 casa	449-12	casa				
 mia	449-13	mia?				
 <pause/>
-sì	449-15	[>sì				
+sì	449-15	>sì				
 sì	449-16	sì				
 sì	449-17	sì<]				
 ho	449-18	ho				
@@ -4408,7 +4408,7 @@ per	477-3	>(per)
 quello	477-4	quello<				
 magari	477-5	magari:				
 <pause/>
-uno	477-7	[uno				
+uno	477-7	uno				
 di	477-8	di				
 quei	477-9	quei				
 posti	477-10	posti				
@@ -4513,7 +4513,7 @@ guarda	487-0	guarda
 insomma	487-2	insomma:				
 s~	487-3	s~				
 <pause/>
-no	487-5	[no				
+no	487-5	no				
 ho	487-6	ho:				
 p~	487-7	p~				
 per	487-8	per				
@@ -4954,7 +4954,7 @@ però	527-4	(però)°]
 </transcription_unit>
 <transcription_unit begin="1133815" end="1140445" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1133815&end=1140445" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_birth_region="veneto" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+528+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
 sì	528-0	[sì				
-sì	528-1	sì]				
+sì	528-1	sì				
 <pause/>
 non	528-3	non				
 è	528-4	è				
@@ -5609,7 +5609,7 @@ in	588-20	in
 qualche	588-21	qualche				
 modo	588-22	modo:				
 <pause/>
-la	588-24	[la				
+la	588-24	la				
 è	588-25	è				
 il	588-26	il				
 problema	588-27	problema].				
@@ -5617,7 +5617,7 @@ problema	588-27	problema].
 <transcription_unit begin="1284200" end="1289140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1284200&end=1289140" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_birth_region="veneto" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+589+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
 eh	589-0	[EH				
 hai	589-1	hai				
-capito	589-2	capito]?				
+capito	589-2	capito?				
 <pause/>
 soprattutto	589-4	>soprattutto<				
 chi	589-5	chi				
@@ -5811,7 +5811,7 @@ alta	608-14	alta
 è	608-15	è				
 altissima	608-16	altissima				
 <pause/>
-quindi	608-18	[quindi				
+quindi	608-18	quindi				
 aprono	608-19	<aprono>]				
 </transcription_unit>
 <transcription_unit begin="1331080" end="1333130" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1331080&end=1333130" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_birth_region="veneto" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+609+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
@@ -6789,7 +6789,7 @@ che	706-11	che
 la	706-12	la				
 signora	706-13	signora:				
 <pause/>
-è	706-15	[è				
+è	706-15	è				
 deceduta	706-16	dece]duta				
 </transcription_unit>
 <transcription_unit begin="1570695" end="1571605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1570695&end=1571605" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_birth_region="veneto" participant_age_range="56-60" participant_study_level="licenza-media" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+707+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html" contains_code_variation="no">
@@ -7198,7 +7198,7 @@ gli	758-3	gli
 effetti	758-4	effetti				
 sono	758-5	[sono				
 negativi	758-6	negativi				
-adesso	758-7	adesso]				
+adesso	758-7	adesso				
 <pause/>
 eh	758-9	eh				
 fanno	758-10	fanno				

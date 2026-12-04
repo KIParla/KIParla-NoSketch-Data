@@ -543,7 +543,7 @@ dormire	64-8	dormire
 un	64-10	un				
 po'	64-11	po'::				
 <pause/>
-complesso	64-13	[complesso].				
+complesso	64-13	complesso].				
 </transcription_unit>
 <transcription_unit begin="140790" end="141359" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2014&begin=140790&end=141359" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_birth_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2014+%C2%B7+TU+65+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2014.html" contains_code_variation="no">
 maledetta	65-0	[(maledetta)].				
@@ -2157,7 +2157,7 @@ veramente	244-16	veramente:,
 </transcription_unit>
 <transcription_unit begin="533421" end="536238" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2014&begin=533421&end=536238" participant_code="TO059" participant_occupation="studenti" participant_gender="F" participant_birth_region="umbria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2014+%C2%B7+TU+245+%C2%B7+TO059%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2014.html" contains_code_variation="no">
 gravi	245-0	gravi				
-problemi	245-1	problem[i]				
+problemi	245-1	problem[i				
 <pause/>
 di	245-3	di				
 pazienza	245-4	pazienza.				
@@ -2287,7 +2287,7 @@ eravate	256-1	eravate
 in	256-2	in				
 quattro	256-3	quattro				
 <pause/>
-là	256-5	[là].				
+là	256-5	là].				
 </transcription_unit>
 <transcription_unit begin="571799" end="572963" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2014&begin=571799&end=572963" participant_code="TO059" participant_occupation="studenti" participant_gender="F" participant_birth_region="umbria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2014+%C2%B7+TU+257+%C2%B7+TO059%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2014.html" contains_code_variation="no">
 eravamo	257-0	[eravamo]				
@@ -3270,7 +3270,7 @@ silenzioso	357-6	[silenzio:so].
 </transcription_unit>
 <transcription_unit begin="806351" end="811142" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2014&begin=806351&end=811142" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_birth_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2014+%C2%B7+TU+358+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2014.html" contains_code_variation="no">
 e	358-0	[e				
-sta	358-1	sta:::]				
+sta	358-1	sta:::				
 <pause/>
 cioè	358-3	cioè				
 visto	358-4	visto				

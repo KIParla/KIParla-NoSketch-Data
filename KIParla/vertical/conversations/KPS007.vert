@@ -527,7 +527,7 @@ la	69-11	la
 macchina	69-12	macchi[na::]		
 </transcription_unit>
 <transcription_unit begin="136488" end="137230" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS007&begin=136488&end=137230" participant_code="PKP135" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS007+%C2%B7+TU+70+%C2%B7+PKP135%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS007.html">
-mh	70-0	[mh]		
+mh	70-0	[mh		
 <pause/>
 mh	70-2	mh		
 </transcription_unit>
@@ -5160,7 +5160,7 @@ io	531-14	io
 ti	531-15	ti		
 dico	531-16	dico		
 <pause/>
-non	531-18	[non		
+non	531-18	non		
 sono	531-19	sono		
 un	531-20	un		
 giovanotto	531-21	giovanotto]		

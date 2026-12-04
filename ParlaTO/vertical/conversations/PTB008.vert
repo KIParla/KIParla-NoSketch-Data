@@ -509,7 +509,7 @@ qua	80-5	qua].
 </transcription_unit>
 <transcription_unit begin="107848" end="110752" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB008&begin=107848&end=110752" participant_code="TOR005" participant_occupation="studenti" participant_gender="M" participant_birth_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB008+%C2%B7+TU+81+%C2%B7+TOR005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB008.html" contains_code_variation="no">
 okay	81-0	[okay				
-quindi	81-1	quindi]				
+quindi	81-1	quindi				
 <pause/>
 torinese	81-3	torinese				
 di	81-4	di				
@@ -5638,7 +5638,7 @@ torino	786-2	torino
 oggi	786-3	oggi				
 e	786-4	[e				
 come	786-5	come				
-era	786-6	era::]				
+era	786-6	era::				
 <pause/>
 all'	786-8	all'				
 <g/>

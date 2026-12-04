@@ -1501,7 +1501,7 @@ xxx	270-4	xxx]
 <transcription_unit begin="335402" end="337500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD011&begin=335402&end=337500" participant_code="TOI066" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD011+%C2%B7+TU+271+%C2%B7+TOI066%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD011.html" contains_code_variation="no">
 cioè	271-0	[c(io)è				
 adesso	271-1	adesso				
-n~	271-2	n~]				
+n~	271-2	n~				
 <pause/>
 non	271-4	non				
 c'	271-5	c'				

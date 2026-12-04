@@ -5511,7 +5511,7 @@ già	874-1	già
 già	874-3	già				
 solo	874-4	solo				
 <pause/>
-lui	874-6	lui:]				
+lui	874-6	lui:				
 <pause/>
 papà	874-8	papà				
 può	874-9	può				

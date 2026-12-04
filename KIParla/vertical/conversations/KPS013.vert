@@ -2329,7 +2329,7 @@ vabbe	243-1	vabbe:]
 </transcription_unit>
 <transcription_unit begin="787013" end="788253" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS013&begin=787013&end=788253" participant_code="PKP043" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS013+%C2%B7+TU+244+%C2%B7+PKP043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS013.html">
 no	244-0	[no		
-esatto	244-1	esatto]		
+esatto	244-1	esatto		
 <pause/>
 pensa	244-3	pensa		
 te	244-4	te		

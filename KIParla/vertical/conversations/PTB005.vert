@@ -133,7 +133,7 @@ già	19-1	già	già	ADV
 arrivati	19-2	arrivati?	arrivare	VERB
 </transcription_unit>
 <transcription_unit begin="39390" end="41684" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=39390&end=41684" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+20+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
-e	20-0	# e	e	CCONJ
+e	20-0	e	e	CCONJ
 lui	20-1	lui	lui	PRON
 ma	20-2	ma	ma	CCONJ
 no	20-3	no	no	ADV
@@ -145,7 +145,7 @@ ne	20-8	ne	ne	PRON
 ncarcà	20-9	ncarcà		VERB
 </transcription_unit>
 <transcription_unit begin="42864" end="45006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=42864&end=45006" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+21+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
-tu	21-0	# tu	tu	PRON
+tu	21-0	tu	tu	PRON
 non	21-1	non	non	ADV
 te	21-2	te	ti	PRON
 ne	21-3	ne	ne	PRON
@@ -166,7 +166,7 @@ lì	23-1	lì	lì	ADV
 ma	23-2	ma	ma	CCONJ
 </transcription_unit>
 <transcription_unit begin="48649" end="51221" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=48649&end=51221" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+24+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
-ma	24-0	# ma	ma	CCONJ
+ma	24-0	ma	ma	CCONJ
 edoardo	24-1	edoardo	Edoardo	PROPN
 ma	24-2	ma	ma	CCONJ
 siamo	24-3	siamo	essere	AUX
@@ -179,7 +179,7 @@ a	24-9	a	a	ADP
 rionero	24-10	rionero	Rionero	PROPN
 </transcription_unit>
 <transcription_unit begin="51781" end="53250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=51781&end=53250" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+25+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
-ma	25-0	# ma	ma	CCONJ
+ma	25-0	ma	ma	CCONJ
 sì	25-1	sì	sì	ADV
 ma	25-2	ma	ma	CCONJ
 tu	25-3	tu	tu	PRON
@@ -206,7 +206,7 @@ a	29-3	a	a	ADP
 foggia	29-4	foggia.	Foggia	PROPN
 </transcription_unit>
 <transcription_unit begin="59096" end="60241" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=59096&end=60241" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+30+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
-xxx	30-0	# xxx		
+xxx	30-0	xxx		
 belle	30-1	bell::e	bello	ADJ
 </transcription_unit>
 <transcription_unit begin="61364" end="63640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=61364&end=63640" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+31+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
@@ -249,7 +249,7 @@ sa~	35-11	sa~	x	X
 non	35-12	non:	non	ADV
 </transcription_unit>
 <transcription_unit begin="76359" end="78352" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=76359&end=78352" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+36+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
-però	36-0	# però	però	ADV
+però	36-0	però	però	ADV
 non	36-1	non	non	ADV
 c'	36-2	c'	ci	PRON
 <g/>
@@ -259,7 +259,7 @@ al	36-5	al	a+il	ADP+DET
 treno	36-6	treno	treno	NOUN
 </transcription_unit>
 <transcription_unit begin="79624" end="81617" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=79624&end=81617" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+37+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
-p~	37-0	# p~	x	X
+p~	37-0	p~	x	X
 c~	37-1	c~	x	X
 paura	37-2	paura	paura	NOUN
 che	37-3	che	che	SCONJ
@@ -269,7 +269,7 @@ se	37-6	se	se	SCONJ
 parte	37-7	parte	partire	VERB
 </transcription_unit>
 <transcription_unit begin="82032" end="83715" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB005&begin=82032&end=83715" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB005+%C2%B7+TU+38+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB005.html">
-non	38-0	# non	non	ADV
+non	38-0	non	non	ADV
 si	38-1	si	si	PRON
 non	38-2	non	non	ADV
 se	38-3	se		PRON

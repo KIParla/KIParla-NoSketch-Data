@@ -1762,7 +1762,7 @@ geyser	232-3	geyser)
 x	234-0	[x]				
 </transcription_unit>
 <transcription_unit begin="433263" end="435571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA003&begin=433263&end=435571" participant_code="TOI003" participant_occupation="operai" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA003+%C2%B7+TU+235+%C2%B7+TOI003%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA003.html" contains_code_variation="no">
-e	235-0	[e]				
+e	235-0	[e				
 <pause/>
 tu	235-2	tu				
 di	235-3	di				

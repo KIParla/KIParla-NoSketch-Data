@@ -277,7 +277,7 @@ alla	30-3	alla
 perfezione	30-4	perfezione		
 che	30-5	che		
 <pause/>
-possibile	30-7	[p]ossibile		
+possibile	30-7	p]ossibile		
 e	30-8	e		
 poi	30-9	poi,		
 </transcription_unit>
@@ -1504,7 +1504,7 @@ sono	160-0	sono
 troppo	160-1	troppo		
 genero~	160-2	genero~		
 <pause/>
-credo	160-4	[credo]		
+credo	160-4	credo]		
 che	160-5	che		
 siano	160-6	siano		
 molto	160-7	molto		
@@ -2550,7 +2550,7 @@ sicuro	252-17	sicuro
 torni	252-18	torni		
 cioè	252-19	cioè		
 <pause/>
-torni	252-21	[tor]ni		
+torni	252-21	tor]ni		
 allo	252-22	allo		
 stesso	252-23	stesso		
 momento	252-24	momento		
@@ -3382,7 +3382,7 @@ okay	331-0	okay.
 <transcription_unit begin="925503" end="927700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=925503&end=927700" participant_code="TO044" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+332+%C2%B7+TO044%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2008.html">
 quind~	332-0	quind~		
 <pause/>
-tenerissima	332-2	[tenerissima]		
+tenerissima	332-2	tenerissima]		
 sì	332-3	sì		
 sì	332-4	sì		
 sì	332-5	sì.		
@@ -3782,7 +3782,7 @@ più	369-11	più
 vicino	369-12	vicino		
 a	369-13	a		
 casa	369-14	casa		
-nost~	369-15	[nost~],		
+nost~	369-15	[nost~,		
 <pause/>
 cioè	369-17	cioè		
 in	369-18	in		
@@ -5619,11 +5619,11 @@ effettivamente	563-3	effettivamente
 non	563-4	non		
 era	563-5	era		
 proprio	563-6	proprio		
-una	563-7	un[a]		
+una	563-7	un[a		
 <pause/>
 scelta	563-9	scelta,		
 <pause/>
-però	563-11	[però		
+però	563-11	però		
 eran	563-12	eran		
 sciolti	563-13	sciolti		
 non	563-14	non		

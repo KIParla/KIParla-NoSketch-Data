@@ -2889,7 +2889,7 @@ legge~	343-4	legge~
 eh	343-5	eh		
 ieri	343-6	ieri		
 <pause/>
-mattina	343-8	[mattina]		
+mattina	343-8	mattina]		
 </transcription_unit>
 <transcription_unit begin="836689" end="837968" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC005&begin=836689&end=837968" participant_code="PKP063" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC005+%C2%B7+TU+344+%C2%B7+PKP063%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC005.html">
 pure	344-0	[pure		
@@ -3095,7 +3095,7 @@ xxx	369-0	xxx?
 <transcription_unit begin="896679" end="897576" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC005&begin=896679&end=897576" participant_code="PKP065" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC005+%C2%B7+TU+370+%C2%B7+PKP065%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC005.html">
 no	370-0	no		
 <pause/>
-sì	370-2	[sì]		
+sì	370-2	sì]		
 </transcription_unit>
 <transcription_unit begin="896982" end="899752" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC005&begin=896982&end=899752" participant_code="PKP063" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC005+%C2%B7+TU+371+%C2%B7+PKP063%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC005.html">
 spumante	371-0	[spuman]te		
@@ -3737,7 +3737,7 @@ io	445-0	io
 il	445-1	il		
 ponte	445-2	ponte		
 <pause/>
-dell'	445-4	[dell'		
+dell'	445-4	dell'		
 <g/>
 otto	445-5	otto		
 l'	445-6	l'		
@@ -4966,7 +4966,7 @@ xx	565-10	xx
 <transcription_unit begin="1370787" end="1372868" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC005&begin=1370787&end=1372868" participant_code="PKP064" participant_occupation="artigianato-agricoltura" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC005+%C2%B7+TU+566+%C2%B7+PKP064%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC005.html">
 noi	566-0	noi		
 <pause/>
-avevamo	566-2	[avevamo		
+avevamo	566-2	avevamo		
 beccato	566-3	beccato]		
 il	566-4	il		
 covid	566-5	covid		

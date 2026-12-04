@@ -14833,7 +14833,7 @@ perché	1389-5	perché)<
 mi	1389-6	mi		
 piaceva	1389-7	piaceva,		
 <pause/>
-proprio	1389-9	[>proprio<]		
+proprio	1389-9	>proprio<]		
 </transcription_unit>
 <transcription_unit begin="3565998" end="3567315" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD006&begin=3565998&end=3567315" participant_code="TOR004" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD006+%C2%B7+TU+1390+%C2%B7+TOR004%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD006.html">
 ma	1390-0	[ma		

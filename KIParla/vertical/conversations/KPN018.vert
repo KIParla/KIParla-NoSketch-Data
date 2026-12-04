@@ -57,7 +57,7 @@ ricordo	9-1	ricordo
 più	9-2	più]		
 </transcription_unit>
 <transcription_unit begin="16990" end="18710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN018&begin=16990&end=18710" participant_code="PKP146" participant_occupation="professioni-tecniche" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN018+%C2%B7+TU+10+%C2%B7+PKP146%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN018.html">
-eh	10-0	[eh]		
+eh	10-0	[eh		
 <pause/>
 e	10-2	e		
 te	10-3	te		
@@ -316,7 +316,7 @@ che	37-8	[che
 la~	37-9	la~]		
 </transcription_unit>
 <transcription_unit begin="84210" end="85910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN018&begin=84210&end=85910" participant_code="PKP146" participant_occupation="professioni-tecniche" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN018+%C2%B7+TU+38+%C2%B7+PKP146%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN018.html">
-eh	38-0	[eh]		
+eh	38-0	[eh		
 <pause/>
 si	38-2	si		
 ma	38-3	ma		
@@ -564,7 +564,7 @@ con	63-1	con
 la	63-2	la		
 scrivania	63-3	scrivania		
 <pause/>
-ottanta	63-5	[<ottanta>]		
+ottanta	63-5	<ottanta>]		
 </transcription_unit>
 <transcription_unit begin="133780" end="135320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN018&begin=133780&end=135320" participant_code="PKP145" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN018+%C2%B7+TU+64+%C2%B7+PKP145%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN018.html">
 sarà	64-0	[sarà::		
@@ -658,7 +658,7 @@ di	72-8	di
 <pause/>
 dronalin	72-10	(dronalin)		
 <pause/>
-che	72-12	[che		
+che	72-12	che		
 assorbe	72-13	assorbe]		
 </transcription_unit>
 <transcription_unit begin="155910" end="157960" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN018&begin=155910&end=157960" participant_code="PKP106" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN018+%C2%B7+TU+73+%C2%B7+PKP106%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN018.html">
@@ -1972,7 +1972,7 @@ a	209-3	a
 farglielo	209-4	farglielo		
 fare	209-5	fare?°		
 <pause/>
-devono	209-7	[dev]ono		
+devono	209-7	dev]ono		
 crearsi	209-8	crearsi		
 loro	209-9	loro,		
 devi	209-10	devi		
@@ -3729,7 +3729,7 @@ pendere	374-2	pendere
 le	374-3	le		
 palline	374-4	palline		
 <pause/>
-di	374-6	[di		
+di	374-6	di		
 natale	374-7	na]tale		
 </transcription_unit>
 <transcription_unit begin="1107100" end="1108140" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN018&begin=1107100&end=1108140" participant_code="PKP106" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN018+%C2%B7+TU+375+%C2%B7+PKP106%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN018.html">

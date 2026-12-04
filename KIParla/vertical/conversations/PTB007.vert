@@ -1978,7 +1978,7 @@ arrivare	266-3	arrivare
 a	266-4	a		
 caltanissetta	266-5	caltanissetta		
 <pause/>
-perché	266-7	[per]ché		
+perché	266-7	per]ché		
 </transcription_unit>
 <transcription_unit begin="603140" end="603617" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB007&begin=603140&end=603617" participant_code="TOR004" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB007+%C2%B7+TU+267+%C2%B7+TOR004%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB007.html">
 eh	267-0	[eh		

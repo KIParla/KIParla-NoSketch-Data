@@ -6241,7 +6241,7 @@ do~	838-16	do~)]
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1660610" end="1663007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA001&begin=1660610&end=1663007" participant_code="TOI001" participant_occupation="operai" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA001+%C2%B7+TU+840+%C2%B7+TOI001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA001.html" contains_code_variation="no">
-no	840-0	[no]				
+no	840-0	[no				
 <pause/>
 però	840-2	però				
 hai	840-3	hai				

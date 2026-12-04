@@ -1923,7 +1923,7 @@ trasferita	122-12	trasferita.
 <transcription_unit begin="706124" end="708648" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD013&begin=706124&end=708648" participant_code="TOI111" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD013+%C2%B7+TU+123+%C2%B7+TOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD013.html" contains_code_variation="no">
 mh	123-0	°mh°				
 <pause/>
-questo	123-2	[questo]				
+questo	123-2	questo]				
 non	123-3	non				
 è	123-4	è				
 successo	123-5	successo.				

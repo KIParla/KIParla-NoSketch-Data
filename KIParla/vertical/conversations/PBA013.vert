@@ -726,7 +726,7 @@ lì	74-1	[lì
 maga~	74-2	maga~		
 ecco	74-3	ecco		
 lì	74-4	lì		
-magari	74-5	ma]ga[ri]		
+magari	74-5	ma]ga[ri		
 <pause/>
 ecco	74-7	ecco		
 se	74-8	se		
@@ -2736,7 +2736,7 @@ capire	293-9	capire]
 allora	294-0	[>allora<		
 <pause/>
 io	294-2	io		
-questa	294-3	questa]		
+questa	294-3	questa		
 <pause/>
 io	294-5	io		
 questa	294-6	questa		
@@ -6552,7 +6552,7 @@ con	751-21	con
 gli	751-22	gli		
 ologrammi	751-23	ologrammi		
 <pause/>
-degli	751-25	[degli		
+degli	751-25	degli		
 abba	751-26	a]bba,		
 mi	751-27	mi		
 ricordo	751-28	ricordo		
@@ -7028,7 +7028,7 @@ i	809-9	i
 cugini	809-10	cugini		
 di	809-11	di		
 campagna	809-12	campagna		
-hanno	809-13	[hanno]		
+hanno	809-13	[hanno		
 <pause/>
 un	809-15	un		
 ricambio	809-16	ricambio		
@@ -14021,7 +14021,7 @@ ciro	1673-8	ciro
 <transcription_unit begin="2983281" end="2984458" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA013&begin=2983281&end=2984458" participant_code="BOR018" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA013+%C2%B7+TU+1674+%C2%B7+BOR018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA013.html">
 gianni	1674-0	gianni		
 <pause/>
-pino	1674-2	[pin]o		
+pino	1674-2	pin]o		
 </transcription_unit>
 <transcription_unit begin="2983857" end="2984298" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA013&begin=2983857&end=2984298" participant_code="BOI075" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA013+%C2%B7+TU+1675+%C2%B7+BOI075%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA013.html">
 pino	1675-0	[pino]		
@@ -14210,7 +14210,7 @@ va	1702-5	[va
 a	1702-6	a		
 incidere	1702-7	i]ncidere		
 <pause/>
-e	1702-9	[e		
+e	1702-9	e		
 lui	1702-10	lui]		
 <nvb descr="ride"/>
 praticamente	1702-12	praticamente		
@@ -14447,7 +14447,7 @@ ah	1734-0	[ah]
 lui	1734-1	lui		
 no	1734-2	no		
 <pause/>
-l~	1734-4	[l~]		
+l~	1734-4	l~]		
 lui	1734-5	lui		
 è	1734-6	è		
 capo	1734-7	capo		
@@ -15243,7 +15243,7 @@ nascosta	1839-1	[nascosta]
 è	1840-2	è		
 segreta	1840-3	segre]ta		
 <pause/>
-nascosta	1840-5	[nascosta]		
+nascosta	1840-5	nascosta]		
 </transcription_unit>
 <transcription_unit begin="3216950" end="3217900" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA013&begin=3216950&end=3217900" participant_code="BOI074" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA013+%C2%B7+TU+1841+%C2%B7+BOI074%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA013.html">
 è	1841-0	[è		
@@ -15269,7 +15269,7 @@ eh	1843-6	e:h
 <transcription_unit begin="3220940" end="3223950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA013&begin=3220940&end=3223950" participant_code="BOI074" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA013+%C2%B7+TU+1844+%C2%B7+BOI074%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA013.html">
 xx	1844-0	xx		
 <pause/>
-dentro	1844-2	[dentro		
+dentro	1844-2	dentro		
 alle	1844-3	alle]		
 <pause/>
 alle	1844-5	alle		

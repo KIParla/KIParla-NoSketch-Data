@@ -11004,7 +11004,7 @@ mare	1088-5	mare]
 </transcription_unit>
 <transcription_unit begin="3099075" end="3100414" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB003&begin=3099075&end=3100414" participant_code="TOI018" participant_occupation="pensionati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB003+%C2%B7+TU+1089+%C2%B7+TOI018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB003.html">
 di	1089-0	di		
-altezza	1089-1	[altezza]		
+altezza	1089-1	[altezza		
 <pause/>
 sì	1089-3	sì		
 </transcription_unit>

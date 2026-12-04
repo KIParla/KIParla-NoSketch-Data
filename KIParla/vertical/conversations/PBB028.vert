@@ -11882,7 +11882,7 @@ fotografo	1413-2	fotografo:
 di	1413-4	di		
 tutti	1413-5	tutti:		
 <pause/>
-tutte	1413-7	[t]utte		
+tutte	1413-7	t]utte		
 le	1413-8	le		
 vecchie	1413-9	vecchie		
 foto	1413-10	foto		

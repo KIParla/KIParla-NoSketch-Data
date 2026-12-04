@@ -5870,7 +5870,7 @@ ma	806-7	ma
 dai	807-0	dai		
 eh	807-1	eh		
 <pause/>
-s~	807-3	[s~]		
+s~	807-3	s~]		
 </transcription_unit>
 <transcription_unit begin="1672490" end="1673678" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA002&begin=1672490&end=1673678" participant_code="BOI053" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA002+%C2%B7+TU+808+%C2%B7+BOI053%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA002.html">
 va	808-0	va		

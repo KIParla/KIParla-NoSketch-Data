@@ -695,7 +695,7 @@ selezione	80-6	selezione:?
 <transcription_unit begin="176730" end="190400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD020&begin=176730&end=190400" participant_code="TOI008" participant_occupation="commercio-servizi" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD020+%C2%B7+TU+81+%C2%B7+TOI008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD020.html">
 no	81-0	no		
 <pause/>
-è	81-2	[è		
+è	81-2	è		
 tutto	81-3	tutto:]		
 funziona	81-4	funziona		
 tutto	81-5	tutto		

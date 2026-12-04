@@ -2246,7 +2246,7 @@ a	240-2	a
 livello	240-3	li]vello		
 di	240-4	di		
 commercio	240-5	commercio		
-sicuramente	240-6	sicurame[nte]		
+sicuramente	240-6	sicurame[nte		
 <pause/>
 ci	240-8	°ci		
 hanno	240-9	hanno		
@@ -3714,7 +3714,7 @@ che	402-19	che
 che	402-20	che]		
 che	402-21	che		
 <pause/>
-che	402-23	[che		
+che	402-23	che		
 ghe	402-24	ghe		
 tagia	402-25	tagia		
 el	402-26	el		
@@ -3753,7 +3753,7 @@ inverso	404-18	inverso
 le	404-19	le		
 fette	404-20	fette		
 <pause/>
-perché	404-22	[>perch]é		
+perché	404-22	>perch]é		
 se	404-23	se		
 no	404-24	no<		
 tu	404-25	tu		

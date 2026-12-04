@@ -10849,7 +10849,7 @@ sudde	1050-23	sudde
 giusto	1050-24	giusto]?				
 </transcription_unit>
 <transcription_unit begin="2642911" end="2644417" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=2642911&end=2644417" participant_code="TO057" participant_occupation="studenti" participant_gender="F" participant_school_region="calabria" participant_age_range="26-30" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+1051+%C2%B7+TO057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
-yes	1051-0	[yes]				
+yes	1051-0	[yes				
 </transcription_unit>
 <pause/>
 <nvb descr="ride"/>

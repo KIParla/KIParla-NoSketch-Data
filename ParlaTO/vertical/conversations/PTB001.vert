@@ -14475,7 +14475,7 @@ qui	1774-3	qui:::]
 </transcription_unit>
 <transcription_unit begin="3198268" end="3200360" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB001&begin=3198268&end=3200360" participant_code="TOI022" participant_occupation="pensionati" participant_gender="M" participant_birth_region="puglia" participant_age_range="61-65" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB001+%C2%B7+TU+1775+%C2%B7+TOI022%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB001.html" contains_code_variation="no">
 beh	1775-0	[beh				
-qui	1775-1	qui]				
+qui	1775-1	qui				
 <pause/>
 qui	1775-3	qui				
 c'	1775-4	c'				

@@ -2114,7 +2114,7 @@ spendi	278-15	spendi::
 spendi	279-0	spendi		
 tanto	279-1	tanto		
 <pause/>
-allora	279-3	[allora]		
+allora	279-3	allora]		
 ti	279-4	ti		
 dico	279-5	dico		
 minchia	279-6	minchia		
@@ -12579,7 +12579,7 @@ nonno	1586-1	nonno
 era	1586-2	era		
 veneto	1586-3	veneto		
 <pause/>
-e	1586-5	[e		
+e	1586-5	e		
 mia	1586-6	mia]		
 nonna	1586-7	nonna		
 emiliana	1586-8	emiliana		
@@ -14950,7 +14950,7 @@ attivando	1862-4	attivando
 eh	1863-0	[eh		
 no	1863-1	no		
 no	1863-2	no		
-infatti	1863-3	infatti]		
+infatti	1863-3	infatti		
 <pause/>
 mh	1863-5	mh		
 mh	1863-6	mh		

@@ -1387,7 +1387,7 @@ il	174-4	il
 problema	174-5	proble[ma:::]				
 </transcription_unit>
 <transcription_unit begin="357581" end="362030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD003&begin=357581&end=362030" participant_code="TOI048" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="sardegna" participant_age_range="36-40" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD003+%C2%B7+TU+175+%C2%B7+TOI048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD003.html" contains_code_variation="no">
-no	175-0	[no].				
+no	175-0	[no.				
 <pause/>
 penso	175-2	penso				
 che	175-3	che				

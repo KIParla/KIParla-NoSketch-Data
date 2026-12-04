@@ -12641,7 +12641,7 @@ lui	1220-19	lu(i)
 che	1220-20	che		
 con	1220-21	co(n)		
 ste	1220-22	ste		
-citte	1220-23	citte:].		
+citte	1220-23	citte:.		
 <pause/>
 però	1220-25	però		
 ho	1220-26	ho		

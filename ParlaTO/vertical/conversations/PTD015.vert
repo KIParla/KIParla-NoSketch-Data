@@ -520,7 +520,7 @@ dagli	69-2	dagli
 anziani	69-3	anzi[ani				
 peró	69-4	peró]				
 <pause/>
-perché	69-6	[pe]rché::				
+perché	69-6	pe]rché::				
 </transcription_unit>
 <transcription_unit begin="129294" end="129703" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD015&begin=129294&end=129703" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD015+%C2%B7+TU+70+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD015.html" contains_code_variation="no">
 sì	70-0	[sì:]				
@@ -1956,7 +1956,7 @@ sì	238-0	[sì]
 era	239-0	er[a:::::]				
 </transcription_unit>
 <transcription_unit begin="492047" end="493806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD015&begin=492047&end=493806" participant_code="TOI073" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD015+%C2%B7+TU+240+%C2%B7+TOI073%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD015.html" contains_code_variation="no">
-peró	240-0	[peró]				
+peró	240-0	[peró				
 <pause/>
 lì	240-2	lì				
 i	240-3	i				
@@ -7325,7 +7325,7 @@ mh	897-3	mh
 </transcription_unit>
 <transcription_unit begin="1857103" end="1859717" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD015&begin=1857103&end=1859717" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD015+%C2%B7+TU+898+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD015.html" contains_code_variation="no">
 e	898-0	e				
-quindi	898-1	[quindi]				
+quindi	898-1	[quindi				
 <pause/>
 tornando	898-3	tornando				
 alla	898-4	alla				
@@ -7961,7 +7961,7 @@ un	974-9	un
 po'	974-10	po'				
 più	974-11	più				
 <pause/>
-murazzi	974-13	[mu]razzi				
+murazzi	974-13	mu]razzi				
 </transcription_unit>
 <transcription_unit begin="2007710" end="2008010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD015&begin=2007710&end=2008010" participant_code="TOI072" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD015+%C2%B7+TU+975+%C2%B7+TOI072%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD015.html" contains_code_variation="no">
 mh	975-0	[mh]				

@@ -382,7 +382,7 @@ sì	32-6	sì
 sì	32-7	sì				
 quello	32-8	quello:				
 <pause/>
-giudizio	32-10	[giudizio				
+giudizio	32-10	giudizio				
 positivo	32-11	positivo]				
 sui	32-12	sui				
 servizi	32-13	servizi				

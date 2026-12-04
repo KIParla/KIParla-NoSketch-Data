@@ -4573,7 +4573,7 @@ segna	687-8	segna
 proprio	687-9	proprio		
 zero	687-10	zero		
 <pause/>
-eh	687-12	[eh]		
+eh	687-12	eh]		
 </transcription_unit>
 <transcription_unit begin="1636993" end="1637703" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB026&begin=1636993&end=1637703" participant_code="TOI119" participant_occupation="pensionati" participant_gender="F" participant_age_range="71-75" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB026+%C2%B7+TU+688+%C2%B7+TOI119%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB026.html">
 eh	688-0	[eh		
@@ -8421,7 +8421,7 @@ macchina	1234-7	macchina
 son	1234-8	son		
 venuto	1234-9	venuto		
 <pause/>
-coi	1234-11	[co]i		
+coi	1234-11	co]i		
 mezzi	1234-12	mezzi		
 pubblici	1234-13	pubblici		
 </transcription_unit>
@@ -10516,7 +10516,7 @@ non	1545-4	non
 le	1545-5	le		
 dico	1545-6	dico		
 <pause/>
-capito	1545-8	[capito]?		
+capito	1545-8	capito]?		
 </transcription_unit>
 <transcription_unit begin="3454424" end="3455425" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB026&begin=3454424&end=3455425" participant_code="TOR002" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB026+%C2%B7+TU+1546+%C2%B7+TOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB026.html">
 mh	1546-0	[mh		

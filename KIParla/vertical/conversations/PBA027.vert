@@ -3073,7 +3073,7 @@ sono	430-7	sono
 <transcription_unit begin="775197" end="776796" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA027&begin=775197&end=776796" participant_code="BOR036" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA027+%C2%B7+TU+431+%C2%B7+BOR036%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA027.html">
 sono	431-0	sono		
 <pause/>
-di	431-2	[di		
+di	431-2	di		
 un'	431-3	un'		
 <g/>
 agenzia	431-4	agenzia]		
@@ -3533,7 +3533,7 @@ siete	493-0	[siete
 en~	493-1	en~		
 e	493-2	e		
 per	493-3	per		
-en~	493-4	en~]		
+en~	493-4	en~		
 <pause/>
 per	493-6	per		
 entrambi	493-7	entrambi		
@@ -4782,7 +4782,7 @@ natale	659-15	natale,
 <transcription_unit begin="1173553" end="1175954" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA027&begin=1173553&end=1175954" participant_code="BOR036" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA027+%C2%B7+TU+660+%C2%B7+BOR036%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA027.html">
 poi	660-0	poi		
 <pause/>
-il	660-2	[il		
+il	660-2	il		
 resto	660-3	resto		
 n~	660-4	n~		
 non	660-5	non:]		
@@ -7193,7 +7193,7 @@ avevi	1003-1	avevi<
 fatto	1003-2	fatt(o)]		
 </transcription_unit>
 <transcription_unit begin="1829328" end="1832148" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA027&begin=1829328&end=1832148" participant_code="BOI107" participant_occupation="professioni-tecniche" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA027+%C2%B7+TU+1004+%C2%B7+BOI107%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA027.html">
-e	1004-0	[e:]		
+e	1004-0	[e:		
 <pause/>
 gli	1004-2	gli		
 avevo	1004-3	>avevo<		

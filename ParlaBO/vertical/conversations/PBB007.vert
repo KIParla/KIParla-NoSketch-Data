@@ -443,7 +443,7 @@ mhmh	62-0	mhmh
 <transcription_unit begin="111106" end="112200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB007&begin=111106&end=112200" participant_code="BOR005" participant_occupation="studenti" participant_gender="M" participant_birth_region="marche" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB007+%C2%B7+TU+63+%C2%B7+BOR005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB007.html" contains_code_variation="no">
 anche	63-0	an[che				
 tu	63-1	tu				
-xxx	63-2	xxx]?				
+xxx	63-2	xxx?				
 <pause/>
 mhmh	63-4	mhmh				
 </transcription_unit>
@@ -1375,7 +1375,7 @@ non	174-6	(°non°)
 così	174-8	così]				
 </transcription_unit>
 <transcription_unit begin="342010" end="343055" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB007&begin=342010&end=343055" participant_code="BOI025" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano,altro" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB007+%C2%B7+TU+175+%C2%B7+BOI025%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB007.html" contains_code_variation="no">
-sì	175-0	[sì]				
+sì	175-0	[sì				
 <pause/>
 sì	175-2	sì				
 sì	175-3	sì				
@@ -1662,7 +1662,7 @@ comunque	198-6	comunque
 ben	198-7	ben				
 servito	198-8	servito				
 <pause/>
-a	198-10	[a]				
+a	198-10	a]				
 al	198-11	al				
 eh	198-12	e::h				
 con	198-13	con				
@@ -1798,7 +1798,7 @@ autobus	212-16	autobus
 al	212-17	al				
 giorno	212-18	giorno				
 e	212-19	e				
-basta	212-20	bast[a]				
+basta	212-20	bast[a				
 <pause/>
 tre	212-22	tre				
 quattro	212-23	quattro				
@@ -4509,7 +4509,7 @@ prima	503-5	prima
 che	503-6	che				
 diventasse	503-7	diventasse				
 una	503-8	una				
-zona	503-9	[zona:]				
+zona	503-9	[zona:				
 <pause/>
 impraticabile	503-11	impraticabile				
 </transcription_unit>
@@ -7096,7 +7096,7 @@ uomo	820-3	uomo
 simbolo	820-4	simbolo]				
 del	820-5	del				
 <pause/>
-dei	820-7	[dei]				
+dei	820-7	dei]				
 portici	820-8	portici				
 di	820-9	di				
 via	820-10	via				

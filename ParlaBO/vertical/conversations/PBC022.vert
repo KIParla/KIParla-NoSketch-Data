@@ -149,7 +149,7 @@ sessanta	18-9	sessa:nta
 <transcription_unit begin="46393" end="47917" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC022&begin=46393&end=47917" participant_code="BOR014" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC022+%C2%B7+TU+19+%C2%B7+BOR014%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC022.html" contains_code_variation="no">
 mh	19-0	m:h				
 <pause/>
-va	19-2	[va]				
+va	19-2	va]				
 bene	19-3	bene				
 </transcription_unit>
 <transcription_unit begin="46898" end="47227" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC022&begin=46898&end=47227" participant_code="BOI055" participant_occupation="pensionati" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="76-80" participant_study_level="licenza-elementare" participant_L1="dialetto" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC022+%C2%B7+TU+20+%C2%B7+BOI055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC022.html" contains_code_variation="no">

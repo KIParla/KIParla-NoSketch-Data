@@ -5009,7 +5009,7 @@ grecia	533-6	grecia
 <transcription_unit begin="1377654" end="1380940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA006&begin=1377654&end=1380940" participant_code="TOR002" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA006+%C2%B7+TU+534+%C2%B7+TOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA006.html" contains_code_variation="no">
 mh	534-0	mh				
 <pause/>
-tutti	534-2	[tutti]				
+tutti	534-2	tutti]				
 paesi	534-3	paesi				
 ricchi	534-4	ricchi				
 comunque	534-5	comunque				
@@ -5151,7 +5151,7 @@ limitare	545-7	limitare
 all	545-8	all				
 europa	545-9	europa				
 <pause/>
-andrei	545-11	[andrei				
+andrei	545-11	andrei				
 a	545-12	a				
 cuba	545-13	cuba],				
 in	545-14	in				
@@ -12785,7 +12785,7 @@ gianmaria	1407-0	[gianmaria
 testa	1407-1	testa]				
 </transcription_unit>
 <transcription_unit begin="3334054" end="3335250" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA006&begin=3334054&end=3335250" participant_code="TOR002" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA006+%C2%B7+TU+1408+%C2%B7+TOR002%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA006.html" contains_code_variation="no">
-testa	1408-0	[testa]				
+testa	1408-0	[testa				
 <pause/>
 è	1408-2	è				
 morto	1408-3	morto				

@@ -3877,7 +3877,7 @@ esami	541-5	esami
 da	541-6	da		
 bianchi	541-7	bianchi		
 <pause/>
-quattro	541-9	[qua]ttro		
+quattro	541-9	qua]ttro		
 </transcription_unit>
 <transcription_unit begin="991220" end="992039" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2016&begin=991220&end=992039" participant_code="TO080" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2016+%C2%B7+TU+542+%C2%B7+TO080%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2016.html">
 fantastico	542-0	[fantastico]		
@@ -4980,7 +4980,7 @@ si	692-8	si
 sarebbero	692-9	sarebbero		
 riversati	692-10	riversati		
 <pause/>
-sul	692-12	[su]l		
+sul	692-12	su]l		
 corridoio	692-13	corridoio		
 </transcription_unit>
 <transcription_unit begin="1294134" end="1294692" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2016&begin=1294134&end=1294692" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2016+%C2%B7+TU+693+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2016.html">

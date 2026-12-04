@@ -1249,7 +1249,7 @@ la	158-3	la
 fa	158-4	[fa:]		
 </transcription_unit>
 <transcription_unit begin="465109" end="467218" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN017&begin=465109&end=467218" participant_code="PKP061" participant_occupation="professioni-non-qualificate" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN017+%C2%B7+TU+159+%C2%B7+PKP061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN017.html">
-eh	159-0	[eh]		
+eh	159-0	[eh		
 <pause/>
 ala	159-2	ala		
 propria	159-3	propria:		
@@ -1903,7 +1903,7 @@ buonissimo	236-1	>buonissimo<]
 </transcription_unit>
 <transcription_unit begin="780420" end="785390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN017&begin=780420&end=785390" participant_code="PKP061" participant_occupation="professioni-non-qualificate" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN017+%C2%B7+TU+237+%C2%B7+PKP061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN017.html">
 ho	237-0	[ho		
-preso	237-1	preso]		
+preso	237-1	preso		
 <pause/>
 un	237-3	un		
 po'	237-4	po'		
@@ -5407,7 +5407,7 @@ delle	613-15	delle::
 ciofeche	614-0	[ciofeche]		
 </transcription_unit>
 <transcription_unit begin="1978971" end="1981880" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN017&begin=1978971&end=1981880" participant_code="PKP061" participant_occupation="professioni-non-qualificate" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN017+%C2%B7+TU+615+%C2%B7+PKP061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN017.html">
-ma	615-0	[MA]		
+ma	615-0	[MA		
 <pause/>
 è	615-2	è		
 andato	615-3	andato		

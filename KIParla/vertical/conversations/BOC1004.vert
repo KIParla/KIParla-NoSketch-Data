@@ -2583,7 +2583,7 @@ informazione	269-5	informazione
 libraria	269-6	[libraria].°		
 </transcription_unit>
 <transcription_unit begin="736744" end="737650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOC1004&begin=736744&end=737650" participant_code="BO091" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOC1004+%C2%B7+TU+270+%C2%B7+BO091%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOC1004.html">
-mh	270-0	[mh]		
+mh	270-0	[mh		
 </transcription_unit>
 <pause/>
 <nvb descr="ride"/>

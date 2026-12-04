@@ -4646,7 +4646,7 @@ treno	666-4	treno
 <transcription_unit begin="1219550" end="1225290" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA004&begin=1219550&end=1225290" participant_code="BOI060" participant_occupation="operai" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA004+%C2%B7+TU+667+%C2%B7+BOI060%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA004.html">
 ehm	667-0	ehm		
 <pause/>
-non	667-2	[non		
+non	667-2	non		
 è	667-3	è		
 propr~	667-4	propr~		
 è	667-5	è		
@@ -5375,7 +5375,7 @@ d~	753-10	[d~
 cioè	753-11	>cioè<]		
 </transcription_unit>
 <transcription_unit begin="1419730" end="1426110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA004&begin=1419730&end=1426110" participant_code="BOI060" participant_occupation="operai" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA004+%C2%B7+TU+754+%C2%B7+BOI060%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA004.html">
-vabbè	754-0	[vabbè]		
+vabbè	754-0	[vabbè		
 <pause/>
 quello	754-2	quello		
 è	754-3	è		
@@ -5926,7 +5926,7 @@ un	818-5	un
 minimo	818-6	minimo		
 ovunque	818-7	ovunque		
 <pause/>
-mi	818-9	[mi]		
+mi	818-9	mi]		
 dà	818-10	dà:		
 </transcription_unit>
 <transcription_unit begin="1565300" end="1565620" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA004&begin=1565300&end=1565620" participant_code="BOI061" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA004+%C2%B7+TU+819+%C2%B7+BOI061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA004.html">
@@ -10280,7 +10280,7 @@ ho	1387-1	ho
 capito	1387-2	[capito]		
 </transcription_unit>
 <transcription_unit begin="2692900" end="2695150" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA004&begin=2692900&end=2695150" participant_code="BOR018" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA004+%C2%B7+TU+1388+%C2%B7+BOR018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA004.html">
-aspe'	1388-0	[aspe']		
+aspe'	1388-0	[aspe'		
 <pause/>
 troppi	1388-2	troppi		
 simili	1388-3	simili		
@@ -10462,7 +10462,7 @@ interessa	1407-13	interessa]
 </transcription_unit>
 <transcription_unit begin="2742690" end="2746410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA004&begin=2742690&end=2746410" participant_code="BOI061" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA004+%C2%B7+TU+1408+%C2%B7+BOI061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA004.html">
 io	1408-0	[io		
-invece	1408-1	invece]		
+invece	1408-1	invece		
 <pause/>
 a	1408-3	a		
 me	1408-4	me		
@@ -13164,7 +13164,7 @@ l'	1764-0	[l'
 <g/>
 invidia	1764-1	invi]dia		
 <pause/>
-quella	1764-3	[quella		
+quella	1764-3	quella		
 giusta	1764-4	g]i[usta]		
 </transcription_unit>
 <transcription_unit begin="3415560" end="3416090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA004&begin=3415560&end=3416090" participant_code="BOI061" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA004+%C2%B7+TU+1765+%C2%B7+BOI061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA004.html">

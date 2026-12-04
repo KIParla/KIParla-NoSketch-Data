@@ -6591,7 +6591,7 @@ hype	790-5	hype
 <transcription_unit begin="1715492" end="1721000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA012&begin=1715492&end=1721000" participant_code="TOI014" participant_occupation="disoccupati" participant_gender="M" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA012+%C2%B7+TU+791+%C2%B7+TOI014%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA012.html" contains_code_variation="no">
 mi	791-0	mi				
 fa	791-1	fa::				
-seguire	791-2	[seguire]				
+seguire	791-2	[seguire				
 <pause/>
 le	791-4	le				
 puntate	791-5	puntate::				
@@ -6861,7 +6861,7 @@ una	828-2	una
 sigaretta	828-3	sigaretta?				
 prendila	828-4	prendila				
 <pause/>
-tranquillo	828-6	[tran]quill[o]				
+tranquillo	828-6	tran]quill[o]				
 </transcription_unit>
 <transcription_unit begin="1789193" end="1789703" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA012&begin=1789193&end=1789703" participant_code="TOI014" participant_occupation="disoccupati" participant_gender="M" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA012+%C2%B7+TU+829+%C2%B7+TOI014%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA012.html" contains_code_variation="no">
 posso	829-0	[posso]?				

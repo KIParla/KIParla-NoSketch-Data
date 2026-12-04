@@ -182,7 +182,7 @@ c'	24-4	c'
 è	24-5	è:],		
 </transcription_unit>
 <transcription_unit begin="53279" end="56253" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB004&begin=53279&end=56253" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB004+%C2%B7+TU+25+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB004.html">
-però	25-0	[però]		
+però	25-0	[però		
 <pause/>
 coi	25-2	coi		
 miei	25-3	miei		
@@ -1200,7 +1200,7 @@ allora	142-6	allora,
 </transcription_unit>
 <transcription_unit begin="337071" end="340285" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB004&begin=337071&end=340285" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB004+%C2%B7+TU+143+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB004.html">
 ero	143-0	e[ro		
-anche	143-1	anche]		
+anche	143-1	anche		
 <pause/>
 ero	143-3	ero		
 anche	143-4	anche		
@@ -2784,7 +2784,7 @@ sì	323-2	sì,
 <transcription_unit begin="751219" end="754685" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB004&begin=751219&end=754685" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB004+%C2%B7+TU+324+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB004.html">
 e	324-0	e:		
 <pause/>
-e	324-2	[e		
+e	324-2	e		
 poi	324-3	poi		
 ancora	324-4	ancora		
 che	324-5	che		
@@ -5266,7 +5266,7 @@ come	625-9	come
 fanno	625-10	fanno]?		
 </transcription_unit>
 <transcription_unit begin="1430389" end="1432838" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB004&begin=1430389&end=1432838" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB004+%C2%B7+TU+626+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB004.html">
-no	626-0	[n::o:]		
+no	626-0	[n::o:		
 <pause/>
 una	626-2	una		
 nave	626-3	nave:		
@@ -5409,7 +5409,7 @@ invasione	639-6	invasione
 ri~	639-7	ri:~		
 forse	639-8	forse:		
 <pause/>
-rappresentava	639-10	[rappresentava]		
+rappresentava	639-10	rappresentava]		
 l~	639-11	l::~		
 xx	639-12	xx		
 eh	639-13	eh,		
@@ -8835,7 +8835,7 @@ dava	1013-8	dava
 le	1013-9	le		
 ferie	1013-10	ferie		
 <pause/>
-e	1013-12	[e		
+e	1013-12	e		
 come	1013-13	come		
 ho	1013-14	ho		
 detto	1013-15	detto		

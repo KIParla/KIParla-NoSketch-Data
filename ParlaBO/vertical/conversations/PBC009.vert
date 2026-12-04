@@ -7383,7 +7383,7 @@ sì	636-0	sì
 questo	637-0	questo				
 è	637-1	è				
 <pause/>
-un	637-3	[un]				
+un	637-3	un]				
 merito	637-4	merito				
 che	637-5	che				
 gli	637-6	gli				
@@ -10416,7 +10416,7 @@ ai	834-6	ai
 tedeschi	834-7	tedeschi				
 di	834-8	di				
 <pause/>
-di	834-10	[di]				
+di	834-10	di]				
 entrare	834-11	entrare				
 a	834-12	a				
 roma	834-13	[roma]				
@@ -10567,7 +10567,7 @@ maggio	843-12	maggio
 del	843-13	del				
 quarantaquattro	843-14	<quarantaquattro>				
 <pause/>
-sui	843-16	[sui]				
+sui	843-16	sui]				
 nostri	843-17	nostri				
 appennini	843-18	appennini				
 </transcription_unit>
@@ -10972,7 +10972,7 @@ te	866-7	te
 lo	866-8	lo				
 do	866-9	do				
 <pause/>
-quello	866-11	[que]llo				
+quello	866-11	que]llo				
 che	866-12	che				
 ho	866-13	ho				
 dato	866-14	dato				

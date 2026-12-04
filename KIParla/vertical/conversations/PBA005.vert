@@ -2019,7 +2019,7 @@ università	202-19	università
 a	203-0	a:		
 okay	203-1	okay		
 <pause/>
-mhmh	203-3	[mhmh]		
+mhmh	203-3	mhmh]		
 </transcription_unit>
 <transcription_unit begin="664786" end="669889" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA005&begin=664786&end=669889" participant_code="BOI063" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA005+%C2%B7+TU+204+%C2%B7+BOI063%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA005.html">
 quindi	204-0	[quindi		

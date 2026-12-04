@@ -3589,7 +3589,7 @@ sotto	450-2	sotto
 le	450-3	le				
 stelle	450-4	stelle				
 <pause/>
-esatto	450-6	[°esa]tto°				
+esatto	450-6	°esa]tto°				
 </transcription_unit>
 <transcription_unit begin="857259" end="857828" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA011&begin=857259&end=857828" participant_code="BOI070" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA011+%C2%B7+TU+451+%C2%B7+BOI070%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA011.html" contains_code_variation="no">
 esatto	451-0	[esatto]				
@@ -6092,7 +6092,7 @@ facendo	764-6	facendo
 la	764-7	la				
 magistrale	764-8	magis]trale:				
 <pause/>
-e	764-10	[e]				
+e	764-10	e]				
 </transcription_unit>
 <transcription_unit begin="1431185" end="1432092" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA011&begin=1431185&end=1432092" participant_code="BOR021" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA011+%C2%B7+TU+765+%C2%B7+BOR021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA011.html" contains_code_variation="no">
 è	765-0	[è				

@@ -2386,7 +2386,7 @@ la	200-6	la
 tua	200-7	t[ua		
 casa	200-8	cas]a		
 quella	200-9	[quella		
-dove	200-10	dove]		
+dove	200-10	dove		
 <pause/>
 vorresti	200-12	vorresti		
 vivere	200-13	vivere		
@@ -4066,7 +4066,7 @@ ma	343-12	ma,
 <transcription_unit begin="1155376" end="1160544" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2001&begin=1155376&end=1160544" participant_code="TO999" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2001+%C2%B7+TU+344+%C2%B7+TO999%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2001.html">
 una	344-0	una		
 volta	344-1	volta		
-poi	344-2	[poi]		
+poi	344-2	[poi		
 <pause/>
 tutto	344-4	tutto		
 il	344-5	il		

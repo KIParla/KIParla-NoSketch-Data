@@ -1918,7 +1918,7 @@ wow	191-5	wow
 </transcription_unit>
 <transcription_unit begin="608145" end="614750" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC019&begin=608145&end=614750" participant_code="BOI044" participant_occupation="pensionati" participant_gender="M" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC019+%C2%B7+TU+192+%C2%B7+BOI044%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC019.html">
 ancora	192-0	[ancora		
-prima	192-1	prima]		
+prima	192-1	prima		
 <pause/>
 poi	192-3	poi		
 è	192-4	è		

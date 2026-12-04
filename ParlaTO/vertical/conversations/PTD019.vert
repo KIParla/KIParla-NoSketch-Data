@@ -444,7 +444,7 @@ per	67-0	[per
 adesso	67-1	ade]sso				
 sì	67-2	sì				
 <pause/>
-poi	67-4	[poi				
+poi	67-4	poi				
 dopo	67-5	dopo],				
 </transcription_unit>
 <transcription_unit begin="122101" end="122798" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=122101&end=122798" participant_code="TOI010" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+68+%C2%B7+TOI010%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
@@ -1655,7 +1655,7 @@ ovviamente	208-8	ovviamente,
 <transcription_unit begin="448786" end="450522" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=448786&end=450522" participant_code="TOI010" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+209+%C2%B7+TOI010%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
 cosa	209-0	(cosa?				
 <pause/>
-no	209-2	[no				
+no	209-2	no				
 vabbè	209-3	vabbè				
 ade~	209-4	ade~])				
 </transcription_unit>
@@ -1739,7 +1739,7 @@ cosa	217-5	cosa
 tu	217-6	tu				
 avessi	217-7	avessi				
 fatto	217-8	fatto				
-cioè	217-9	[cioè]				
+cioè	217-9	[cioè				
 <pause/>
 neanche	217-11	neanche				
 un	217-12	un				
@@ -1766,7 +1766,7 @@ a	220-9	a
 volte	220-10	volte				
 lavoravo	220-11	lavoravo				
 <pause/>
-cioè	220-13	[(cioè)].				
+cioè	220-13	(cioè)].				
 </transcription_unit>
 <transcription_unit begin="473031" end="473705" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=473031&end=473705" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+221+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
 mh	221-0	[mh				
@@ -2379,7 +2379,7 @@ c'	289-7	c'
 la	289-10	la				
 creatività	289-11	creatività				
 <pause/>
-ci	289-13	[ci]				
+ci	289-13	ci]				
 sono	289-14	sono				
 le	289-15	le				
 idee	289-16	idee,				
@@ -3423,7 +3423,7 @@ dalle	401-3	dalle
 mie	401-4	mie				
 parti	401-5	parti				
 <pause/>
-mettiamola	401-7	[mettiamo]la				
+mettiamola	401-7	mettiamo]la				
 così	401-8	così.				
 </transcription_unit>
 <transcription_unit begin="924549" end="924971" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=924549&end=924971" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+402+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
@@ -4990,7 +4990,7 @@ xxx	562-3	xxx],
 <transcription_unit begin="1278837" end="1281218" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=1278837&end=1281218" participant_code="TOI011" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="lombardia" participant_age_range="31-35" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+563+%C2%B7+TOI011%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
 no	563-0	[no::				
 no	563-1	no				
-xxx	563-2	xxx]				
+xxx	563-2	xxx				
 <pause/>
 parma	563-4	parma				
 ne	563-5	ne				
@@ -5099,7 +5099,7 @@ in	584-2	in
 sicilia	584-3	sicilia				
 ha	584-4	ha				
 più	584-5	più				
-abitanti	584-6	abitan[ti]				
+abitanti	584-6	abitan[ti				
 <pause/>
 <nvb descr="ride"/>
 ma	584-9	ma				
@@ -5275,7 +5275,7 @@ di	605-16	di
 popolazione	605-17	popolazione				
 cioè	605-18	cioè				
 <pause/>
-ne~	605-20	[ne~				
+ne~	605-20	ne~				
 nella	605-21	nella				
 baia	605-22	baia],				
 </transcription_unit>
@@ -5531,7 +5531,7 @@ e	639-0	e:
 santa	639-1	santa				
 cruz	639-2	cruz				
 <pause/>
-dove	639-4	[dove]				
+dove	639-4	dove]				
 c'	639-5	c'				
 <g/>
 è	639-6	è				
@@ -6104,7 +6104,7 @@ finito	705-4	finito
 il	705-5	il				
 liceo	705-6	liceo:				
 <pause/>
-quindi	705-8	[quindi:]				
+quindi	705-8	quindi:]				
 sì	705-9	sì				
 semplice	705-10	semplice.				
 </transcription_unit>
@@ -7478,7 +7478,7 @@ magari	870-1	magari::
 cioè	870-2	cioè:				
 ragionato	870-3	ragionato				
 <pause/>
-cioè	870-5	[cioè]				
+cioè	870-5	cioè]				
 qui	870-6	qui				
 si	870-7	si				
 discute	870-8	discute,				
@@ -8360,7 +8360,7 @@ milano	986-5	milano
 e	986-6	e				
 quindi	986-7	quindi				
 <pause/>
-era	986-9	[era				
+era	986-9	era				
 molto	986-10	mol]to				
 comodo	986-11	comodo				
 per	986-12	per				
@@ -9116,7 +9116,7 @@ no	1070-6	(no)]?
 eh	1070-7	eh				
 si	1070-8	si				
 <pause/>
-mhmh	1070-10	[mhmh				
+mhmh	1070-10	mhmh				
 no	1070-11	no				
 no	1070-12	no				
 sì	1070-13	sì				
@@ -10256,7 +10256,7 @@ qui	1196-3	qui
 intorno	1196-4	intorno::				
 no	1196-5	no				
 <pause/>
-almeno	1196-7	[(°al]meno°),				
+almeno	1196-7	(°al]meno°),				
 </transcription_unit>
 <transcription_unit begin="2479864" end="2480285" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=2479864&end=2480285" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+1197+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
 okay	1197-0	[okay].				
@@ -12788,7 +12788,7 @@ non	1493-1	non
 va	1493-2	va				
 bene	1493-3	bene?				
 <pause/>
-in	1493-5	[in				
+in	1493-5	in				
 teoria	1493-6	teoria]?)				
 </transcription_unit>
 <transcription_unit begin="3073569" end="3075548" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=3073569&end=3075548" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+1494+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
@@ -12802,7 +12802,7 @@ playlist	1494-6	playlist].
 </transcription_unit>
 <transcription_unit begin="3074829" end="3080849" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=3074829&end=3080849" participant_code="TOI011" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="lombardia" participant_age_range="31-35" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+1495+%C2%B7+TOI011%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html" contains_code_variation="no">
 così	1495-0	[così				
-non	1495-1	non]				
+non	1495-1	non				
 <pause/>
 poss~	1495-3	poss~				
 esa~	1495-4	es[a~				

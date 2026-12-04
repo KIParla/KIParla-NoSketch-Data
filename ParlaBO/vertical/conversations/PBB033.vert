@@ -134,7 +134,7 @@ sì	13-0	[sì:]
 col	14-0	col				
 passare	14-1	passare				
 degli	14-2	degli				
-anni	14-3	an[ni]				
+anni	14-3	an[ni				
 <pause/>
 la	14-5	la				
 città	14-6	città				
@@ -996,7 +996,7 @@ certo	82-1	certo]
 bologna	82-2	bologna				
 è	82-3	è				
 una	82-4	una				
-città	82-5	ci[ttà]				
+città	82-5	ci[ttà				
 <pause/>
 accogliente	82-7	accogliente				
 aperta	82-8	aperta				
@@ -1505,7 +1505,7 @@ e	127-6	e
 e	127-7	e				
 allegro	127-8	alle]gro				
 <pause/>
-e	127-10	[e				
+e	127-10	e				
 allegro	127-11	alle]gro				
 </transcription_unit>
 <transcription_unit begin="428213" end="429771" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB033&begin=428213&end=429771" participant_code="BOR037" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB033+%C2%B7+TU+128+%C2%B7+BOR037%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB033.html" contains_code_variation="no">
@@ -1694,7 +1694,7 @@ sta	142-14	sta
 perdendo	142-15	perdendo				
 tanto	142-16	tanto				
 <pause/>
-xx	142-18	[xx]				
+xx	142-18	xx]				
 </transcription_unit>
 <transcription_unit begin="484913" end="485231" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB033&begin=484913&end=485231" participant_code="BOI119" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="71-75" participant_study_level="laurea" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB033+%C2%B7+TU+143+%C2%B7+BOI119%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB033.html" contains_code_variation="no">
 sì	143-0	[sì]				
@@ -4788,7 +4788,7 @@ il	438-10	il
 grande	438-11	grande				
 albero	438-12	albero				
 <pause/>
-di	438-14	[di				
+di	438-14	di				
 natale	438-15	natale:				
 vicino	438-16	vicino				
 a	438-17	a				
@@ -5325,7 +5325,7 @@ persiceto	478-6	persiceto
 era	478-7	era				
 oltremodo	478-8	oltremodo				
 <pause/>
-famoso	478-10	[fa]moso				
+famoso	478-10	fa]moso				
 a	478-11	a				
 bologna	478-12	bol[ogna]				
 </transcription_unit>
@@ -7267,7 +7267,7 @@ per	647-6	per
 cui	647-7	cui				
 che	647-8	(che)				
 <pause/>
-cantavamo	647-10	[ca]ntavamo				
+cantavamo	647-10	ca]ntavamo				
 sempre	647-11	sempre				
 </transcription_unit>
 <transcription_unit begin="2036250" end="2036563" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB033&begin=2036250&end=2036563" participant_code="BOR037" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB033+%C2%B7+TU+648+%C2%B7+BOR037%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB033.html" contains_code_variation="no">
@@ -8296,7 +8296,7 @@ viale	738-1	viale
 ceccarini	738-2	ceccarini				
 riccione	738-3	riccione				
 che	738-4	che				
-è	738-5	[è:]				
+è	738-5	[è:				
 <pause/>
 spettacolare	738-7	spettacolare				
 insomma	738-8	insomma				
@@ -9686,7 +9686,7 @@ in	866-8	in
 via	866-9	via				
 zamboni	866-10	zamboni				
 <pause/>
-di	866-12	[di				
+di	866-12	di				
 sera	866-13	sera				
 sicuramente	866-14	sicuramente]				
 </transcription_unit>
@@ -10152,7 +10152,7 @@ anni	909-4	anni
 un	909-5	un				
 po'	909-6	po':				
 <pause/>
-dell~	909-8	[dell~]				
+dell~	909-8	dell~]				
 </transcription_unit>
 <transcription_unit begin="2871900" end="2876589" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB033&begin=2871900&end=2876589" participant_code="BOI119" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="71-75" participant_study_level="laurea" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB033+%C2%B7+TU+910+%C2%B7+BOI119%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB033.html" contains_code_variation="no">
 eh	910-0	[eh				

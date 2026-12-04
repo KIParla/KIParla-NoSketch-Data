@@ -1442,7 +1442,7 @@ eh	222-4	eh]
 <transcription_unit begin="336806" end="339415" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD010&begin=336806&end=339415" participant_code="TOI064" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="41-45" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD010+%C2%B7+TU+223+%C2%B7+TOI064%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD010.html">
 tanti	223-0	[tanti		
 studenti	223-1	studenti::		
-sì	223-2	sì]		
+sì	223-2	sì		
 <pause/>
 complessivamente	223-4	[complessivamente		
 sì	223-5	sì]		

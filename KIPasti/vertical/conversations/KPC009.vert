@@ -12641,7 +12641,7 @@ lui	1220-19	lu(i)			non specificato
 che	1220-20	che			non specificato	
 con	1220-21	co(n)			non specificato	
 ste	1220-22	ste			non specificato	
-citte	1220-23	citte:].			non specificato	
+citte	1220-23	citte:.			non specificato	
 <pause/>
 però	1220-25	però			non specificato	
 ho	1220-26	ho			non specificato	

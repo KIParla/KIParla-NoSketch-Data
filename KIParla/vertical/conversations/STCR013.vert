@@ -2091,7 +2091,7 @@ tantissimo	290-2	tantissimo]
 <transcription_unit begin="455550" end="458420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR013&begin=455550&end=458420" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR013+%C2%B7+TU+292+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR013.html">
 nata	292-0	nata		
 <pause/>
-~spetta	292-2	[~spetta		
+aspetta	292-2	[(a)spetta		
 che	292-3	che]		
 non	292-4	non		
 mi	292-5	mi		
@@ -2908,7 +2908,7 @@ martedì	404-1	martedì
 <transcription_unit begin="618730" end="621014" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR013&begin=618730&end=621014" participant_code="PST203" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="36-40" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR013+%C2%B7+TU+405+%C2%B7+PST203%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR013.html">
 okay	405-0	okay		
 luned~	405-1	lune:d~		
-~spetta	405-2	~spetta°		
+aspetta	405-2	(a)spetta°		
 </transcription_unit>
 <transcription_unit begin="622160" end="623860" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR013&begin=622160&end=623860" participant_code="PST094" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR013+%C2%B7+TU+406+%C2%B7+PST094%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR013.html">
 no	406-0	no		
@@ -4240,7 +4240,7 @@ ha	585-3	ha
 trovato	585-4	trovato::		
 </transcription_unit>
 <transcription_unit begin="856716" end="858533" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR013&begin=856716&end=858533" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR013+%C2%B7+TU+586+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR013.html">
-~spetta	586-0	~spetta		
+aspetta	586-0	(a)spetta		
 fammele	586-1	fammele		
 scrivere	586-2	scrivere		
 magari	586-3	magari		
@@ -5474,7 +5474,7 @@ daniel	763-3	@daniel
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1126391" end="1128660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR013&begin=1126391&end=1128660" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR013+%C2%B7+TU+765+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR013.html">
-~spetta	765-0	~spetta		
+aspetta	765-0	(a)spetta		
 che	765-1	che		
 ce	765-2	ce		
 li	765-3	li		
@@ -6735,10 +6735,9 @@ hai	948-4	hai]
 visto	948-5	vis[to]?		
 </transcription_unit>
 <transcription_unit begin="1412850" end="1414671" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR013&begin=1412850&end=1414671" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR013+%C2%B7+TU+949+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR013.html">
-ricordia~	949-0	[°ricor]dia~		
-<pause/>
-~cordiamoci	949-2	~cor[diamoci]°		
+ricordiamoci	949-0	[°ricor]dia~		
 </transcription_unit>
+<pause/>
 <nvb descr="ridendo"/>
 <transcription_unit begin="1413975" end="1416215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR013&begin=1413975&end=1416215" participant_code="PST211" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR013+%C2%B7+TU+950+%C2%B7+PST211%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR013.html">
 no	950-0	[no:		

@@ -3901,7 +3901,7 @@ mettono	400-4	mettono
 dappertutto	400-5	dap[pertutto].				
 </transcription_unit>
 <transcription_unit begin="1226632" end="1228956" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2009&begin=1226632&end=1228956" participant_code="TO055" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2009+%C2%B7+TU+401+%C2%B7+TO055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2009.html" contains_code_variation="no">
-~pertutto	401-0	[~pertutto]				
+dappertutto	401-0	[~pertutto]				
 quindi	401-1	quindi				
 o	401-2	o				
 li	401-3	li				

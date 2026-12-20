@@ -6926,7 +6926,7 @@ posti	971-8	posti::
 così	972-0	[°così°]		
 </transcription_unit>
 <transcription_unit begin="1533250" end="1534210" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN005&begin=1533250&end=1534210" participant_code="PKP013" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN005+%C2%B7+TU+973+%C2%B7+PKP013%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN005.html">
-così	973-0	[così]		
+così	973-0	[così		
 <pause/>
 eh	973-2	eh		
 </transcription_unit>
@@ -11009,7 +11009,7 @@ c'	1481-1	c'
 è	1481-2	è		
 <pause/>
 dico	1481-4	dico		
-ascoltami	1481-5	ascoltami]		
+ascoltami	1481-5	ascoltami		
 <pause/>
 bisogna	1481-7	bisogna		
 fare	1481-8	>fare<		

@@ -790,7 +790,7 @@ c'	123-3	c'
 entra	123-4	entra				
 niente	123-5	niente				
 con	123-6	con				
-te	123-7	[te]				
+te	123-7	[te				
 <pause/>
 tu	123-9	tu				
 hai	123-10	hai				
@@ -1213,7 +1213,7 @@ dialetto	186-7	dialetto?
 piemotese	187-0	[piemotese]?				
 </transcription_unit>
 <transcription_unit begin="330436" end="334706" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=330436&end=334706" participant_code="TOI050" participant_occupation="pensionati" participant_gender="F" participant_birth_region="puglia" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+188+%C2%B7+TOI050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-mh	188-0	[mh]				
+mh	188-0	[mh				
 <pause/>
 io	188-2	io				
 il	188-3	il				
@@ -2186,7 +2186,7 @@ gino	343-6	gino
 <transcription_unit begin="618007" end="619913" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=618007&end=619913" participant_code="TOI049" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+344+%C2%B7+TOI049%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
 ma	344-0	ma.				
 <pause/>
-vabbé	344-2	[vabbé				
+vabbé	344-2	vabbé				
 fa	344-3	fa				
 niente	344-4	niente]				
 </transcription_unit>
@@ -2910,7 +2910,7 @@ poi	449-1	poi
 dopo	449-2	dopo				
 sei	449-3	sei::				
 <pause/>
-ti	449-5	[ti				
+ti	449-5	ti				
 hanno	449-6	hanno				
 licenziato	449-7	licenzia]to				
 </transcription_unit>
@@ -3851,7 +3851,7 @@ gli	600-0	gli
 amici	600-1	amici				
 di	600-2	[di				
 piazza	600-3	>piazza				
-carlina	600-4	carlina<]				
+carlina	600-4	carlina<				
 <pause/>
 di	600-6	di				
 andare	600-7	andare:				
@@ -6243,7 +6243,7 @@ tuo	961-3	tuo
 comandante	961-4	coman]dante				
 zama	961-5	zama				
 <pause/>
-dove	961-7	[dove]				
+dove	961-7	[dove				
 <pause/>
 che	961-9	che				
 t'	961-10	t'				
@@ -9230,7 +9230,7 @@ venti	1413-1	[venti
 mesi	1413-2	mesi]				
 </transcription_unit>
 <transcription_unit begin="2421795" end="2423787" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=2421795&end=2423787" participant_code="TOI049" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+1414+%C2%B7+TOI049%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
-eh	1414-0	[e::h]				
+eh	1414-0	[e::h				
 <pause/>
 no	1414-2	no.				
 eh	1414-3	e::h				
@@ -10231,7 +10231,7 @@ scrivete	1542-9	[scrivete]
 </transcription_unit>
 <transcription_unit begin="2655086" end="2659897" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=2655086&end=2659897" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+1543+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
 sì	1543-0	[sì				
-sì	1543-1	sì]				
+sì	1543-1	sì				
 <pause/>
 ma	1543-3	ma				
 in	1543-4	in				
@@ -12890,7 +12890,7 @@ partigiano	1897-9	partigiano
 <transcription_unit begin="3218700" end="3220889" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB014&begin=3218700&end=3220889" participant_code="TOI049" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB014+%C2%B7+TU+1898+%C2%B7+TOI049%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB014.html" contains_code_variation="no">
 eh	1898-0	e:::h				
 <pause/>
-erano	1898-2	[erano				
+erano	1898-2	erano				
 quelli	1898-3	quelli				
 di	1898-4	di::]				
 </transcription_unit>

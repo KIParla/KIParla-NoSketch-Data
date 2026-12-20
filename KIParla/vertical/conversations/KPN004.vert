@@ -3782,7 +3782,7 @@ webinar	479-0	we[binar]
 webinar	480-0	[webinar]		
 </transcription_unit>
 <transcription_unit begin="1133316" end="1134034" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN004&begin=1133316&end=1134034" participant_code="PKP016" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN004+%C2%B7+TU+481+%C2%B7+PKP016%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN004.html">
-~binar	481-0	[~binar]		
+webinar	481-0	[~binar]		
 </transcription_unit>
 <transcription_unit begin="1134098" end="1135337" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN004&begin=1134098&end=1135337" participant_code="PKP013" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN004+%C2%B7+TU+482+%C2%B7+PKP013%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN004.html">
 non	482-0	[non		

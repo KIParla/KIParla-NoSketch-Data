@@ -10660,13 +10660,12 @@ okay	1435-0	okay
 <transcription_unit begin="2884114" end="2886634" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA022&begin=2884114&end=2886634" participant_code="PST222" participant_occupation="studenti" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA022+%C2%B7+TU+1436+%C2%B7+PST222%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA022.html">
 modi	1436-0	modi		
 di	1436-1	di		
-s~	1436-2	s~		
-xxzione	1436-3	(xx[zione)		
+sagerazione	1436-2	s(agera[zione)		
 <pause/>
 letteralmente	1436-5	letteralmente]		
 </transcription_unit>
 <transcription_unit begin="2885218" end="2886634" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA022&begin=2885218&end=2886634" participant_code="PST144" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA022+%C2%B7+TU+1437+%C2%B7+PST144%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA022.html">
-~zione	1437-0	[~zione		
+sagerazione	1437-0	[~zione		
 <pause/>
 sì	1437-2	sì]		
 </transcription_unit>

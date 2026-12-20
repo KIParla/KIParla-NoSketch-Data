@@ -5642,7 +5642,7 @@ eh	767-2	e::h
 sì	768-0	sì		
 </transcription_unit>
 <transcription_unit begin="1708400" end="1708950" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR027&begin=1708400&end=1708950" participant_code="PST077" participant_occupation="studenti" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR027+%C2%B7+TU+769+%C2%B7+PST077%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR027.html">
-~spetta	769-0	~spetta		
+aspetta	769-0	(a)spetta		
 </transcription_unit>
 <transcription_unit begin="1709440" end="1710530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR027&begin=1709440&end=1710530" participant_code="PST077" participant_occupation="studenti" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR027+%C2%B7+TU+770+%C2%B7+PST077%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR027.html">
 non	770-0	non		

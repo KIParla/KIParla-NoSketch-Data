@@ -2939,7 +2939,7 @@ chiamata	385-6	chiamata:::
 <transcription_unit begin="724828" end="725738" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA017&begin=724828&end=725738" participant_code="BOI080" participant_occupation="commercio-servizi" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA017+%C2%B7+TU+386+%C2%B7+BOI080%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA017.html">
 x	386-0	x		
 <pause/>
-sì	386-2	[sì]		
+sì	386-2	sì]		
 </transcription_unit>
 <transcription_unit begin="724882" end="725745" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA017&begin=724882&end=725745" participant_code="BOI081" participant_occupation="operai" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA017+%C2%B7+TU+387+%C2%B7+BOI081%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA017.html">
 dove	387-0	[dove		
@@ -3004,7 +3004,7 @@ più	396-2	più
 che	396-3	che		
 quello	396-4	quello		
 <pause/>
-cioè	396-6	[c(io)è]		
+cioè	396-6	c(io)è]		
 </transcription_unit>
 <transcription_unit begin="739894" end="740586" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA017&begin=739894&end=740586" participant_code="BOR022" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA017+%C2%B7+TU+397+%C2%B7+BOR022%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA017.html">
 letteralmente	397-0	[lettera]lmente		
@@ -7259,7 +7259,7 @@ sbagliato	1005-7	sbagliato
 io	1005-8	io		
 cioè	1005-9	c(io)è		
 <pause/>
-non	1005-11	[non		
+non	1005-11	non		
 è	1005-12	è		
 un	1005-13	un		
 problema	1005-14	pro]blema		

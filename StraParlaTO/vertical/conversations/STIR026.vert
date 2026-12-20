@@ -4322,7 +4322,7 @@ natale	505-3	natale:
 eh	505-4	e:[:h]				
 </transcription_unit>
 <transcription_unit begin="1147555" end="1148830" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR026&begin=1147555&end=1148830" participant_code="PST060" participant_occupation="studenti" participant_gender="M" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR026+%C2%B7+TU+506+%C2%B7+PST060%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR026.html" contains_code_variation="no">
-~spetta	506-0	[~spe]tta				
+aspetta	506-0	[(a)spe]tta				
 un	506-1	un				
 attimo	506-2	attimo				
 sì	506-3	sì				

@@ -722,7 +722,7 @@ con	140-5	con
 regolamento	140-6	regolamento,				
 </transcription_unit>
 <transcription_unit begin="327410" end="328730" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA016&begin=327410&end=328730" participant_code="PST078" participant_occupation="disoccupati" participant_gender="F" participant_birth_region="marocco" participant_age_range="51-55" participant_study_level="licenza-media" participant_mothertongue="arabo" participant_age_of_arrival_italy="41-45" participant_years_in_italy="08-09" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA016+%C2%B7+TU+141+%C2%B7+PST078%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA016.html" contains_code_variation="no">
-~bastanza	141-0	~bastanza				
+abbastanza	141-0	(ab)bastanza				
 bene	141-1	bene				
 </transcription_unit>
 <transcription_unit begin="329820" end="333000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA016&begin=329820&end=333000" participant_code="PST223" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="italiano,arabo" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA016+%C2%B7+TU+142+%C2%B7+PST223%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA016.html" contains_code_variation="no">

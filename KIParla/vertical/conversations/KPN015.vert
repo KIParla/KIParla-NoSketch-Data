@@ -7189,7 +7189,7 @@ non	642-2	non
 lo	642-3	lo		
 senti	642-4	senti,		
 <pause/>
-dopo	642-6	[dopo		
+dopo	642-6	dopo		
 fai	642-7	fai		
 fatica	642-8	fatica]		
 </transcription_unit>

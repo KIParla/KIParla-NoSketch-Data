@@ -3123,7 +3123,7 @@ conosci	369-6	conosci
 </transcription_unit>
 <transcription_unit begin="883825" end="887015" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA006&begin=883825&end=887015" participant_code="BOI064" participant_occupation="disoccupati" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA006+%C2%B7+TU+370+%C2%B7+BOI064%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA006.html">
 allora	370-0	all[ora		
-mh	370-1	m::h]		
+mh	370-1	m::h		
 <pause/>
 ti	370-3	ti		
 dirò	370-4	dirò		
@@ -3684,7 +3684,7 @@ petroni	436-1	petroni
 <transcription_unit begin="1035050" end="1038380" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA006&begin=1035050&end=1038380" participant_code="BOI064" participant_occupation="disoccupati" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA006+%C2%B7+TU+437+%C2%B7+BOI064%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA006.html">
 petroni	437-0	pe[troni		
 che	437-1	che		
-una	437-2	una]		
+una	437-2	una		
 <pause/>
 in	437-4	in		
 realtà	437-5	realtà		
@@ -4135,7 +4135,7 @@ linfa	485-7	lin]fa
 vitale	485-8	vitale		
 di	485-9	di		
 questo	485-10	que[sto		
-posto	485-11	posto]		
+posto	485-11	posto		
 <pause/>
 ah	485-13	ah		
 </transcription_unit>
@@ -6483,7 +6483,7 @@ sì	737-0	sì
 è	737-1	è		
 vero	737-2	vero		
 <pause/>
-da	737-4	[da		
+da	737-4	da		
 anche	737-5	a]nche		
 spazio	737-6	spazio::		
 </transcription_unit>
@@ -6506,7 +6506,7 @@ oltre	740-2	oltre
 i	740-3	i		
 sette	740-4	sette		
 <pause/>
-che	740-6	[che		
+che	740-6	che		
 co~	740-7	co~		
 che	740-8	che		
 conoscono	740-9	conosc]ono		

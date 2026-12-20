@@ -166,7 +166,7 @@ medicine	13-3	medicine:
 <transcription_unit begin="46070" end="49449" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC006&begin=46070&end=49449" participant_code="PKP066" participant_occupation="pensionati" participant_gender="F" participant_age_range="76-80" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC006+%C2%B7+TU+14+%C2%B7+PKP066%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC006.html">
 ehm	14-0	ehm:		
 <pause/>
-gli	14-2	[g]li		
+gli	14-2	g]li		
 ha	14-3	ha		
 detto	14-4	detto		
 de	14-5	de		

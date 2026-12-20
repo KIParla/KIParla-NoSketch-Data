@@ -7517,7 +7517,6 @@ abbonati	654-16	abbona[ti]
 <transcription_unit begin="2222346" end="2229166" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC001&begin=2222346&end=2229166" participant_code="BOI001" participant_occupation="professioni-esecutive" participant_gender="M" participant_age_range="61-65" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC001+%C2%B7+TU+655+%C2%B7+BOI001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC001.html">
 allora	655-0	[al]lora		
 ecco	655-1	ecco		
-~co	655-2	[~co		
 questo	655-3	ques]to		
 è	655-4	è		
 un	655-5	un		

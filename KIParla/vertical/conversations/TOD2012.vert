@@ -3077,7 +3077,7 @@ spagnoli	343-7	spagnoli
 che	343-8	che::		
 </transcription_unit>
 <transcription_unit begin="840612" end="842247" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2012&begin=840612&end=842247" participant_code="TO056" participant_occupation="studenti" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2012+%C2%B7+TU+344+%C2%B7+TO056%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2012.html">
-'ndo	344-0	'ndo		
+ndo	344-0	ndo		
 vanno	344-1	vanno		
 vanno	344-2	vanno		
 </transcription_unit>
@@ -3087,7 +3087,7 @@ creano	345-0	crean[o
 casino	345-1	casino]		
 </transcription_unit>
 <transcription_unit begin="842744" end="843491" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2012&begin=842744&end=843491" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2012+%C2%B7+TU+346+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2012.html">
-~no	346-0	[~no		
+creano	346-0	[creano		
 casino	346-1	casino],		
 </transcription_unit>
 <transcription_unit begin="843942" end="847273" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2012&begin=843942&end=847273" participant_code="TO056" participant_occupation="studenti" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2012+%C2%B7+TU+347+%C2%B7+TO056%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2012.html">
@@ -5152,7 +5152,7 @@ eh	568-0	eh
 però	569-0	però::		
 insomma	569-1	>insomma<		
 con	569-2	con		
-'sta	569-3	'sta		
+sta	569-3	sta		
 storia	569-4	storia		
 dei	569-5	dei		
 tornelli	569-6	tornelli		
@@ -5446,8 +5446,8 @@ c'	600-2	c'
 è	600-3	]è		
 anche	600-4	anche		
 un	600-5	un		
-~n	600-6	~n		
-~n	600-7	~n		
+un	600-6	(u)n		
+un	600-7	(u)n		
 mh	600-8	m::h		
 un	600-9	un		
 bellissimo	600-10	bellissimo:		
@@ -5610,7 +5610,7 @@ l'	618-4	l'
 aveva	618-5	aveva		
 xxx	618-6	xxx		
 con	618-7	con		
-'sto	618-8	'sto		
+sto	618-8	sto		
 mito	618-9	mito		
 delle	618-10	delle		
 origini	618-11	origini		
@@ -6721,10 +6721,9 @@ la	758-1	la
 sua	758-2	sua		
 fionda	758-3	fion]da		
 da	758-4	da		
-ca~	758-5	ca~		
+cacc~	758-5	ca~		
 </transcription_unit>
 <transcription_unit begin="1730798" end="1733118" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2012&begin=1730798&end=1733118" participant_code="TO056" participant_occupation="studenti" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2012+%C2%B7+TU+759+%C2%B7+TO056%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2012.html">
-~cc	759-0	(~cc)		
 no	759-1	no		
 aveva	759-2	aveva		
 la	759-3	la		
@@ -8611,8 +8610,7 @@ quindi	999-2	qu[indi]
 </transcription_unit>
 <transcription_unit begin="2185427" end="2189338" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2012&begin=2185427&end=2189338" participant_code="TO056" participant_occupation="studenti" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2012+%C2%B7+TU+1000+%C2%B7+TO056%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2012.html">
 finissime	1000-0	[finiss]im[e:]		
-finips~	1000-1	finips~		
-~sime	1000-2	(~sime:)		
+finissime	1000-1	finips~		
 psicologhe	1000-3	psicologhe,		
 eh	1000-4	e:::h		
 mh	1000-5	m::h		
@@ -10498,7 +10496,7 @@ lavorare	1223-6	lavorare
 mi	1223-7	[mi		
 ritrovo	1223-8	ritrovo		
 tutto	1223-9	tutto		
-'sto	1223-10	'sto		
+sto	1223-10	sto		
 casino	1223-11	casino		
 in	1223-12	in]		
 casa	1223-13	casa		
@@ -10593,7 +10591,7 @@ altro	1237-4	altro
 <transcription_unit begin="2653084" end="2655053" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2012&begin=2653084&end=2655053" participant_code="TO056" participant_occupation="studenti" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2012+%C2%B7+TU+1238+%C2%B7+TO056%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2012.html">
 perché	1238-0	perché		
 tutto	1238-1	tutto		
-'sto	1238-2	'sto		
+sto	1238-2	sto		
 casino	1238-3	casino		
 è	1238-4	è		
 succeso	1238-5	succeso		
@@ -10627,7 +10625,7 @@ regalato	1241-4	regalat[o
 questo	1241-5	questo:]		
 </transcription_unit>
 <transcription_unit begin="2660545" end="2661350" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2012&begin=2660545&end=2661350" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2012+%C2%B7+TU+1242+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2012.html">
-'sto	1242-0	['sto		
+sto	1242-0	[sto		
 vibratore	1242-1	vibrato]re		
 </transcription_unit>
 <transcription_unit begin="2661619" end="2664239" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2012&begin=2661619&end=2664239" participant_code="TO056" participant_occupation="studenti" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2012+%C2%B7+TU+1243+%C2%B7+TO056%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2012.html">
@@ -10693,7 +10691,7 @@ l'	1248-3	l'
 hanno	1248-4	hanno		
 usato	1248-5	usato		
 loro	1248-6	loro		
-'sto	1248-7	'sto		
+sto	1248-7	sto		
 vibratore	1248-8	vibratore		
 che	1248-9	che		
 secondo	1248-10	secondo		

@@ -5406,7 +5406,7 @@ maggiori	621-0	maggiori
 responsabilità	621-1	responsabilità		
 e	621-2	e		
 tutte	621-3	tutte		
-'ste	621-4	'ste		
+ste	621-4	ste		
 cose	621-5	cose		
 </transcription_unit>
 <transcription_unit begin="1519555" end="1519988" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB021&begin=1519555&end=1519988" participant_code="TOI067" participant_occupation="pensionati" participant_gender="F" participant_age_range="76-80" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB021+%C2%B7+TU+622+%C2%B7+TOI067%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB021.html">

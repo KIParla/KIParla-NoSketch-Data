@@ -7861,7 +7861,7 @@ io	791-2	io
 do~	791-3	do~		
 stavo	791-4	stavo		
 al	791-5	al		
-~d	791-6	~d		
+d~	791-6	d~		
 al	791-7	al		
 paese	791-8	paese		
 </transcription_unit>

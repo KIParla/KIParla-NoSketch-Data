@@ -5133,7 +5133,7 @@ pieni	631-9	pieni
 e	631-10	e				
 tre	631-11	tre				
 <pause/>
-ogni	631-13	[ogni]				
+ogni	631-13	ogni]				
 quarto	631-14	quarto				
 d'	631-15	d'				
 <g/>
@@ -5171,7 +5171,7 @@ a	637-3	a
 un	637-4	un				
 muro	637-5	muro				
 <pause/>
-nella	637-7	[n]ella				
+nella	637-7	n]ella				
 via	637-8	via				
 d~	637-9	d~				
 dei	637-10	dei				
@@ -10323,7 +10323,7 @@ sì	1294-3	sì]
 <transcription_unit begin="2587110" end="2592690" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB026&begin=2587110&end=2592690" participant_code="BOI093" participant_occupation="professioni-tecniche" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="51-55" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB026+%C2%B7+TU+1295+%C2%B7+BOI093%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB026.html" contains_code_variation="no">
 io	1295-0	[io				
 sapevo	1295-1	sapevo				
-del	1295-2	del:]				
+del	1295-2	del:				
 <pause/>
 dei	1295-4	dei				
 giocatori	1295-5	giocatori				

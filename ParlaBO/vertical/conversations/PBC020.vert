@@ -816,7 +816,7 @@ scusa	71-3	[scusa]
 no	72-0	no				
 no	72-1	no				
 <pause/>
-ti	72-3	[ti]				
+ti	72-3	ti]				
 do	72-4	do				
 del	72-5	del				
 tu	72-6	tu				
@@ -1477,7 +1477,7 @@ persona	123-8	persona
 </transcription_unit>
 <transcription_unit begin="592743" end="594410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC020&begin=592743&end=594410" participant_code="BOI048" participant_occupation="pensionati" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="71-75" participant_study_level="diploma-liceale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC020+%C2%B7+TU+124+%C2%B7+BOI048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC020.html" contains_code_variation="no">
 molte	124-0	molte				
-cose	124-1	[cose]				
+cose	124-1	[cose				
 <pause/>
 non	124-3	non				
 tutto	124-4	tutt(o)				
@@ -3739,7 +3739,7 @@ ricondurre	289-6	ricondurre
 al	289-7	al				
 centro	289-8	centro				
 <pause/>
-i	289-10	[i				
+i	289-10	i				
 grandi	289-11	g]randi				
 eventi	289-12	eventi				
 lasciando	289-13	lasciando				
@@ -5431,7 +5431,7 @@ così	406-4	così
 stata	407-3	stata				
 vinta	407-4	vinta				
 <pause/>
-sia	407-6	[s]ia				
+sia	407-6	s]ia				
 pure	407-7	pure				
 con	407-8	con				
 eh	407-9	e:h				
@@ -5843,7 +5843,7 @@ prima	432-2	prima
 volta	432-3	volta				
 dopo	432-4	dopo				
 tanto	432-5	tanto				
-tempo	432-6	tem[po]				
+tempo	432-6	tem[po				
 <pause/>
 per	432-8	per				
 la	432-9	la				
@@ -6796,7 +6796,7 @@ naturalezza	510-12	naturalezza]
 </transcription_unit>
 <transcription_unit begin="2540887" end="2548200" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC020&begin=2540887&end=2548200" participant_code="BOI048" participant_occupation="pensionati" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="71-75" participant_study_level="diploma-liceale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC020+%C2%B7+TU+511+%C2%B7+BOI048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC020.html" contains_code_variation="no">
 certo	511-0	[certo				
-certo	511-1	certo]				
+certo	511-1	certo				
 <pause/>
 certo	511-3	certo				
 e	511-4	e				

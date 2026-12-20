@@ -1471,7 +1471,7 @@ una	136-2	una
 roba	136-3	roba				
 giusta	136-4	giusta				
 <pause/>
-come	136-6	[come				
+come	136-6	come				
 anche	136-7	an]che				
 tutte	136-8	tutte				
 le	136-9	le				

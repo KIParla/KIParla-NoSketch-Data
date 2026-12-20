@@ -1306,7 +1306,7 @@ prima	125-6	prima
 <transcription_unit begin="372569" end="377282" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB015&begin=372569&end=377282" participant_code="BOI046" participant_occupation="operai" participant_gender="M" participant_birth_region="campania" participant_age_range="41-45" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB015+%C2%B7+TU+126+%C2%B7+BOI046%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB015.html" contains_code_variation="no">
 però	126-0	però				
 <pause/>
-ognuno	126-2	[o]gnuno				
+ognuno	126-2	o]gnuno				
 nella	126-3	nella				
 vita	126-4	vita				
 ha	126-5	ha				

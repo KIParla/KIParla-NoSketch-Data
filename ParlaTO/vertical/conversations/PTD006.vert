@@ -8893,9 +8893,8 @@ nove	801-5	nove,
 </transcription_unit>
 <transcription_unit begin="2185700" end="2191513" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD006&begin=2185700&end=2191513" participant_code="TOI055" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD006+%C2%B7+TU+802+%C2%B7+TOI055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD006.html" contains_code_variation="no">
 fino	802-0	fino				
-a~	802-1	a::~				
+aprile	802-1	a::~				
 <pause/>
-~prile	802-3	~prile				
 del	802-4	del				
 duemila	802-5	duemila				
 e	802-6	e				
@@ -14833,7 +14832,7 @@ perché	1389-5	perché)<
 mi	1389-6	mi				
 piaceva	1389-7	piaceva,				
 <pause/>
-proprio	1389-9	[>proprio<]				
+proprio	1389-9	>proprio<]				
 </transcription_unit>
 <transcription_unit begin="3565998" end="3567315" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD006&begin=3565998&end=3567315" participant_code="TOR004" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD006+%C2%B7+TU+1390+%C2%B7+TOR004%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD006.html" contains_code_variation="no">
 ma	1390-0	[ma				

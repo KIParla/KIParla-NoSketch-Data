@@ -3481,7 +3481,7 @@ pieno	333-0	>pieno<.
 no	334-0	no				
 e	334-1	e				
 quindi	334-2	quindi				
-'sto	334-3	'sto				
+sto	334-3	sto				
 falzone	334-4	falzone				
 non	334-5	non				
 sappiamo	334-6	sappiamo				

@@ -2495,7 +2495,7 @@ cosa	269-10	c[osa
 che	269-11	che		
 c'	269-12	c'		
 <g/>
-e~	269-13	e~]		
+e~	269-13	e~		
 <pause/>
 eh	269-15	eh		
 </transcription_unit>
@@ -2752,9 +2752,8 @@ della	292-15	della
 barca	292-16	barca<		
 secondo	292-17	secondo		
 me	292-18	me		
-risol~	292-19	risol~		
+risolverebbe	292-19	risol~		
 <pause/>
-~verebbe	292-21	~verebbe		
 tantissimo	292-22	tantissimo		
 </transcription_unit>
 <transcription_unit begin="604732" end="605273" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB005&begin=604732&end=605273" participant_code="BOR001" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB005+%C2%B7+TU+293+%C2%B7+BOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB005.html">
@@ -3020,8 +3019,7 @@ problema	323-2	problema°
 anche	323-4	[anche		
 quello	323-5	quello		
 <pause/>
-xxx	323-7	xxx		
-~mente	323-8	~mente]		
+xxxmente	323-7	xxxmente]		
 </transcription_unit>
 <transcription_unit begin="652107" end="654157" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB005&begin=652107&end=654157" participant_code="BOI015" participant_occupation="professioni-tecniche" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB005+%C2%B7+TU+324+%C2%B7+BOI015%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB005.html">
 esatto	324-0	[esatto		

@@ -10225,11 +10225,11 @@ una	1535-1	una]
 chiacchie~	1535-2	chiacchie~				
 eh	1535-3	eh				
 una	1535-4	una				
-chiacchiera	1535-5	chiac[chiera:				
+chiacchiera~	1535-5	chiac[chiera:~				
 per	1535-6	per]				
 </transcription_unit>
 <transcription_unit begin="2271835" end="2272605" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA010&begin=2271835&end=2272605" participant_code="PST148" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="arabo" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA010+%C2%B7+TU+1536+%C2%B7+PST148%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA010.html" contains_code_variation="no">
-~chierata	1536-0	[~chierata],				
+chiacchierata	1536-0	[~chierata],				
 </transcription_unit>
 <transcription_unit begin="2272100" end="2272650" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA010&begin=2272100&end=2272650" participant_code="PST147" participant_occupation="studenti" participant_gender="F" participant_birth_region="marocco" participant_age_range="16-20" participant_study_level="laurea-in-corso" participant_mothertongue="italiano,arabo" participant_age_of_arrival_italy="0-5" participant_years_in_italy="20-21" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA010+%C2%B7+TU+1537+%C2%B7+PST147%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA010.html" contains_code_variation="no">
 sì	1537-0	[sì]				

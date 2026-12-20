@@ -5637,7 +5637,7 @@ balshir	450-1	balshir
 al	450-2	al		
 assad	450-3	assad		
 è	450-4	è		
-~n~	450-5	~n~		
+an~	450-5	an~		
 e	450-6	e		
 è	450-7	è		
 andato	450-8	andato		

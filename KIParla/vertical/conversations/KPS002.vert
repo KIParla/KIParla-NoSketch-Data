@@ -5712,7 +5712,7 @@ anco~	671-1	anco~
 sono	671-2	sono		
 un	671-3	un		
 po'	671-4	po'		
-~ra	671-5	~ra		
+ra~	671-5	ra~		
 un	671-6	un		
 po'	671-7	po'		
 ava~	671-8	ava~		

@@ -729,7 +729,7 @@ messo	81-17	messo
 qua	81-18	qua				
 piegato	81-19	piegato				
 <pause/>
-e	81-21	[e				
+e	81-21	e				
 stringi	81-22	stringi				
 bene	81-23	bene				
 e	81-24	e				
@@ -886,7 +886,7 @@ siamo	99-3	siamo
 in	99-4	in				
 quattro	99-5	quattro				
 <pause/>
-o	99-7	[o				
+o	99-7	o				
 la	99-8	la				
 ale	99-9	ale]				
 </transcription_unit>
@@ -908,7 +908,7 @@ puoi	101-1	puoi
 sederti	101-2	sederti				
 qua	101-3	qua				
 <pause/>
-però	101-5	[però]				
+però	101-5	però]				
 dovremo	101-6	dovremo				
 fare	101-7	fare				
 in	101-8	in				
@@ -1259,7 +1259,7 @@ parco	137-16	parco
 e	137-17	e:				
 </transcription_unit>
 <transcription_unit begin="401360" end="409630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN002&begin=401360&end=409630" participant_code="PKP012" participant_occupation="N/A" participant_gender="F" participant_birth_region="veneto" participant_age_range="21-25" participant_study_level="N/A" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN002+%C2%B7+TU+138+%C2%B7+PKP012%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN002.html" contains_code_variation="no">
-io	138-0	[io:]				
+io	138-0	[io:				
 <pause/>
 io	138-2	io				
 pagherei	138-3	pagherei				

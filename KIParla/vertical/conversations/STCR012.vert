@@ -844,7 +844,7 @@ degli	106-16	degli
 occhiali	106-17	occhiali		
 </transcription_unit>
 <transcription_unit begin="192970" end="193580" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR012&begin=192970&end=193580" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR012+%C2%B7+TU+107+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR012.html">
-~spetta	107-0	~spetta		
+aspetta	107-0	(a)spetta		
 </transcription_unit>
 <transcription_unit begin="203770" end="206070" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR012&begin=203770&end=206070" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR012+%C2%B7+TU+108+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR012.html">
 oh	108-0	o:h		

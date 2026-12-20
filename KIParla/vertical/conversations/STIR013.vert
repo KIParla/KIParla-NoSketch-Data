@@ -2378,8 +2378,7 @@ alcol	339-10	alco:l,
 <transcription_unit begin="611061" end="615794" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR013&begin=611061&end=615794" participant_code="PST039" participant_occupation="professioni-tecniche" participant_gender="F" participant_age_range="41-45" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR013+%C2%B7+TU+340+%C2%B7+PST039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR013.html">
 lo	340-0	lo		
 dici	340-1	dici		
-alco~	340-2	alco~		
-~ol	340-3	~ol		
+alcool	340-2	alco~		
 <pause/>
 perciò	340-5	[perciò]		
 <pause/>

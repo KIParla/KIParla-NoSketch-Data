@@ -1437,7 +1437,7 @@ proviamo	101-10	proviamo
 si	101-11	si				
 spera	101-12	spera				
 <pause/>
-si	101-14	[si				
+si	101-14	si				
 spe~	101-15	spe~				
 s~	101-16	s~				
 esatto	101-17	esatto.				
@@ -3430,7 +3430,7 @@ tranquillamente	272-19	tranquillamente
 faccio	272-20	faccio				
 dei	272-21	dei				
 tempi	272-22	[tempi				
-incredibi~	272-23	incredibi~]				
+incredibi~	272-23	incredibi~				
 <pause/>
 solo	272-25	solo				
 in	272-26	in				
@@ -3513,7 +3513,7 @@ alla	278-4	alla
 rana	278-5	rana.				
 quindi	278-6	quindi				
 <pause/>
-esatto	278-8	[esat]to.				
+esatto	278-8	esat]to.				
 </transcription_unit>
 <transcription_unit begin="1136062" end="1137593" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2010&begin=1136062&end=1137593" participant_code="TO055" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2010+%C2%B7+TU+279+%C2%B7+TO055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2010.html" contains_code_variation="no">
 eh	279-0	[e::h				
@@ -3677,7 +3677,7 @@ spirito	290-23	spirito
 diverso	290-24	diverso				
 <pause/>
 <nvb descr="ride"/>
-una	290-27	[una				
+una	290-27	una				
 carica	290-28	carica				
 nuova	290-29	nuo]va:,				
 </transcription_unit>
@@ -4287,7 +4287,7 @@ ancora	345-8	ancora:,
 molti	345-9	molti				
 esami	345-10	esami				
 <pause/>
-poi	345-12	[poi				
+poi	345-12	poi				
 pensare	345-13	pensa::re				
 ancora	345-14	ancora				
 alla	345-15	alla]				
@@ -4545,7 +4545,7 @@ caratterialmente	369-0	[caratte]rialmente:::
 complicato	370-0	complicato				
 da	370-1	da				
 <pause/>
-complicato	370-3	[com]plicato				
+complicato	370-3	com]plicato				
 da	370-4	da				
 dire	370-5	dire:::				
 c'	370-6	c'				
@@ -4879,7 +4879,7 @@ fare	413-8	fare
 queste	413-9	queste				
 variazioni	413-10	variazioni,				
 sì	413-11	sì				
-esatto	413-12	esatto],				
+esatto	413-12	esatto,				
 <pause/>
 eh	413-14	e:::h				
 poi	413-15	poi				

@@ -8414,20 +8414,20 @@ non	1013-4	non
 secco	1013-5	[secco]				
 e	1013-6	e:				
 $frucco	1013-7	$fru:cco				sì
-frutta	1013-8	frutt[a]?				
+frutta~	1013-8	frutt[a~]?				
 </transcription_unit>
 <transcription_unit begin="3454855" end="3455403" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU004&begin=3454855&end=3455403" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU004+%C2%B7+TU+1014+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU004.html" contains_code_variation="no">
 mhmh	1014-0	[mhmh]				
 </transcription_unit>
 <transcription_unit begin="3459065" end="3459484" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU004&begin=3459065&end=3459484" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU004+%C2%B7+TU+1015+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU004.html" contains_code_variation="no">
-~ato	1015-0	[~at]o				
+fruttato	1015-0	[~at]o				
 </transcription_unit>
 <transcription_unit begin="3459645" end="3461358" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU004&begin=3459645&end=3461358" participant_code="PSB018" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="ucraina" participant_age_range="41-45" participant_study_level="laurea" participant_mothertongue="russo,ucraino" participant_age_of_arrival_italy="41-45" participant_years_in_italy="02-03" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU004+%C2%B7+TU+1016+%C2%B7+PSB018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU004.html" contains_code_variation="no">
 fruttato	1016-0	frutta[to]				
 o	1016-1	o:				
 </transcription_unit>
 <transcription_unit begin="3459984" end="3460449" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU004&begin=3459984&end=3460449" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU004+%C2%B7+TU+1017+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU004.html" contains_code_variation="no">
-~ato	1017-0	[~ato]				
+fruttato	1017-0	[~ato]				
 </transcription_unit>
 <transcription_unit begin="3461790" end="3462484" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIU004&begin=3461790&end=3462484" participant_code="PSB018" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="ucraina" participant_age_range="41-45" participant_study_level="laurea" participant_mothertongue="russo,ucraino" participant_age_of_arrival_italy="41-45" participant_years_in_italy="02-03" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIU004+%C2%B7+TU+1018+%C2%B7+PSB018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIU004.html" contains_code_variation="no">
 l'	1018-0	l'				

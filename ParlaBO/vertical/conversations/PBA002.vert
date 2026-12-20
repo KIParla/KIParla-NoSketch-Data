@@ -5452,9 +5452,8 @@ cinquantaquattro	749-0	°cinquantaquattro°
 </transcription_unit>
 <transcription_unit begin="1548080" end="1550419" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA002&begin=1548080&end=1550419" participant_code="BOR010" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA002+%C2%B7+TU+750+%C2%B7+BOR010%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA002.html" contains_code_variation="no">
 ah	750-0	ah				
-o~	750-1	o~				
+okay	750-1	o~				
 <pause/>
-~kay	750-3	~kay				
 dai	750-4	dai				
 ci	750-5	ci				
 stiamo	750-6	stiamo				
@@ -5870,7 +5869,7 @@ ma	806-7	ma
 dai	807-0	dai				
 eh	807-1	eh				
 <pause/>
-s~	807-3	[s~]				
+s~	807-3	s~]				
 </transcription_unit>
 <transcription_unit begin="1672490" end="1673678" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA002&begin=1672490&end=1673678" participant_code="BOI053" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA002+%C2%B7+TU+808+%C2%B7+BOI053%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA002.html" contains_code_variation="no">
 va	808-0	va				

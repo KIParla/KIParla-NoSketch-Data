@@ -6501,7 +6501,7 @@ eh	869-0	e::h
 inizia	869-1	inizia		
 a	869-2	a		
 leggerti	869-3	leggerti		
-'sta	869-4	'sta		
+sta	869-4	sta		
 cosa	869-5	cosa,		
 a	869-6	a		
 cercare	869-7	cercare		

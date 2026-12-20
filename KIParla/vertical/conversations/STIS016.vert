@@ -51,9 +51,8 @@ porta	2-3	porta
 palazzo	2-4	pala:[:z]zo		
 quando	2-5	quando		
 vado	2-6	vado		
-por~	2-7	por~		
+porta	2-7	por~		
 <pause/>
-~ta	2-9	~ta		
 susa	2-10	susa		
 no	2-11	no		
 perdòn	2-12	perdòn		

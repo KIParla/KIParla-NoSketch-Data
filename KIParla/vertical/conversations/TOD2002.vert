@@ -3214,7 +3214,7 @@ locali	334-10	loca:li
 o	334-11	[o::],		
 </transcription_unit>
 <transcription_unit begin="803900" end="805590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2002&begin=803900&end=805590" participant_code="TO081" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2002+%C2%B7+TU+335+%C2%B7+TO081%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2002.html">
-no	335-0	[no]		
+no	335-0	[no		
 <pause/>
 cioè	335-2	cioè		
 proprio	335-3	proprio		

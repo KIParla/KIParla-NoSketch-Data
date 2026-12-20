@@ -649,7 +649,7 @@ dopo	86-2	dopo
 che	86-3	che				
 ho	86-4	ho				
 affrontato	86-5	affrontato				
-'ste	86-6	'ste::				
+ste	86-6	ste::				
 </transcription_unit>
 <transcription_unit begin="184817" end="188041" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2019&begin=184817&end=188041" participant_code="BO122" participant_occupation="studenti" participant_gender="M" participant_school_region="umbria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2019+%C2%B7+TU+87+%C2%B7+BO122%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2019.html">
 questa	87-0	questa:::				
@@ -688,7 +688,7 @@ persona	92-4	persona
 malleabile	92-5	malleabile				
 diciamo	92-6	diciamo				
 da	92-7	da				
-'sto	92-8	'sto				
+sto	92-8	sto				
 punto	92-9	punto				
 de	92-10	de				
 vista	92-11	vista				
@@ -1695,7 +1695,7 @@ passo	195-15	passo:::
 </transcription_unit>
 <transcription_unit begin="450499" end="451274" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2019&begin=450499&end=451274" participant_code="BO122" participant_occupation="studenti" participant_gender="M" participant_school_region="umbria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2019+%C2%B7+TU+196+%C2%B7+BO122%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2019.html">
 tutta	196-0	tutta				
-'sta	196-1	'sta				
+sta	196-1	sta				
 roba	196-2	roba				
 </transcription_unit>
 <transcription_unit begin="451274" end="453626" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2019&begin=451274&end=453626" participant_code="BO119" participant_occupation="studenti" participant_gender="F" participant_school_region="umbria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2019+%C2%B7+TU+197+%C2%B7+BO119%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2019.html">
@@ -2229,7 +2229,7 @@ dici	246-2	dici
 che	246-3	che				
 vuoi	246-4	vuoi				
 trova'	246-5	trova'				
-'sta	246-6	'sta				
+sta	246-6	sta				
 casa	246-7	casa				
 no	246-8	no?				
 </transcription_unit>
@@ -3769,7 +3769,7 @@ di	398-4	di
 vive~	398-5	vi]ve~				
 de	398-6	de				
 vive	398-7	vive				
-'sto	398-8	'sto				
+sto	398-8	sto				
 lavoro	398-9	lavoro				
 che	398-10	che				
 è	398-11	è				
@@ -4203,7 +4203,7 @@ un	441-9	un
 po'	441-10	po'				
 a	441-11	a				
 fa'	441-12	fa'				
-'sta	441-13	'sta				
+sta	441-13	sta				
 cosa	441-14	cosa				
 e	441-15	e				
 solo	441-16	solo				
@@ -6039,7 +6039,7 @@ più	635-4	più
 che	635-5	che				
 dalla	635-6	dalla				
 camera	635-7	camera				
-~dalla	635-8	~dal[la				
+dalla	635-8	dal[la				
 camera	635-9	camera]				
 </transcription_unit>
 <transcription_unit begin="1548888" end="1552266" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2019&begin=1548888&end=1552266" participant_code="BO119" participant_occupation="studenti" participant_gender="F" participant_school_region="umbria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2019+%C2%B7+TU+636+%C2%B7+BO119%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2019.html">

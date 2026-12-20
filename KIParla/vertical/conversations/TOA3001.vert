@@ -303,7 +303,7 @@ eh	33-14	e::h
 </transcription_unit>
 <transcription_unit begin="102755" end="108144" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3001&begin=102755&end=108144" participant_code="TO033" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3001+%C2%B7+TU+34+%C2%B7+TO033%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3001.html">
 per	34-0	per		
-'sta	34-1	'sta		
+sta	34-1	sta		
 roba	34-2	roba		
 poi	34-3	poi		
 ovviamente	34-4	ovviamente		
@@ -338,7 +338,7 @@ incazzata	35-7	incazzata
 nera	35-8	nera		
 per	35-9	per		
 per	35-10	per		
-'sta	35-11	'sta		
+sta	35-11	sta		
 riunione	35-12	riunione		
 perché	35-13	perché::		
 </transcription_unit>
@@ -1846,7 +1846,7 @@ loro	170-23	loro
 <transcription_unit begin="533425" end="536338" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3001&begin=533425&end=536338" participant_code="TO033" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3001+%C2%B7+TU+171+%C2%B7+TO033%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3001.html">
 a	171-0	a::		
 avere	171-1	avere		
-'sto	171-2	'sto		
+sto	171-2	sto		
 rapporto	171-3	rapporto		
 perché	171-4	perché		
 a	171-5	a		
@@ -1998,7 +1998,7 @@ era	182-10	era
 dopo	182-11	dopo		
 aver	182-12	aver		
 dato	182-13	dato		
-'sto	182-14	'sto		
+sto	182-14	sto		
 esame	182-15	esame		
 è	182-16	è		
 andata	182-17	andata		
@@ -2797,7 +2797,7 @@ anche	263-5	anche
 </transcription_unit>
 <transcription_unit begin="807946" end="811921" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3001&begin=807946&end=811921" participant_code="TO033" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3001+%C2%B7+TU+264+%C2%B7+TO033%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3001.html">
 io	264-0	io		
-'sto	264-1	'sto		
+sto	264-1	sto		
 gesto	264-2	gesto		
 non	264-3	non		
 l'	264-4	l'		
@@ -3446,7 +3446,7 @@ sì	310-0	sì
 se	310-1	se		
 impegnarsi	310-2	impegnarsi		
 con	310-3	con		
-'sta	310-4	'sta		
+sta	310-4	sta		
 roba	310-5	roba		
 che	310-6	che		
 comprende	310-7	comprende		
@@ -5430,7 +5430,7 @@ tipo	511-8	tipo
 è	512-0	[è		
 una	512-1	una		
 barzelletta	512-2	barzelletta		
-'sto	512-3	'sto		
+sto	512-3	sto		
 master	512-4	master],		
 </transcription_unit>
 <transcription_unit begin="1460419" end="1461248" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3001&begin=1460419&end=1461248" participant_code="TO029" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3001+%C2%B7+TU+513+%C2%B7+TO029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3001.html">

@@ -3459,7 +3459,7 @@ e	350-19	e:
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="912532" end="913842" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2007&begin=912532&end=913842" participant_code="TO055" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2007+%C2%B7+TU+351+%C2%B7+TO055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2007.html">
-~kay	351-1	[~kay].				
+okay	351-1	[(o)kay].				
 </transcription_unit>
 <transcription_unit begin="915853" end="925981" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2007&begin=915853&end=925981" participant_code="TO043" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2007+%C2%B7+TU+352+%C2%B7+TO043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2007.html">
 e	352-0	e				
@@ -6867,7 +6867,7 @@ ciao	694-7	ciao.
 <transcription_unit begin="1773089" end="1775513" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2007&begin=1773089&end=1775513" participant_code="TO043" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2007+%C2%B7+TU+695+%C2%B7+TO043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2007.html">
 io	695-0	io				
 noto	695-1	noto				
-'sta	695-2	'sta				
+sta	695-2	sta				
 cosa	695-3	cosa				
 non	695-4	non				
 so	695-5	so				
@@ -6933,7 +6933,7 @@ adesso	704-3	adesso
 che	704-4	c]he				
 ci	704-5	ci				
 sono	704-6	sono				
-'sti	704-7	'sti				
+sti	704-7	sti				
 social	704-8	so:cial				
 eh	704-9	e::h				
 è	704-10	(è)				

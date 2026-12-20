@@ -4333,9 +4333,7 @@ chi	585-3	chi
 è	585-4	è				
 </transcription_unit>
 <transcription_unit begin="1358433" end="1359007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN010&begin=1358433&end=1359007" participant_code="PKP029" participant_occupation="studenti" participant_gender="F" participant_birth_region="toscana" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN010+%C2%B7+TU+586+%C2%B7+PKP029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN010.html" contains_code_variation="no">
-n'	586-0	n'				
-<g/>
-do'	586-1	do'				
+ndo	586-0	ndo				
 è	586-2	è				
 andato	586-3	andato?				
 </transcription_unit>
@@ -4343,9 +4341,7 @@ andato	586-3	andato?
 mh	587-0	mh?				
 </transcription_unit>
 <transcription_unit begin="1359960" end="1360733" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN010&begin=1359960&end=1360733" participant_code="PKP029" participant_occupation="studenti" participant_gender="F" participant_birth_region="toscana" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN010+%C2%B7+TU+588+%C2%B7+PKP029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN010.html" contains_code_variation="no">
-n'	588-0	n'				
-<g/>
-do'	588-1	do'				
+ndo	588-0	ndo				
 è	588-2	è				
 andato	588-3	andato?				
 </transcription_unit>
@@ -4666,7 +4662,7 @@ eh	639-0	[e:h
 vero	639-1	(vero)]				
 </transcription_unit>
 <transcription_unit begin="1459753" end="1463500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN010&begin=1459753&end=1463500" participant_code="PKP024" participant_occupation="studenti" participant_gender="F" participant_birth_region="toscana" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN010+%C2%B7+TU+640+%C2%B7+PKP024%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN010.html" contains_code_variation="no">
-ah	640-0	[ah]				
+ah	640-0	[ah				
 <pause/>
 se	640-2	se				
 vuoi	640-3	vuoi				
@@ -4819,7 +4815,7 @@ ma	655-2	ma
 se	655-3	se				
 te	655-4	te				
 <pause/>
-decidi	655-6	[de][cidi				
+decidi	655-6	de][cidi				
 una	655-7	una				
 casa	655-8	casa]				
 non	655-9	non				

@@ -210,7 +210,7 @@ stavi	29-4	stavi
 a	29-5	a				
 casa	29-6	casa				
 in	29-7	in				
-'sti	29-8	'sti				
+sti	29-8	sti				
 giorni	29-9	giorni?				
 </transcription_unit>
 <transcription_unit begin="81775" end="82711" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=81775&end=82711" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+30+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
@@ -1410,7 +1410,7 @@ a	144-5	a
 capodanno	144-6	capodanno.				
 </transcription_unit>
 <transcription_unit begin="433640" end="435700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=433640&end=435700" participant_code="BO115" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+145+%C2%B7+BO115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
-'sti	145-0	'sti				
+sti	145-0	sti				
 messaggi	145-1	[messaggi,				
 enigmatici	145-2	enigmatici:]				
 </transcription_unit>
@@ -2148,7 +2148,7 @@ no	212-0	no:
 me	212-1	me				
 la	212-2	la				
 ricordo	212-3	ricordo				
-'sta	212-4	'sta				
+sta	212-4	sta				
 storia	212-5	storia.				
 </transcription_unit>
 <transcription_unit begin="649385" end="650825" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=649385&end=650825" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+213+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
@@ -2471,7 +2471,7 @@ abbiamo	256-6	abbiamo
 litigato	256-7	litigato				
 anche	256-8	anche				
 in	256-9	in				
-'sti	256-10	'sti				
+sti	256-10	sti				
 giorni	256-11	giorni.				
 per	256-12	per				
 un	256-13	un				
@@ -3085,7 +3085,7 @@ no	333-0	no
 no	333-1	no				
 giù	333-2	giù::				
 perché	333-3	perché				
-'sto	333-4	'sto::				
+sto	333-4	sto::				
 sono	333-5	sono				
 andati	333-6	andati				
 giù	333-7	giù:				
@@ -3130,7 +3130,7 @@ beccare	335-18	beccare.
 infatti	336-0	>infatti<				
 ha	336-1	ha				
 conosciuto	336-2	conosciuto				
-'sta	336-3	'sta				
+sta	336-3	sta				
 tipa	336-4	tipa,				
 che	336-5	che				
 gli	336-6	gli				
@@ -3421,7 +3421,7 @@ vedo	374-2	vedo
 molto	374-3	molto				
 bene	374-4	bene				
 in	374-5	in				
-'sto	374-6	'sto				
+sto	374-6	sto				
 periodo	374-7	periodo.				
 </transcription_unit>
 <transcription_unit begin="1057345" end="1061220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=1057345&end=1061220" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+375+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
@@ -3495,7 +3495,7 @@ un	385-3	un
 mi	385-5	mi				
 ricordo	385-6	ricordo				
 di	385-7	di				
-'sto	385-8	'sto				
+sto	385-8	sto				
 francese	385-9	francese,				
 </transcription_unit>
 <transcription_unit begin="1083020" end="1086026" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=1083020&end=1086026" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+386+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
@@ -3519,12 +3519,12 @@ mattina	387-2	mattina,
 </transcription_unit>
 <transcription_unit begin="1089956" end="1091163" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=1089956&end=1091163" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+388+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
 arriva	388-0	arriva				
-'sto	388-1	'sto				
+sto	388-1	sto				
 francese	388-2	francese,				
 </transcription_unit>
 <transcription_unit begin="1092083" end="1095036" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=1092083&end=1095036" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+389+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
 con	389-0	con				
-'sta	389-1	'sta				
+sta	389-1	sta				
 moto	389-2	moto.				
 sai	389-3	sai				
 quelle	389-4	quelle				
@@ -3728,7 +3728,7 @@ poi	408-2	poi,
 solo	409-0	solo				
 gli	409-1	gli				
 stranieri	409-2	stranieri				
-'ste	409-3	'ste				
+ste	409-3	ste				
 cazzo	409-4	cazzo				
 di	409-5	di				
 mance	409-6	mance				
@@ -3762,7 +3762,7 @@ quattro	411-16	quattro
 euro	411-17	euro.				
 </transcription_unit>
 <transcription_unit begin="1161680" end="1163005" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=1161680&end=1163005" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+412+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
-'sti	412-0	'sti				
+sti	412-0	sti				
 cazzi	412-1	cazzi				
 infatti	412-2	infatti.				
 </transcription_unit>
@@ -4097,7 +4097,7 @@ sì	456-1	sì.
 </transcription_unit>
 <transcription_unit begin="1272390" end="1273330" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=1272390&end=1273330" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+457+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
 con	457-0	con				
-'sta	457-1	'sta				
+sta	457-1	sta				
 storia	457-2	[storia].				
 </transcription_unit>
 <transcription_unit begin="1272966" end="1276806" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=1272966&end=1276806" participant_code="BO115" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+458+%C2%B7+BO115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
@@ -4138,7 +4138,7 @@ lo	463-3	lo
 volevo	463-4	volevo				
 vedere	463-5	vedere				
 in	463-6	in				
-'sti	463-7	'sti				
+sti	463-7	sti				
 giorni	463-8	giorni.				
 </transcription_unit>
 <transcription_unit begin="1286446" end="1287590" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2014&begin=1286446&end=1287590" participant_code="BO113" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2014+%C2%B7+TU+464+%C2%B7+BO113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2014.html">
@@ -4253,7 +4253,7 @@ penso	478-2	penso
 ogni	478-3	ogni				
 tanto	478-4	tanto				
 a	478-5	a				
-'sta	478-6	'sta				
+sta	478-6	sta				
 cosa	478-7	cosa				
 che	478-8	che::				
 </transcription_unit>
@@ -4502,7 +4502,7 @@ mi	503-3	mi
 venuto	503-5	venuto				
 in	503-6	in				
 mente	503-7	mente				
-'sto	503-8	'sto				
+sto	503-8	sto				
 esempio	503-9	esempio,				
 così	503-10	così				
 flash	503-11	flash.				

@@ -189,7 +189,7 @@ diciannove	41-0	[diciannove]
 diciannove	41-1	[diciannove]				
 </transcription_unit>
 <transcription_unit begin="69842" end="70088" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIS001&begin=69842&end=70088" participant_code="PST200" participant_occupation="studenti" participant_gender="F" participant_birth_region="puglia" participant_age_range="21-25" participant_study_level="laurea" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIS001+%C2%B7+TU+42+%C2%B7+PST200%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIS001.html" contains_code_variation="no">
-~kay	42-0	~kay,				
+okay	42-0	(o)kay,				
 </transcription_unit>
 <transcription_unit begin="70231" end="70560" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIS001&begin=70231&end=70560" participant_code="PST001" participant_occupation="disoccupati" participant_gender="F" participant_birth_region="peru" participant_age_range="31-35" participant_study_level="titolo-estero" participant_mothertongue="spagnolo" participant_age_of_arrival_italy="26-30" participant_years_in_italy="0-1" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIS001+%C2%B7+TU+43+%C2%B7+PST001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIS001.html" contains_code_variation="no">
 mh	43-0	mh				
@@ -2197,7 +2197,7 @@ sì	433-2	°sì°.
 mh	434-0	[mh]				
 </transcription_unit>
 <transcription_unit begin="661930" end="663400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIS001&begin=661930&end=663400" participant_code="PST200" participant_occupation="studenti" participant_gender="F" participant_birth_region="puglia" participant_age_range="21-25" participant_study_level="laurea" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIS001+%C2%B7+TU+435+%C2%B7+PST200%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIS001.html" contains_code_variation="no">
-~na	435-0	~na				
+una	435-0	(u)na				
 cosa	435-1	cosa				
 molto	435-2	molto				
 coraggiosa	435-3	coraggiosa				

@@ -277,7 +277,7 @@ alla	30-3	alla
 perfezione	30-4	perfezione		
 che	30-5	che		
 <pause/>
-possibile	30-7	[p]ossibile		
+possibile	30-7	p]ossibile		
 e	30-8	e		
 poi	30-9	poi,		
 </transcription_unit>
@@ -1126,7 +1126,7 @@ settimane	117-5	settimane
 da	117-6	da		
 sola	117-7	sola:		
 in	117-8	i:n		
-~sta	117-9	~sta		
+sta	117-9	sta		
 camera	117-10	camera		
 doppia	117-11	doppia		
 che	117-12	che		
@@ -1504,7 +1504,7 @@ sono	160-0	sono
 troppo	160-1	troppo		
 genero~	160-2	genero~		
 <pause/>
-credo	160-4	[credo]		
+credo	160-4	credo]		
 che	160-5	che		
 siano	160-6	siano		
 molto	160-7	molto		
@@ -1550,7 +1550,7 @@ cose	162-19	cose,
 tra	163-0	tra		
 cui	163-1	cui		
 anche	163-2	anche		
-'sti	163-3	'sti		
+sti	163-3	sti		
 soldi	163-4	soldi		
 che	163-5	che		
 dico	163-6	dico		
@@ -2550,7 +2550,7 @@ sicuro	252-17	sicuro
 torni	252-18	torni		
 cioè	252-19	cioè		
 <pause/>
-torni	252-21	[tor]ni		
+torni	252-21	tor]ni		
 allo	252-22	allo		
 stesso	252-23	stesso		
 momento	252-24	momento		
@@ -3046,7 +3046,7 @@ fuori	304-12	fuori,
 </transcription_unit>
 <transcription_unit begin="839623" end="840093" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=839623&end=840093" participant_code="TO055" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+305+%C2%B7+TO055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2008.html">
 mh	305-0	[mh		
-~kay	305-1	~kay].		
+okay	305-1	(o)kay].		
 </transcription_unit>
 <transcription_unit begin="841723" end="842155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=841723&end=842155" participant_code="TO055" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+306+%C2%B7+TO055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2008.html">
 okay	306-0	okay.		
@@ -3382,7 +3382,7 @@ okay	331-0	okay.
 <transcription_unit begin="925503" end="927700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=925503&end=927700" participant_code="TO044" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+332+%C2%B7+TO044%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2008.html">
 quind~	332-0	quind~		
 <pause/>
-tenerissima	332-2	[tenerissima]		
+tenerissima	332-2	tenerissima]		
 sì	332-3	sì		
 sì	332-4	sì		
 sì	332-5	sì.		
@@ -3414,7 +3414,7 @@ ha	334-15	ha
 portato	334-16	portato		
 fino	334-17	fino		
 a	334-18	a		
-'sto	334-19	'sto		
+sto	334-19	sto		
 lago	334-20	lago,		
 </transcription_unit>
 <transcription_unit begin="932581" end="933818" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=932581&end=933818" participant_code="TO044" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+335+%C2%B7+TO044%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2008.html">
@@ -3454,7 +3454,7 @@ poi	338-0	poi
 siamo	338-1	siamo		
 arrivati	338-2	arrivati		
 a	338-3	a		
-'sto	338-4	'sto		
+sto	338-4	sto		
 lago	338-5	la:go,		
 </transcription_unit>
 <transcription_unit begin="942401" end="943063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=942401&end=943063" participant_code="TO044" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+339+%C2%B7+TO044%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2008.html">
@@ -3593,7 +3593,7 @@ mi	349-13	m[i
 ha	349-14	ha		
 portato	349-15	porta]to		
 a	349-16	a		
-'sto	349-17	'sto		
+sto	349-17	sto		
 lago	349-18	lago		
 qua	349-19	qua		
 e	349-20	e		
@@ -3782,7 +3782,7 @@ più	369-11	più
 vicino	369-12	vicino		
 a	369-13	a		
 casa	369-14	casa		
-nost~	369-15	[nost~],		
+nost~	369-15	[nost~,		
 <pause/>
 cioè	369-17	cioè		
 in	369-18	in		
@@ -5619,11 +5619,11 @@ effettivamente	563-3	effettivamente
 non	563-4	non		
 era	563-5	era		
 proprio	563-6	proprio		
-una	563-7	un[a]		
+una	563-7	un[a		
 <pause/>
 scelta	563-9	scelta,		
 <pause/>
-però	563-11	[però		
+però	563-11	però		
 eran	563-12	eran		
 sciolti	563-13	sciolti		
 non	563-14	non		
@@ -6734,7 +6734,7 @@ quindi	652-0	quindi
 ogni	652-1	ogni		
 mattina	652-2	mattina		
 avevo	652-3	avevo		
-'sta	652-4	'sta		
+sta	652-4	sta		
 cosa	652-5	cosa		
 che	652-6	che		
 lui	652-7	lui		

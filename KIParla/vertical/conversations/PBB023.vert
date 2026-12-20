@@ -1211,7 +1211,7 @@ gli	125-15	gli
 farò	125-16	farò		
 questo	125-17	questo		
 <pause/>
-dono	125-19	[dono]		
+dono	125-19	dono]		
 </transcription_unit>
 <transcription_unit begin="329090" end="330120" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB023&begin=329090&end=330120" participant_code="BOR026" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB023+%C2%B7+TU+126+%C2%B7+BOR026%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB023.html">
 che	126-0	che		
@@ -2550,7 +2550,7 @@ voi	256-7	voi
 anche	256-8	anche		
 insomma	256-9	insomma:		
 <pause/>
-li	256-11	[li		
+li	256-11	li		
 portate	256-12	portate		
 a	256-13	a		
 casa	256-14	casa]		

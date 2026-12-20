@@ -1292,7 +1292,7 @@ quando	187-4	qua[ndo
 xxx	187-5	xxx]		
 </transcription_unit>
 <transcription_unit begin="408040" end="409039" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=408040&end=409039" participant_code="PKP040" participant_occupation="professioni-esecutive" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+188+%C2%B7+PKP040%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">
-'sta	188-0	['STA		
+sta	188-0	[STA		
 storia	188-1	STO:RIA]		
 che	188-2	CHE		
 </transcription_unit>
@@ -5481,7 +5481,7 @@ spostate	760-1	[spo:stat(e:)]
 ti	761-0	[ti		
 faccio	761-1	faccio		
 veder	761-2	veder		
-'sta	761-3	's]ta		
+sta	761-3	s]ta		
 cosa	761-4	cosa		
 </transcription_unit>
 <transcription_unit begin="1633573" end="1634520" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS011&begin=1633573&end=1634520" participant_code="PKP041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS011+%C2%B7+TU+762+%C2%B7+PKP041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS011.html">

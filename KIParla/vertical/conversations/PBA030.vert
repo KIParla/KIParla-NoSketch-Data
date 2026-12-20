@@ -129,7 +129,7 @@ mhmh	17-0	[mhmh]
 medie	18-0	me:die		
 elementari	18-1	elementa:ri		
 <pause/>
-tutto	18-3	[tutto		
+tutto	18-3	tutto		
 a	18-4	a		
 medicina	18-5	medicina]		
 </transcription_unit>
@@ -824,7 +824,7 @@ madonna	113-1	madonna
 <transcription_unit begin="181500" end="182640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=181500&end=182640" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+114+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 okay	114-0	okay		
 <pause/>
-wow	114-2	[wow]		
+wow	114-2	wow]		
 </transcription_unit>
 <transcription_unit begin="182040" end="185528" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=182040&end=185528" participant_code="BOI115" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+115+%C2%B7+BOI115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 quindi	115-0	[quindi		
@@ -2531,7 +2531,7 @@ ci	341-0	[ci
 sono	341-1	sono:]		
 </transcription_unit>
 <transcription_unit begin="554725" end="556507" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=554725&end=556507" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+342+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
-cosa	342-0	[cosa:]		
+cosa	342-0	[cosa:		
 <pause/>
 cosa	342-2	cosa		
 fanno	342-3	fanno?		
@@ -2684,7 +2684,7 @@ andare	362-4	andare
 eh	363-0	eh		
 attirano	363-1	attirano		
 di	363-2	di		
-più	363-3	pi[ù:]		
+più	363-3	pi[ù:		
 <pause/>
 le	363-5	le		
 persone	363-6	persone		
@@ -3169,7 +3169,7 @@ nel	429-1	[nel
 nel	429-2	nel		
 circondario	429-3	ci]rconda:rio		
 <pause/>
-è	429-5	[è		
+è	429-5	è		
 quello	429-6	quello]		
 sì	429-7	sì		
 sì	429-8	sì>		
@@ -4968,7 +4968,7 @@ spesso	701-9	spesso
 non	701-10	(non		
 so	701-11	so)		
 <pause/>
-o	701-13	[o]?		
+o	701-13	o]?		
 </transcription_unit>
 <transcription_unit begin="1079544" end="1081161" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1079544&end=1081161" participant_code="BOI115" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+702+%C2%B7+BOI115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 mh	702-0	[mh		
@@ -6143,7 +6143,7 @@ sa	853-3	sa
 sì	854-0	sì		
 vabbè	854-1	vabbè		
 <pause/>
-imola	854-3	[imo]la		
+imola	854-3	imo]la		
 lugo	854-4	lugo		
 mh	854-5	mh		
 </transcription_unit>
@@ -6204,7 +6204,7 @@ piacciono	863-5	piacciono
 magari	863-6	magari:		
 </transcription_unit>
 <transcription_unit begin="1317946" end="1322093" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1317946&end=1322093" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+864+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
-eh	864-0	[e:h]		
+eh	864-0	[e:h		
 <pause/>
 per	864-2	per		
 i	864-3	i		
@@ -6824,7 +6824,7 @@ sì	950-6	sì
 <transcription_unit begin="1464149" end="1465466" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1464149&end=1465466" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+951+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 okay	951-0	okay		
 <pause/>
-non	951-2	[non		
+non	951-2	non		
 ci	951-3	ci		
 siete	951-4	siete		
 mai	951-5	mai		
@@ -7988,7 +7988,7 @@ fisiologia	1093-1	fisiologia
 può	1094-0	può		
 darsi	1094-1	darsi		
 <pause/>
-non	1094-3	[non		
+non	1094-3	non		
 lo	1094-4	lo		
 so	1094-5	so]		
 </transcription_unit>
@@ -8267,7 +8267,7 @@ non	1136-1	non
 è	1136-2	è		
 collegata	1136-3	collegata:		
 <pause/>
-bene	1136-5	[b]ene?		
+bene	1136-5	b]ene?		
 </transcription_unit>
 <transcription_unit begin="1772276" end="1772559" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=1772276&end=1772559" participant_code="BOI115" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1137+%C2%B7+BOI115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 no	1137-0	[no]		
@@ -8793,7 +8793,7 @@ beh	1205-1	beh
 è	1205-2	(è)		
 scomodo	1205-3	scomodo		
 <pause/>
-ci	1205-5	[c]i		
+ci	1205-5	c]i		
 metti	1205-6	metti		
 un	1205-7	un		
 po'	1205-8	po'		
@@ -9571,7 +9571,7 @@ fan	1311-3	fan
 lo	1311-4	lo		
 stesso	1311-5	stesso		
 <pause/>
-è	1311-7	[(è		
+è	1311-7	(è		
 buona	1311-8	buo]na)		
 </transcription_unit>
 <transcription_unit begin="2037353" end="2037712" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=2037353&end=2037712" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1312+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
@@ -10233,7 +10233,7 @@ me	1403-7	me]
 </transcription_unit>
 <transcription_unit begin="2178976" end="2182013" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA030&begin=2178976&end=2182013" participant_code="BOI116" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA030+%C2%B7+TU+1404+%C2%B7+BOI116%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA030.html">
 infiliamo	1404-0	[(infiliamo)		
-medicina	1404-1	medi]c[ina]		
+medicina	1404-1	medi]c[ina		
 <pause/>
 me~	1404-3	me~		
 medici~	1404-4	medi[ci~		
@@ -10755,7 +10755,7 @@ qualche	1477-12	qualche
 altra	1477-13	altra		
 parte	1477-14	parte		
 <pause/>
-vai	1477-16	[vai		
+vai	1477-16	vai		
 a	1477-17	(a)		
 imola	1477-18	im]ola		
 di	1477-19	di		

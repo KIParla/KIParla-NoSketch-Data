@@ -6256,7 +6256,7 @@ non	778-8	non
 ci	778-9	ci				
 met~	778-10	met~				
 <pause/>
-mh	778-12	[m:h]				
+mh	778-12	m:h]				
 </transcription_unit>
 <transcription_unit begin="1390740" end="1394034" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA028&begin=1390740&end=1394034" participant_code="BOI111" participant_occupation="professioni-esecutive" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA028+%C2%B7+TU+779+%C2%B7+BOI111%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA028.html" contains_code_variation="no">
 beh	779-0	[beh				

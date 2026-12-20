@@ -1579,7 +1579,7 @@ consentiva	151-14	consenti:va
 ci	151-15	>ci		
 poteva	151-16	poteva		
 consentire	151-17	consentire		
-di	151-18	[di<]		
+di	151-18	[di<		
 <pause/>
 di	151-20	di		
 fare	151-21	fare		
@@ -2415,7 +2415,7 @@ primavera	251-1	primavera
 di	251-3	di		
 riuscire	251-4	riuscire		
 <pause/>
-a	251-6	[a]		
+a	251-6	a]		
 ricevere	251-7	ricevere		
 delle	251-8	delle		
 scolaresche	251-9	scolare:sche		
@@ -7421,7 +7421,7 @@ vedrà	838-1	vedr[à]
 sì	839-0	[sì]		
 </transcription_unit>
 <transcription_unit begin="2067713" end="2071630" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC006&begin=2067713&end=2071630" participant_code="BOI018" participant_occupation="professioni-tecniche" participant_gender="M" participant_age_range="71-75" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC006+%C2%B7+TU+840+%C2%B7+BOI018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC006.html">
-che	840-0	[che]		
+che	840-0	[che		
 <pause/>
 il	840-2	il		
 racconto	840-3	racconto		
@@ -10888,7 +10888,7 @@ in	1243-1	in
 abbandono	1243-2	abba[ndono]		
 </transcription_unit>
 <transcription_unit begin="3099270" end="3102490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC006&begin=3099270&end=3102490" participant_code="BOI017" participant_occupation="artigianato-agricoltura" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC006+%C2%B7+TU+1244+%C2%B7+BOI017%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC006.html">
-er~	1244-0	[er~]		
+er~	1244-0	[er~		
 <pause/>
 la	1244-2	la		
 la	1244-3	la		

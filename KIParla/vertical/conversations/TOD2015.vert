@@ -254,7 +254,7 @@ anzi	21-15	anzi
 è	21-16	è		
 un	21-17	un		
 <pause/>
-covo	21-19	[covo		
+covo	21-19	covo		
 di	21-20	di		
 ignoranza	21-21	ignoranza		
 sì	21-22	sì]		
@@ -467,7 +467,7 @@ diversa	39-14	diversa]
 <transcription_unit begin="147975" end="150500" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2015&begin=147975&end=150500" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2015+%C2%B7+TU+40+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2015.html">
 mh	40-0	[mh		
 mh	40-1	mh		
-diversa	40-2	diversa]		
+diversa	40-2	diversa		
 <pause/>
 chiaro	40-4	chiaro		
 immagino	40-5	immagino		
@@ -1757,7 +1757,7 @@ tua	121-0	[tua]
 </transcription_unit>
 <transcription_unit begin="465447" end="469060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2015&begin=465447&end=469060" participant_code="TO073" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2015+%C2%B7+TU+122+%C2%B7+TO073%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2015.html">
 con	122-0	[con		
-le	122-1	le]		
+le	122-1	le		
 <pause/>
 sì	122-3	sì		
 con	122-4	con		
@@ -1948,7 +1948,7 @@ sì	133-1	sì
 sì	133-2	sì		
 <pause/>
 sì	133-4	sì		
-sì	133-5	sì]		
+sì	133-5	sì		
 <pause/>
 ciao	133-7	ciao		
 jack	133-8	jack		
@@ -2032,7 +2032,7 @@ accesa	141-9	accesa
 <pause/>
 passava	141-11	passava		
 <pause/>
-in	141-13	[in		
+in	141-13	in		
 camera	141-14	camera]		
 sua	141-15	sua		
 </transcription_unit>
@@ -2215,7 +2215,7 @@ mole	153-11	mole
 <transcription_unit begin="575785" end="579668" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2015&begin=575785&end=579668" participant_code="TO073" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2015+%C2%B7+TU+154+%C2%B7+TO073%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2015.html">
 eh	154-0	eh		
 <pause/>
-dove	154-2	[dove		
+dove	154-2	dove		
 è	154-3	è		
 venuto	154-4	venuto		
 jack	154-5	jack		
@@ -3392,7 +3392,7 @@ di	246-9	di:
 <transcription_unit begin="870932" end="874082" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2015&begin=870932&end=874082" participant_code="TO073" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2015+%C2%B7+TU+247+%C2%B7+TO073%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2015.html">
 odio	247-0	odio		
 e	247-1	e		
-amore	247-2	amo[re]		
+amore	247-2	amo[re		
 <pause/>
 profondissimo	247-4	profondissimo		
 nel	247-5	nel		
@@ -4648,7 +4648,7 @@ questa	338-20	[questa
 persona	338-21	persona]		
 </transcription_unit>
 <transcription_unit begin="1181500" end="1183190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2015&begin=1181500&end=1183190" participant_code="TO073" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2015+%C2%B7+TU+339+%C2%B7+TO073%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2015.html">
-sì	339-0	[sì]		
+sì	339-0	[sì		
 <pause/>
 probabilmente	339-2	probabilmente		
 e	339-3	e		

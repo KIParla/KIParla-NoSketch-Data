@@ -13503,7 +13503,7 @@ venti	1364-7	venti
 settimane	1364-8	settimane<],				
 </transcription_unit>
 <transcription_unit begin="3777211" end="3778493" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOC1004&begin=3777211&end=3778493" participant_code="TO019" participant_occupation="studenti" participant_gender="F" participant_school_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOC1004+%C2%B7+TU+1365+%C2%B7+TO019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOC1004.html">
-~spetti	1365-0	[~spetti				
+aspetti	1365-0	[(a)spetti				
 sto	1365-1	sto				
 andando	1365-2	andando				
 in	1365-3	in				

@@ -11062,9 +11062,8 @@ ah	1752-0	a:[:h]
 sì	1753-0	[sì				
 solo	1753-1	solo				
 i	1753-2	i				
-labora~	1753-3	labora]~				
+laboratori	1753-3	labora]~				
 <pause/>
-~tori	1753-5	~tori				
 sono	1753-6	sono::				
 mh	1753-7	m:h				
 ehm	1753-8	e:hm				

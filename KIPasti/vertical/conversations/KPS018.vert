@@ -7671,7 +7671,7 @@ più	990-7	più
 grande	990-8	gra:nde				
 e	990-9	e:				
 <pause/>
-non	990-11	[non				
+non	990-11	non				
 lo	990-12	lo				
 potevamo	990-13	pote]vamo				
 tenere	990-14	tene:re				

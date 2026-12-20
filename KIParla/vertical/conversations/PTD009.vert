@@ -8180,7 +8180,7 @@ di	850-5	di
 che	850-6	che		
 anni	850-7	anni		
 è	850-8	è		
-'sta	850-9	'sta		
+sta	850-9	sta		
 roba	850-10	ro[ba]?		
 </transcription_unit>
 <transcription_unit begin="2262662" end="2264147" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD009&begin=2262662&end=2264147" participant_code="TOI060" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="41-45" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD009+%C2%B7+TU+851+%C2%B7+TOI060%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD009.html">

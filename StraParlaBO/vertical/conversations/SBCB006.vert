@@ -922,7 +922,7 @@ sono	150-2	so[no]
 volontari	151-0	[vo]lon[tari]				
 </transcription_unit>
 <transcription_unit begin="309384" end="309958" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCB006&begin=309384&end=309958" participant_code="PSB093" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="pakistan" participant_age_range="61-65" participant_study_level="laurea" participant_mothertongue="bengalese,urdu" participant_age_of_arrival_italy="26-30" participant_years_in_italy="34-35" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCB006+%C2%B7+TU+152+%C2%B7+PSB093%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCB006.html" contains_code_variation="no">
-~tari	152-0	[~tari]:				
+volontari	152-0	[~tari]:				
 </transcription_unit>
 <transcription_unit begin="310202" end="311787" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCB006&begin=310202&end=311787" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCB006+%C2%B7+TU+153+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCB006.html" contains_code_variation="no">
 animano	153-0	animano				
@@ -963,7 +963,7 @@ sull'	161-2	sull'
 argomento	161-3	argomento]				
 </transcription_unit>
 <transcription_unit begin="327788" end="329980" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCB006&begin=327788&end=329980" participant_code="PSB093" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="pakistan" participant_age_range="61-65" participant_study_level="laurea" participant_mothertongue="bengalese,urdu" participant_age_of_arrival_italy="26-30" participant_years_in_italy="34-35" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCB006+%C2%B7+TU+162+%C2%B7+PSB093%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCB006.html" contains_code_variation="no">
-~zione	162-0	[~zione				
+relazione	162-0	[~zione				
 documentazione	162-1	documenta]zione				
 </transcription_unit>
 <transcription_unit begin="332020" end="333606" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCB006&begin=332020&end=333606" participant_code="PSB005" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="31-35" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCB006+%C2%B7+TU+163+%C2%B7+PSB005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCB006.html" contains_code_variation="no">

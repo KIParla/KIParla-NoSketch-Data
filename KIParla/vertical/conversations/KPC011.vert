@@ -3200,7 +3200,7 @@ le	478-3	le
 fiere	478-4	fiere		
 sono	478-5	sono		
 <pause/>
-il	478-7	[il]		
+il	478-7	il]		
 quattordici	478-8	quattordici		
 de	478-9	de		
 marzo	478-10	marzo		
@@ -5771,10 +5771,9 @@ uno	848-1	uno
 c'	848-2	c'		
 <g/>
 è	848-3	è		
-abi~	848-4	abi~		
-<pause/>
-~tuato	848-6	~tuato		
+abituato	848-4	abi~		
 </transcription_unit>
+<pause/>
 <transcription_unit begin="1602136" end="1604188" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC011&begin=1602136&end=1604188" participant_code="PKP149" participant_occupation="pensionati" participant_gender="F" participant_age_range="76-80" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC011+%C2%B7+TU+849+%C2%B7+PKP149%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC011.html">
 è	849-0	è		
 abituato	849-1	abituato		
@@ -6577,7 +6576,7 @@ eh	975-0	eh
 <pause/>
 che	975-2	che		
 <pause/>
-stra	975-4	[stra]		
+stra	975-4	stra]		
 vecchie	975-5	vecchie		
 quelle	975-6	quelle		
 xx	975-7	[xx]		
@@ -7755,7 +7754,7 @@ come	1141-3	come
 funghi	1141-4	funghi		
 freschi	1141-5	freschi		
 <pause/>
-gli	1141-7	[(gli)]		
+gli	1141-7	(gli)]		
 danno	1141-8	danno		
 un	1141-9	un		
 buon	1141-10	buon		
@@ -9529,7 +9528,7 @@ mulin	1382-3	mulin
 del	1382-4	del		
 popolo	1382-5	popolo		
 <pause/>
-qui	1382-7	[qui		
+qui	1382-7	qui		
 nel	1382-8	n]el		
 borgo	1382-9	[bor]go		
 </transcription_unit>

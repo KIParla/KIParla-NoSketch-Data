@@ -5995,7 +5995,7 @@ mh	847-0	mh
 mh	847-1	mh		
 </transcription_unit>
 <transcription_unit begin="1961549" end="1963577" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB018&begin=1961549&end=1963577" participant_code="TOI056" participant_occupation="pensionati" participant_gender="F" participant_age_range="over85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB018+%C2%B7+TU+848+%C2%B7+TOI056%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB018.html">
-e	848-0	[e]		
+e	848-0	[e		
 <pause/>
 il	848-2	il		
 primo	848-3	primo		

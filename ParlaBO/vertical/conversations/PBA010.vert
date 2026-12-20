@@ -733,7 +733,7 @@ non	69-5	non
 vai	69-6	[vai:::]				
 </transcription_unit>
 <transcription_unit begin="216981" end="223810" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA010&begin=216981&end=223810" participant_code="BOI069" participant_occupation="artigianato-agricoltura" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="licenza-media" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA010+%C2%B7+TU+70+%C2%B7+BOI069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA010.html" contains_code_variation="no">
-non	70-0	[non]				
+non	70-0	[non				
 <pause/>
 non	70-2	non				
 spesso	70-3	spesso				
@@ -1602,8 +1602,7 @@ più	158-7	più
 tranquilla	158-8	tranquilla				
 nel	158-9	nel				
 senso	158-10	senso				
-viv~	158-11	viv~				
-~ssuta	158-12	~ssuta				
+vissuta	158-11	viv~				
 <pause/>
 nella	158-14	nella				
 posizione	158-15	posizione				
@@ -1949,9 +1948,8 @@ standard	186-4	standard
 perché	186-5	perché				
 <pause/>
 è	186-7	è				
-sem~	186-8	sem~				
+sempre	186-8	sem~				
 <pause/>
-~pre	186-10	~pre				
 quello	186-11	quello				
 nel	186-12	>nel				
 senso	186-13	senso<				

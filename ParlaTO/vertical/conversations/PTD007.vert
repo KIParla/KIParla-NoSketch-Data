@@ -4367,7 +4367,7 @@ al	579-1	al
 limite	579-2	limite				
 rivalutiamo	579-3	rivalutiamo]				
 finale	579-4	finale,				
-~che	579-5	~che				
+anche	579-5	(an)che				
 perché	579-6	perché				
 forse	579-7	forse				
 è	579-8	è				
@@ -5016,7 +5016,7 @@ vivo	674-9	vi[vo
 no	674-10	no],				
 </transcription_unit>
 <transcription_unit begin="1182929" end="1184160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD007&begin=1182929&end=1184160" participant_code="TOI041" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="46-50" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD007+%C2%B7+TU+675+%C2%B7+TOI041%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD007.html" contains_code_variation="no">
-sì	675-0	[sì].				
+sì	675-0	[sì.				
 <pause/>
 secodo	675-2	secodo				
 me	675-3	me				

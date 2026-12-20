@@ -6361,7 +6361,7 @@ giusto	437-7	giusto?
 scusa	437-8	scusa		
 se	437-9	se		
 metto	437-10	metto		
-'sta	437-11	'sta		
+sta	437-11	sta		
 affermazione	437-12	affermazione		
 <pause/>
 ma	437-14	ma		

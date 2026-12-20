@@ -3412,7 +3412,7 @@ e	409-1	e
 geografia	409-2	geografi:a:		
 </transcription_unit>
 <transcription_unit begin="792820" end="793530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS009&begin=792820&end=793530" participant_code="PST161" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="36-40" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS009+%C2%B7+TU+410+%C2%B7+PST161%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS009.html">
-~fia	410-0	[~fi:a:]		
+geografia	410-0	[~fi:a:]		
 </transcription_unit>
 <transcription_unit begin="793880" end="795040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS009&begin=793880&end=795040" participant_code="PST166" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS009+%C2%B7+TU+411+%C2%B7+PST166%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS009.html">
 si	411-0	si		

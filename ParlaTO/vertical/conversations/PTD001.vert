@@ -279,7 +279,7 @@ casa	37-1	casa,
 lo	38-0	lo				
 parlo	38-1	parlo.				
 <pause/>
-con	38-3	[con				
+con	38-3	con				
 perché	38-4	perché]:				
 sia	38-5	sia:				
 mio	38-6	mio				

@@ -2295,9 +2295,8 @@ diversa	294-6	diversa
 anche	295-0	[anche		
 dipende	295-1	dipe]nde		
 de	295-2	de		
-de~	295-3	de~		
+depende	295-3	de~		
 <pause/>
-~pende	295-5	~pende		
 de	295-6	de		
 ogni	295-7	ogni::		
 città	295-8	città		
@@ -2648,9 +2647,8 @@ seca	330-11	seca
 </transcription_unit>
 <transcription_unit begin="803163" end="805039" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIS012&begin=803163&end=805039" participant_code="PST064" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="46-50" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIS012+%C2%B7+TU+331+%C2%B7+PST064%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIS012.html">
 la	331-0	la		
-cara~	331-1	cara~		
+carapulchra	331-1	cara~		
 <pause/>
-~pulchra	331-3	~pulchra		
 sarebbe	331-4	sarebbe		
 un	331-5	un		
 </transcription_unit>

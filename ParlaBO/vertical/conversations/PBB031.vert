@@ -493,7 +493,7 @@ era	71-10	era
 forse	71-11	forse				
 così	71-12	così				
 <pause/>
-turistica	71-14	[tu]ristica				
+turistica	71-14	tu]ristica				
 </transcription_unit>
 <transcription_unit begin="118128" end="118395" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB031&begin=118128&end=118395" participant_code="BOR031" participant_occupation="studenti" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB031+%C2%B7+TU+72+%C2%B7+BOR031%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB031.html" contains_code_variation="no">
 mh	72-0	[mh]				

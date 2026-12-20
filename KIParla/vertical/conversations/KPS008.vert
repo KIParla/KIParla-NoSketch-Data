@@ -3028,7 +3028,7 @@ hai	334-0	hai
 visto	334-1	visto		
 com'	334-2	[com'		
 <g/>
-era	334-3	era]		
+era	334-3	era		
 <pause/>
 hai	334-5	hai		
 visto	334-6	visto		

@@ -107,7 +107,7 @@ fornetto	16-7	fornetto
 oppure	16-8	oppure		
 </transcription_unit>
 <transcription_unit begin="36796" end="38077" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS013&begin=36796&end=38077" participant_code="PKP043" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS013+%C2%B7+TU+17+%C2%B7+PKP043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS013.html">
-~ornetto	17-0	~ornetto		
+fornetto	17-0	~ornetto		
 </transcription_unit>
 <transcription_unit begin="39210" end="43194" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS013&begin=39210&end=43194" participant_code="PKP052" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="51-55" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS013+%C2%B7+TU+18+%C2%B7+PKP052%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS013.html">
 e	18-0	e:		
@@ -265,7 +265,7 @@ di	34-0	di
 andare	34-1	andare		
 in	34-2	in		
 sta	34-3	sta		
-~alligrafia	34-4	~alligrafia		
+serigrafia	34-4	serigrafia		
 qua	34-5	qua		
 che	34-6	che		
 sta	34-7	sta:		
@@ -982,7 +982,7 @@ politiche	100-8	politiche)
 <transcription_unit begin="338010" end="339904" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS013&begin=338010&end=339904" participant_code="PKP053" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS013+%C2%B7+TU+101+%C2%B7+PKP053%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS013.html">
 quella	101-0	quella		
 di	101-1	di		
-~omani	101-2	~omani		
+domani	101-2	domani		
 pomeriggio	101-3	pomeriggio		
 </transcription_unit>
 <transcription_unit begin="341540" end="342270" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS013&begin=341540&end=342270" participant_code="PKP043" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS013+%C2%B7+TU+102+%C2%B7+PKP043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS013.html">
@@ -1368,7 +1368,7 @@ quei	150-3	quei
 xxxx	150-4	xxxx		
 è	150-5	è		
 che	150-6	che		
-~ono	150-7	~ono		
+sono	150-7	sono		
 sotto	150-8	sotto		
 <pause/>
 non	150-10	non		
@@ -2329,7 +2329,7 @@ vabbe	243-1	vabbe:]
 </transcription_unit>
 <transcription_unit begin="787013" end="788253" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS013&begin=787013&end=788253" participant_code="PKP043" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS013+%C2%B7+TU+244+%C2%B7+PKP043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS013.html">
 no	244-0	[no		
-esatto	244-1	esatto]		
+esatto	244-1	esatto		
 <pause/>
 pensa	244-3	pensa		
 te	244-4	te		

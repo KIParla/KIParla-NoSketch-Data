@@ -4233,10 +4233,7 @@ cioè	329-0	c(io)è
 sempre	329-2	sempre		
 </transcription_unit>
 <transcription_unit begin="1418470" end="1418890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA018&begin=1418470&end=1418890" participant_code="PST095" participant_occupation="professioni-tecniche" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA018+%C2%B7+TU+330+%C2%B7+PST095%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA018.html">
-quan~	330-0	quan~		
-</transcription_unit>
-<transcription_unit begin="1419270" end="1420060" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA018&begin=1419270&end=1420060" participant_code="PST095" participant_occupation="professioni-tecniche" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA018+%C2%B7+TU+331+%C2%B7+PST095%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA018.html">
-~to	331-0	~to:::		
+quanto	330-0	quan~		
 </transcription_unit>
 <transcription_unit begin="1420480" end="1424160" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA018&begin=1420480&end=1424160" participant_code="PST095" participant_occupation="professioni-tecniche" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA018+%C2%B7+TU+332+%C2%B7+PST095%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA018.html">
 socialmete	332-0	socialmete		

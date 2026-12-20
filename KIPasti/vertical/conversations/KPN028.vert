@@ -394,7 +394,7 @@ i	62-1	i
 conigli	62-2	coni[gli]				
 </transcription_unit>
 <transcription_unit begin="115070" end="117480" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN028&begin=115070&end=117480" participant_code="PKP112" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN028+%C2%B7+TU+63+%C2%B7+PKP112%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN028.html" contains_code_variation="no">
-ma	63-0	[ma]				
+ma	63-0	[ma				
 <pause/>
 la	63-2	la				
 troverai	63-3	troverai				

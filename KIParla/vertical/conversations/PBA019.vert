@@ -8041,7 +8041,7 @@ la	971-12	la
 nostra	971-13	nostra		
 giornata	971-14	giorna[ta		
 <pause/>
-cioè	971-16	>cioè<]		
+cioè	971-16	>cioè<		
 <pause/>
 c'	971-18	c'		
 <g/>
@@ -12191,7 +12191,7 @@ cazzo	1404-6	°cazzo°
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="3253384" end="3254144" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA019&begin=3253384&end=3254144" participant_code="BOR022" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA019+%C2%B7+TU+1405+%C2%B7+BOR022%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA019.html">
-~zate	1405-0	[(~zate)]		
+cazzate	1405-0	[(cazzate)]		
 </transcription_unit>
 <transcription_unit begin="3253390" end="3254668" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA019&begin=3253390&end=3254668" participant_code="BOI083" participant_occupation="disoccupati" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA019+%C2%B7+TU+1406+%C2%B7+BOI083%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA019.html">
 no	1406-0	[no		

@@ -2613,7 +2613,7 @@ adesso	325-12	adesso
 che	325-13	che		
 sei	325-14	sei:		
 <pause/>
-dottoranda	325-16	[dottoranda],		
+dottoranda	325-16	dottoranda],		
 </transcription_unit>
 <transcription_unit begin="1055368" end="1056822" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA003&begin=1055368&end=1056822" participant_code="BOI056" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA003+%C2%B7+TU+326+%C2%B7+BOI056%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA003.html">
 sì	326-0	[sì		

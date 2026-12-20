@@ -3573,7 +3573,7 @@ del	394-0	del
 servo	394-1	servo		
 della	394-2	della		
 regina	394-3	regina		
-~ferma	394-4	~ferma		
+ferma	394-4	ferma		
 </transcription_unit>
 <transcription_unit begin="1069590" end="1070310" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS010&begin=1069590&end=1070310" participant_code="PKP039" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS010+%C2%B7+TU+395+%C2%B7+PKP039%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS010.html">
 abdul	395-0	abdul		

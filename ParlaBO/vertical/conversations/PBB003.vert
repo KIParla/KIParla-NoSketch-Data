@@ -5002,9 +5002,8 @@ i	446-3	i
 vari	446-4	vari				
 canali	446-5	canali				
 quindi	446-6	quindi				
-sin~	446-7	sin~				
+sintonizzavi	446-7	sin~				
 <pause/>
-~tonizzavi	446-9	~tonizzavi				
 sul	446-10	sul				
 canale	446-11	canale				
 dei	446-12	dei				

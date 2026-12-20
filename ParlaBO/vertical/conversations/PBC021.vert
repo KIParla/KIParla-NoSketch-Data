@@ -7996,7 +7996,7 @@ magari	979-4	magari
 è	979-5	è				
 difficile	979-6	difficile				
 <pause/>
-sistemare	979-8	[sis]temare				
+sistemare	979-8	sis]temare				
 un	979-9	un				
 pavimento	979-10	pavimento				
 che	979-11	che				
@@ -8160,7 +8160,7 @@ l'	1003-1	l'
 <g/>
 autobus	1003-2	autobus?				
 <pause/>
-ecco	1003-4	[ecco]				
+ecco	1003-4	ecco]				
 </transcription_unit>
 <transcription_unit begin="2262566" end="2263566" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC021&begin=2262566&end=2263566" participant_code="BOI051" participant_occupation="pensionati" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="76-80" participant_study_level="licenza-media" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC021+%C2%B7+TU+1004+%C2%B7+BOI051%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC021.html" contains_code_variation="no">
 autobus	1004-0	[autobus]				
@@ -9214,7 +9214,7 @@ andata	1142-6	andata
 tanti	1142-7	tanti				
 anni	1142-8	anni				
 <pause/>
-sì	1142-10	[sì				
+sì	1142-10	sì				
 sì	1142-11	sì				
 sì	1142-12	sì]				
 sempre	1142-13	sempre				

@@ -6814,7 +6814,7 @@ però	820-5	però::
 più	821-0	più		
 da	821-1	da		
 turista	821-2	turista		
-che	821-3	ch[e::]		
+che	821-3	ch[e::		
 <pause/>
 cioè	821-5	ci(o)è		
 ero	821-6	ero		
@@ -10252,7 +10252,7 @@ impressionante	1271-1	impressionant(e)°
 <transcription_unit begin="2483655" end="2492207" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD021&begin=2483655&end=2492207" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD021+%C2%B7+TU+1272+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD021.html">
 wow	1272-0	wow		
 <pause/>
-e	1272-2	[e]		
+e	1272-2	e]		
 come	1272-3	come		
 mai	1272-4	mai		
 avete	1272-5	avete		

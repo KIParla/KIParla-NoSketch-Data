@@ -1796,7 +1796,7 @@ venire	146-10	venire
 due	146-11	due				
 monaci	146-12	monaci				
 dalla	146-13	dalla				
-~la	146-14	~la				
+dalla	146-14	d(al)la				
 dalla	146-15	dalla				
 mia	146-16	mia				
 calabria	146-17	calabria,				
@@ -9209,7 +9209,7 @@ era	767-14	era
 analfabeta	767-15	analfabeta.				
 </transcription_unit>
 <transcription_unit begin="3383956" end="3385876" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD1015&begin=3383956&end=3385876" participant_code="TO069" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="calabria" participant_age_range="46-50" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD1015+%C2%B7+TU+768+%C2%B7+TO069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD1015.html">
-'sti	768-0	'sti				
+sti	768-0	sti				
 libri	768-1	libri				
 a	768-2	a				
 che	768-3	che				
@@ -13546,7 +13546,7 @@ persona	1170-5	persona
 astuta	1170-6	astuta,				
 doppia	1170-7	doppia,				
 spregiudicata	1170-8	spregiudicata				
-~nsomma	1170-9	~nsomma				
+insomma	1170-9	(i)nsomma				
 </transcription_unit>
 <transcription_unit begin="4949589" end="4951147" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD1015&begin=4949589&end=4951147" participant_code="TO069" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="calabria" participant_age_range="46-50" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD1015+%C2%B7+TU+1171+%C2%B7+TO069%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD1015.html">
 ventuno	1171-0	ventuno				

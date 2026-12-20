@@ -13902,9 +13902,9 @@ andare	1987-3	andare]
 ah	1988-0	[a:::h]		
 </transcription_unit>
 <transcription_unit begin="3482415" end="3483681" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIA019&begin=3482415&end=3483681" participant_code="PSB160" participant_occupation="pensionati" participant_gender="M" participant_age_range="71-75" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIA019+%C2%B7+TU+1989+%C2%B7+PSB160%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIA019.html">
-~ca	1989-0	~ca		
+porca	1989-0	(por)ca		
 <pause/>
-~ca	1989-2	~ca		
+porca	1989-2	(por)ca		
 miseria	1989-3	mi[seria],		
 </transcription_unit>
 <transcription_unit begin="3483452" end="3484798" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIA019&begin=3483452&end=3484798" participant_code="PSB158" participant_occupation="commercio-servizi" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIA019+%C2%B7+TU+1990+%C2%B7+PSB158%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIA019.html">

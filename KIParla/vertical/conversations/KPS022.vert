@@ -1413,7 +1413,9 @@ ci	201-2	ci
 sei	201-3	sei		
 stata	201-4	stata		
 in	201-5	in		
-'st'incidente?	201-6	'st'incident[e]?		
+st'	201-6	st'		
+<g/>
+incidente	201-7	incident[e]?		
 </transcription_unit>
 <transcription_unit begin="445270" end="446379" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS022&begin=445270&end=446379" participant_code="PKP129" participant_occupation="commercio-servizi" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS022+%C2%B7+TU+202+%C2%B7+PKP129%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS022.html">
 il	202-0	[il		
@@ -2502,7 +2504,7 @@ chiudo	318-13	chiudo
 gli	318-14	gl]i		
 occhi	318-15	occhi		
 <pause/>
-me	318-17	[me		
+me	318-17	me		
 lo	318-18	lo		
 ricordo	318-19	ricordo		
 ancora	318-20	ancora]		
@@ -6634,7 +6636,7 @@ gesù	793-0	gesù
 <pause/>
 ma	793-2	ma		
 che	793-3	che		
-'sti	793-4	'sti		
+sti	793-4	sti		
 tavoli	793-5	tavoli		
 stann'	793-6	stann'		
 scporc	793-7	scporc		
@@ -6994,7 +6996,7 @@ veniv'	827-5	veniv'
 sta	827-6	sta		
 quarantena	827-7	quarante:na,		
 di	827-8	di		
-'sto	827-9	'sto		
+sto	827-9	sto		
 coronavirus	827-10	coronavi:rus,		
 eccetera	827-11	eccetera		
 eccetera	827-12	ecce:te(ra)		
@@ -7711,7 +7713,7 @@ m'	887-11	m'
 e	887-12	e		
 po'	887-13	po'		
 fa	887-14	fa		
-'ste	887-15	'ste		
+ste	887-15	ste		
 nzummat	887-16	nzummat		
 e'	887-17	e'		
 cap	887-18	ca:p		

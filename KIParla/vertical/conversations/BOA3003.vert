@@ -10367,7 +10367,7 @@ di	1354-14	di
 leggere	1354-15	leg]gere.		
 </transcription_unit>
 <transcription_unit begin="2348851" end="2349727" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3003&begin=2348851&end=2349727" participant_code="BO016" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3003+%C2%B7+TU+1355+%C2%B7+BO016%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3003.html">
-~ta	1355-0	[~ta		
+tratta	1355-0	[~ta		
 soltanto	1355-1	soltanto		
 di	1355-2	di]		
 </transcription_unit>

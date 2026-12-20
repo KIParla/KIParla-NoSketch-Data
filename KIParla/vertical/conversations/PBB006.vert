@@ -5604,9 +5604,6 @@ esatto	547-1	esatto
 infatti	547-2	infatti		
 xxxxxx	547-3	xxxxxx		
 </transcription_unit>
-<transcription_unit begin="2084592" end="2084918" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB006&begin=2084592&end=2084918" participant_code="BOI020" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="51-55" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB006+%C2%B7+TU+548+%C2%B7+BOI020%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB006.html">
-~teca	548-0	(~teca)		
-</transcription_unit>
 <transcription_unit begin="2086407" end="2088103" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB006&begin=2086407&end=2088103" participant_code="BOI020" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="51-55" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB006+%C2%B7+TU+549+%C2%B7+BOI020%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB006.html">
 sì	549-0	sì		
 <pause/>
@@ -5830,10 +5827,9 @@ chiuso	568-5	chiuso
 <nvb descr="ride"/>
 <transcription_unit begin="2190127" end="2191895" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB006&begin=2190127&end=2191895" participant_code="BOI020" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="51-55" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB006+%C2%B7+TU+569+%C2%B7+BOI020%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB006.html">
 che	569-0	CHE		
-pec~	569-1	PEC~		
-<pause/>
-~cato	569-3	~CATO		
+peccato	569-1	PEC~		
 </transcription_unit>
+<pause/>
 <transcription_unit begin="2192034" end="2197674" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB006&begin=2192034&end=2197674" participant_code="BOI020" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="51-55" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB006+%C2%B7+TU+570+%C2%B7+BOI020%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB006.html">
 e	570-0	e		
 quindi	570-1	quindi		

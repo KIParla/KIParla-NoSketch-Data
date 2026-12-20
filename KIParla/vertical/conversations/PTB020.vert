@@ -841,7 +841,7 @@ che	107-15	che
 hanno	107-16	[hanno]		
 </transcription_unit>
 <transcription_unit begin="307015" end="309401" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=307015&end=309401" participant_code="TOI070" participant_occupation="pensionati" participant_gender="M" participant_age_range="71-75" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+108+%C2%B7+TOI070%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html">
-mah	108-0	[mah]		
+mah	108-0	[mah		
 <pause/>
 sapesse	108-2	sapess[e::::]		
 </transcription_unit>
@@ -2332,7 +2332,7 @@ poi	294-1	poi
 era	294-2	era		
 la	294-3	la		
 fiat	294-4	fiat		
-eh	294-5	[eh]		
+eh	294-5	[eh		
 <pause/>
 nient'	294-7	nient'		
 <g/>
@@ -8335,7 +8335,7 @@ che	992-6	che::::
 che	992-7	che		
 che	992-8	che		
 <pause/>
-che	992-10	[che		
+che	992-10	che		
 capitava	992-11	capit]ava		
 anche	992-12	anche		
 per	992-13	per		
@@ -8469,7 +8469,7 @@ la	1007-3	la
 famiglia	1007-4	famiglia		
 giù	1007-5	giù		
 <pause/>
-infatti	1007-7	[infat]ti		
+infatti	1007-7	infat]ti		
 </transcription_unit>
 <transcription_unit begin="2792606" end="2793307" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB020&begin=2792606&end=2793307" participant_code="TOR009" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB020+%C2%B7+TU+1008+%C2%B7+TOR009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB020.html">
 sì	1008-0	[sì		

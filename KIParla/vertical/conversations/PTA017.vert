@@ -2582,7 +2582,7 @@ al	293-0	al:
 <pause/>
 allo	293-2	allo		
 zoo	293-3	zoo		
-ehm	293-4	e:h[m]		
+ehm	293-4	e:h[m		
 <pause/>
 un	293-6	un		
 giorno	293-7	giorno		
@@ -3135,7 +3135,7 @@ mamma	351-4	mamma
 quasi	351-5	[quasi]		
 </transcription_unit>
 <transcription_unit begin="841307" end="844320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA017&begin=841307&end=844320" participant_code="TOI034" participant_occupation="operai" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA017+%C2%B7+TU+352+%C2%B7+TOI034%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA017.html">
-sì	352-0	[sì]		
+sì	352-0	[sì		
 <pause/>
 praticamente	352-2	praticamente		
 sì	352-3	sì		
@@ -6229,7 +6229,7 @@ o~	777-0	[o~]
 ricercato	778-0	ricercato		
 </transcription_unit>
 <transcription_unit begin="1724510" end="1727298" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA017&begin=1724510&end=1727298" participant_code="TOR006" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA017+%C2%B7+TU+779+%C2%B7+TOR006%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA017.html">
-~donna	779-0	°~donna		
+madonna	779-0	°(ma)donna		
 ricercato	779-1	ricercato		
 va	779-2	va		
 bene	779-3	bene°		

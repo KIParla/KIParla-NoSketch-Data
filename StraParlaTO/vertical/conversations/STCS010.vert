@@ -831,7 +831,7 @@ vuoto	155-4	vuoto]
 okay	156-0	ok[ay]				
 </transcription_unit>
 <transcription_unit begin="261640" end="262890" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS010&begin=261640&end=262890" participant_code="PST211" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS010+%C2%B7+TU+157+%C2%B7+PST211%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS010.html" contains_code_variation="no">
-~spetta	157-0	[~spetta]				
+aspetta	157-0	[(a)spetta]				
 che	157-1	che				
 quello	157-2	quello,				
 </transcription_unit>

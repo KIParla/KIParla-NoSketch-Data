@@ -2466,7 +2466,7 @@ ze	267-3	ze			non specificato
 sempre	267-4	sempre			non specificato	
 sta'	267-5	sta'			non specificato	
 fatta	267-6	fatta			non specificato	
-'sta	267-7	'sta			non specificato	
+sta	267-7	sta			non specificato	
 festa	267-8	festa			non specificato	
 </transcription_unit>
 <transcription_unit begin="729720" end="730570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN019&begin=729720&end=730570" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_birth_region="veneto" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN019+%C2%B7+TU+268+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN019.html" contains_code_variation="no">
@@ -3167,7 +3167,7 @@ mhmh	342-0	[>mhmh<]
 ghe	343-0	# ghe			non specificato	
 gera	343-1	gera			non specificato	
 dentro	343-2	dentro			non specificato	
-'sto	343-3	'sto			non specificato	
+sto	343-3	sto			non specificato	
 cappuccetto	343-4	cappuccetto			non specificato	
 cioè	343-5	cioè			non specificato	
 questo	343-6	°questo°			non specificato	
@@ -3226,7 +3226,7 @@ bossolo	347-11	bossolo			non specificato
 par	348-0	# par			non specificato	
 far	348-1	far			non specificato	
 appunto	348-2	>appunto<			non specificato	
-'sto	348-3	'sto			non specificato	
+sto	348-3	sto			non specificato	
 effetto	348-4	effetto			non specificato	
 de	348-5	de			non specificato	
 deflagrazione	348-6	deflagrazione			non specificato	
@@ -3588,7 +3588,7 @@ come	389-13	°come			non specificato
 che	389-14	che			non specificato	
 ze	389-15	ze°<			non specificato	
 insomma	389-16	insomma			non specificato	
-'sta	389-17	'sta			non specificato	
+sta	389-17	sta			non specificato	
 ragazza	389-18	ragazza			non specificato	
 che	389-19	che			non specificato	
 arriva	389-20	arriva			non specificato	
@@ -3646,7 +3646,7 @@ perché	395-0	# perché			non specificato
 ti	395-1	ti			non specificato	
 ga	395-2	ga			non specificato	
 tolto	395-3	tolto			non specificato	
-'sta	395-4	(°'sta			non specificato	
+sta	395-4	(°sta			non specificato	
 roba	395-5	roba°)			non specificato	
 </transcription_unit>
 <nvb descr="tossisce"/>
@@ -3882,7 +3882,7 @@ so	423-1	so			non specificato
 drio	423-2	drio			non specificato	
 pensar	423-3	pensar			non specificato	
 a	423-4	a			non specificato	
-'sto	423-5	'sto			non specificato	
+sto	423-5	sto			non specificato	
 dario	423-6	dario			non specificato	
 argento	423-7	argento			non specificato	
 suspiria	423-8	suspiria			non specificato	
@@ -5050,9 +5050,9 @@ l~	562-6	l~			non specificato
 le	562-7	le			non specificato	
 emozioni	562-8	emozioni			non specificato	
 di	562-9	di			non specificato	
-'sta	562-10	'sta			non specificato	
+sta	562-10	sta			non specificato	
 de	562-11	de			non specificato	
-'sta	562-12	'sta			non specificato	
+sta	562-12	sta			non specificato	
 pìcoea	562-13	pìcoea			non specificato	
 che	562-14	che			non specificato	
 a	562-15	a			non specificato	
@@ -5210,7 +5210,7 @@ prima	587-1	prima
 <pause/>
 arriva	587-3	arriva				
 in	587-4	in				
-'sto	587-5	'sto				
+sto	587-5	sto				
 cortile	587-6	cortile				
 </transcription_unit>
 <transcription_unit begin="1777880" end="1778700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN019&begin=1777880&end=1778700" participant_code="PKP143" participant_occupation="studenti" participant_gender="F" participant_birth_region="veneto" participant_age_range="16-20" participant_study_level="licenza-media" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN019+%C2%B7+TU+588+%C2%B7+PKP143%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN019.html" contains_code_variation="no">

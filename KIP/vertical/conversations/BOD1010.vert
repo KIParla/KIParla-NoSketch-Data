@@ -8760,9 +8760,8 @@ che	862-4	che
 lui	862-5	lui				
 registra	862-6	registra				
 nel	862-7	nel				
-cinqaun~	862-8	cinqaun~				
+cinquantotto	862-8	cinquan~				
 <pause/>
-~totto	862-10	~totto				
 mi	862-11	mi				
 pare	862-12	pare.				
 in	862-13	in				

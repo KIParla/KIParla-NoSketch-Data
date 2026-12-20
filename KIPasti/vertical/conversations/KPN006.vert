@@ -4228,7 +4228,7 @@ mezzo	655-2	mezzo
 bicchiere	655-3	bicchie:re				
 </transcription_unit>
 <transcription_unit begin="1048575" end="1050660" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN006&begin=1048575&end=1050660" participant_code="PKP020" participant_occupation="studenti" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="16-20" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN006+%C2%B7+TU+656+%C2%B7+PKP020%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN006.html" contains_code_variation="no">
-~occia	656-0	~occia,				
+soccia	656-0	(s)occia,				
 mezzo	656-1	[mezzo				
 bicchiere	656-2	bicchiere				
 di	656-3	di				

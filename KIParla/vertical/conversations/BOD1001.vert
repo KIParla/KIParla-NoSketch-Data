@@ -738,7 +738,7 @@ per	86-9	per	per	ADP
 fini	86-10	fini	fine	NOUN
 scolastici	86-11	scolastici	scolastico	ADJ
 xxx	86-12	xxx		
-'ste	86-13	'ste	questo	DET
+ste	86-13	ste	questo	DET
 cose	86-14	cose	cosa	NOUN
 non	86-15	non	non	ADV
 gliene	86-16	gliene	gli+ne	PRON+PRON
@@ -8487,7 +8487,7 @@ chi	730-15	chi	chi	PRON
 ti	730-16	ti	ti	PRON
 ha	730-17	ha	avere	AUX
 insignato	730-18	insignato		VERB
-'sta	730-19	'sta	questo	DET
+sta	730-19	sta	questo	DET
 parola	730-20	parola	parola	NOUN
 spiò	730-21	spiò		VERB
 u	730-22	u	u	DET

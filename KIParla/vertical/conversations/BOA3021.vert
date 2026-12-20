@@ -4011,7 +4011,7 @@ quella	552-5	quella	quello	DET
 mattina	552-6	mattina	mattina	NOUN
 per	552-7	per	per	ADP
 fare	552-8	fare	fare	VERB
-'sto	552-9	'sto	questo	DET
+sto	552-9	sto	questo	DET
 esame	552-10	esame	esame	NOUN
 </transcription_unit>
 <transcription_unit begin="1137970" end="1140571" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3021&begin=1137970&end=1140571" participant_code="BO157" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3021+%C2%B7+TU+553+%C2%B7+BO157%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3021.html">
@@ -4080,7 +4080,7 @@ facevo	559-1	facevo	fare	VERB
 guarda	559-2	guarda	guardare	VERB
 che	559-3	che	che	SCONJ
 noi	559-4	noi	noi	PRON
-'sta	559-5	'sta	questo	DET
+sta	559-5	sta	questo	DET
 roba	559-6	roba	roba	NOUN
 non	559-7	non	non	ADV
 l'	559-8	l'	il	DET

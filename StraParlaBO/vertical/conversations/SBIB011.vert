@@ -3810,9 +3810,8 @@ il	334-13	il
 livello	334-14	livello				
 inter~	334-15	inter~				
 <pause/>
-intellez~	334-17	intellez~				
+intelleztuale	334-17	intellez~				
 <pause/>
-~tuale	334-19	~tuale				
 cioè	334-20	c(io)è				
 </transcription_unit>
 <transcription_unit begin="1245093" end="1246848" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBIB011&begin=1245093&end=1246848" participant_code="PSB062" participant_occupation="professioni-non-qualificate" participant_gender="M" participant_birth_region="bangladesh" participant_age_range="41-45" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="bengalese" participant_age_of_arrival_italy="16-20" participant_years_in_italy="24-25" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBIB011+%C2%B7+TU+335+%C2%B7+PSB062%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBIB011.html" contains_code_variation="no">

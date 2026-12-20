@@ -4978,8 +4978,8 @@ lì	592-2	lì
 <transcription_unit begin="1452584" end="1455516" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC022&begin=1452584&end=1455516" participant_code="BOI055" participant_occupation="pensionati" participant_gender="F" participant_age_range="76-80" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC022+%C2%B7+TU+593+%C2%B7+BOI055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC022.html">
 avevo	593-0	avevo:		
 il	593-1	i:l:		
-~l	593-2	~l		
-~l	593-3	~l		
+il	593-2	(i)l		
+il	593-3	(i)l		
 direttore	593-4	direttore		
 lì	593-5	lì		
 del	593-6	del:		

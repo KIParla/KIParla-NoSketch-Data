@@ -5444,9 +5444,8 @@ ehm	771-0	eh:m:
 </transcription_unit>
 <transcription_unit begin="1301710" end="1304300" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN031&begin=1301710&end=1304300" participant_code="PKP037" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="lazio" participant_age_range="26-30" participant_study_level="laurea" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN031+%C2%B7+TU+772+%C2%B7+PKP037%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN031.html" contains_code_variation="no">
 gli	772-0	gli				
-s~	772-1	s~				
+spaghetti	772-1	s~				
 <pause/>
-~paghetti	772-3	~paghetti				
 di	772-4	di				
 soia	772-5	soia				
 mh	772-6	mh				
@@ -5695,9 +5694,8 @@ in	809-5	in
 teoria	809-6	teoria				
 con	809-7	con				
 lo	809-8	lo				
-s~	809-9	s~				
+stesso	809-9	s~				
 <pause/>
-~tesso	809-11	~tesso				
 boccone	809-12	boccone				
 dovresti	809-13	dovresti				
 metterlo	809-14	metterlo				

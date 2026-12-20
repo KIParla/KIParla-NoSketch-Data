@@ -2605,7 +2605,7 @@ sì	198-5	[sì]	sì	ADV
 <transcription_unit begin="801544" end="807020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2018&begin=801544&end=807020" participant_code="BO118" participant_occupation="studenti" participant_gender="F" participant_school_region="marche" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2018+%C2%B7+TU+199+%C2%B7+BO118%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2018.html">
 che	199-0	[che	che	SCONJ		
 poi	199-1	poi]	poi	ADV		
-'sta	199-2	'sta	questo	DET		
+sta	199-2	sta	questo	DET		
 cosa	199-3	cosa	cosa	PRON		
 è	199-4	è	essere	AUX		
 anche	199-5	anche	anche	ADV		
@@ -4093,7 +4093,7 @@ a	312-7	a	a	ADP
 fa'	312-8	fa'	fare	VERB		
 un	312-9	un	uno	DET		
 po'	312-10	po'	poco	NOUN		
-'sto	312-11	'sto	questo	DET		
+sto	312-11	sto	questo	DET		
 lavoro	312-12	lavoro.	lavoro	NOUN		
 </transcription_unit>
 <transcription_unit begin="1249615" end="1255260" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2018&begin=1249615&end=1255260" participant_code="BO140" participant_occupation="studenti" participant_gender="F" participant_school_region="marche" participant_age_range="26-30" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2018+%C2%B7+TU+313+%C2%B7+BO140%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2018.html">
@@ -5521,7 +5521,7 @@ che	432-8	che	che	PRON
 c'	432-9	c'	ci	PRON		
 <g/>
 ha	432-10	ha	avere	VERB		
-'sto	432-11	'sto::	questo	DET		
+sto	432-11	sto::	questo	DET		
 prato	432-12	prato	prato	NOUN		
 enorme	432-13	enorme	enorme	ADJ		
 davanti	432-14	dava:nti	davanti	ADV		

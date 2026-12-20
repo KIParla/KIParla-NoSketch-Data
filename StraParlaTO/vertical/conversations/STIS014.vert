@@ -10228,9 +10228,8 @@ era	990-0	era
 ah	990-1	°ah°				
 una	990-2	una				
 una	990-3	una				
-danza~	990-4	danza~				
+danzatrice	990-4	danza~				
 <pause/>
-~trice	990-6	~trice				
 ancestrale	990-7	ancestrale.				
 </transcription_unit>
 <transcription_unit begin="2849660" end="2850280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIS014&begin=2849660&end=2850280" participant_code="PST211" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIS014+%C2%B7+TU+991+%C2%B7+PST211%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIS014.html" contains_code_variation="no">

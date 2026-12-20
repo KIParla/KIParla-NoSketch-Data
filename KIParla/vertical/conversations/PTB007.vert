@@ -876,7 +876,7 @@ eh	136-0	e:::h
 lei	136-1	lei		
 si	136-2	si		
 è	136-3	è		
-~posata	136-4	~posata		
+sposata	136-4	(s)posata		
 a	136-5	a		
 quindici	136-6	quindici		
 anni	136-7	anni		
@@ -4602,8 +4602,7 @@ non	602-9	non
 esisteva	602-10	esisteva		
 </transcription_unit>
 <transcription_unit begin="1376333" end="1379866" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB007&begin=1376333&end=1379866" participant_code="TOI021" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB007+%C2%B7+TU+603+%C2%B7+TOI021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB007.html">
-attravers~	603-0	attravers~		
-~versavamo	603-1	~versavamo		
+attraversavamo	603-0	attravers~		
 questa	603-2	questa		
 strada	603-3	strada		
 e	603-4	e		
@@ -9443,7 +9442,7 @@ andava	1209-3	andava
 il	1209-4	il		
 venerdì	1209-5	venerdì		
 o	1209-6	o		
-~l	1209-7	~l		
+il	1209-7	(i)l		
 sabato	1209-8	sabato		
 </transcription_unit>
 <transcription_unit begin="2725011" end="2726280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB007&begin=2725011&end=2726280" participant_code="TOI021" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB007+%C2%B7+TU+1210+%C2%B7+TOI021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB007.html">
@@ -9517,7 +9516,7 @@ sia	1219-3	sia
 <transcription_unit begin="2745896" end="2749964" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB007&begin=2745896&end=2749964" participant_code="TOI021" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB007+%C2%B7+TU+1220+%C2%B7+TOI021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB007.html">
 eh	1220-0	e::h		
 l~	1220-1	l~		
-~l	1220-2	~l::		
+il	1220-2	(i)l::		
 caffè	1220-3	caffè		
 e	1220-4	e		
 sia	1220-5	sia		
@@ -17183,7 +17182,7 @@ strano	2219-11	stra:no
 <transcription_unit begin="4919010" end="4922561" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB007&begin=4919010&end=4922561" participant_code="TOI021" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB007+%C2%B7+TU+2220+%C2%B7+TOI021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB007.html">
 però	2220-0	però		
 più	2220-1	più		
-~l	2220-2	~l		
+il	2220-2	(i)l		
 militare	2220-3	militare		
 si	2220-4	si		
 avanzava	2220-5	avanzava		
@@ -17947,7 +17946,7 @@ ehm	2307-0	e:::hm
 <transcription_unit begin="5120897" end="5123944" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB007&begin=5120897&end=5123944" participant_code="TOI021" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB007+%C2%B7+TU+2308+%C2%B7+TOI021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB007.html">
 eh	2308-0	e:::h		
 eh	2308-1	e:::h		
-~spetta	2308-2	~spetta		
+aspetta	2308-2	(a)spetta		
 perché	2308-3	perché		
 </transcription_unit>
 <transcription_unit begin="5124216" end="5126280" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB007&begin=5124216&end=5126280" participant_code="TOI021" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB007+%C2%B7+TU+2309+%C2%B7+TOI021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB007.html">
@@ -18165,7 +18164,7 @@ ci	2336-2	ci
 aveva	2336-3	aveva		
 fatto	2336-4	fatto::		
 perdere	2336-5	perdere		
-~l	2336-6	~l:::		
+il	2336-6	(i)l:::		
 eh	2336-7	e::h		
 </transcription_unit>
 <transcription_unit begin="5187215" end="5188171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB007&begin=5187215&end=5188171" participant_code="TOI021" participant_occupation="pensionati" participant_gender="F" participant_age_range="66-70" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB007+%C2%B7+TU+2337+%C2%B7+TOI021%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB007.html">

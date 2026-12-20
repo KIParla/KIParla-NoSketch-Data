@@ -1088,7 +1088,7 @@ mezzosangue	115-7	mezzosangue
 capito	116-0	capito?				
 </transcription_unit>
 <transcription_unit begin="434599" end="435586" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3005&begin=434599&end=435586" participant_code="TO030" participant_occupation="studenti" participant_gender="F" participant_school_region="liguria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3005+%C2%B7+TU+117+%C2%B7+TO030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3005.html">
-'sta	117-0	'sta				
+sta	117-0	sta				
 mignotta	117-1	mignotta				
 </transcription_unit>
 <transcription_unit begin="435978" end="441019" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3005&begin=435978&end=441019" participant_code="T0032" participant_occupation="studenti" participant_gender="M" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3005+%C2%B7+TU+118+%C2%B7+T0032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3005.html">
@@ -1328,7 +1328,7 @@ pensa	138-3	pensa
 che	138-4	che				
 sia	138-5	sia				
 bella	138-6	bella				
-'sta	138-7	'sta				
+sta	138-7	sta				
 foto	138-8	foto				
 eh	138-9	eh				
 </transcription_unit>
@@ -1355,8 +1355,8 @@ dio	141-9	dio
 c'	141-10	c'				
 <g/>
 ha	141-11	ha				
-'sti~	141-12	'sti~				
-'ste	141-13	'ste				
+sti	141-12	sti				
+ste	141-13	ste				
 gengive	141-14	gengive				
 che	141-15	che				
 sono	141-16	sono				
@@ -1378,7 +1378,7 @@ che	144-0	che
 brutta	144-1	brut[ta].				
 </transcription_unit>
 <transcription_unit begin="526996" end="531431" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3005&begin=526996&end=531431" participant_code="TO030" participant_occupation="studenti" participant_gender="F" participant_school_region="liguria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3005+%C2%B7+TU+145+%C2%B7+TO030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3005.html">
-'sta	145-0	['sta]				
+sta	145-0	[sta]				
 foto	145-1	foto				
 è	145-2	è				
 <pause/>
@@ -1440,7 +1440,7 @@ dicevo	155-0	dicevo
 <transcription_unit begin="564338" end="565661" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3005&begin=564338&end=565661" participant_code="TO030" participant_occupation="studenti" participant_gender="F" participant_school_region="liguria" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3005+%C2%B7+TU+156+%C2%B7+TO030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3005.html">
 chi	156-0	chi				
 è	156-1	è				
-'sta	156-2	'sta				
+sta	156-2	sta				
 maledetta	156-3	maledetta?				
 </transcription_unit>
 <transcription_unit begin="566315" end="569531" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3005&begin=566315&end=569531" participant_code="T0032" participant_occupation="studenti" participant_gender="M" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3005+%C2%B7+TU+157+%C2%B7+T0032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3005.html">
@@ -3242,7 +3242,7 @@ esiste	373-1	[esiste
 sono	373-2	sono]				
 dei	373-3	dei				
 terroristi	373-4	terroristi				
-'sti	373-5	'sti				
+sti	373-5	sti				
 qua	373-6	qua				
 </transcription_unit>
 <transcription_unit begin="1270954" end="1271726" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3005&begin=1270954&end=1271726" participant_code="T0032" participant_occupation="studenti" participant_gender="M" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3005+%C2%B7+TU+374+%C2%B7+T0032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3005.html">
@@ -3271,7 +3271,7 @@ zanetti	376-7	zanetti
 quando	376-9	quando				
 ha	376-10	ha				
 fatto	376-11	fatto				
-'sto	376-12	'sto				
+sto	376-12	sto				
 numero	376-13	numero				
 da	376-14	da				
 circo	376-15	circo				
@@ -3651,7 +3651,7 @@ mia	412-10	mia
 madre	412-11	madre				
 dice	412-12	dice				
 che	412-13	che				
-'sti	412-14	'sti				
+sti	412-14	sti				
 qua	412-15	qua				
 allo	412-16	allo				
 stadio	412-17	stadio				
@@ -3697,7 +3697,7 @@ vero	416-1	vero
 vero	417-1	vero				
 secondo	417-2	secondo				
 me	417-3	me				
-'sti	417-4	'sti				
+sti	417-4	sti				
 qua	417-5	qua				
 creano	417-6	creano				
 vespaio	417-7	vespaio				

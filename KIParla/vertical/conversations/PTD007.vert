@@ -4367,7 +4367,7 @@ al	579-1	al
 limite	579-2	limite		
 rivalutiamo	579-3	rivalutiamo]		
 finale	579-4	finale,		
-~che	579-5	~che		
+anche	579-5	(an)che		
 perché	579-6	perché		
 forse	579-7	forse		
 è	579-8	è		

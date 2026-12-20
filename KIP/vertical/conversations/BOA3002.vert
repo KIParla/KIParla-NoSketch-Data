@@ -2847,7 +2847,7 @@ da	337-0	da
 sol~	337-1	sol~				
 </transcription_unit>
 <transcription_unit begin="573190" end="574220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3002&begin=573190&end=574220" participant_code="BO009" participant_occupation="studenti" participant_gender="F" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3002+%C2%B7+TU+338+%C2%B7+BO009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3002.html">
-'sta	338-0	['sta				
+sta	338-0	[sta				
 marianna	338-1	marianna				
 qua	338-2	qua:],				
 </transcription_unit>
@@ -2866,7 +2866,7 @@ punto	339-10	punto:
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="577171" end="578570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3002&begin=577171&end=578570" participant_code="BO009" participant_occupation="studenti" participant_gender="F" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3002+%C2%B7+TU+340+%C2%B7+BO009%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3002.html">
-'sta	340-0	'sta				
+sta	340-0	sta				
 marianna	340-1	marianna				
 qua	340-2	qua				
 praticamente	340-3	praticamente,				
@@ -3174,8 +3174,8 @@ vengo	385-13	vengo
 io	385-14	io				
 così	385-15	così				
 evitiamo	385-16	evitiamo				
-'sti	385-17	'sti:				
-'ste	385-18	'ste				
+sti	385-17	sti:				
+ste	385-18	ste				
 tue	385-19	tue				
 ansie	385-20	ansie				
 gl~	385-21	(gl~)				
@@ -4700,7 +4700,7 @@ glieli	580-2	glieli
 li	580-3	li				
 ha	580-4	ha				
 presi	580-5	presi]				
-'sto	580-6	'sto				
+sto	580-6	sto				
 mio	580-7	mio				
 amico	580-8	amico				
 perché	580-9	perché:				

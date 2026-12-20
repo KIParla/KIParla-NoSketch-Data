@@ -12479,7 +12479,7 @@ vissuta	1575-2	vissuta
 a	1575-3	a				
 barriera	1575-4	barriera				
 <pause/>
-~indi	1575-6	~indi				
+indi	1575-6	indi				
 stiam	1575-7	stiam				
 parlan~	1575-8	parlan~				
 </transcription_unit>
@@ -23446,7 +23446,7 @@ no	2989-3	no]
 no	2990-0	[no:				
 dovevi	2990-1	dovevi				
 andare	2990-2	a]ndare				
-~st'	2990-3	~st'				
+st'	2990-3	st'				
 <g/>
 estate	2990-4	estate				
 ma	2990-5	ma				

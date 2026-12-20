@@ -6229,7 +6229,7 @@ o~	777-0	[o~]
 ricercato	778-0	ricercato		
 </transcription_unit>
 <transcription_unit begin="1724510" end="1727298" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA017&begin=1724510&end=1727298" participant_code="TOR006" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA017+%C2%B7+TU+779+%C2%B7+TOR006%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA017.html">
-~donna	779-0	°~donna		
+madonna	779-0	°(ma)donna		
 ricercato	779-1	ricercato		
 va	779-2	va		
 bene	779-3	bene°		

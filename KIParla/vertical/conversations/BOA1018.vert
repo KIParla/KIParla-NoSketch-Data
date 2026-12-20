@@ -75,9 +75,9 @@ ricercare	12-2	ricercare
 così	12-3	così		
 ah	12-4	ah		
 no	12-5	no		
-~spetti	12-6	~spetti		
-~spetti	12-7	~spetti		
-~spetti	12-8	~spetti		
+aspetti	12-6	(a)spetti		
+aspetti	12-7	(a)spetti		
+aspetti	12-8	(a)spetti		
 qua	12-9	qua.		
 </transcription_unit>
 <transcription_unit begin="37845" end="38631" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA1018&begin=37845&end=38631" participant_code="BO082" participant_occupation="professioni-intellettuali" participant_gender="M" participant_age_range="41-45" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA1018+%C2%B7+TU+13+%C2%B7+BO082%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA1018.html">

@@ -4687,8 +4687,7 @@ sono	616-5	sono::	essere	AUX
 è	617-0	è	essere	AUX		
 l'	617-1	l'	il	DET		
 <g/>
-unis~	617-2	unis~	x	X		
-~versità	617-3	~versità	x	X		
+università	617-2	unis~				
 più	617-4	più:::	più	ADV		
 </transcription_unit>
 <transcription_unit begin="1174679" end="1177583" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBB004&begin=1174679&end=1177583" participant_code="BOI013" participant_occupation="professioni-tecniche" participant_gender="F" participant_birth_region="calabria" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBB004+%C2%B7+TU+618+%C2%B7+BOI013%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBB004.html" contains_code_variation="no">

@@ -1900,7 +1900,7 @@ in	240-9	in	in	ADP
 forma	240-10	forma,	forma	NOUN
 </transcription_unit>
 <transcription_unit begin="444560" end="445018" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA1015&begin=444560&end=445018" participant_code="BO026" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA1015+%C2%B7+TU+241+%C2%B7+BO026%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA1015.html">
-~stesa	241-0	[~stesa].	esteso	ADJ
+estesa	241-0	[~stesa].	esteso	ADJ
 </transcription_unit>
 <transcription_unit begin="445970" end="446443" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA1015&begin=445970&end=446443" participant_code="BO026" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA1015+%C2%B7+TU+242+%C2%B7+BO026%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA1015.html">
 breve	242-0	breve.	breve	ADJ

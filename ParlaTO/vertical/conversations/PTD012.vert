@@ -11685,10 +11685,9 @@ mhmh	1064-0	[mhmh]
 <transcription_unit begin="3215045" end="3216116" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD012&begin=3215045&end=3216116" participant_code="TOI068" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="lazio" participant_age_range="46-50" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD012+%C2%B7+TU+1065+%C2%B7+TOI068%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD012.html" contains_code_variation="no">
 diciamo	1065-0	diciamo				
 da	1065-1	da				
-ot~	1065-2	ot~				
+ottobre	1065-2	ot~				
 </transcription_unit>
 <transcription_unit begin="3216581" end="3219675" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD012&begin=3216581&end=3219675" participant_code="TOI068" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="lazio" participant_age_range="46-50" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD012+%C2%B7+TU+1066+%C2%B7+TOI068%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD012.html" contains_code_variation="no">
-~tobre	1066-0	~tobre				
 duemiladiciassette	1066-1	duemiladiciassette				
 a	1066-2	a				
 maggio	1066-3	maggio				

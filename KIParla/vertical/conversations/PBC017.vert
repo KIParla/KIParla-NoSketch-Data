@@ -2082,7 +2082,7 @@ cinquanta	195-5	cinquanta
 <transcription_unit begin="573070" end="577171" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBC017&begin=573070&end=577171" participant_code="BOI042" participant_occupation="pensionati" participant_gender="M" participant_age_range="71-75" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBC017+%C2%B7+TU+196+%C2%B7+BOI042%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBC017.html">
 e	196-0	e:		
 fui	196-1	fui		
-~ui	196-2	~ui		
+u~	196-2	u~		
 primi	196-3	primi		
 poi	196-4	poi		
 che	196-5	che		

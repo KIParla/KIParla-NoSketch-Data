@@ -1282,7 +1282,7 @@ e	175-0	e:
 la	175-1	la		
 data	175-2	data		
 e	175-3	e		
-~l	175-4	~l		
+l~	175-4	l~		
 <pause/>
 praticamente	175-6	praticamente		
 anche	175-7	anche		

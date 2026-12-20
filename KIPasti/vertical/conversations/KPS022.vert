@@ -1413,7 +1413,9 @@ ci	201-2	ci
 sei	201-3	sei				
 stata	201-4	stata				
 in	201-5	in				
-'st'incidente?	201-6	'st'incident[e]?				
+st'	201-6	st'				
+<g/>
+incidente	201-7	incident[e]?				
 </transcription_unit>
 <transcription_unit begin="445270" end="446379" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS022&begin=445270&end=446379" participant_code="PKP129" participant_occupation="commercio-servizi" participant_gender="F" participant_birth_region="campania" participant_age_range="26-30" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS022+%C2%B7+TU+202+%C2%B7+PKP129%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS022.html" contains_code_variation="no">
 il	202-0	[il				
@@ -6634,7 +6636,7 @@ gesù	793-0	# gesù			non specificato
 <pause/>
 ma	793-2	ma			non specificato	
 che	793-3	che			non specificato	
-'sti	793-4	'sti			non specificato	
+sti	793-4	sti			non specificato	
 tavoli	793-5	tavoli			non specificato	
 stann'	793-6	stann'			non specificato	
 scporc	793-7	scporc			non specificato	
@@ -6994,7 +6996,7 @@ veniv'	827-5	veniv'			non specificato
 sta	827-6	sta			non specificato	
 quarantena	827-7	quarante:na,			non specificato	
 di	827-8	di			non specificato	
-'sto	827-9	'sto			non specificato	
+sto	827-9	sto			non specificato	
 coronavirus	827-10	coronavi:rus,			non specificato	
 eccetera	827-11	eccetera			non specificato	
 eccetera	827-12	ecce:te(ra)			non specificato	
@@ -7711,7 +7713,7 @@ m'	887-11	m'			non specificato
 e	887-12	e			non specificato	
 po'	887-13	po'			non specificato	
 fa	887-14	fa			non specificato	
-'ste	887-15	'ste			non specificato	
+ste	887-15	ste			non specificato	
 nzummat	887-16	nzummat			non specificato	
 e'	887-17	e'			non specificato	
 cap	887-18	ca:p			non specificato	

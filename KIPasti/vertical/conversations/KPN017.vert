@@ -2121,7 +2121,7 @@ mh	256-0	[mh]
 </transcription_unit>
 <transcription_unit begin="836296" end="837545" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN017&begin=836296&end=837545" participant_code="PKP061" participant_occupation="professioni-non-qualificate" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="56-60" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN017+%C2%B7+TU+257+%C2%B7+PKP061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN017.html" contains_code_variation="no">
 mh	257-0	[mh				
-~muta	257-1	~muta				
+spremuta	257-1	~muta				
 mh	257-2	mh]				
 </transcription_unit>
 <transcription_unit begin="838762" end="844029" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN017&begin=838762&end=844029" participant_code="PKP057" participant_occupation="studenti" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN017+%C2%B7+TU+258+%C2%B7+PKP057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN017.html" contains_code_variation="no">

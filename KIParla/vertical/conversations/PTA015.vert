@@ -1931,10 +1931,7 @@ cioè	261-8	>cioè<
 e	262-0	[e		
 l'	262-1	l'		
 <g/>
-a~	262-2	a~]		
-</transcription_unit>
-<transcription_unit begin="617670" end="618030" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA015&begin=617670&end=618030" participant_code="TOR006" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA015+%C2%B7+TU+263+%C2%B7+TOR006%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA015.html">
-~bisso	263-0	>°[~bisso]°<		
+abisso	262-2	a~]		
 </transcription_unit>
 <transcription_unit begin="621666" end="627610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA015&begin=621666&end=627610" participant_code="TOI032" participant_occupation="operai" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA015+%C2%B7+TU+264+%C2%B7+TOI032%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA015.html">
 eh	264-0	e::h		

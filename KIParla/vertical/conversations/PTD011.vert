@@ -1999,9 +1999,8 @@ fare	364-11	fare
 poco	364-12	poco		
 </transcription_unit>
 <transcription_unit begin="452200" end="454802" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD011&begin=452200&end=454802" participant_code="TOI066" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="36-40" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD011+%C2%B7+TU+365+%C2%B7+TOI066%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD011.html">
-s~	365-0	s~		
+speriamo	365-0	s~		
 <pause/>
-~periamo	365-2	~periamo		
 il	365-3	il		
 prossimo	365-4	prossimo		
 anno	365-5	anno		

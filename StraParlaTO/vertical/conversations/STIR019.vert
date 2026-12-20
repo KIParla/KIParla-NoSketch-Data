@@ -556,8 +556,7 @@ però	68-0	però
 io	68-1	io				
 ho	68-2	ho				
 superato	68-3	superato				
-avev~	68-4	avev~				
-~vendo	68-5	[~vendo				
+avendo	68-4	avev~				
 paura	68-6	pau:ra]?				
 </transcription_unit>
 <transcription_unit begin="168865" end="172468" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIR019&begin=168865&end=172468" participant_code="PST050" participant_occupation="professioni-non-qualificate" participant_gender="F" participant_birth_region="romania" participant_age_range="36-40" participant_study_level="titolo-estero" participant_mothertongue="romeno" participant_age_of_arrival_italy="16-20" participant_years_in_italy="22-23" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIR019+%C2%B7+TU+69+%C2%B7+PST050%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIR019.html" contains_code_variation="no">

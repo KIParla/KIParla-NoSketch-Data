@@ -6279,7 +6279,7 @@ giorno	788-1	giorno
 abbiamo	788-2	abbiamo				
 cioè	788-3	>cioè<				
 abbiam	788-4	abbiam]				
-~piegato	788-5	~piegato				
+piegato	788-5	piegato				
 tipo	788-6	tipo				
 venti	788-7	venti				
 minuti	788-8	minuti				
@@ -6688,7 +6688,7 @@ essere	834-3	essere
 rottamata	834-4	rotta[mata]				
 </transcription_unit>
 <transcription_unit begin="1324420" end="1326865" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3011&begin=1324420&end=1326865" participant_code="TO088" participant_occupation="studenti" participant_gender="F" participant_school_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3011+%C2%B7+TU+835+%C2%B7+TO088%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3011.html">
-~mata	835-0	[~mata]				
+rottamata	835-0	[~mata]				
 e	835-1	e				
 la	835-2	la				
 usiamo	835-3	usiamo				

@@ -118,7 +118,7 @@ sara	15-1	sara
 pure	15-2	pure		
 ha	15-3	ha		
 fatto	15-4	fatto		
-~n	15-5	~n		
+un	15-5	(u)n		
 figlio	15-6	figlio		
 e	15-7	[e:		
 <pause/>
@@ -127,7 +127,7 @@ dì	15-10	dì]
 </transcription_unit>
 <transcription_unit begin="28551" end="33240" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC007&begin=28551&end=33240" participant_code="PKP068" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC007+%C2%B7+TU+16+%C2%B7+PKP068%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC007.html">
 vabbè	16-0	[vabbè		
-~n	16-1	~n		
+un	16-1	(u)n		
 figlio	16-2	figlio		
 dici	16-3	dici		
 può	16-4	può		
@@ -179,7 +179,7 @@ pure	20-7	pure
 pia	20-8	pia]		
 è	20-9	è		
 voluto	20-10	vol[uto		
-~sso	20-11	~sso		
+sto	20-11	sto		
 ehm	20-12	ehm		
 sto	20-13	sto		
 povero	20-14	po(ve)ro		
@@ -5374,7 +5374,9 @@ il	589-1	il
 monello	589-2	monello		
 che	589-3	che		
 adesso	589-4	adesso		
-'st'anno	589-5	('st'anno)		
+st'	589-5	(st'		
+<g/>
+anno	589-10	anno)		
 è	589-6	è		
 passato	589-7	passato		
 in	589-8	in		

@@ -4080,9 +4080,8 @@ ipoteti~	446-15	ipoteti~
 <transcription_unit begin="887695" end="892768" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA013&begin=887695&end=892768" participant_code="BOI074" participant_occupation="professioni-esecutive" participant_gender="M" participant_birth_region="emilia-romagna" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA013+%C2%B7+TU+447+%C2%B7+BOI074%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA013.html" contains_code_variation="no">
 da	447-0	da				
 un	447-1	un				
-ipotetic~	447-2	ipotetic~				
+ipotetico	447-2	ipotetic~				
 <pause/>
-~o	447-4	~o				
 stress	447-5	stress				
 da	447-6	da				
 lavoro	447-7	lavoro				
@@ -15813,7 +15812,7 @@ tiktok	1913-7	tiktok
 sta	1913-8	sta				
 impazzando	1913-9	impazzando				
 impazzendo	1913-10	impazzendo				
-'sta	1913-11	'sta				
+sta	1913-11	sta				
 cosa	1913-12	cosa				
 </transcription_unit>
 <transcription_unit begin="3336958" end="3339209" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA013&begin=3336958&end=3339209" participant_code="BOR018" participant_occupation="studenti" participant_gender="F" participant_birth_region="calabria" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA013+%C2%B7+TU+1914+%C2%B7+BOR018%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA013.html" contains_code_variation="no">

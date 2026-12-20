@@ -2089,7 +2089,7 @@ un	228-6	un	uno	DET
 po'	228-7	po':	poco	ADV		
 </transcription_unit>
 <transcription_unit begin="460709" end="463851" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3016&begin=460709&end=463851" participant_code="BO148" participant_occupation="studenti" participant_gender="F" participant_school_region="lombardia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3016+%C2%B7+TU+229+%C2%B7+BO148%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3016.html">
-'sta	229-0	'sta	questo	DET		
+sta	229-0	sta	questo	DET		
 cosa	229-1	cosa	cosa	PRON		
 che	229-2	che	che	PRON		
 dice	229-3	dice:	dire	VERB		

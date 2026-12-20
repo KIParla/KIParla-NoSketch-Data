@@ -4688,7 +4688,7 @@ stabilizzerà	502-8	stabilizzerà
 anche	502-9	anche		
 st~	502-10	st~		
 anche	502-11	anche		
-'sta	502-12	'sta		
+sta	502-12	sta		
 crescita	502-13	crescita		
 o	502-14	o		
 andremo	502-15	andremo		
@@ -6969,7 +6969,7 @@ chi	727-1	chi?
 <pause/>
 chi	727-3	chi		
 zea	727-4	zea		
-'sta	727-5	'sta		
+sta	727-5	sta		
 qua	727-6	qua]?		
 </transcription_unit>
 <transcription_unit begin="1621055" end="1622025" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN020&begin=1621055&end=1622025" participant_code="PKP008" participant_occupation="pensionati" participant_gender="F" participant_age_range="56-60" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN020+%C2%B7+TU+728+%C2%B7+PKP008%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN020.html">

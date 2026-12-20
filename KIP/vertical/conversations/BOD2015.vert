@@ -1744,7 +1744,7 @@ la	164-3	la
 mattina	164-4	mattina:,				
 <pause/>
 tutte	164-6	tutte				
-'ste	164-7	'ste				
+ste	164-7	ste				
 cose	164-8	cose				
 qui	164-9	qui.				
 </transcription_unit>
@@ -2073,7 +2073,7 @@ cavoli	199-1	cavoli,
 non	199-3	non				
 la	199-4	la				
 sapevo	199-5	sapevo				
-'sta	199-6	'sta				
+sta	199-6	sta				
 roba	199-7	roba.				
 </transcription_unit>
 <transcription_unit begin="667821" end="669190" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2015&begin=667821&end=669190" participant_code="BO115" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2015+%C2%B7+TU+200+%C2%B7+BO115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2015.html">

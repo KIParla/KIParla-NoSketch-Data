@@ -2347,10 +2347,10 @@ di	252-3	di	di	ADP
 qualsiasi	252-4	qualsiasi	qualsiasi	DET
 età	252-5	età	età	NOUN
 vedevi	252-6	(vedevi	vedere	VERB
-'sti	252-7	'sti:)		DET
+sti	252-7	sti:)		DET
 </transcription_unit>
 <transcription_unit begin="638790" end="641392" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOD2005&begin=638790&end=641392" participant_code="BO073" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOD2005+%C2%B7+TU+253+%C2%B7+BO073%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOD2005.html">
-'ste	253-0	'ste		DET
+ste	253-0	ste		DET
 persone	253-1	persone	persona	NOUN
 adulte	253-2	adulte	adulto	ADJ
 vestite	253-3	vestite	vestire	VERB

@@ -4028,10 +4028,9 @@ non	600-3	°(non
 è	600-4	è)°				
 </transcription_unit>
 <transcription_unit begin="1108696" end="1110394" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA020&begin=1108696&end=1110394" participant_code="BOI089" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="estero" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano,altro" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA020+%C2%B7+TU+601+%C2%B7+BOI089%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA020.html" contains_code_variation="no">
-sinceramen~	601-0	sinceramen~				
-<pause/>
-~te	601-2	~te,				
+sinceramente	601-0	sinceramen~				
 </transcription_unit>
+<pause/>
 <transcription_unit begin="1111474" end="1112046" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PBA020&begin=1111474&end=1112046" participant_code="BOI089" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="estero" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano,altro" report_url="https://github.com/KIParla/ParlaBO/issues/new?template=transcription-error.yml&title=%5BPBA020+%C2%B7+TU+602+%C2%B7+BOI089%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaBO%2Fhtml%2FPBA020.html" contains_code_variation="no">
 no	602-0	<n:o>.				
 </transcription_unit>

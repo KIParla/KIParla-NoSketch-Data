@@ -692,7 +692,7 @@ genere	99-3	genere
 <transcription_unit begin="157820" end="159420" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR010&begin=157820&end=159420" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR010+%C2%B7+TU+100+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR010.html">
 non	100-0	non		
 vedo	100-1	ve:do		
-~spetta	100-2	~spetta		
+aspetta	100-2	(a)spetta		
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="161310" end="161840" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR010&begin=161310&end=161840" participant_code="PST085" participant_occupation="studenti" participant_gender="F" participant_age_range="11-15" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR010+%C2%B7+TU+101+%C2%B7+PST085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR010.html">
@@ -2415,7 +2415,7 @@ questo	350-1	questo
 è	350-2	è		
 da	350-3	da		
 togliere	350-4	togli]ere		
-~spettate	350-5	~spettate		
+aspettate	350-5	(a)spettate		
 </transcription_unit>
 <transcription_unit begin="491975" end="494385" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR010&begin=491975&end=494385" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_age_range="11-15" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR010+%C2%B7+TU+351+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR010.html">
 tanto	351-0	tanto		
@@ -2443,7 +2443,7 @@ lì	355-3	lì:]?
 valeleu	356-0	[valele:u],		
 </transcription_unit>
 <transcription_unit begin="502780" end="504000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR010&begin=502780&end=504000" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR010+%C2%B7+TU+358+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR010.html">
-~spetta	358-0	~spetta		
+aspetta	358-0	(a)spetta		
 che	358-1	che		
 io	358-2	io		
 questi	358-3	questi		
@@ -4682,7 +4682,7 @@ faccio	713-1	faccio
 posso	713-2	[posso]?		
 </transcription_unit>
 <transcription_unit begin="1011500" end="1012010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR010&begin=1011500&end=1012010" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR010+%C2%B7+TU+714+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR010.html">
-~spetta	714-0	[~spetta]		
+aspetta	714-0	[(a)spetta]		
 </transcription_unit>
 <transcription_unit begin="1012000" end="1012320" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR010&begin=1012000&end=1012320" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_age_range="11-15" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR010+%C2%B7+TU+715+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR010.html">
 sì	715-0	sì		

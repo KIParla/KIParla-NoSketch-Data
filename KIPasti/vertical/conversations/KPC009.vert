@@ -1718,7 +1718,7 @@ buongiorno	159-2	buongiorno°.
 <nvb descr="ride"/>
 <transcription_unit begin="411630" end="412530" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC009&begin=411630&end=412530" participant_code="PKP088" participant_occupation="studenti" participant_gender="F" participant_birth_region="umbria" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC009+%C2%B7+TU+160+%C2%B7+PKP088%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC009.html" contains_code_variation="no">
 ma	160-0	[MA]				
-'ndo	160-1	'NDO				
+ndo	160-1	NDO				
 va	160-2	[VA]?				
 </transcription_unit>
 <transcription_unit begin="412368" end="412940" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC009&begin=412368&end=412940" participant_code="PKP089" participant_occupation="artigianato-agricoltura" participant_gender="F" participant_birth_region="umbria" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC009+%C2%B7+TU+161+%C2%B7+PKP089%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC009.html" contains_code_variation="no">
@@ -2583,7 +2583,7 @@ insieme	241-9	(i)nsieme
 perché	241-10	perché				
 el~	241-11	el~				
 <pause/>
-'ndo	241-13	'ndo				
+ndo	241-13	ndo				
 era	241-14	era				
 marco	241-15	marco				
 era	241-16	era				
@@ -8534,7 +8534,7 @@ arezzo	838-1	arezzo:.
 <pause/>
 è	838-3	è				
 visto	838-4	visto				
-'ndo	838-5	'ndo				
+ndo	838-5	ndo				
 c'	838-6	c'				
 <g/>
 è	838-7	è				
@@ -9700,7 +9700,7 @@ ma	937-0	ma
 è	937-1	è				
 sempre	937-2	[sempre				
 quello	937-3	quello				
-'ndo	937-4	'ndo				
+ndo	937-4	ndo				
 andava	937-5	andava:				
 lei	937-6	le:i]?				
 </transcription_unit>
@@ -13174,7 +13174,7 @@ se	1268-1	se
 ve	1268-2	ve				
 sulla	1268-3	sulla				
 zona	1268-4	zona				
-'ndo	1268-5	'ndo				
+ndo	1268-5	ndo				
 c'	1268-6	c'				
 <g/>
 è	1268-7	è				
@@ -14635,7 +14635,7 @@ poi	1431-1	po:i]?
 </transcription_unit>
 <transcription_unit begin="2968206" end="2969656" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC009&begin=2968206&end=2969656" participant_code="PKP089" participant_occupation="artigianato-agricoltura" participant_gender="F" participant_birth_region="umbria" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC009+%C2%B7+TU+1432+%C2%B7+PKP089%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC009.html" contains_code_variation="no">
 neri	1432-0	[neri				
-'ndo	1432-1	'ndo				
+ndo	1432-1	ndo				
 l'	1432-2	l'				
 <g/>
 è	1432-3	è]				
@@ -17657,7 +17657,7 @@ di	1826-2	di
 provocazione	1826-3	provocazione				
 </transcription_unit>
 <transcription_unit begin="3631510" end="3632503" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC009&begin=3631510&end=3632503" participant_code="PKP089" participant_occupation="artigianato-agricoltura" participant_gender="F" participant_birth_region="umbria" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC009+%C2%B7+TU+1827+%C2%B7+PKP089%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC009.html" contains_code_variation="no">
-~azione	1827-0	~azione				
+provocazione	1827-0	~azione				
 sì	1827-1	sì				
 </transcription_unit>
 <transcription_unit begin="3632791" end="3635007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC009&begin=3632791&end=3635007" participant_code="PKP090" participant_occupation="studenti" participant_gender="F" participant_birth_region="umbria" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC009+%C2%B7+TU+1828+%C2%B7+PKP090%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC009.html" contains_code_variation="no">

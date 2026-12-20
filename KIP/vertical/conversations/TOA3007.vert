@@ -1273,7 +1273,7 @@ che	124-10	che
 stanno	124-11	stanno				
 xx	124-12	xx				
 x	124-13	[x				
-'sta	124-14	'sta				
+sta	124-14	sta				
 cosa	124-15	cosa].				
 </transcription_unit>
 <transcription_unit begin="366943" end="368519" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3007&begin=366943&end=368519" participant_code="TO048" participant_occupation="studenti" participant_gender="F" participant_school_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3007+%C2%B7+TU+125+%C2%B7+TO048%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3007.html">

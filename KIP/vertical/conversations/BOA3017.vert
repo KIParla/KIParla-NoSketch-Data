@@ -2153,7 +2153,7 @@ torino	358-9	torino	Torino	PROPN
 </transcription_unit>
 <transcription_unit begin="549373" end="551163" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3017&begin=549373&end=551163" participant_code="BO139" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3017+%C2%B7+TU+359+%C2%B7+BO139%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3017.html">
 e	359-0	e	e	CCONJ		
-'sta	359-1	'sta	questo	PRON		
+sta	359-1	sta	questo	PRON		
 qua	359-2	qua	qua	ADV		
 dice	359-3	dice	dire	VERB		
 ah	359-4	ah	ah	INTJ		
@@ -4816,7 +4816,7 @@ non	852-0	non	non	ADV
 sei	852-1	sei	essere	AUX		
 serio	852-2	serio	serio	ADJ		
 con	852-3	con	con	ADP		
-'sti	852-4	'sti	questo	DET		
+sti	852-4	sti	questo	DET		
 capelli	852-5	capelli.	capello	NOUN		
 pari	852-6	pari	parere	VERB		
 matto	852-7	matto	matto	ADJ		
@@ -5044,7 +5044,7 @@ sacco	906-7	sacco	sacco	NOUN
 <transcription_unit begin="1400196" end="1401012" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3017&begin=1400196&end=1401012" participant_code="BO139" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3017+%C2%B7+TU+907+%C2%B7+BO139%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3017.html">
 a	907-0	a	a	ADP		
 far	907-1	far	fare	VERB		
-'sta	907-2	'sta	questo	DET		
+sta	907-2	sta	questo	DET		
 roba	907-3	roba	roba	NOUN		
 qui	907-4	qui	qui	ADV		
 </transcription_unit>
@@ -5257,7 +5257,7 @@ mh	935-1	m:h	mh	INTJ
 </transcription_unit>
 <transcription_unit begin="1449726" end="1455501" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3017&begin=1449726&end=1455501" participant_code="BO139" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3017+%C2%B7+TU+936+%C2%B7+BO139%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3017.html">
 e	936-0	e	e	CCONJ		
-'ste	936-1	'ste	questo	DET		
+ste	936-1	ste	questo	DET		
 sue	936-2	sue:	suo	ADJ		
 coinquiline	936-3	coinquiline	coinquilino	NOUN		
 convinte	936-4	convinte:	convincere	VERB		
@@ -5272,7 +5272,7 @@ satanica	936-12	satanica<	satanico	ADJ
 perché	936-13	perché	perché	SCONJ		
 han	936-14	han	avere	AUX		
 visto	936-15	visto	vedere	VERB		
-'sti	936-16	'sti	questo	DET		
+sti	936-16	sti	questo	DET		
 libri	936-17	libri	libro	NOUN		
 che	936-18	che	che	SCONJ		
 lei	936-19	lei	lei	PRON		
@@ -5390,7 +5390,7 @@ sì	946-1	sì]	sì	ADV
 </transcription_unit>
 <transcription_unit begin="1476456" end="1480931" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3017&begin=1476456&end=1480931" participant_code="BO139" participant_occupation="studenti" participant_gender="M" participant_school_region="emilia-romagna" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3017+%C2%B7+TU+947+%C2%B7+BO139%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3017.html">
 poi	947-0	poi	poi	ADV		
-'ste	947-1	'ste	questo	PRON		
+ste	947-1	ste	questo	PRON		
 qua	947-2	qua	qua	ADV		
 hanno	947-3	hanno	avere	AUX		
 chiamato	947-4	chiamato	chiamare	VERB		
@@ -5641,7 +5641,7 @@ la	983-2	la	il	DET
 gialli	983-3	gialli	Gialli	PROPN		
 lo	983-4	lo	lo	PRON		
 sente	983-5	sente	sentire	VERB		
-'sto	983-6	'sto	questo	DET		
+sto	983-6	sto	questo	DET		
 pezzo	983-7	pezzo?	pezzo	NOUN		
 </transcription_unit>
 <transcription_unit begin="1566197" end="1568138" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3017&begin=1566197&end=1568138" participant_code="BO147" participant_occupation="studenti" participant_gender="M" participant_school_region="marche" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3017+%C2%B7+TU+984+%C2%B7+BO147%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3017.html">

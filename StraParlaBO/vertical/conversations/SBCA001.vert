@@ -10491,11 +10491,9 @@ cosa	1619-0	cosa
 lo	1619-1	lo				
 chiedi	1619-2	chiedi				
 a	1619-3	a				
-fa~	1619-4	fa~				
-<nvb descr="ride"/>
-~re	1619-6	~re				
+fare	1619-4	fa~				
 </transcription_unit>
-<nvb descr="ride"/>
+<nvb descr="ride; ride"/>
 <transcription_unit begin="2045051" end="2046546" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCA001&begin=2045051&end=2046546" participant_code="PSB045" participant_occupation="studenti" participant_gender="F" participant_birth_region="marocco" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="arabo" participant_age_of_arrival_italy="0-5" participant_years_in_italy="18-19" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCA001+%C2%B7+TU+1621+%C2%B7+PSB045%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCA001.html" contains_code_variation="no">
 cosa	1621-0	cosa				
 lo	1621-1	lo				

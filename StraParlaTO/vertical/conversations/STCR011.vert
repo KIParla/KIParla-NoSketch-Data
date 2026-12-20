@@ -35,7 +35,7 @@ forse	5-4	f]orse
 peggio	5-6	[peggio]				
 </transcription_unit>
 <transcription_unit begin="11260" end="12640" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=11260&end=12640" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+6+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	6-0	[~spetta				
+aspetta	6-0	[(a)spetta				
 <pause/>
 se	6-2	se				
 riesco	6-3	riesco]				
@@ -227,7 +227,7 @@ bambola	32-7	bambola
 così	32-8	così				
 </transcription_unit>
 <transcription_unit begin="53110" end="55050" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=53110&end=55050" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+33+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	33-0	~spetta				
+aspetta	33-0	(a)spetta				
 ferma	33-1	fer::ma				
 qui	33-2	qui				
 </transcription_unit>
@@ -443,7 +443,7 @@ le	74-6	le
 riprese	74-7	riprese				
 </transcription_unit>
 <transcription_unit begin="111230" end="111910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=111230&end=111910" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+75+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	75-0	~s[petta]				
+aspetta	75-0	(a)s[petta]				
 </transcription_unit>
 <transcription_unit begin="111560" end="112848" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=111560&end=112848" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+76+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
 stiamo	76-0	[stiamo]				
@@ -567,7 +567,7 @@ fuoco	92-17	fuoco
 seria	93-0	[°se:ria:°]				
 </transcription_unit>
 <transcription_unit begin="143490" end="144390" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=143490&end=144390" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+94+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	94-0	[~spetta				
+aspetta	94-0	[(a)spetta				
 che	94-1	che				
 devo	94-2	(devo)°]				
 </transcription_unit>
@@ -652,7 +652,7 @@ mia	103-1	mia
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="169210" end="170450" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=169210&end=170450" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+105+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	105-0	~spetta				
+aspetta	105-0	(a)spetta				
 che	105-1	che				
 qua	105-2	qua				
 eh	105-3	eh				
@@ -777,7 +777,7 @@ okay	122-0	okay
 rec	123-0	r:ec				
 </transcription_unit>
 <transcription_unit begin="199390" end="200440" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=199390&end=200440" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+124+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~petta	124-0	~petta				
+aspetta	124-0	(as)petta				
 che	124-1	che				
 </transcription_unit>
 <transcription_unit begin="200940" end="204470" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=200940&end=204470" participant_code="PST203" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+125+%C2%B7+PST203%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
@@ -2313,7 +2313,7 @@ esatto	311-0	e::sat[to]
 top	312-0	[TO]:P				
 </transcription_unit>
 <transcription_unit begin="597595" end="599689" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=597595&end=599689" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+313+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	313-0	~spetta				
+aspetta	313-0	(a)spetta				
 che	313-1	che				
 cerchiamo	313-2	cerchiamo				
 di	313-3	di				
@@ -2786,7 +2786,7 @@ grazie	384-1	grazie
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="788010" end="789975" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=788010&end=789975" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+386+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~petta	386-0	~petta				
+aspetta	386-0	(as)petta				
 che	386-1	che				
 devo	386-2	devo				
 mettere	386-3	mettere				
@@ -3412,7 +3412,7 @@ ah	500-0	a::h
 mh	501-0	m::h				
 </transcription_unit>
 <transcription_unit begin="926390" end="927490" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=926390&end=927490" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+502+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	502-0	~spetta				
+aspetta	502-0	(a)spetta				
 che	502-1	che				
 dobbiamo	502-2	dobbiamo				
 guardarlo	502-3	guardarlo				
@@ -5143,7 +5143,7 @@ io	773-6	io
 vai	774-0	vai				
 </transcription_unit>
 <transcription_unit begin="1338362" end="1339906" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1338362&end=1339906" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+775+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~petta	775-0	~petta				
+aspetta	775-0	(as)petta				
 devo	775-1	devo				
 fare	775-2	[fare				
 il	775-3	il				
@@ -5163,7 +5163,7 @@ facciamo	778-3	faccia:mo:
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1341422" end="1343178" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1341422&end=1343178" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+779+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~petta	779-0	[~pe:tta:				
+aspetta	779-0	[(as)pe:tta:				
 ilaria	779-1	@ilaria]				
 </transcription_unit>
 <transcription_unit begin="1342928" end="1344194" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1342928&end=1344194" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+780+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
@@ -5225,7 +5225,7 @@ prima	788-4	prima
 ih	789-0	IH				
 </transcription_unit>
 <transcription_unit begin="1357178" end="1359351" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1357178&end=1359351" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+790+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~petta	790-0	~petta				
+aspetta	790-0	(as)petta				
 <pause/>
 no	790-2	no				
 no	790-3	no				
@@ -6180,7 +6180,7 @@ molto	932-15	molto
 come	932-16	come				
 </transcription_unit>
 <transcription_unit begin="1578944" end="1579766" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1578944&end=1579766" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+933+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	933-0	[~spetta:]				
+aspetta	933-0	[(a)spetta:]				
 </transcription_unit>
 <transcription_unit begin="1582400" end="1583400" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1582400&end=1583400" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+934+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
 eh	934-0	e:h				
@@ -6683,7 +6683,7 @@ questo	996-0	[questo
 </transcription_unit>
 <nvb descr="ride; ride"/>
 <transcription_unit begin="1683424" end="1684591" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1683424&end=1684591" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="11-15" participant_study_level="licenza-media" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+998+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	998-0	~spe:tta:				
+aspetta	998-0	(a)spe:tta:				
 </transcription_unit>
 <nvb descr="ridendo"/>
 <transcription_unit begin="1684591" end="1685678" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1684591&end=1685678" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+999+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
@@ -7913,7 +7913,7 @@ qua	1164-16	qua
 ehm	1165-0	e::hm::				
 </transcription_unit>
 <transcription_unit begin="1984055" end="1985499" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=1984055&end=1985499" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+1166+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	1166-0	~spetta				
+aspetta	1166-0	(a)spetta				
 che	1166-1	che				
 non	1166-2	non				
 mi	1166-3	mi				
@@ -9962,7 +9962,7 @@ un	1476-11	un
 soprannome	1476-12	sopran[nome]				
 </transcription_unit>
 <transcription_unit begin="2454977" end="2455489" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=2454977&end=2455489" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+1477+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	1477-0	[~spetta]				
+aspetta	1477-0	[(a)spetta]				
 </transcription_unit>
 <transcription_unit begin="2455489" end="2458078" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=2455489&end=2458078" participant_code="PST211" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="lombardia" participant_age_range="26-30" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+1478+%C2%B7+PST211%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
 no	1478-0	no:				
@@ -11401,8 +11401,8 @@ no	1733-0	no::
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="2814867" end="2817122" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR011&begin=2814867&end=2817122" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="16-20" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano,romeno" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR011+%C2%B7+TU+1734+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR011.html" contains_code_variation="no">
-~spetta	1734-0	[~spetta				
-~spetta	1734-1	~spetta]				
+aspetta	1734-0	[(a)spetta				
+aspetta	1734-1	(a)spetta]				
 fammi	1734-2	fammi				
 capire	1734-3	capire				
 se	1734-4	se				

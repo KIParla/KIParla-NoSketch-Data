@@ -6777,7 +6777,7 @@ subito	1139-3	subito]
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="1496220" end="1497080" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD008&begin=1496220&end=1497080" participant_code="TOI058" participant_occupation="operai" participant_gender="M" participant_birth_region="piemonte" participant_age_range="41-45" participant_study_level="diploma-tecnico-professionale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD008+%C2%B7+TU+1140+%C2%B7+TOI058%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD008.html" contains_code_variation="no">
-~zare	1140-0	[(~za:re)				
+zanzare	1140-0	[(~za:re)				
 <pause/>
 sì	1140-2	sì:]				
 </transcription_unit>

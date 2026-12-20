@@ -4333,9 +4333,7 @@ chi	585-3	chi
 è	585-4	è		
 </transcription_unit>
 <transcription_unit begin="1358433" end="1359007" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN010&begin=1358433&end=1359007" participant_code="PKP029" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN010+%C2%B7+TU+586+%C2%B7+PKP029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN010.html">
-n'	586-0	n'		
-<g/>
-do'	586-1	do'		
+ndo	586-0	ndo		
 è	586-2	è		
 andato	586-3	andato?		
 </transcription_unit>
@@ -4343,9 +4341,7 @@ andato	586-3	andato?
 mh	587-0	mh?		
 </transcription_unit>
 <transcription_unit begin="1359960" end="1360733" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN010&begin=1359960&end=1360733" participant_code="PKP029" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN010+%C2%B7+TU+588+%C2%B7+PKP029%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN010.html">
-n'	588-0	n'		
-<g/>
-do'	588-1	do'		
+ndo	588-0	ndo		
 è	588-2	è		
 andato	588-3	andato?		
 </transcription_unit>

@@ -5771,10 +5771,9 @@ uno	848-1	uno
 c'	848-2	c'				
 <g/>
 è	848-3	è				
-abi~	848-4	abi~				
-<pause/>
-~tuato	848-6	~tuato				
+abituato	848-4	abi~				
 </transcription_unit>
+<pause/>
 <transcription_unit begin="1602136" end="1604188" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC011&begin=1602136&end=1604188" participant_code="PKP149" participant_occupation="pensionati" participant_gender="F" participant_birth_region="toscana" participant_age_range="76-80" participant_study_level="licenza-elementare" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC011+%C2%B7+TU+849+%C2%B7+PKP149%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC011.html" contains_code_variation="no">
 è	849-0	è				
 abituato	849-1	abituato				

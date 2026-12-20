@@ -771,7 +771,7 @@ avrei	67-2	avrei	avere	AUX
 messo	67-3	messo,	mettere	VERB		
 le	67-4	le	il	DET		
 mozzarelle	67-5	mozzarelle,	mozzarella	NOUN		
-'sti	67-6	'sti	questo	DET		
+sti	67-6	sti	questo	DET		
 vini	67-7	vini	vino	NOUN		
 buoni	67-8	buoni,	buono	ADJ		
 il	67-9	il	il	DET		

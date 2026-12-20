@@ -2348,7 +2348,7 @@ band	266-8	band,
 che	266-9	che		
 accompagnasse	266-10	accompagnasse:		
 <pause/>
-'sto	266-12	'sto		
+sto	266-12	sto		
 cantante	266-13	cantante,		
 con	266-14	con		
 la	266-15	la		

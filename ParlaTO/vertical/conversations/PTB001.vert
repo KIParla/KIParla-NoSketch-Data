@@ -19895,7 +19895,7 @@ novantasei	2460-1	(novantasei
 anni	2460-2	anni)				
 </transcription_unit>
 <transcription_unit begin="4379788" end="4380128" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB001&begin=4379788&end=4380128" participant_code="TOI023" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="76-80" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB001+%C2%B7+TU+2461+%C2%B7+TOI023%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB001.html" contains_code_variation="no">
-~kay	2461-0	[~kay]				
+okay	2461-0	[(o)kay]				
 </transcription_unit>
 <transcription_unit begin="4380970" end="4384020" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB001&begin=4380970&end=4384020" participant_code="TOI022" participant_occupation="pensionati" participant_gender="M" participant_birth_region="puglia" participant_age_range="61-65" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB001+%C2%B7+TU+2462+%C2%B7+TOI022%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB001.html" contains_code_variation="no">
 se	2462-0	[se				
@@ -20709,10 +20709,9 @@ gia	2581-5	gia]
 </transcription_unit>
 <transcription_unit begin="4560882" end="4561632" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB001&begin=4560882&end=4561632" participant_code="TOI023" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="76-80" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB001+%C2%B7+TU+2582+%C2%B7+TOI023%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB001.html" contains_code_variation="no">
 dal	2582-0	[dal				
-settan~	2582-1	settan~]				
+settantotto	2582-1	settan~]				
 </transcription_unit>
 <transcription_unit begin="4561959" end="4563090" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB001&begin=4561959&end=4563090" participant_code="TOI023" participant_occupation="pensionati" participant_gender="M" participant_birth_region="veneto" participant_age_range="76-80" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB001+%C2%B7+TU+2583+%C2%B7+TOI023%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB001.html" contains_code_variation="no">
-~totto	2583-0	~totto				
 settantasei	2583-1	[°settantasei°]				
 </transcription_unit>
 <transcription_unit begin="4562563" end="4563413" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB001&begin=4562563&end=4563413" participant_code="TOR005" participant_occupation="studenti" participant_gender="M" participant_birth_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB001+%C2%B7+TU+2584+%C2%B7+TOR005%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB001.html" contains_code_variation="no">

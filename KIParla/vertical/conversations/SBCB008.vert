@@ -1021,10 +1021,9 @@ c'	159-1	c'
 ha	159-2	ha		
 un	159-3	un:		
 ha	159-4	ha		
-fat~	159-5	fat~		
+fatto	159-5	fat~		
 </transcription_unit>
 <transcription_unit begin="374737" end="375994" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=SBCB008&begin=374737&end=375994" participant_code="PSB151" participant_occupation="studenti" participant_gender="F" participant_age_range="31-35" report_url="https://github.com/KIParla/Stra-ParlaBO/issues/new?template=transcription-error.yml&title=%5BSBCB008+%C2%B7+TU+160+%C2%B7+PSB151%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaBO%2Fhtml%2FSBCB008.html">
-~to	160-0	~to		
 un	160-1	un		
 bambino	160-2	bambino		
 da	160-3	da		

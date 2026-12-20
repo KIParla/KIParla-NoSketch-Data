@@ -14413,7 +14413,7 @@ non	2039-1	non
 è	2039-2	è		
 brutto	2039-3	bru:tto		
 però	2039-4	però		
-~a	2039-5	~a		
+a	2039-5	a		
 verità	2039-6	verità		
 no	2039-7	no		
 no	2039-8	no		

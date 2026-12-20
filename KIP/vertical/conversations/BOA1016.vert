@@ -256,7 +256,7 @@ quello	31-1	quello,
 ma	32-0	ma				
 chi	32-1	chi				
 è	32-2	è				
-'sta	32-3	'sta				
+sta	32-3	sta				
 francesca	32-4	francesca				
 palermo	32-5	palermo				
 mario	32-6	mario				
@@ -1444,7 +1444,7 @@ sì	154-2	sì].
 qui	154-3	qui				
 sono	154-4	sono,				
 su	154-5	su				
-'sto	154-6	'sto				
+sto	154-6	sto				
 libro	154-7	libro				
 qua	154-8	qua				
 sono	154-9	sono				

@@ -9218,7 +9218,7 @@ sul	1080-11	[sul
 sul	1080-12	s]ul		
 bollo	1080-13	bollo		
 ormai	1080-14	ormai		
-'sta	1080-15	'sta		
+sta	1080-15	sta		
 roba	1080-16	roba.		
 </transcription_unit>
 <transcription_unit begin="2248025" end="2248442" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=2248025&end=2248442" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+1081+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html">
@@ -9238,7 +9238,7 @@ il	1083-5	il
 parcheggio	1083-6	parcheggio		
 per	1083-7	per		
 residenti	1083-8	residenti		
-'ste	1083-9	'ste		
+ste	1083-9	ste		
 robe	1083-10	ro[be		
 qua	1083-11	qua:]?		
 </transcription_unit>
@@ -9645,7 +9645,7 @@ rimanga	1129-2	rimanga
 più	1129-3	più		
 niente	1129-4	niente		
 di	1129-5	di		
-'sta	1129-6	'sta		
+sta	1129-6	sta		
 cosa	1129-7	cosa].		
 </transcription_unit>
 <transcription_unit begin="2340816" end="2343935" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD019&begin=2340816&end=2343935" participant_code="TOI011" participant_occupation="commercio-servizi" participant_gender="M" participant_age_range="31-35" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD019+%C2%B7+TU+1130+%C2%B7+TOI011%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD019.html">
@@ -10660,7 +10660,7 @@ ferramente	1234-18	ferramen[te
 ci	1234-19	ci		
 trovi	1234-20	trovi]		
 tutti	1234-21	tutti		
-'sti	1234-22	'sti		
+sti	1234-22	sti		
 posti	1234-23	[posti		
 qua	1234-24	qua],		
 </transcription_unit>

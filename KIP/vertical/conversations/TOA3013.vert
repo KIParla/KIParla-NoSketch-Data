@@ -1559,7 +1559,7 @@ poi	222-1	poi:::
 </transcription_unit>
 <transcription_unit begin="370466" end="371893" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3013&begin=370466&end=371893" participant_code="TO093" participant_occupation="studenti" participant_gender="M" participant_school_region="puglia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3013+%C2%B7+TU+223+%C2%B7+TO093%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3013.html">
 poi	223-0	poi				
-~na	223-1	~na				
+una	223-1	(u)na				
 passeggiata	223-2	passeggiata				
 </transcription_unit>
 <transcription_unit begin="372229" end="374947" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA3013&begin=372229&end=374947" participant_code="TO085" participant_occupation="studenti" participant_gender="F" participant_school_region="lombardia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA3013+%C2%B7+TU+224+%C2%B7+TO085%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA3013.html">

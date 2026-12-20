@@ -13007,7 +13007,7 @@ eh	1923-0	e:]:h
 ottantasei	1923-1	ottantase]:i		
 </transcription_unit>
 <transcription_unit begin="2688184" end="2689361" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB015&begin=2688184&end=2689361" participant_code="TOR007" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB015+%C2%B7+TU+1924+%C2%B7+TOR007%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB015.html">
-~ndi	1924-0	[~ndi		
+quindi	1924-0	[(qui)ndi		
 è	1924-1	è		
 ottantaqua~	1924-2	ottantaqua~]		
 </transcription_unit>
@@ -13021,16 +13021,16 @@ tre	1926-0	[tre
 sette	1926-1	sette]		
 </transcription_unit>
 <transcription_unit begin="2690176" end="2690955" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB015&begin=2690176&end=2690955" participant_code="TOR007" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB015+%C2%B7+TU+1927+%C2%B7+TOR007%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB015.html">
-~tantaquattro	1927-0	[~tantaquattro]		
+ottantaquattro	1927-0	[~tantaquattro]		
 </transcription_unit>
 <transcription_unit begin="2691210" end="2691728" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB015&begin=2691210&end=2691728" participant_code="TOI052" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB015+%C2%B7+TU+1928+%C2%B7+TOI052%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB015.html">
-~taset~	1928-0	~ta:set~		
+ottantaset~	1928-0	~ta:set~		
 </transcription_unit>
 <transcription_unit begin="2691772" end="2692644" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB015&begin=2691772&end=2692644" participant_code="TOI051" participant_occupation="pensionati" participant_gender="F" participant_age_range="81-85" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB015+%C2%B7+TU+1929+%C2%B7+TOI051%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB015.html">
 ottantasette	1929-0	ott[antase]tte		
 </transcription_unit>
 <transcription_unit begin="2691779" end="2692417" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB015&begin=2691779&end=2692417" participant_code="TOR007" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB015+%C2%B7+TU+1930+%C2%B7+TOR007%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB015.html">
-~tantadue	1930-0	[~tantadue]		
+ottantadue	1930-0	[~tantadue]		
 </transcription_unit>
 <transcription_unit begin="2692807" end="2693446" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB015&begin=2692807&end=2693446" participant_code="TOR007" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB015+%C2%B7+TU+1931+%C2%B7+TOR007%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB015.html">
 ottantadue	1931-0	ottantadue		
@@ -14111,7 +14111,7 @@ mamma	2158-0	[ma:mma
 mia	2158-1	mi]:a		
 </transcription_unit>
 <transcription_unit begin="2980571" end="2981978" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB015&begin=2980571&end=2981978" participant_code="TOI052" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB015+%C2%B7+TU+2159+%C2%B7+TOI052%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB015.html">
-~fatti	2159-0	~fatti		
+infatti	2159-0	(in)fatti		
 il	2159-1	il		
 raccolto	2159-2	raccolto:::		
 </transcription_unit>

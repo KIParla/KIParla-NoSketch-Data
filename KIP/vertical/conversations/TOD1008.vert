@@ -5619,7 +5619,7 @@ chiara	780-11	chiara	Chiara	PROPN
 <transcription_unit begin="1866995" end="1868158" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD1008&begin=1866995&end=1868158" participant_code="TO062" participant_occupation="professioni-intellettuali" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="51-55" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD1008+%C2%B7+TU+781+%C2%B7+TO062%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD1008.html">
 che	781-0	che	che	PRON		
 è	781-1	è	essere	AUX		
-'sta	781-2	'sta	questo	DET		
+sta	781-2	sta	questo	DET		
 storia	781-3	storia?	storia	NOUN		
 </transcription_unit>
 <transcription_unit begin="1868507" end="1871553" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD1008&begin=1868507&end=1871553" participant_code="TO062" participant_occupation="professioni-intellettuali" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="51-55" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD1008+%C2%B7+TU+782+%C2%B7+TO062%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD1008.html">

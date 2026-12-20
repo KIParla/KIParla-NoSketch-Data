@@ -3805,8 +3805,7 @@ su	440-4	su	su	ADP
 quale	440-5	<quale	quale	PRON		
 sia	440-6	sia	essere	AUX		
 la	440-7	la>	il	DET		
-strad~	440-8	strad~	x	X		
-~tegia	440-9	~tegia	x	X		
+strategia	440-8	strad~				
 migliore	440-10	migliore	migliore	ADJ		
 per	440-11	pe:r,	per	ADP		
 </transcription_unit>

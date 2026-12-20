@@ -3882,7 +3882,7 @@ barriera	527-5	barriera?
 eh	528-0	eh				
 sarà	528-1	sarà				
 stato	528-2	stato				
-~l	528-3	~l:				
+il	528-3	(i)l:				
 </transcription_unit>
 <transcription_unit begin="1044789" end="1046303" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB009&begin=1044789&end=1046303" participant_code="TOI035" participant_occupation="pensionati" participant_gender="F" participant_birth_region="piemonte" participant_age_range="over85" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB009+%C2%B7+TU+529+%C2%B7+TOI035%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB009.html" contains_code_variation="no">
 il	529-0	il				

@@ -2466,7 +2466,7 @@ ze	267-3	ze
 sempre	267-4	sempre		
 sta'	267-5	sta'		
 fatta	267-6	fatta		
-'sta	267-7	'sta		
+sta	267-7	sta		
 festa	267-8	festa		
 </transcription_unit>
 <transcription_unit begin="729720" end="730570" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN019&begin=729720&end=730570" participant_code="PKP030" participant_occupation="studenti" participant_gender="M" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN019+%C2%B7+TU+268+%C2%B7+PKP030%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN019.html">
@@ -3167,7 +3167,7 @@ mhmh	342-0	[>mhmh<]
 ghe	343-0	ghe		
 gera	343-1	gera		
 dentro	343-2	dentro		
-'sto	343-3	'sto		
+sto	343-3	sto		
 cappuccetto	343-4	cappuccetto		
 cioè	343-5	cioè		
 questo	343-6	°questo°		
@@ -3226,7 +3226,7 @@ bossolo	347-11	bossolo
 par	348-0	par		
 far	348-1	far		
 appunto	348-2	>appunto<		
-'sto	348-3	'sto		
+sto	348-3	sto		
 effetto	348-4	effetto		
 de	348-5	de		
 deflagrazione	348-6	deflagrazione		
@@ -3588,7 +3588,7 @@ come	389-13	°come
 che	389-14	che		
 ze	389-15	ze°<		
 insomma	389-16	insomma		
-'sta	389-17	'sta		
+sta	389-17	sta		
 ragazza	389-18	ragazza		
 che	389-19	che		
 arriva	389-20	arriva		
@@ -3646,7 +3646,7 @@ perché	395-0	perché
 ti	395-1	ti		
 ga	395-2	ga		
 tolto	395-3	tolto		
-'sta	395-4	(°'sta		
+sta	395-4	(°sta		
 roba	395-5	roba°)		
 </transcription_unit>
 <nvb descr="tossisce"/>
@@ -3882,7 +3882,7 @@ so	423-1	so
 drio	423-2	drio		
 pensar	423-3	pensar		
 a	423-4	a		
-'sto	423-5	'sto		
+sto	423-5	sto		
 dario	423-6	dario		
 argento	423-7	argento		
 suspiria	423-8	suspiria		
@@ -5050,9 +5050,9 @@ l~	562-6	l~
 le	562-7	le		
 emozioni	562-8	emozioni		
 di	562-9	di		
-'sta	562-10	'sta		
+sta	562-10	sta		
 de	562-11	de		
-'sta	562-12	'sta		
+sta	562-12	sta		
 pìcoea	562-13	pìcoea		
 che	562-14	che		
 a	562-15	a		
@@ -5210,7 +5210,7 @@ prima	587-1	prima
 <pause/>
 arriva	587-3	arriva		
 in	587-4	in		
-'sto	587-5	'sto		
+sto	587-5	sto		
 cortile	587-6	cortile		
 </transcription_unit>
 <transcription_unit begin="1777880" end="1778700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN019&begin=1777880&end=1778700" participant_code="PKP143" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN019+%C2%B7+TU+588+%C2%B7+PKP143%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN019.html">

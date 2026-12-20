@@ -10013,7 +10013,7 @@ poi	1539-3	poi
 verrò	1539-4	verrò				
 a	1539-5	a				
 mangiare	1539-6	mangiare				
-'sta	1539-7	'sta				
+sta	1539-7	sta				
 pizza	1539-8	piz[za]				
 </transcription_unit>
 <transcription_unit begin="3179703" end="3180719" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA020&begin=3179703&end=3180719" participant_code="PST219" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA020+%C2%B7+TU+1540+%C2%B7+PST219%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA020.html" contains_code_variation="no">

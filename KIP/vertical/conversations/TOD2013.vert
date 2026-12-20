@@ -1016,7 +1016,7 @@ ci	124-2	ci
 sei	124-3	sei				
 stata	124-4	stata				
 a	124-5	a				
-'sto	124-6	'sto				
+sto	124-6	sto				
 parco	124-7	parco				
 cioè	124-8	cioè				
 d~	124-9	d~				
@@ -6161,7 +6161,7 @@ dalla	612-11	dalla
 finestra	612-12	finestra.				
 </transcription_unit>
 <transcription_unit begin="1494249" end="1495988" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=1494249&end=1495988" participant_code="TO057" participant_occupation="studenti" participant_gender="F" participant_school_region="calabria" participant_age_range="26-30" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+613+%C2%B7+TO057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
-'sto	613-0	'sto				
+sto	613-0	sto				
 astuccio	613-1	astuccio				
 rimane	613-2	rimane				
 bloccato	613-3	bloccato,				
@@ -7848,7 +7848,7 @@ immagino	781-9	immagino.
 <transcription_unit begin="1930627" end="1933110" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=1930627&end=1933110" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_school_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+782+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
 parliamo	782-0	parliamo				
 di	782-1	di				
-'sta	782-2	'sta				
+sta	782-2	sta				
 casa	782-3	casa				
 parliamo	782-4	parliamo				
 della	782-5	della				
@@ -7885,7 +7885,7 @@ come	785-7	[come],
 <transcription_unit begin="1940740" end="1941765" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=1940740&end=1941765" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_school_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+786+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
 parlami	786-0	[parlami]				
 di	786-1	di				
-'sta	786-2	'sta				
+sta	786-2	sta				
 casa	786-3	casa.				
 </transcription_unit>
 <transcription_unit begin="1941907" end="1942305" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=1941907&end=1942305" participant_code="TO058" participant_occupation="studenti" participant_gender="F" participant_school_region="lombardia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+787+%C2%B7+TO058%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
@@ -7898,7 +7898,7 @@ che	788-2	che
 ti	788-3	ti				
 pare	788-4	pare				
 su	788-5	su				
-'sta	788-6	'sta				
+sta	788-6	sta				
 casa	788-7	casa.				
 </transcription_unit>
 <transcription_unit begin="1943855" end="1948220" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=1943855&end=1948220" participant_code="TO058" participant_occupation="studenti" participant_gender="F" participant_school_region="lombardia" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+789+%C2%B7+TO058%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
@@ -11147,7 +11147,7 @@ bifamigliare	1084-5	<bifami[gliare]>
 carinissima	1084-7	carinissima.				
 </transcription_unit>
 <transcription_unit begin="2729800" end="2730382" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=2729800&end=2730382" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_school_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+1085+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
-~gliare	1085-0	[~gliare].				
+bifamigliare	1085-0	[~gliare].				
 </transcription_unit>
 <transcription_unit begin="2733131" end="2735705" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=2733131&end=2735705" participant_code="TO057" participant_occupation="studenti" participant_gender="F" participant_school_region="calabria" participant_age_range="26-30" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+1086+%C2%B7+TO057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
 ehm	1086-0	e::hm				
@@ -12086,7 +12086,7 @@ vi	1186-4	vi
 chiedo	1186-5	chiedo				
 così	1186-6	così				
 riempiamo	1186-7	riempiamo				
-'sti	1186-8	'sti				
+sti	1186-8	sti				
 dieci	1186-9	dieci				
 minuti	1186-10	minuti,				
 </transcription_unit>
@@ -12100,7 +12100,7 @@ a	1187-5	a
 testa	1187-6	testa				
 di	1187-7	di				
 tutte	1187-8	tutte				
-'ste	1187-9	'ste				
+ste	1187-9	ste				
 case	1187-10	case				
 che	1187-11	che				
 mi	1187-12	mi				
@@ -13250,7 +13250,7 @@ cioè	1309-0	cioè
 quindi	1309-2	[quindi				
 abbiamo	1309-3	abbiam]o				
 trovato	1309-4	trovato				
-'sto	1309-5	'sto				
+sto	1309-5	sto				
 quaderno	1309-6	quaderno				
 x	1309-7	x				
 ah	1309-8	ah				
@@ -13283,7 +13283,7 @@ divertente	1313-2	divertente
 no	1313-3	no				
 mi	1313-4	mi				
 piaceva	1313-5	piaceva				
-'sta	1313-6	'sta				
+sta	1313-6	sta				
 cosa	1313-7	cosa				
 qua	1313-8	qua				
 perché	1313-9	perché:,				
@@ -14440,7 +14440,7 @@ cosa	1433-7	cosa
 devo	1433-8	devo				
 fare	1433-9	far[e				
 per	1433-10	(per				
-'sto	1433-11	'sto				
+sto	1433-11	sto				
 esame	1433-12	esame)].				
 </transcription_unit>
 <transcription_unit begin="3582022" end="3582944" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=3582022&end=3582944" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_school_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+1434+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
@@ -15507,7 +15507,7 @@ spiegando	1557-3	spiegando:
 cioè	1557-4	cioè				
 ha	1557-5	ha				
 cominciato	1557-6	comin[ciato				
-'sta	1557-7	's]ta				
+sta	1557-7	s]ta				
 lezione	1557-8	lezione				
 a	1557-9	a				
 un	1557-10	un				
@@ -15524,7 +15524,7 @@ eh	1558-0	[eh].
 dove	1559-0	dove::				
 se	1559-1	se				
 moveva	1559-2	moveva				
-'sto	1559-3	'sto				
+sto	1559-3	sto				
 geurriero	1559-4	geurriero.				
 </transcription_unit>
 <transcription_unit begin="3841094" end="3842754" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=3841094&end=3842754" participant_code="TO057" participant_occupation="studenti" participant_gender="F" participant_school_region="calabria" participant_age_range="26-30" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+1560+%C2%B7+TO057%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">
@@ -16674,7 +16674,7 @@ ehm	1693-0	ehm
 <pause/>
 avevo	1693-2	avevo				
 dimenticato	1693-3	dimenticato				
-'sto	1693-4	'sto				
+sto	1693-4	sto				
 pezzo	1693-5	pezzo.				
 </transcription_unit>
 <transcription_unit begin="4084042" end="4087304" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2013&begin=4084042&end=4087304" participant_code="TO071" participant_occupation="studenti" participant_gender="M" participant_school_region="abruzzo" participant_age_range="31-35" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOD2013+%C2%B7+TU+1694+%C2%B7+TO071%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOD2013.html">

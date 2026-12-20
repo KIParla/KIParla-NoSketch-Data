@@ -1693,7 +1693,7 @@ balli	225-1	°balli°
 </transcription_unit>
 <nvb descr="scrive"/>
 <transcription_unit begin="532233" end="533333" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR002&begin=532233&end=533333" participant_code="PST083" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR002+%C2%B7+TU+226+%C2%B7+PST083%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR002.html">
-~cati	226-1	°~cati°		
+praticati	226-1	°(prati)cati°		
 </transcription_unit>
 <transcription_unit begin="534922" end="535944" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR002&begin=534922&end=535944" participant_code="PST083" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR002+%C2%B7+TU+227+%C2%B7+PST083%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR002.html">
 balli	227-0	>°balli		

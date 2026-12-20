@@ -931,10 +931,9 @@ ce	114-2	ce	ci	PRON
 l'	114-3	l'	lo	PRON
 <g/>
 ha	114-4	ha	avere	AUX
-spaccia~	114-5	spaccia~	x	X
-<nvb descr="ride"/>
-~ata	114-7	~ata	x	X
+spacciata	114-5	spaccia~		
 </transcription_unit>
+<nvb descr="ride"/>
 <transcription_unit begin="361885" end="363449" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPC003&begin=361885&end=363449" participant_code="PKP024" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPC003+%C2%B7+TU+115+%C2%B7+PKP024%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPC003.html">
 o	115-0	o	o	CCONJ
 è	115-1	è	essere	VERB

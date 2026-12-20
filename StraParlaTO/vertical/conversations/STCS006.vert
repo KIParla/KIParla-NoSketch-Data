@@ -1746,7 +1746,7 @@ bianchi	240-1	@bian[chi::
 eh	240-2	e::h]				
 </transcription_unit>
 <transcription_unit begin="393943" end="394773" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS006&begin=393943&end=394773" participant_code="PST115" participant_occupation="studenti" participant_gender="F" participant_birth_region="venezuela" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="italiano" participant_age_of_arrival_italy="06-10" participant_years_in_italy="discontinuo" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS006+%C2%B7+TU+241+%C2%B7+PST115%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS006.html" contains_code_variation="no">
-~ca	241-0	[~ca				
+porca	241-0	[(por)ca				
 puttana	241-1	puttana]				
 </transcription_unit>
 <transcription_unit begin="395101" end="395743" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS006&begin=395101&end=395743" participant_code="PST114" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="31-35" participant_study_level="laurea" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS006+%C2%B7+TU+242+%C2%B7+PST114%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS006.html" contains_code_variation="no">
@@ -4006,7 +4006,7 @@ balli	554-1	balli
 reggeaton	554-2	reggeaton?				
 </transcription_unit>
 <transcription_unit begin="881536" end="882257" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS006&begin=881536&end=882257" participant_code="PST113" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS006+%C2%B7+TU+555+%C2%B7+PST113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS006.html" contains_code_variation="no">
-~ndiamo	555-0	~ndiamo				
+andiamo	555-0	(a)ndiamo				
 a	555-1	a				
 ballare	555-2	balla(re				
 reggaeton	555-3	reggaeton).				
@@ -5264,7 +5264,7 @@ xx	717-7	xx]
 meglio	718-1	meglio				
 scarpe	718-2	scarpe				
 aperte	718-3	aperte				
-~fanculo	718-4	(~fanculo)				
+fanculo	718-4	(fanculo)				
 </transcription_unit>
 <transcription_unit begin="1127647" end="1128853" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS006&begin=1127647&end=1128853" participant_code="PST112" participant_occupation="studenti" participant_gender="F" participant_birth_region="marche" participant_age_range="26-30" participant_study_level="laurea" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS006+%C2%B7+TU+719+%C2%B7+PST112%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS006.html" contains_code_variation="no">
 son	719-0	son				
@@ -6752,7 +6752,7 @@ sempre	913-4	sempre
 mh	914-0	mh,				
 </transcription_unit>
 <transcription_unit begin="1517113" end="1519412" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCS006&begin=1517113&end=1519412" participant_code="PST113" participant_occupation="commercio-servizi" participant_gender="M" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="diploma-tecnico-professionale" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCS006+%C2%B7+TU+915+%C2%B7+PST113%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCS006.html" contains_code_variation="no">
-~ndiam~	915-0	~ndiam~				
+andiam~	915-0	(a)ndiam~				
 eh	915-1	e:h				
 è	915-2	è				
 gratis	915-3	gratis				

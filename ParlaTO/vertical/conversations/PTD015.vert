@@ -1122,9 +1122,8 @@ mh	151-3	mh]
 <transcription_unit begin="290369" end="296006" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD015&begin=290369&end=296006" participant_code="TOI072" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="diploma-liceale" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD015+%C2%B7+TU+152+%C2%B7+TOI072%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD015.html" contains_code_variation="no">
 i~	152-0	i~				
 e	152-1	e				
-paradosal~	152-2	paradosal~				
+paradosalmente	152-2	paradosal~				
 eh	152-3	eh				
-~mente	152-4	~mente				
 ho	152-5	ho				
 imparato	152-6	imparato:				
 a	152-7	a				

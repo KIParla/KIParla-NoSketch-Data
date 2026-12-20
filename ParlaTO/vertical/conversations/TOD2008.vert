@@ -1126,7 +1126,7 @@ settimane	117-5	settimane
 da	117-6	da				
 sola	117-7	sola:				
 in	117-8	i:n				
-~sta	117-9	~sta				
+sta	117-9	sta				
 camera	117-10	camera				
 doppia	117-11	doppia				
 che	117-12	che				
@@ -1550,7 +1550,7 @@ cose	162-19	cose,
 tra	163-0	tra				
 cui	163-1	cui				
 anche	163-2	anche				
-'sti	163-3	'sti				
+sti	163-3	sti				
 soldi	163-4	soldi				
 che	163-5	che				
 dico	163-6	dico				
@@ -3046,7 +3046,7 @@ fuori	304-12	fuori,
 </transcription_unit>
 <transcription_unit begin="839623" end="840093" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=839623&end=840093" participant_code="TO055" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+305+%C2%B7+TO055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2008.html" contains_code_variation="no">
 mh	305-0	[mh				
-~kay	305-1	~kay].				
+okay	305-1	(o)kay].				
 </transcription_unit>
 <transcription_unit begin="841723" end="842155" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=841723&end=842155" participant_code="TO055" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+306+%C2%B7+TO055%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2008.html" contains_code_variation="no">
 okay	306-0	okay.				
@@ -3414,7 +3414,7 @@ ha	334-15	ha
 portato	334-16	portato				
 fino	334-17	fino				
 a	334-18	a				
-'sto	334-19	'sto				
+sto	334-19	sto				
 lago	334-20	lago,				
 </transcription_unit>
 <transcription_unit begin="932581" end="933818" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=932581&end=933818" participant_code="TO044" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+335+%C2%B7+TO044%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2008.html" contains_code_variation="no">
@@ -3454,7 +3454,7 @@ poi	338-0	poi
 siamo	338-1	siamo				
 arrivati	338-2	arrivati				
 a	338-3	a				
-'sto	338-4	'sto				
+sto	338-4	sto				
 lago	338-5	la:go,				
 </transcription_unit>
 <transcription_unit begin="942401" end="943063" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOD2008&begin=942401&end=943063" participant_code="TO044" participant_occupation="studenti" participant_gender="F" participant_birth_region="piemonte" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BTOD2008+%C2%B7+TU+339+%C2%B7+TO044%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FTOD2008.html" contains_code_variation="no">
@@ -3593,7 +3593,7 @@ mi	349-13	m[i
 ha	349-14	ha				
 portato	349-15	porta]to				
 a	349-16	a				
-'sto	349-17	'sto				
+sto	349-17	sto				
 lago	349-18	lago				
 qua	349-19	qua				
 e	349-20	e				
@@ -6734,7 +6734,7 @@ quindi	652-0	quindi
 ogni	652-1	ogni				
 mattina	652-2	mattina				
 avevo	652-3	avevo				
-'sta	652-4	'sta				
+sta	652-4	sta				
 cosa	652-5	cosa				
 che	652-6	che				
 lui	652-7	lui				

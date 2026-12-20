@@ -6187,7 +6187,7 @@ e	723-0	[(e
 perché	723-1	perché)],				
 </transcription_unit>
 <transcription_unit begin="1682892" end="1685414" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTB004&begin=1682892&end=1685414" participant_code="TOI019" participant_occupation="pensionati" participant_gender="F" participant_birth_region="basilicata" participant_age_range="over85" participant_study_level="licenza-elementare" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTB004+%C2%B7+TU+724+%C2%B7+TOI019%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTB004.html" contains_code_variation="no">
-~zione	724-0	[~zion(e)				
+rappresentazione	724-0	[~zion(e)				
 più	724-1	più]				
 importante	724-2	importante				
 mentre	724-3	mentre				

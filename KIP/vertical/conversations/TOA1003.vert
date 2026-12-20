@@ -1724,7 +1724,7 @@ altra	196-8	altra
 possibilità	196-9	poss[ibilità].				
 </transcription_unit>
 <transcription_unit begin="411749" end="412389" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=411749&end=412389" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+197+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
-~tecario	197-0	[~tecario].				
+interbibliotecario	197-0	[~tecario].				
 </transcription_unit>
 <transcription_unit begin="412898" end="413588" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=412898&end=413588" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+198+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
 ho	198-0	[ho				
@@ -5247,7 +5247,7 @@ bragantini	654-4	bragantini
 millenovecentonovantacinque	654-5	[millenovecentonovantacinque].				
 </transcription_unit>
 <transcription_unit begin="1368000" end="1370010" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=1368000&end=1370010" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+655+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
-~tini	655-0	[~tini				
+bragantini	655-0	[~tini				
 xxx~	655-1	(xxx)~				
 ah	655-2	ah				
 ho	655-3	ho				
@@ -6585,7 +6585,7 @@ non	835-5	non
 rconoscerà	835-6	rconoscerà.				
 </transcription_unit>
 <transcription_unit begin="1665421" end="1666009" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=1665421&end=1666009" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+836+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
-~rà	836-0	~rà.				
+riconoscerà	836-0	~rà.				
 sì	836-1	sì.				
 </transcription_unit>
 <transcription_unit begin="1666542" end="1668723" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=1666542&end=1668723" participant_code="TO065" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="51-55" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+837+%C2%B7+TO065%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
@@ -6791,7 +6791,7 @@ bruttissime	859-3	bruttissime
 esperienze	859-4	esperi[enze].				
 </transcription_unit>
 <transcription_unit begin="1708824" end="1709434" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=1708824&end=1709434" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+860+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
-~perienze	860-0	[~perienze].				
+esperienze	860-0	[~perienze].				
 </transcription_unit>
 <transcription_unit begin="1709427" end="1713059" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=1709427&end=1713059" participant_code="TO065" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="51-55" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+861+%C2%B7+TO065%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
 cioè	861-0	cio[è.				
@@ -6917,7 +6917,7 @@ brutte	874-4	brutte
 esperienze	874-5	esperienze.				
 </transcription_unit>
 <transcription_unit begin="1736047" end="1736608" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=1736047&end=1736608" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+875+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
-~perienze	875-0	[~perien]ze.				
+esperienze	875-0	[~perien]ze.				
 </transcription_unit>
 <transcription_unit begin="1736822" end="1738978" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=1736822&end=1738978" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+876+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
 no	876-0	no				
@@ -7580,7 +7580,7 @@ in	973-5	in
 modo	973-6	modo:				
 </transcription_unit>
 <transcription_unit begin="1903513" end="1905610" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=1903513&end=1905610" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+974+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
-~punto	974-0	~punto				
+appunto	974-0	(ap)punto				
 elevato	974-1	elevato,				
 comunque	974-2	comunque				
 con	974-3	con				
@@ -9062,7 +9062,7 @@ a	1156-6	a
 storia	1156-7	stori[a],				
 </transcription_unit>
 <transcription_unit begin="2266691" end="2267115" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=2266691&end=2267115" participant_code="TO061" participant_occupation="studenti" participant_gender="F" participant_school_region="valle-d-aosta" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+1157+%C2%B7+TO061%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
-~toria	1157-0	[~tor]ia.				
+storia	1157-0	[~tor]ia.				
 </transcription_unit>
 <transcription_unit begin="2268186" end="2270005" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=2268186&end=2270005" participant_code="TO065" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="51-55" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+1158+%C2%B7+TO065%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
 ehm	1158-0	e:hm				
@@ -10681,8 +10681,8 @@ un	1359-6	un:]
 <transcription_unit begin="2851330" end="2853215" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=2851330&end=2853215" participant_code="TO065" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="51-55" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+1360+%C2%B7+TO065%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
 qui	1360-0	[qui				
 la	1360-1	la				
-d	1360-2	d				
-~qui	1360-3	~qui				
+d~	1360-2	d~				
+qui	1360-3	qui				
 la	1360-4	la				
 devo	1360-5	devo				
 un	1360-6	un				
@@ -13184,7 +13184,7 @@ xxx	1715-0	xxx
 </transcription_unit>
 <transcription_unit begin="3737406" end="3739121" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=TOA1003&begin=3737406&end=3739121" participant_code="TO065" participant_occupation="professioni-intellettuali" participant_gender="M" participant_school_region="piemonte" participant_age_range="51-55" participant_study_level="dottorato-di-ricerca" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BTOA1003+%C2%B7+TU+1716+%C2%B7+TO065%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FTOA1003.html">
 aggiustiamo	1716-0	(ag)giustiamo				
-'sto	1716-1	'sto				
+sto	1716-1	sto				
 coso	1716-2	coso				
 però	1716-3	però				
 perché	1716-4	perché,				

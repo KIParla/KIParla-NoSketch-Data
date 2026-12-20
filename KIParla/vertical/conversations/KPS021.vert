@@ -5811,7 +5811,7 @@ quatt	834-0	quatt
 gilat	834-1	gilat		
 sa	834-2	sa		
 mangiat	834-3	mangiat		
-'stu	834-4	'stu		
+stu	834-4	stu		
 puorco	834-5	puorco		
 </transcription_unit>
 <transcription_unit begin="1561466" end="1565479" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPS021&begin=1561466&end=1565479" participant_code="PKP126" participant_occupation="disoccupati" participant_gender="M" participant_age_range="26-30" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPS021+%C2%B7+TU+835+%C2%B7+PKP126%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPS021.html">

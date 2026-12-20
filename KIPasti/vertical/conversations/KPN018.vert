@@ -4628,7 +4628,7 @@ i	479-8	i
 mor~	479-9	mor~				
 ancora	479-10	ancora				
 con	479-11	con				
-'sta	479-12	'sta				
+sta	479-12	sta				
 storia	479-13	storia				
 dei	479-14	dei				
 congiunti	479-15	congiunti				

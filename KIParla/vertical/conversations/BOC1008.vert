@@ -468,7 +468,7 @@ atto	38-11	atto:::	atto	NOUN
 diretto	38-12	diretto]	diretto	ADJ
 </transcription_unit>
 <transcription_unit begin="150080" end="152776" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOC1008&begin=150080&end=152776" participant_code="BO141" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOC1008+%C2%B7+TU+39+%C2%B7+BO141%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOC1008.html">
-~festata	39-0	[~festata	manifestato	ADJ
+manifestata	39-0	[~festata	manifestato	ADJ
 nel	39-1	nel	in+il	ADP+DET
 significato	39-2	significato	significato	NOUN
 letterale	39-3	letterale	letterale	ADJ

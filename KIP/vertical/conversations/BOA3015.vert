@@ -3234,7 +3234,7 @@ matteo	239-0	matteo::	Matteo	PROPN
 è	239-1	è:	essere	AUX		
 <pause/>
 con	239-3	con	con	ADP		
-'sta	239-4	['sta	questo	DET		
+sta	239-4	[sta	questo	DET		
 tipa	239-5	tipa]	tipo	NOUN		
 matta	239-6	matta::	matto	ADJ		
 <pause/>
@@ -3659,7 +3659,7 @@ tra	271-1	tra	tra	ADP
 l'	271-2	l'	il	DET		
 <g/>
 altro	271-3	altro]	altro	PRON		
-'sta	271-4	'sta	questo	DET		
+sta	271-4	sta	questo	DET		
 tipa	271-5	tipa,	tipo	ADJ		
 è	271-6	è	essere	AUX		
 amica	271-7	amic[a:]	amico	NOUN		
@@ -4076,7 +4076,7 @@ lui	316-6	[lui:],	lui	PRON
 è	317-0	[è	essere	VERB		
 qua	317-1	qua]	qua	ADV		
 in	317-2	in	in	ADP		
-'sti	317-3	'sti	questo	DET		
+sti	317-3	sti	questo	DET		
 giorni	317-4	giorni	giorno	NOUN		
 normalmente	317-5	normalmente	normalmente	ADV		
 sta	317-6	sta	stare	VERB		

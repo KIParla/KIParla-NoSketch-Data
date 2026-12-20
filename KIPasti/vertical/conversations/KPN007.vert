@@ -6268,10 +6268,9 @@ neutra	893-5	[neutra
 aromatizzata	893-6	aromatizzata]				
 </transcription_unit>
 <transcription_unit begin="1585892" end="1587700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN007&begin=1585892&end=1587700" participant_code="PKP022" participant_occupation="pensionati" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="76-80" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN007+%C2%B7+TU+894+%C2%B7+PKP022%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN007.html" contains_code_variation="no">
-aromati~	894-0	[aromati~				
-<pause/>
-~zzata	894-2	~zzata]				
+aromatizzata	894-0	[aromati~				
 </transcription_unit>
+<pause/>
 <transcription_unit begin="1587600" end="1590000" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=KPN007&begin=1587600&end=1590000" participant_code="PKP016" participant_occupation="professioni-esecutive" participant_gender="F" participant_birth_region="emilia-romagna" participant_age_range="51-55" participant_study_level="diploma-tecnico-professionale" participant_L1="italiano" report_url="https://github.com/KIParla/KIPasti/issues/new?template=transcription-error.yml&title=%5BKPN007+%C2%B7+TU+895+%C2%B7+PKP016%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIPasti%2Fhtml%2FKPN007.html" contains_code_variation="no">
 ah	895-0	[(ah)]				
 no	895-1	no				

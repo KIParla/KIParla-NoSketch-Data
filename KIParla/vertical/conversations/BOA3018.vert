@@ -305,7 +305,7 @@ cioè	44-0	>cioè<	cioè	CCONJ
 </transcription_unit>
 <transcription_unit begin="77885" end="79925" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA3018&begin=77885&end=79925" participant_code="BO145" participant_occupation="studenti" participant_gender="F" participant_age_range="21-25" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA3018+%C2%B7+TU+45+%C2%B7+BO145%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA3018.html">
 oddio	45-0	oddio	oddio	INTJ
-'ste	45-1	'ste	questo	DET
+ste	45-1	ste	questo	DET
 scale	45-2	scale	scala	NOUN
 faccio	45-3	faccio	fare	VERB
 sempre	45-4	sempre	sempre	ADV
@@ -5608,7 +5608,7 @@ no	755-5	no?	no	ADV
 cioè	755-6	>cioè<	cioè	CCONJ
 adesso	755-7	adesso	adesso	ADV
 funziona	755-8	funziona	funzionare	VERB
-'sta	755-9	'sta	questo	DET
+sta	755-9	sta	questo	DET
 cosa	755-10	cosa	cosa	PRON
 quindi	755-11	quindi	quindi	ADV
 faccio	755-12	faccio	fare	VERB

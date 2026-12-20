@@ -1164,7 +1164,7 @@ alto	147-13	alto,
 <transcription_unit begin="251660" end="255410" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR014&begin=251660&end=255410" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_age_range="11-15" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR014+%C2%B7+TU+148+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR014.html">
 no	148-0	no::		
 ah	148-1	A:H		
-~petta	148-2	[~petta:]		
+aspetta	148-2	[(as)petta:]		
 si	148-3	si		
 può	148-4	[può		
 fare	148-5	fare		
@@ -8204,7 +8204,7 @@ sassofonista	956-14	sassofonista]?
 ah	957-0	[a::h		
 ma	957-1	ma		
 baticu	957-2	baticu		
-~spetta	957-3	~spetta		
+aspetta	957-3	(a)spetta		
 baticu	957-4	baticu]		
 </transcription_unit>
 <transcription_unit begin="1722716" end="1727182" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR014&begin=1722716&end=1727182" participant_code="PST092" participant_occupation="studenti" participant_gender="F" participant_age_range="16-20" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR014+%C2%B7+TU+959+%C2%B7+PST092%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR014.html">
@@ -8376,9 +8376,9 @@ il	977-4	il
 tuo	977-5	tuo		
 migliore	977-6	migliore		
 amico	977-7	amico		
-~spetta	977-8	~spetta		
-~spetta	977-9	~spetta		
-~spetta	977-10	~spetta		
+aspetta	977-8	(a)spetta		
+aspetta	977-9	(a)spetta		
+aspetta	977-10	(a)spetta		
 </transcription_unit>
 <transcription_unit begin="1770622" end="1771853" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCR014&begin=1770622&end=1771853" participant_code="PST087" participant_occupation="studenti" participant_gender="F" participant_age_range="11-15" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCR014+%C2%B7+TU+978+%C2%B7+PST087%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCR014.html">
 è	978-0	è		

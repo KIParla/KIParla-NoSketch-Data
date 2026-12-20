@@ -5804,7 +5804,7 @@ là	731-9	là
 ah	732-0	a:h				
 <pause/>
 okay	732-2	okay				
-~spetta	732-3	~spetta				
+aspetta	732-3	(a)spetta				
 <pause/>
 perché	732-5	[perché				
 mi	732-6	mi				
@@ -8706,7 +8706,7 @@ tanto	1168-1	tanto
 <transcription_unit begin="2356214" end="2358592" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA009&begin=2356214&end=2358592" participant_code="PST145" participant_occupation="studenti" participant_gender="F" participant_birth_region="marocco" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="arabo" participant_age_of_arrival_italy="06-10" participant_years_in_italy="12-13" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA009+%C2%B7+TU+1169+%C2%B7+PST145%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA009.html" contains_code_variation="no">
 ehm	1169-0	e::hm::				
 <pause/>
-~spetta	1169-2	~spetta				
+aspetta	1169-2	(a)spetta				
 </transcription_unit>
 <transcription_unit begin="2359776" end="2361253" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA009&begin=2359776&end=2361253" participant_code="PST145" participant_occupation="studenti" participant_gender="F" participant_birth_region="marocco" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="arabo" participant_age_of_arrival_italy="06-10" participant_years_in_italy="12-13" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA009+%C2%B7+TU+1170+%C2%B7+PST145%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA009.html" contains_code_variation="sì" translation="soldi soldi">
 #flūs	1170-0	#flūs			altro	
@@ -10379,7 +10379,7 @@ c'	1493-3	c'
 #xx #xx	1493-6	#xx #xx			altro	
 </transcription_unit>
 <transcription_unit begin="2801720" end="2804727" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA009&begin=2801720&end=2804727" participant_code="PST145" participant_occupation="studenti" participant_gender="F" participant_birth_region="marocco" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="arabo" participant_age_of_arrival_italy="06-10" participant_years_in_italy="12-13" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA009+%C2%B7+TU+1494+%C2%B7+PST145%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA009.html" contains_code_variation="no">
-~spetta	1494-0	~spetta				
+aspetta	1494-0	(a)spetta				
 però	1494-1	però				
 io	1494-2	io				
 lo	1494-3	lo				
@@ -18728,7 +18728,7 @@ meglio	2642-12	me:glio
 </transcription_unit>
 <nvb descr="ride"/>
 <transcription_unit begin="5042342" end="5043276" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA009&begin=5042342&end=5043276" participant_code="PST145" participant_occupation="studenti" participant_gender="F" participant_birth_region="marocco" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="arabo" participant_age_of_arrival_italy="06-10" participant_years_in_italy="12-13" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA009+%C2%B7+TU+2643+%C2%B7+PST145%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA009.html" contains_code_variation="no">
-~somma	2643-0	[~so:mma]				
+insomma	2643-0	[(in)so:mma]				
 </transcription_unit>
 <transcription_unit begin="5043554" end="5047368" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STCA009&begin=5043554&end=5047368" participant_code="PST146" participant_occupation="studenti" participant_gender="F" participant_birth_region="sicilia" participant_age_range="21-25" participant_study_level="laurea-in-corso" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTCA009+%C2%B7+TU+2644+%C2%B7+PST146%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTCA009.html" contains_code_variation="no">
 sì	2644-0	sì				

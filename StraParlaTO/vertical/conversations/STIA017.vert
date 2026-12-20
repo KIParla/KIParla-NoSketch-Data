@@ -6074,10 +6074,9 @@ certo	1017-0	certo
 qualche	1018-0	qualche				
 </transcription_unit>
 <transcription_unit begin="1741750" end="1743040" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA017&begin=1741750&end=1743040" participant_code="PST088" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="marocco" participant_age_range="61-65" participant_study_level="laurea" participant_mothertongue="arabo" participant_age_of_arrival_italy="41-45" participant_years_in_italy="20-21" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA017+%C2%B7+TU+1019+%C2%B7+PST088%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA017.html" contains_code_variation="no">
-raga~	1019-0	raga~,				
-<pause/>
-~zzi	1019-2	~zzi.				
+ragazzi	1019-0	raga~,				
 </transcription_unit>
+<pause/>
 <transcription_unit begin="1743290" end="1743910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA017&begin=1743290&end=1743910" participant_code="PST203" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA017+%C2%B7+TU+1020+%C2%B7+PST203%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA017.html" contains_code_variation="no">
 mh	1020-0	mh				
 mh	1020-1	[mh]				
@@ -8179,7 +8178,7 @@ mh	1372-1	mh]
 gregoriano	1373-0	gregoriano,				
 </transcription_unit>
 <transcription_unit begin="2347580" end="2348710" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA017&begin=2347580&end=2348710" participant_code="PST088" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="marocco" participant_age_range="61-65" participant_study_level="laurea" participant_mothertongue="arabo" participant_age_of_arrival_italy="41-45" participant_years_in_italy="20-21" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA017+%C2%B7+TU+1374+%C2%B7+PST088%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA017.html" contains_code_variation="no">
-~mila	1374-0	~mila::				
+duemila	1374-0	(due)mila::				
 x	1374-1	x				
 </transcription_unit>
 <transcription_unit begin="2348730" end="2348920" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=STIA017&begin=2348730&end=2348920" participant_code="PST203" participant_occupation="professioni-intellettuali" participant_gender="M" participant_birth_region="piemonte" participant_age_range="36-40" participant_study_level="dottorato-di-ricerca" participant_mothertongue="italiano" participant_age_of_arrival_italy="N/A" participant_years_in_italy="N/A" report_url="https://github.com/KIParla/Stra-ParlaTO/issues/new?template=transcription-error.yml&title=%5BSTIA017+%C2%B7+TU+1375+%C2%B7+PST203%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FStra-ParlaTO%2Fhtml%2FSTIA017.html" contains_code_variation="no">

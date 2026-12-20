@@ -1230,10 +1230,9 @@ mentre	199-0	[men]tre
 l'	199-1	l'				
 <g/>
 immigrazione	199-2	immi[gra]zione				
-rume~	199-3	rume~				
-<pause/>
-~na	199-5	[~na]				
+rumena	199-3	rume~				
 </transcription_unit>
+<pause/>
 <transcription_unit begin="341539" end="341834" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD004&begin=341539&end=341834" participant_code="TOI043" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD004+%C2%B7+TU+200+%C2%B7+TOI043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD004.html" contains_code_variation="no">
 eh	200-0	[eh]				
 </transcription_unit>
@@ -17289,7 +17288,7 @@ sì	2522-2	sì
 sì	2522-3	sì]				
 </transcription_unit>
 <transcription_unit begin="3934500" end="3936910" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTD004&begin=3934500&end=3936910" participant_code="TOI044" participant_occupation="professioni-intellettuali" participant_gender="F" participant_birth_region="piemonte" participant_age_range="56-60" participant_study_level="laurea" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTD004+%C2%B7+TU+2523+%C2%B7+TOI044%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTD004.html" contains_code_variation="no">
-~armi	2523-0	[~armi				
+integrarmi	2523-0	[~armi				
 eccetera	2523-1	eccetera				
 con	2523-2	con				
 questi	2523-3	questi:]				

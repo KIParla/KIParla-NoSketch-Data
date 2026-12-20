@@ -1977,7 +1977,7 @@ inizio	245-10	[inizio].
 no	245-11	no?				
 </transcription_unit>
 <transcription_unit begin="612900" end="613346" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA1013&begin=612900&end=613346" participant_code="BO043" participant_occupation="studenti" participant_gender="F" participant_school_region="abruzzo" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA1013+%C2%B7+TU+246+%C2%B7+BO043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA1013.html">
-~kay	246-0	[~kay].				
+okay	246-0	[(o)kay].				
 </transcription_unit>
 <transcription_unit begin="615160" end="615706" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=BOA1013&begin=615160&end=615706" participant_code="BO043" participant_occupation="studenti" participant_gender="F" participant_school_region="abruzzo" participant_age_range="21-25" participant_study_level="laurea-in-corso" report_url="https://github.com/KIParla/KIP/issues/new?template=transcription-error.yml&title=%5BBOA1013+%C2%B7+TU+247+%C2%B7+BO043%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FKIP%2Fhtml%2FBOA1013.html">
 mh	247-0	[mh				

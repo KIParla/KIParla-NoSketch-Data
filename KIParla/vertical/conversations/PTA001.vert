@@ -13409,10 +13409,9 @@ sia	1836-14	sia:
 m~	1836-15	m~		
 </transcription_unit>
 <transcription_unit begin="3511400" end="3511700" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA001&begin=3511400&end=3511700" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA001+%C2%B7+TU+1837+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA001.html">
-mol~	1837-0	mol~		
+molto	1837-0	mol~		
 </transcription_unit>
 <transcription_unit begin="3512100" end="3514790" audio_file="https://search.corpuskiparla.it/corpus/player/player.cgi?code=PTA001&begin=3512100&end=3514790" participant_code="TOR001" participant_occupation="professioni-intellettuali" participant_gender="F" participant_age_range="26-30" report_url="https://github.com/KIParla/ParlaTO/issues/new?template=transcription-error.yml&title=%5BPTA001+%C2%B7+TU+1838+%C2%B7+TOR001%5D+problema+di+trascrizione&page=https%3A%2F%2Fkiparla.github.io%2FKIParla-artifacts%2FParlaTO%2Fhtml%2FPTA001.html">
-~to	1838-0	~to		
 meno	1838-1	meno		
 rispetto	1838-2	rispetto		
 che	1838-3	che		

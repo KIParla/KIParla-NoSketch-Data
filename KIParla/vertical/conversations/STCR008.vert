@@ -3604,9 +3604,8 @@ non	395-7	non
 ci	395-8	ci		
 sono	395-9	sono		
 io	395-10	io		
-giove~	395-11	giove~		
+giovedì	395-11	giove~		
 <pause/>
-~dì	395-13	~dì		
 non	395-14	non		
 ci	395-15	ci		
 si~	395-16	si~		
